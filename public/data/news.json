@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-06",
-  "total": 7273,
+  "total": 7294,
   "list": [
     {
       "id": 7236,
@@ -542,6 +542,315 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Silent-fanless-mini-PC-unveiled-with-up-to-64-GB-DDR5-RAM-and-lots-of-ports.1469403.0.html"
+    },
+    {
+      "id": 7274,
+      "title": "Intel或将于明年2月发布Nova Lake-S与Raptor Lake Next",
+      "summary": "据硬件爆料人士Jaykihn透露，英特尔计划于2027年2月22日至25日在德国柏林举行的一场桌面处理器活动上，同时发布Nova Lake-S和Raptor Lake Next两大处理器系列。与此前传闻不同，这两款产品均不会在明年1月于拉斯维加斯举行的CES 2027上亮相。 阅读全文",
+      "content": "<p>据硬件爆料人士Jaykihn透露，英特尔计划于2027年2月22日至25日在德国柏林举行的一场桌面处理器活动上，同时发布Nova Lake-S和Raptor Lake Next两大处理器系列。与此前传闻不同，这两款产品均不会在明年1月于拉斯维加斯举行的CES 2027上亮相。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589606.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589606.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1589606.htm"
+    },
+    {
+      "id": 7275,
+      "title": "苹果2027年新品发布节奏或提前 多款入门级产品有望率先亮相",
+      "summary": "据彭博社“Power On”通讯的最新报道，苹果预计将在2027年第一季度率先推出多款定位较为亲民的产品，包括iPhone 18、iPhone 18e、基础款iPad、MacBook Air以及MacBook Neo。随后，苹果还可能在6月全球开发者大会（WWDC）前后陆续发布价格更高的产品线。 阅读全文",
+      "content": "<p>据彭博社“Power On”通讯的最新报道，苹果预计将在2027年第一季度率先推出多款定位较为亲民的产品，包括iPhone 18、iPhone 18e、基础款iPad、MacBook Air以及MacBook Neo。随后，苹果还可能在6月全球开发者大会（WWDC）前后陆续发布价格更高的产品线。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589590.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589590.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1589590.htm"
+    },
+    {
+      "id": 7276,
+      "title": "Linux 5.x 系列内核终止支持",
+      "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LT",
+      "content": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和  5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器  ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86089",
+      "source": "Solidot",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86089"
+    },
+    {
+      "id": 7277,
+      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。 古尔曼表示，苹果 2027 年将优先推出多款平价产品，率先登场的产品包括 iPhone 18、iPhone 18e、数字款 iPad、MacBook Air 和 MacBook Neo。WWDC 2027 临近时，部分定位更高",
+      "content": "<p data-vmark=\"e3a0\">IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。</p><p style=\"text-align: center;\" data-vmark=\"efbf\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/731c3537-9c07-49bd-9048-5ca6c5036052.jpg\" w=\"1200\" h=\"776\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"d47d\"></p><p data-vmark=\"11ae\">古尔曼表示，苹果 2027 年将优先推出多款平价产品，<strong>率先登场的产品包括 iPhone 18、iPhone 18e、数字款 iPad、MacBook Air 和 MacBook Neo</strong>。WWDC 2027 临近时，部分定位更高端的产品才会发布。</p><p data-vmark=\"4bbe\">同时古尔曼透露，iPhone Air 2 可能不会和其他 iPhone 新机同步推出，而是稍晚亮相。换句话说，苹果可能不会再春季集中发布 iPhone 新品，<strong>而是根据不同产品的目标消费群体</strong>，<strong>进一步分散发布时间</strong>。</p><p data-vmark=\"4604\">IT之家从原报道获悉，苹果预计还将在 2027 年上半年更新 iPad Pro 和 iPad Air，这两款产品将作为第二批新品推出。</p><p data-vmark=\"f0dd\">来到 iPad 和 Mac 这边，苹果一直是采用交替更新的发布节奏，因此春季一般会是新机集中发布季。数字款 iPad 多年来一直缺乏 Apple 智能等功能，<strong>而 MacBook Neo 也差不多到了更新的时候</strong>。</p><p style=\"text-align: center;\" data-vmark=\"91c6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/85bd8f9b-2cc6-4165-a2a0-8b1fca5171ae.jpg\" w=\"1076\" h=\"746\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"7612\"></p><p data-vmark=\"6c8b\">苹果这么做的目的似乎是让公司在所有季度的收入相对稳定，而不是像过去一样，主要依靠秋季 iPhone 发布和春季 Mac 发布带来阶段性的营收增长。</p>",
+      "link": "https://www.ithome.com/1/037/792.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/037/792.htm"
+    },
+    {
+      "id": 7278,
+      "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
+      "summary": "IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售。 《塔罗斯的法则 3》今年 5 月首次公开时仅提及了 PC (Steam) 和 PS5 平台，新预告确认其也将登陆 XBOX。 IT之家注意到，《塔罗斯的法则 3》在 PC 端需要 64bit 处理器、Windows 11 (24H2) 操作系统、80GB 可用固态硬盘存储空间，详细配置要求如下： 最低配置： 处理器：4 核 CPU @ 2.5GH",
+      "content": "<p data-vmark=\"7380\">IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售。</p><p data-vmark=\"9fa8\">《塔罗斯的法则 3》今年 5 月首次公开时仅提及了 PC (Steam) 和 PS5 平台，<strong>新预告确认其也将登陆 XBOX</strong>。</p><p data-vmark=\"917d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2700f6da-cab1-47ae-bd9f-32c70e918307.jpg\" w=\"616\" h=\"353\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"9e3d\"></p><p data-vmark=\"7e9b\">IT之家注意到，《塔罗斯的法则 3》在 PC 端需要 64bit 处理器、Windows 11 (24H2) 操作系统、80GB 可用固态硬盘存储空间，详细配置要求如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"dc36\">最低配置：</p></li><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"f85a\">处理器：4 核 CPU @ 2.5GHz，AMD Ryzen 5 或 Intel Core i3/i5；</p></li><li><p data-vmark=\"bbe5\">内存：8GB RAM；</p></li><li><p data-vmark=\"6ddb\">显卡：6GB VRAM，AMD Radeon RX 5700 或 NVIDIA GeForce GTX 1070 或 Intel Arc A580。</p></li></ul><li><p data-vmark=\"e9ec\">推荐配置：</p></li><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"844c\">处理器：6/8 核 CPU @ 3.0GHz，AMD Ryzen 7 或 Intel Core i5/i7；</p></li><li><p data-vmark=\"5671\">内存：16GB RAM；</p></li><li><p data-vmark=\"7c27\">显卡：12+GB VRAM，AMD Radeon RX 7800XT 或 NVIDIA GeForce RTX 3080 或 Intel Arc B580。</p></li></ul></ul><p data-vmark=\"b4f9\" style=\"text-align: center;\"><iframe class=\"ithome_video bilibili\" src=\"https://player.bilibili.com/player.html?bvid=BV1sEkHzZEwX&amp;autoplay=0&amp;page=1\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"> </iframe></p>",
+      "link": "https://www.ithome.com/1/037/781.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/037/781.htm"
+    },
+    {
+      "id": 7279,
+      "title": "2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元",
+      "summary": "IT之家 12 月 6 日消息，岚图汽车 12 月 5 日宣布，2027 款岚图泰山车型将于 12 月 8 日正式上市。该车已经于广州车展开启预售，预售价 43.99 万元。 2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载华为鸿蒙座舱 HarmonySpace 6。 2027 款岚图泰山的外观延续前代，前脸采用“天地鲲鹏”设计，拥有 588 片“龙鳞纹”展示东方美学。新车",
+      "content": "<p data-vmark=\"801c\">IT之家 12 月 6 日消息，岚图汽车 12 月 5 日宣布，2027 款岚图泰山车型将于 12 月 8 日正式上市。该车已经于广州车展开启预售，预售价 43.99 万元。</p><p data-vmark=\"44e6\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ebb9c03e-4c59-4ca9-96dc-b9d5a904628e.png\" w=\"638\" h=\"566\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2Fu%2F7351024207%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fweibo.com%2F7351024207%2FRuvaUqpZu%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\"  data-vmark=\"b301\"></p><p data-vmark=\"3fad\">2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载<strong>华为鸿蒙座舱 HarmonySpace 6</strong>。</p><p data-vmark=\"a87b\">2027 款岚图泰山的外观延续前代，前脸采用“天地鲲鹏”设计，拥有 588 片“龙鳞纹”展示东方美学。新车还搭载<strong>华为乾崑 896 线激光雷达</strong>、虎踞底盘，并采用华为乾崑智驾 HUAWEI ADS 系统。</p><p data-vmark=\"cacd\">新车标配 120kWh 宁德时代三元锂电池，CLTC 纯电续航 705km；标配虎踞智能底盘 A+ 三腔空悬 +EDC 魔毯 + 双向 16° 后轮转向，最小转弯半径 5.4 米，支持蟹行模式；标配双电机四驱，使用 800V 碳化硅平台，支持高压快充。</p><p data-vmark=\"69c7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/3b9fb1bc-25e6-484f-a8ea-510b46d0dd6a.png\" w=\"1125\" h=\"14330\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"b610\"></p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"6758\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5307\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/037/769.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/037/769.htm"
+    },
+    {
+      "id": 7280,
+      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+      "content": "<article>\n                                <p>Nvidia is facing a massive investigation into how China can get its most advanced chips despite Washington’s efforts to control their exports. However, it seems this isn’t the company’s only problem, as an investigation sponsored by <a href=\"https://yle.fi/a/74-20260214\" target=\"_blank\">Finland's public broadcaster Yle</a> [machine translated] discovered that at least $108 million worth of Nvidia parts have ended up in Russia, despite sanctions. The report cited customs data showing the chips that Russia needed for the production of drones, missiles, satellites, and military AI were being routed through intermediaries circumventing Western sanctions.</p><p>While these parts may not be the most powerful AI chips like those Chinese tech companies covet, they’ve apparently been used in Russia’s invasion of Ukraine, with the <a href=\"https://war-sanctions.gur.gov.ua/en/components?f%5Bsearch%5D=&amp;f%5Bcountry_id%5D=&amp;f%5Bmanufacturer_id%5D=306&amp;f%5Btitle_uk%5D=&amp;i%5Bmarking%5D=&amp;f%5Bpd%5D=\" target=\"_blank\">Ukraine intelligence agency</a> noting that at least nine Nvidia components have been found in <a href=\"https://www.tomshardware.com/tech-industry/drones/nvidia-jetson-orin-guided-the-russian-ai-drone-that-killed-three-civilians-in-ukraine-forensic-teams-say\" target=\"_blank\">AI drones</a> and <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-jetson-chip-found-in-russian-cruise-missile-ukraine-claims-presence-in-s-71-monochrome-weapon-may-indicate-use-of-ai-tech\" target=\"_blank\">cruise missiles</a> that have hit the country. The report does not directly implicate Nvidia in sanction busting, though. Instead, it noted that at least 300 companies from the United Arab Emirates, Thailand, Serbia, China, and even Finland itself have imported Nvidia chips to Moscow. However, the publication said that most of the firms that were investigated “carried out only one export of Nvidia products to Russia,” indicating the sophistication of the Kremlin’s smuggling operations.</p><p>Chip smuggling into Russia isn’t exactly news, as this has been reported as far back as 2024, when it was reported that the country <a href=\"https://www.tomshardware.com/pc-components/cpus/russia-buys-chips-from-intel-amd-and-others-to-fuel-war-efforts-the-country-bought-dollar17-billion-in-2023\" target=\"_blank\">bought $1.7 billion worth of Intel and AMD chips</a> in 2023, while an additional $4 billion of U.S. chips shipped to Moscow were <a href=\"https://www.tomshardware.com/tech-industry/4-billion-in-restricted-us-chips-flowed-to-russia-through-one-hong-kong-address\" target=\"_blank\">traced to a Hong Kong address</a>. Still, this isn’t a welcome development for the company, especially as the company and its founder, Jensen Huang, are facing intense scrutiny presently, <a href=\"https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang\">from both the House</a> and <a href=\"https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned\">Senate</a> as the U.S. Congress is looking into allegations of chip diversion into China.</p><p>It’s unclear which Nvidia chips made their way into Russia, but Ukrainian intelligence found several Nvidia Jetson chips from the wreckage of Russian drones and missiles. While these may not be as potent as the H100 or GB300 chips that often make headlines, they’re still powerful enough for edge AI applications, giving Russian weapons more capability to strike targets. Nvidia chips aren’t the only components from an American company that have been found in Russian weapons. Parts from Texas Instruments, ON Semiconductor, Analog Devices, Infineon Technologies, Kyocera, Eaton, and more are also listed in the Ukrainian database, meaning this is a wider problem involving export controls and not just an issue with a single company.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "f6YZM7KjL9m2CSy7w9kf8N"
+    },
+    {
+      "id": 7281,
+      "title": "Steam game lets you build your own GPU from scratch",
+      "summary": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+      "content": "<article>\n                                <p>GPUs have gone from a mostly gaming-focused hardware product into a global commodity powering the artificial intelligence wave that every business wants to get involved in. This has led to shortages that caused <a href=\"https://www.tomshardware.com/pc-components/gpus/geforce-rtx-50-series-gpu-prices-spike-as-much-as-39-percent-as-blackwell-price-hikes-hit-the-us-rtx-5070-gets-a-36-percent-hike-rtx-5060-up-27-percent-at-the-median-of-newegg-listings\" target=\"_blank\">prices to spike</a> due to the lack of supply of both GPU and VRAM chips. But whether you’re a gamer hungry for a reasonably priced graphics card or just curious about how the hardware works, you should check out Catchy’s <a href=\"https://store.steampowered.com/app/5196330/IT_THINKS_Build_Your_Own_GPU/\" target=\"_blank\">It Thinks! Build Your Own GPU!</a> game (which is called chipwright when you add it to your cart). This title, now available on Steam for $14.99, lets you build a GPU from scratch and lets you learn about the inner workings.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/9io-siBsxQo\" allowfullscreen=\"\"></iframe></div></div><p>You don’t have to worry about it being a boring game about switches and numbers that will confuse you from the very start. You can try out the demo version of the game first, which guides you through everything — from building the individual logic gates, starting with NAND and then moving towards NOR, OR, AND, NOT, and more, to creating a completed GPU for an AI lab. Any of the working circuits that you make are turned into reusable chips, so you don’t have to rebuild everything from scratch, but that also means you can make optimizations down the line that would help make your GPU run more efficiently and gain more performance.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"yy8f7x9KqVAAZreDvWTrvB\" name=\"It Thinks! Build Your Own GPU\" alt=\"It Thinks! Build Your Own GPU\" src=\"https://cdn.mos.cms.futurecdn.net/yy8f7x9KqVAAZreDvWTrvB-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1920\" height=\"1080\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Jowi Morales/Tom's Hardware)</span></figcaption></figure><p>There’s also a guide that lets you learn at your own pace, so you can progress whether you like discovering things on your own or if you’d rather be guided by the “Master’s Notebook,” which tells you how to build the circuits and chips that you need. Your chip workshop starts at level 1, called Back-room Bench, and you can go as high as level 9 where you’re already at the level of <a href=\"https://www.tomshardware.com/tech-industry/nvidia-goes-nuclear-company-joins-bill-gates-in-backing-terrapower-a-company-building-nuclear-reactors-for-powering-data-centers\" target=\"_blank\">Nvidia</a>.</p><p>You also don't have to worry about having your own discrete GPU if you want to play this game. The title is fairly lightweight, listing an Intel Core i5 and 2GB of RAM, alongside any DirectX 12 or Vulkan-capable graphics, in its minimum requirements. It also runs on Windows, macOS, and SteamOS + Linux, so you can pretty much play it on any modern PC that you have.</p><p>Even though this game focuses on chips and logic gates, it’s not that much different from top-down factory games like Factorio and Captain of Industry, where the gameplay loop starts you off with basic processes and then takes you to more and more complicated builds. It’s also surprisingly relaxing, too, unlike this <a href=\"https://www.tomshardware.com/video-games/pc-gaming/chip-fab-engineering-game-goes-viral-in-taiwan-realistic-and-stressful-simulation-is-basically-a-horror-game-say-some-players\" target=\"_blank\">web-based chip fab engineering title</a> that some players called “basically a horror game” as it forces you to deal with various problems in the production line to keep the chips flowing.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "WEwY9dskoUdpPkV8uYd5Yk"
+    },
+    {
+      "id": 7282,
+      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
+      "content": "<article>\n                                <p>Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing them. The avid collector’s latest video showcase shows over 100 graphics cards (from our counting) “spanning from the 1980s to the present day.” They are indeed a sight to behold, and enjoyable to see each design the camera pauses upon. The collection is ordered starting from <a href=\"https://www.tomshardware.com/picturestory/561-ati-history-graphics-cards-2.html\" target=\"_blank\">ATi</a>, then AMD, followed by Intel, and <a href=\"https://www.tomshardware.com/software/linux/25-years-after-the-death-of-3dfx-the-voodoo-3-gets-a-linux-driver-update-classic-voodoo-gpus-can-now-boot-without-a-pc-bios\" target=\"_blank\">3dfx</a>, with the majority of shelves stuffed with Nvidia graphics cards.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/Jt0qiyKTJy4\" allowfullscreen=\"\"></iframe></div></div><p>It is enjoyable to watch through the whole video, charting the march of time, and seeing cards get bigger, bulkier, and more dominated by their onboard cooling solutions. I got the feeling peak graphics card design, in terms of visual appeal, was in the early to mid-noughties. However, with nearly all tiers of graphics cards packing sizable <a href=\"https://www.tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-listed-by-retailer-in-brazil-16gb-triple-fan-model-from-gigabyte-detailed-without-pricing\" target=\"_blank\">triple fan</a> cooling shrouds in 2026, at least things are probably quieter now.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1920px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"eyrCAUDwLzm2wLkUGQxAE5\" name=\"ati-mid-2000s\" alt=\"Enthusiast showcases their lavish 100+ graphics card collection\" src=\"https://cdn.mos.cms.futurecdn.net/eyrCAUDwLzm2wLkUGQxAE5-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1920\" height=\"1080\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: <a href=\"https://www.youtube.com/watch?v=Jt0qiyKTJy4\" target=\"_blank\">Ornstein6990</a> )</span></figcaption></figure><p>As you watch through the video, do you see some of the graphics cards you’ve previously owned? Well, I didn’t. That’s likely because this is a “high-end GPU collection” and I’ve always been a mid to low-ranging penny pincher. Thus my ATi All-in-Wonder Pro, Voodoo 3 2000, Radeon X1650 passive, GeForce GTX 660, RTX 2060 12GB, and <a href=\"https://www.tomshardware.com/pc-components/gpus/amd-radeon-rx-9070-gre-review\" target=\"_blank\">Radeon 9070 GRE</a> are all absent from Ornstein6990’s prestigious shelves. It seems the only time I had a ‘high-end’ model was when I got a cheap <a href=\"https://www.tomshardware.com/reviews/amd-radeon-rx-580-review,5020.html\" target=\"_blank\">Radeon RX 580</a> between the two big crypto crises.</p><div style=\"min-height: 250px;\">                                <div class=\"kwizly-quiz kwizly-eA4paX\"></div>                            </div>                            <p>While we’re talking about the high-end and the best GPUs you’re in the right place, as Tom’s Hardware is always up-to-date with our <a href=\"https://www.tomshardware.com/reviews/best-gpus,4380.html\" target=\"_blank\">Best Graphics Cards for Gaming</a> feature. Ornstein6990’s shelves include both current top-of-the-pile flagships from AMD and Nvidia, the RX 9070 XT and the RTX 5090, respectively. Our buying guide realistically recommends the <a href=\"https://www.tomshardware.com/pc-components/gpus/nvidia-geforce-rtx-5070-ti-review-asus\" target=\"_blank\">GeForce RTX 5070 Ti</a> as the top choice for high-end gaming right now, though, with the <a href=\"https://www.tomshardware.com/pc-components/gpus/amd-radeon-rx-9070-xt-review/2\" target=\"_blank\">RX 9070 XT</a> a practical alternative. That’s because it is very difficult to justify something like an RTX 5090 or 5080 for gaming nowadays.</p><p>For more retrotastic graphics card reminiscing, though, with some mainstream appeal, please check out our <a href=\"https://www.tomshardware.com/features/best-amd-gpus-of-all-time\" target=\"_blank\">five best AMD GPUs of all time</a> and <a href=\"https://www.tomshardware.com/features/best-nvidia-gpus-of-all-time\" target=\"_blank\">five best Nvidia GPUs of all time</a> features. Those articles were penned in 2023, yet incredibly the highly-ranked <a href=\"https://www.tomshardware.com/pc-components/gpus/legacy-nvidia-rtx-3060-12gb-returns-to-retail-five-years-after-original-launch-priced-at-usd339-resurrected-gpu-strategy-that-jensen-called-a-good-idea-apparently-comes-to-fruition\" target=\"_blank\">GeForce RTX 3060 12GB</a> is still a current retail model, and is selling for far more than it launched at ($329) back in 2021.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "UwroLBpPfNk8hUMNvYA5CP"
+    },
+    {
+      "id": 7283,
+      "title": "Intel Core 2000 \"Raptor Lake-S Next\" Desktop Specs Leak",
+      "summary": "After sharing the Core 2000HX mobile lineup, leaker Jaykihn has also posted the desktop side of Intel's Raptor Lake Next family. It reportedly consists of four chips, and the Core 9 is surprisingly missing from the stack. The Core 7 2700 si",
+      "content": "After sharing the <a href=\"https://www.techpowerup.com/355533/intel-core-2000hx-raptor-lake-hx-next-specs-leak-reportedly-arriving-in-q2-2027\" target=\"_blank\">Core 2000HX mobile lineup</a>, leaker <a rel=\"nofollow\" href=\"https://x.com/jaykihn0/status/2129667345161302262\" target=\"_blank\">Jaykihn</a> has also posted the desktop side of Intel's Raptor Lake Next family. It reportedly consists of four chips, and the Core 9 is surprisingly missing from the stack. The Core 7 2700 sits at the top of the lineup, followed by the Core 5 2650K, Core 5 2400, and Core 5 2400F. So it looks like Intel moving to a 4-digit naming scheme didn't make their nomenclature any less confusing. The Core 7 2700 is essentially a Core i7-14700K with 100 MHz more on every P-core and E-core boost clock. It keeps the 8P+12E layout with 33 MB of L3 cache, and a 65 W base power while boosting to 5.5 GHz.<br />\r\n<br />\r\nThe Core 5 2650K is the only unlocked model on the list, and its specs match the Core i7-13700K rather than any i5 from the previous generation. It has 8 P-cores, 8 E-cores, 30 MB of L3 cache, and a 125 W base power. Peak boost stays at 5.4 GHz, but now all eight P-cores can hold that clock instead of 5.3 GHz. The Core 5 2400 is the one that gets the biggest bump. Over the i5-14400, it gets 24 MB of L3 cache instead of 20 MB, and its boost clock also rises 300 MHz to 5.0 GHz. The 2400F is the same 6P+4E chip without integrated graphics, so we can expect it to be slightly cheaper. Interestingly, the earlier leak had an <a href=\"https://www.techpowerup.com/352814/intel-reportedly-preparing-8p-8e-raptor-lake-next-chip-to-replace-core-i5-14600k\" target=\"_blank\">8P+8E chip replacing the Core i5-14600K</a>, but the new table compares the 2650K to the 13700K, so we'll see where it lands in terms of price.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/XVGPrkVYA1kHCJox.jpg\" target=\"_blank\" data-width=\"1500\" data-height=\"843\" ><img src=\"https://tpucdn.com/img/XVGPrkVYA1kHCJox_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/M6LB9RARtUfYT8xV.jpg\" target=\"_blank\" data-width=\"3013\" data-height=\"833\" ><img src=\"https://tpucdn.com/img/M6LB9RARtUfYT8xV_thm.jpg\" width=\"470\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "ae5f8a3a6fdd54768a97503e1279ed76"
+    },
+    {
+      "id": 7284,
+      "title": "Intel Core 2000HX \"Raptor Lake-HX Next\" Specs Leak, Reportedly Arriving in Q2 2027",
+      "summary": "Laptop chips for Intel's upcoming \"Raptor Lake Next\" lineup have just been leaked by reliable Intel leaker Jaykihn on X. He posted the full spec sheet of the Core 2000HX \"Raptor Lake-HX Next\" series, which will definitely be an easy name to",
+      "content": "Laptop chips for Intel's upcoming &quot;Raptor Lake Next&quot; lineup have just been leaked by reliable Intel leaker <a rel=\"nofollow\" href=\"https://x.com/jaykihn0/status/2129652141161873911\" target=\"_blank\">Jaykihn on X</a>. He posted the full spec sheet of the Core 2000HX &quot;Raptor Lake-HX Next&quot; series, which will definitely be an easy name to track and not at all complicated. There are currently only three leaked SKUs. The flagship Core 9 2800HX matches the Core i9-14900HX in every spec. That means 8 P-cores and 16 E-cores, 36 MB of L3 cache, 55 W base power, a 5.8 GHz boost clock, and the same 32 EU integrated graphics. <br />\r\n<br />\r\nThe two Core 7 models get a little bit of a bump over the old series. The Core 7 2700HX is an 8P+12E part, and it gains 200 MHz on its maximum boost, which is now 5.7 GHz. It also gains 100 MHz on its E-cores compared to the Core i7-14700HX. As for the Core 7 2600HX, it takes the 6P+8E layout of the Core i5-14500HX and crosses the 5 GHz barrier, with a 5.1 GHz boost against 4.9 GHz of the older model. The other major change is a lower minimum clock, with the low-frequency mode dropping from 800 MHz to 300 MHz. This change is apparently exclusive to laptop Raptor Lake Next chips.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/mBZgJJ4eEPV3ft9t.jpg\" target=\"_blank\" data-width=\"1250\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/mBZgJJ4eEPV3ft9t_thm.jpg\" width=\"169\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/y253mMJvxSGnSHfd.jpg\" target=\"_blank\" data-width=\"2048\" data-height=\"446\" ><img src=\"https://tpucdn.com/img/y253mMJvxSGnSHfd_thm.jpg\" width=\"597\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355533/intel-core-2000hx-raptor-lake-hx-next-specs-leak-reportedly-arriving-in-q2-2027\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355533/intel-core-2000hx-raptor-lake-hx-next-specs-leak-reportedly-arriving-in-q2-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "a359afa414d7f28910f7220a2039645b"
+    },
+    {
+      "id": 7285,
+      "title": "Intel is giving away an 5070 Ti gaming PC",
+      "summary": "Deal | Intel and Skytech Gaming have teamed up to host a special giveaway, and the grand prize is a high-end gaming system. It's exclusively open to residents of the United States, and entries will close on January 1, 2027.",
+      "content": "Deal | Intel and Skytech Gaming have teamed up to host a special giveaway, and the grand prize is a high-end gaming system. It's exclusively open to residents of the United States, and entries will close on January 1, 2027.",
+      "link": "https://www.notebookcheck.net/Intel-is-giving-away-an-5070-Ti-gaming-PC.1470135.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-is-giving-away-an-5070-Ti-gaming-PC.1470135.0.html"
+    },
+    {
+      "id": 7286,
+      "title": "Flagship phones could lose 24GB RAM option as SK hynix reportedly halts production",
+      "summary": "SK hynix reportedly plans to suspend production of its 24GB LPDDR5X mobile memory in 2027. Rising DRAM prices are prompting smartphone manufacturers to reconsider their high-capacity memory configurations.",
+      "content": "SK hynix reportedly plans to suspend production of its 24GB LPDDR5X mobile memory in 2027. Rising DRAM prices are prompting smartphone manufacturers to reconsider their high-capacity memory configurations.",
+      "link": "https://www.notebookcheck.net/Flagship-phones-could-lose-24GB-RAM-option-as-SK-hynix-reportedly-halts-production.1470091.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Flagship-phones-could-lose-24GB-RAM-option-as-SK-hynix-reportedly-halts-production.1470091.0.html"
+    },
+    {
+      "id": 7287,
+      "title": "DDR5 RAM stays near $440 as TrendForce sees 2028 drop",
+      "summary": "Consumer memory prices remain at historic highs in December 2026 as AI data centers absorb global DRAM manufacturing capacity. However, a new market forecast from TrendForce projects that contract prices will begin leveling off in late 2027",
+      "content": "Consumer memory prices remain at historic highs in December 2026 as AI data centers absorb global DRAM manufacturing capacity. However, a new market forecast from TrendForce projects that contract prices will begin leveling off in late 2027 before declining in 2028.",
+      "link": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+    },
+    {
+      "id": 7288,
+      "title": "Great value for your home office – Lenovo IdeaPad Slim 3 15ARP10 reviewed",
+      "summary": "We tested the Lenovo IdeaPad Slim 3, an affordable 15-inch laptop that feels fast in everyday use thanks to its AMD Ryzen 7 170 processor and speedy NVMe SSD. Our measurements also show clear limits in outdoor screen brightness and Radeon 6",
+      "content": "We tested the Lenovo IdeaPad Slim 3, an affordable 15-inch laptop that feels fast in everyday use thanks to its AMD Ryzen 7 170 processor and speedy NVMe SSD. Our measurements also show clear limits in outdoor screen brightness and Radeon 680M graphics performance. Here’s a quick look at the strengths and trade-offs for buyers.",
+      "link": "https://www.notebookcheck.net/Great-value-for-your-home-office-Lenovo-IdeaPad-Slim-3-15ARP10-reviewed.1467984.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Great-value-for-your-home-office-Lenovo-IdeaPad-Slim-3-15ARP10-reviewed.1467984.0.html"
+    },
+    {
+      "id": 7289,
+      "title": "Ugreen launches rechargeable wireless mouse to take on the Logitech Pebble 2",
+      "summary": "Ugreen has released a new lightweight wireless mouse in China. The Ugreen Air 3, which seems like a rival to the Logitech Pebble 2, has a rechargeable battery, Bluetooth connectivity, and also ships with a USB-C receiver.",
+      "content": "Ugreen has released a new lightweight wireless mouse in China. The Ugreen Air 3, which seems like a rival to the Logitech Pebble 2, has a rechargeable battery, Bluetooth connectivity, and also ships with a USB-C receiver.",
+      "link": "https://www.notebookcheck.net/Ugreen-s-rechargeable-wireless-mouse-has-a-USB-C-receiver-and-costs-the-equivalent-of-15.1469979.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Ugreen-s-rechargeable-wireless-mouse-has-a-USB-C-receiver-and-costs-the-equivalent-of-15.1469979.0.html"
+    },
+    {
+      "id": 7290,
+      "title": "Corsair halts NAUTILUS II shipments over coolant leaks",
+      "summary": "Corsair has temporarily suspended shipments of its NAUTILUS II all-in-one liquid CPU coolers after confirming coolant leaks in roughly 0.05 percent of sold units. Internal testing traced the defect to excessive mounting bracket pressure, an",
+      "content": "Corsair has temporarily suspended shipments of its NAUTILUS II all-in-one liquid CPU coolers after confirming coolant leaks in roughly 0.05 percent of sold units. Internal testing traced the defect to excessive mounting bracket pressure, and free replacement brackets are now available for all owners.",
+      "link": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
+    },
+    {
+      "id": 7291,
+      "title": "Huawei MatePad Pro 12 as a laptop replacement: Where are the limitations?",
+      "summary": "With its matte OLED, M-Pencil Pro, and keyboard cover, the Huawei MatePad Pro 12 (2026) is well suited for working on the go. Despite the transition to Android 16, however, some limitations remain.",
+      "content": "With its matte OLED, M-Pencil Pro, and keyboard cover, the Huawei MatePad Pro 12 (2026) is well suited for working on the go. Despite the transition to Android 16, however, some limitations remain.",
+      "link": "https://www.notebookcheck.net/Huawei-MatePad-Pro-12-as-a-laptop-replacement-Where-are-the-limitations.1468355.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Huawei-MatePad-Pro-12-as-a-laptop-replacement-Where-are-the-limitations.1468355.0.html"
+    },
+    {
+      "id": 7292,
+      "title": "DLSS Unlocked mod boosts RTX 30 and RTX 20 by up to 20 percent",
+      "summary": "The open-source DLSS Unlocked modification brings INT8 acceleration to older GeForce RTX 20 and RTX 30 graphics cards across Super Resolution, Ray Reconstruction, and Frame Generation. Early benchmarks show noticeable frame rate gains, thou",
+      "content": "The open-source DLSS Unlocked modification brings INT8 acceleration to older GeForce RTX 20 and RTX 30 graphics cards across Super Resolution, Ray Reconstruction, and Frame Generation. Early benchmarks show noticeable frame rate gains, though some titles exhibit visual artifacts.",
+      "link": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html"
+    },
+    {
+      "id": 7293,
+      "title": "AORUS Z990 ELITE DUO X packs 7 M.2 slots and 2 DIMMs",
+      "summary": "Leaked photographs of the upcoming Gigabyte AORUS Z990 ELITE DUO X WIFI7 reveal an expansion-heavy motherboard built for Intel Nova Lake-S desktop processors. The board combines seven NVMe SSD slots with a specialized two-DIMM DDR5 layout a",
+      "content": "Leaked photographs of the upcoming Gigabyte AORUS Z990 ELITE DUO X WIFI7 reveal an expansion-heavy motherboard built for Intel Nova Lake-S desktop processors. The board combines seven NVMe SSD slots with a specialized two-DIMM DDR5 layout aimed at memory overclockers.",
+      "link": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html"
+    },
+    {
+      "id": 7294,
+      "title": "Hidden desktop mode on Amazon's new 11.95-inch mid-range tablet tested with external display",
+      "summary": "Amazon has launched a new tab lineup in October 2026, and among the three models, the Alexa Tablet 12 Pro has a USB 3.2 port with DisplayPort support. ETA Prime has also found a hidden desktop mode, allowing the pad to act like a light PC-l",
+      "content": "Amazon has launched a new tab lineup in October 2026, and among the three models, the Alexa Tablet 12 Pro has a USB 3.2 port with DisplayPort support. ETA Prime has also found a hidden desktop mode, allowing the pad to act like a light PC-like system when connected to an external display.",
+      "link": "https://www.notebookcheck.net/Hidden-desktop-mode-on-Amazon-s-new-11-95-inch-mid-range-tablet-tested-with-external-display.1469892.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Hidden-desktop-mode-on-Amazon-s-new-11-95-inch-mid-range-tablet-tested-with-external-display.1469892.0.html"
     },
     {
       "id": 7166,
