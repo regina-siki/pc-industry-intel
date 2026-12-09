@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-09",
-  "total": 7482,
+  "total": 7553,
   "list": [
     {
       "id": 7410,
@@ -76,6 +76,1039 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/New-laptop-to-arrive-with-detachable-camera-and-hot-swappable-batteries.1472029.0.html"
+    },
+    {
+      "id": 7483,
+      "title": "比米粒还小的无线芯片有望改变化学实验方式",
+      "summary": "比米粒还小的无线芯片有望改变化学实验方式，让科学家能够实时追踪试管内正在发生的反应，从而加快新药研发和新材料探索的进程。这项被称为“反应遥测”的技术，由斯坦福大学与康奈尔大学的研究团队合作开发，成果已发表于《科学》杂志。 阅读全文",
+      "content": "<p>比米粒还小的无线芯片有望改变化学实验方式，让科学家能够实时追踪试管内正在发生的反应，从而加快新药研发和新材料探索的进程。这项被称为“反应遥测”的技术，由斯坦福大学与康奈尔大学的研究团队合作开发，成果已发表于《科学》杂志。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1590120.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/science/1590120.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/science/1590120.htm"
+    },
+    {
+      "id": 7484,
+      "title": "DDR4连跌8周 跌幅达10.5% DDR5也扛不住了",
+      "summary": "持续一年多的内存涨价潮终于出现松动迹象。根据DDRWatcher追踪的DRAMeXchange现货市场数据，DDR5和DDR4内存芯片价格近期开始持续回落，其中DDR5芯片近一个月下跌6.6%，DDR4跌幅更是达到10.5%。 阅读全文",
+      "content": "<p>持续一年多的内存涨价潮终于出现松动迹象。<strong>根据DDRWatcher追踪的DRAMeXchange现货市场数据，DDR5和DDR4内存芯片价格近期开始持续回落，其中DDR5芯片近一个月下跌6.6%，DDR4跌幅更是达到10.5%。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590112.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590112.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590112.htm"
+    },
+    {
+      "id": 7485,
+      "title": "微软承认Windows 11的硬件要求正让消费者承担更高成本",
+      "summary": "微软承认，Windows 11 对硬件要求不断上升，正让消费者为维持流畅、舒适的系统体验而承担更高的购机和升级成本。无论是自行组装电脑的爱好者，还是购买品牌台式机或笔记本电脑的普通用户，都可能因此面临额外开支。 阅读全文",
+      "content": "<p>微软承认，Windows 11 对硬件要求不断上升，正让消费者为维持流畅、舒适的系统体验而承担更高的购机和升级成本。无论是自行组装电脑的爱好者，还是购买品牌台式机或笔记本电脑的普通用户，都可能因此面临额外开支。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590100.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590100.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590100.htm"
+    },
+    {
+      "id": 7486,
+      "title": "苹果M5 Pro低功耗模式运行Qwen4-35B-A3B表现亮眼",
+      "summary": "据一项社区测试显示，搭载M5 Pro芯片的16英寸MacBook Pro在macOS低功耗模式下运行阿里巴巴的Qwen4-35B-A3B本地大语言模型时，平均功耗仅为5瓦，同时保持约58.9 token/s的文本生成速度。这一结果凸显了苹果芯片在能效和长时间离线AI任务中的优势。 阅读全文",
+      "content": "<p>据一项社区测试显示，搭载M5 Pro芯片的16英寸MacBook Pro在macOS低功耗模式下运行阿里巴巴的Qwen4-35B-A3B本地大语言模型时，平均功耗仅为5瓦，同时保持约58.9 token/s的文本生成速度。这一结果凸显了苹果芯片在能效和长时间离线AI任务中的优势。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590096.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590096.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590096.htm"
+    },
+    {
+      "id": 7487,
+      "title": "三星推出磁吸便携固态硬盘P7 Wanderer 最高读取速度达每秒4000MB",
+      "summary": "三星发布了一款面向手机、平板电脑和笔记本电脑的磁性便携固态硬盘P7 Wanderer。该产品内置磁性环，可直接吸附在兼容设备背面，同时具备最高每秒4000MB的顺序读取速度和最高每秒3800MB的写入速度。美国市场售价尚未公布，但从欧洲定价来看，这款产品并不便宜。 阅读全文",
+      "content": "<p>三星发布了一款面向手机、平板电脑和笔记本电脑的磁性便携固态硬盘P7 Wanderer。该产品内置磁性环，可直接吸附在兼容设备背面，同时具备最高每秒4000MB的顺序读取速度和最高每秒3800MB的写入速度。美国市场售价尚未公布，但从欧洲定价来看，这款产品并不便宜。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590084.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590084.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590084.htm"
+    },
+    {
+      "id": 7488,
+      "title": "NAND闪存现货价格单周暴跌逾20% 卖家开始急于清库存",
+      "summary": "在经历数月因人工智能需求推动而居高不下的SSD价格后，个人电脑用户终于迎来一丝谨慎乐观的信号。市场研究机构TrendForce最新发布的存储现货价格报告显示，NAND闪存现货价格再度大幅下跌，财务压力不断加大，正迫使卖家加速抛售积压库存。 阅读全文",
+      "content": "<p>在经历数月因人工智能需求推动而居高不下的SSD价格后，个人电脑用户终于迎来一丝谨慎乐观的信号。市场研究机构TrendForce最新发布的存储现货价格报告显示，NAND闪存现货价格再度大幅下跌，财务压力不断加大，正迫使卖家加速抛售积压库存。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590074.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590074.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590074.htm"
+    },
+    {
+      "id": 7489,
+      "title": "颗粒污染成混合键合最大难题 韩国Bestbon CEO称等离子切割并非量产可行方案",
+      "summary": "混合键合技术被视为下一代高带宽内存（HBM）和先进芯片封装的关键路径，但其大规模商业化仍面临多重瓶颈。韩国混合键合设备供应商Bestbon的首席执行官陈浩泰（Jin Ho-tai）近日表示，颗粒污染控制是混合键合应用中最大的技术挑战，同时批评等离子切割并非保障量产能力的现实解决方案。 阅读全文",
+      "content": "<p>混合键合技术被视为下一代高带宽内存（HBM）和先进芯片封装的关键路径，但其大规模商业化仍面临多重瓶颈。韩国混合键合设备供应商Bestbon的首席执行官陈浩泰（Jin Ho-tai）近日表示，颗粒污染控制是混合键合应用中最大的技术挑战，同时批评等离子切割并非保障量产能力的现实解决方案。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590056.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590056.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590056.htm"
+    },
+    {
+      "id": 7490,
+      "title": "存储芯片三巨头市值已蒸发近1万亿美元",
+      "summary": "据彭博社报道，AI推动的存储芯片超级周期原本被认为会延续至下一个十年，但如今已开始出现裂痕。上个月，一种用于智能手机数据存储的通用芯片合约价格近两年来首次下跌。再加上服务器零部件价格趋于平稳，这种局面正在削弱一种逻辑：AI正在帮助存储芯片摆脱延续数十年的繁荣与萧条周期。这一前提，正是亚洲各地数万亿美元股市收益和硬件投资的支撑基础。 阅读全文",
+      "content": "<p>据彭博社报道，AI推动的存储芯片超级周期原本被认为会延续至下一个十年，但如今已开始出现裂痕。上个月，一种用于智能手机数据存储的通用芯片合约价格近两年来首次下跌。再加上服务器零部件价格趋于平稳，这种局面正在削弱一种逻辑：AI正在帮助存储芯片摆脱延续数十年的繁荣与萧条周期。这一前提，正是亚洲各地数万亿美元股市收益和硬件投资的支撑基础。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590038.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590038.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590038.htm"
+    },
+    {
+      "id": 7491,
+      "title": "最新管制措施规定ASML在中国维修光刻机需经美国批准",
+      "summary": "美国国会正在推进新一轮半导体出口管制措施，涉及英伟达先进AI芯片、ASML光刻设备以及芯片位置追踪。相关条款已进入2027财年国防授权法案最终协商文本，试图进一步限制中国获取先进芯片及制造设备的渠道。 阅读全文",
+      "content": "<p>美国国会正在推进新一轮半导体出口管制措施，涉及英伟达先进AI芯片、ASML光刻设备以及芯片位置追踪。相关条款已进入2027财年国防授权法案最终协商文本，试图进一步限制中国获取先进芯片及制造设备的渠道。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590034.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590034.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590034.htm"
+    },
+    {
+      "id": 7492,
+      "title": "前联想副总裁手搓网页为梁杰财发声：这代华人早就不是一盘散沙了",
+      "summary": "12与9日，前联想副总裁“陈宇Alex”昨日发文，手搓纯公益网页，可直接给纽约市长、州长、州议会、布鲁克林地检和各州亚裔议员写信，为遇害的华人厨师梁杰才（Jacky Liang）发声。 阅读全文",
+      "content": "<p>12与9日，前联想副总裁“陈宇Alex”昨日发文，<strong>手搓纯公益网页，可直接给纽约市长、州长、州议会、布鲁克林地检和各州亚裔议员写信，为遇害的华人厨师梁杰才（Jacky Liang）发声。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590030.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590030.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590030.htm"
+    },
+    {
+      "id": 7493,
+      "title": "AMD高层大洗牌 李飞飞出任执行副总裁执掌研究院",
+      "summary": "AMD宣布进行新一轮高管任命与组织架构调整，人工智能领域知名学者李飞飞将出任AMD执行副总裁兼首席科学家，负责领导AMD研究院。与此同时，Mark Papermaster晋升为总裁兼首席技术官，四名业务负责人升任执行副总裁，两名核心高管则计划于2027年退休。 阅读全文",
+      "content": "<p><strong>AMD宣布进行新一轮高管任命与组织架构调整，人工智能领域知名学者李飞飞将出任AMD执行副总裁兼首席科学家，负责领导AMD研究院。</strong>与此同时，Mark Papermaster晋升为总裁兼首席技术官，四名业务负责人升任执行副总裁，两名核心高管则计划于2027年退休。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590026.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590026.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590026.htm"
+    },
+    {
+      "id": 7494,
+      "title": "三星和SK海力士将在下月国际消费电子展上展示新一代存储芯片",
+      "summary": "据业内人士周三透露，韩国两大半导体巨头——三星电子和SK海力士——将参加明年的国际消费电子展（CES），展示新一代存储芯片，旨在巩固他们在人工智能（AI）服务器存储市场的地位。CES 2027将于1月6日至9日在美国拉斯维加斯举行。据展会主办方介绍，全球排名前十的芯片制造商中，有八家将参展，其中包括这两家韩国公司。 阅读全文",
+      "content": "<p>据业内人士周三透露，韩国两大半导体巨头——三星电子和SK海力士——将参加明年的国际消费电子展（CES），展示新一代存储芯片，旨在巩固他们在人工智能（AI）服务器存储市场的地位。CES 2027将于1月6日至9日在美国拉斯维加斯举行。据展会主办方介绍，全球排名前十的芯片制造商中，有八家将参展，其中包括这两家韩国公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590012.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590012.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590012.htm"
+    },
+    {
+      "id": 7495,
+      "title": "三星电子拟以约145亿美元收购美国冷却设备商Modex",
+      "summary": "三星电子宣布，已同意以约145亿美元收购美国冷却设备制造商Modex Solutions。这是三星历史上规模最大的收购交易，也凸显其在美国数据中心及AI基础设施供应链上的布局。 阅读全文",
+      "content": "<p>三星电子宣布，已同意以约145亿美元收购美国冷却设备制造商Modex Solutions。这是三星历史上规模最大的收购交易，也凸显其在美国数据中心及AI基础设施供应链上的布局。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590004.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590004.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590004.htm"
+    },
+    {
+      "id": 7496,
+      "title": "苹果据悉力争明年推出机械臂版HomeView 展示AI硬件进展",
+      "summary": "苹果公司正力争于明年推出智能显示器HomeView的机器人版本，配备一块约9英寸的屏幕，可以通过机械臂调整屏幕的位置和朝向。据知情人士透露，苹果工程团队正争取在2027年底前让这款产品做好面向消费者发布的准备。他们表示，团队一直在努力解决过去几年导致该设备延期的软件和硬件难题。 阅读全文",
+      "content": "<p>苹果公司正力争于明年推出智能显示器HomeView的机器人版本，配备一块约9英寸的屏幕，可以通过机械臂调整屏幕的位置和朝向。据知情人士透露，苹果工程团队正争取在2027年底前让这款产品做好面向消费者发布的准备。他们表示，团队一直在努力解决过去几年导致该设备延期的软件和硬件难题。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589996.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589996.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1589996.htm"
+    },
+    {
+      "id": 7497,
+      "title": "Intel Core Ultra 9 4950K早期Geekbench跑分曝光：单核领先 多核表现喜忧参半",
+      "summary": "英特尔尚未正式发布的28核旗舰处理器Core Ultra 9 4950K近日陆续出现在Geekbench数据库中。在继此前的Geekbench AI测试之后，这款基于Nova Lake-S架构的桌面处理器又曝出了Geekbench 4和Geekbench 5的CPU跑分。整体来看，其单核性能表现亮眼，但多核成绩则呈现出较为复杂的局面。 阅读全文",
+      "content": "<p>英特尔尚未正式发布的28核旗舰处理器Core Ultra 9 4950K近日陆续出现在Geekbench数据库中。在继此前的Geekbench AI测试之后，这款基于Nova Lake-S架构的桌面处理器又曝出了Geekbench 4和Geekbench 5的CPU跑分。整体来看，其单核性能表现亮眼，但多核成绩则呈现出较为复杂的局面。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589982.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589982.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1589982.htm"
+    },
+    {
+      "id": 7498,
+      "title": "因 AI 导致的芯片供应短缺新车价格将上涨",
+      "summary": "在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖。但行业分析师表示，随着利率不断上升，汽",
+      "content": "在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖。但行业分析师表示，随着利率不断上升，汽车制造商的囤货之举受到高昂到令人望而却步的成本限制。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86122",
+      "source": "Solidot",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86122"
+    },
+    {
+      "id": 7499,
+      "title": "华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新",
+      "summary": "IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试。 相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”，暗示系列机型下次更新将推送“136”版本。 据IT之家此前报道，华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级。系统包",
+      "content": "<p data-vmark=\"a3b6\">IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 <strong>OpenHarmony 7.0 Release</strong> 兼容性测试。</p><p style=\"text-align: center;\" data-vmark=\"c90b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a1f9d427-8413-4188-be49-ad0a5d3f830d.jpg\" w=\"1440\" h=\"833\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1857c560ece7d7191a46b2afcd24d30468348915963db5a7069a0d8757c2360098c16abce6b301251\" data-vmark=\"0cb4\"></p><p data-vmark=\"13e3\">相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”，<strong>暗示系列机型下次更新将推送“136”版本</strong>。</p><p style=\"text-align: center;\" data-vmark=\"d9f6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3f03f69e-c2eb-425b-af9f-059fe835a74a.jpg\" w=\"1120\" h=\"662\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1fe29bf5a4ad059c4d94c9e4ea533e50b17605570d0e6fe8a85e5a4bd5dbf136feb14e686b367c9ea\" data-vmark=\"377e\"></p><p data-vmark=\"3c50\">据IT之家此前报道，<a target=\"_blank\" href=\"https://www.ithome.com/1/038/013.htm\">华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级</a>。系统包大小约 4.75GB，带来了轮班制闹钟、图库图片新增八种字体样式等功能。此次通过 OpenHarmony 7.0 Release 测试认证，或暗示新机将在近期再迎一次大版本升级。</p><p style=\"text-align: center;\" data-vmark=\"408b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/286c0b34-3d9e-4817-9da9-134cec985daf.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-vmark=\"52fb\" data-mpos=\"0,2\"  class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/039/550.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/550.htm"
+    },
+    {
+      "id": 7500,
+      "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+      "summary": "IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“吉利汽车 | Unity 中国联合研究中心”于 12 月 4 日在上海正式签约成立。 研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向： AI 座舱交互新范式：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千面生成式 UI、超级 Launcher 与 AI",
+      "content": "<p data-vmark=\"516a\">IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“<strong>吉利汽车 | Unity 中国联合研究中心</strong>”于 12 月 4 日在上海正式签约成立。</p><p style=\"text-align: center;\" data-vmark=\"5c90\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cdcd15d6-451e-47c0-abbe-f47fd37daad0.png\" w=\"855\" h=\"729\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"a493\"></p><p data-vmark=\"278c\">研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"e6f9\"><strong>AI 座舱交互新范式</strong>：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千面生成式 UI、超级 Launcher 与 AI 3D 空间交互评价体系。</p></li><li><p data-vmark=\"602a\"><strong>视听感官升维</strong>：突破传统屏幕媒介的体验边界，攻关新质视觉呈现、2D 结合 3D 的空间渲染、空间音频与多感官联动技术，构建沉浸式智能座舱“第三空间”。</p></li><li><p data-vmark=\"cfa3\"><strong>智能关怀主动服务</strong>：依托空间智能体的多模态交互与记忆管理能力，构建主动感知、主动建议、主动完成的智能关怀服务体系，实现从“应答请求”到“预判需求”的服务升级。</p></li></ul><p data-vmark=\"1657\">三条主线共同指向下一代座舱的核心命题：<strong>让交互从“人适应界面”，变为“界面适应人”</strong>。</p><p data-vmark=\"1f99\">在前瞻实验室的未来合作中，双方给予能够产出三样成果：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"b54c\">AI 时代下，重新被定义的全新用户空间感知交互体验</p></li><li><p data-vmark=\"45db\">可规模化量化的 3D AI OS 技术标准与技术架构</p></li><li><p data-vmark=\"ed82\">培养出既懂设计、懂开发、懂 AI、懂造车的六边形人才团队</p></li></ul><p data-vmark=\"f0e2\">IT之家从公告获悉，合作期内，双方还将联合推进汽车空间智能体交互相关行业标准制定，联合布局核心专利，联合发布《下一代汽车空间智能体交互白皮书》，<strong>并举办联合技术发布会</strong>，持续推动行业生态建设。</p>",
+      "link": "https://www.ithome.com/1/039/549.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/549.htm"
+    },
+    {
+      "id": 7501,
+      "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+      "summary": "IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。 彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。鸿蒙智行享界 G9 位列第三，销量为 6084 台。 IT之家注意到，彭磊还预告享界 G9 将推出“开门红”版本（根据过往推送经验来看，预计会在新年前后发布）。另外，他透露该车 12 月第一周交付了 1255 辆。",
+      "content": "<p data-vmark=\"1848\">IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，<strong>享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3</strong>。</p><p data-vmark=\"8546\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6abe84e1-92c5-435e-9d7c-bdc7268d96ae.png\" w=\"798\" h=\"1488\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1f223b39f30b2f62c321f3d4ad73c1f41178bff10481467ca1ba762171b5da24a9047428104287ab1\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F3243882235%2FRv7qJEYui%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" data-vmark=\"6986\" class=\"no-alt-img\"></p><p data-vmark=\"3f2a\">彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。<strong>鸿蒙智行享界 G9 位列第三，销量为 6084 台</strong>。</p><p data-vmark=\"772a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8f0ae66f-6d25-4cc0-b23b-31aeae244714.png\" w=\"798\" h=\"1806\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1bef9b32d9a0377c38f5a780640f5816846381641f819b008b387d18f40e3e9d093e1a61624e6dcd3\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F3243882235%2FRv7qJEYui%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" data-vmark=\"a90b\" class=\"no-alt-img\"></p><p data-vmark=\"b79f\">IT之家注意到，<strong>彭磊还预告享界 G9 将推出“开门红”版本</strong>（根据过往推送经验来看，预计会在新年前后发布）。另外，<strong>他透露该车 12 月第一周交付了 1255 辆</strong>。</p><p data-vmark=\"f641\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/44f6e705-bd0c-4028-9a73-db7d4ad86212.png\" w=\"800\" h=\"1287\" data-mpos=\"2,0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F3243882235%2FRuYhNzz1E%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"ca40\" class=\"no-alt-img\"></p><p data-vmark=\"e28e\">作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。<a target=\"_blank\" href=\"https://www.ithome.com/0/992/192.htm\">该车已于今年 8 月上市发布</a>，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，售价 42.98 万元起。</p><p data-vmark=\"2489\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/9/4505c46f-a149-4bdb-b81b-1892aa4dff9d.jpg?x-bce-process=image/auto-orient,o_1\" w=\"1440\" h=\"1080\" data-vmark=\"bdf4\" data-mpos=\"2,2\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/039/548.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/548.htm"
+    },
+    {
+      "id": 7502,
+      "title": "TrendForce：2025 年全球零售 SSD 出货量同比下降 19%",
+      "summary": "IT之家 12 月 9 日消息，据 TrendForce 最新发布产业研究报告，2025 年全球零售客户端固态硬盘（SSD）出货量下滑，AI 服务器与数据中心基础设施需求激增，挤占 NAND Flash 厂商原本面向消费级产品的供应，推高模组厂商采购成本。 TrendForce 表示，2025 年 PC OEM 预装 SSD 需求及消费者换机需求双双走弱，进一步压缩零售 DIY 升级的空间。2025 年全球零售 SSD 出货量同比下降 19%。 厂商方面，金士顿 2025 年",
+      "content": "<p data-vmark=\"f2c2\">IT之家 12 月 9 日消息，据 TrendForce 最新发布产业研究报告，2025 年全球零售客户端固态硬盘（SSD）出货量下滑，AI 服务器与数据中心基础设施需求激增，挤占 NAND Flash 厂商原本面向消费级产品的供应，推高模组厂商采购成本。</p><p data-vmark=\"d525\">TrendForce 表示，2025 年 PC OEM 预装 SSD 需求及消费者换机需求双双走弱，进一步压缩零售 DIY 升级的空间。2025 年全球零售 SSD 出货量同比下降 19%。</p><p data-vmark=\"887d\">厂商方面，金士顿 2025 年以 36.7% 市场份额保持领先地位，凭借其雄厚的采购能力、充足的库存以及广泛的全球分销网络，展现强劲抗压能力。</p><p data-vmark=\"170b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f6398ace-5daa-495f-be9d-110cc14d28d1.png\" w=\"512\" h=\"408\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"4695\"></p><p data-vmark=\"50b4\">排名第二的威刚市场份额提升至 14.1%，这得益于其执行得当的库存采购策略，以及 XPG 游戏产品和高端 PCIe SSD 销量的增长。</p><p data-vmark=\"25c2\">雷克沙位列第三，市场份额升至 11.4%。其在中国本土市场已建立稳固地位，并通过跨境电商渠道在欧洲、北美和亚太地区快速扩张，持续推动营收与出货量增长。</p><p data-vmark=\"9e73\">佰维在 2025 年全年实现了强劲的营收和出货量增长，这得益于其不断扩充的消费级产品组合以及在多个海外市场取得的进展，排名升至第四，市场份额为 10.3%。</p><p data-vmark=\"d6f5\">排名第五的金泰克对产品结构进行了调整，导致其消费零售市场份额小幅下降至 9.3%。</p><p data-vmark=\"64f6\">七彩虹依托自研 SSD 主控和具有竞争力的定价策略，在中国 DIY PC 和电商市场拿下大量订单，市场份额大幅提升至 5.4%，位列第六。</p><p data-vmark=\"9ad0\">海康存储于 2025 年首次进入全球前十，这得益于其在中国电商渠道的强劲出货增长，以及在东南亚和中东不断扩大的分销网络。该公司以 3% 的市场份额位居第七。</p><p data-vmark=\"f3c8\">AGI 通过灵活的跨境电商策略，成功打入日本、东南亚、欧洲和北美的线上零售市场。尽管整体零售市场低迷，该公司仍在 2025 年首次进入全球前十，以 2% 的市场份额排名第八。</p><p data-vmark=\"802d\">PNY 同样拿下 2% 的市场份额，位列第九。其在北美和欧洲主要零售连锁及电商平台的稳固布局，推动其市场份额较上一年明显回升。</p><p data-vmark=\"48d6\">铨兴（IT之家注：QuanXing）以 0.9% 的市场份额首次跻身前十。该公司的出货增长主要来自其在中国本土线上零售渠道的持续扩张以及具有价格竞争力的产品。</p><p data-vmark=\"03d9\">TrendForce 认为，进入 2026 年，NAND Flash 厂商日益优先供应 AI 服务器和数据中心应用，留给零售市场的供应有限，对模组厂商的配额也大幅缩减。由此造成的供应紧张已推动零售价格急剧上涨，抑制了消费者需求。因此预计 2026 年全球零售 SSD 出货量将继续下滑。</p>",
+      "link": "https://www.ithome.com/1/039/543.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/543.htm"
+    },
+    {
+      "id": 7503,
+      "title": "内存价格持续上涨，英特尔预测 2027 年 PC 市场消费量下降 10%",
+      "summary": "IT之家 12 月 9 日消息，当地时间 12 月 8 日英特尔全球财务与投资者关系副总裁约翰・皮策（John Pitzer）在富国银行技术、媒体与电信行业会议上表示，持续上涨的内存价格是 PC 市场疲软的重要原因，英特尔目前也看不到内存价格压力短期内缓解的迹象。 英特尔预计，2027 年全球 PC 市场消费量将同比下降约 10%，继 2026 年下降约 12% 后，连续两年出现两位数下滑。 皮策认为，2026 年和 2027 年可能成为 PC 市场表现最差的连续两年。由于内",
+      "content": "<p data-vmark=\"54d9\">IT之家 12 月 9 日消息，当地时间 12 月 8 日英特尔全球财务与投资者关系副总裁约翰・皮策（John Pitzer）在富国银行技术、媒体与电信行业会议上表示，持续上涨的内存价格是 PC 市场疲软的重要原因，英特尔目前也看不到内存价格压力短期内缓解的迹象。</p><p data-vmark=\"5032\">英特尔预计，2027 年全球 PC 市场消费量将同比下降约 10%，继 2026 年下降约 12% 后，连续两年出现两位数下滑。</p><p data-vmark=\"2977\">皮策认为，2026 年和 2027 年可能成为 PC 市场表现最差的连续两年。由于内存价格上涨，消费者购买新电脑以及升级旧设备的成本进一步增加，市场需求因此受到抑制。</p><p data-vmark=\"41d8\">英特尔还预计，2027 年上半年 PC 出货量仍将低于市场实际消费量，主要与客户调整库存有关。随着客户库存状况预计在年中逐步改善，英特尔预计下半年出货量将逐渐接近市场消费量，并实现环比增长。</p><p style=\"text-align: center;\" data-vmark=\"676a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e6aa26d7-6269-44e8-ac6f-8089a131dad1.jpg?x-bce-process=image/format,f_auto\" w=\"1429\" h=\"960\" data-weibo=\"0\" data-vmark=\"398e\" class=\"no-alt-img\"></p><p data-vmark=\"45b9\">据韩国《电子新闻》12 月 8 日报道，三星电子 2026 年第四季度 DRAM 合约价格较第三季度上涨约 20%。此前，三星 DRAM 价格在 2026 年第一季度上涨约 100%，第二季度上涨约 30%，第三季度上涨约 20%。报道援引业内人士消息称，不同产品的涨幅有所差异，部分主要产品第四季度涨幅达到 15% 至 20% 以上，其中 HBM 和服务器 DRAM 涨幅较为明显。</p><p data-vmark=\"b98c\">按照上述季度涨幅逐季累乘计算，以 2025 年第四季度为基准，三星 DRAM 价格目前约为原来的 3.74 倍，累计上涨约 274.4%。</p><p data-vmark=\"9a69\">据《财富》杂志报道，三星、SK 海力士和美光等主要内存厂商的 2027 年部分产能已经通过长期协议提前锁定，留给其他客户的供应空间有限。</p><p data-vmark=\"c575\">十铨科技 CEO 陈庆文在 11 月 2 日举行的第三季度业绩会议上表示，内存供应最紧张的时期可能从 2026 年第四季度持续至 2027 年第二季度，预计 2027 年全年价格都难以出现明显下降。十铨科技预计，全球内存市场供需恢复平衡可能要等到 2028 年下半年，甚至更晚。</p><p data-vmark=\"364c\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"32c3\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/783.htm\">AMD 预测 2027 年消费者业务下滑，正好优先保障服务器内存供应</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/539.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/539.htm"
+    },
+    {
+      "id": 7504,
+      "title": "华为星芒 OSTA O1 Pro 手机推鸿蒙 HarmonyOS 7.0.0.130 升级，新增轮班制闹钟、尊享音质模式等",
+      "summary": "IT之家 12 月 9 日消息，华为星芒 OSTA O1 Pro 手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP9 版本升级，包体大小约 5.24GB。据介绍，本次更新时钟支持轮班制闹钟，同时新增智感畅行模式等功能。 IT之家附华为星芒 OSTA O1 Pro 手机本次更新内容如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷。 音频 声音设置新增尊享音质模式，将为您带来更优质的音效体验（设置 > 声音和振动 > 音质 > 尊享模式",
+      "content": "<p data-vmark=\"9edd\">IT之家 12 月 9 日消息，华为星芒 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/11/20/fe4e7e2f-dafb-4614-9046-8fed70c7a033.png?x-bce-process=image/format,f_auto\" data-topic-id=\"70626\">OSTA O1 Pro</span> 手机已开启鸿蒙 <strong>HarmonyOS 7.0.0.130 SP9</strong> 版本升级，包体大小约 5.24GB。据介绍，本次更新时钟支持轮班制闹钟，同时新增智感畅行模式等功能。</p><p data-vmark=\"8b69\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7397dc1e-9e3e-4cb8-b5dd-edaf8795627f.jpg\" w=\"1320\" h=\"2232\" data-mpos=\"1,0\" data-weibo=\"0\"  data-vmark=\"192e\" class=\"no-alt-img\"></p><p data-vmark=\"43cc\">IT之家附华为星芒 OSTA O1 Pro 手机本次更新内容如下：</p><blockquote><h3 data-vmark=\"8d8e\">时钟</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"822b\"><strong>新增轮班制闹钟</strong>，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷。</p></li></ul><h3 data-vmark=\"8e2f\">音频</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"e9af\"><strong>声音设置新增尊享音质模式</strong>，将为您带来更优质的音效体验（设置 &gt; 声音和振动 &gt; 音质 &gt; 尊享模式）。</p></li></ul><h3 data-vmark=\"35a8\">情景模式</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"f951\">新增智感畅行模式，<strong>支持智能路况提醒、通话自动免提、智能延迟熄屏等功能</strong>，还能设置触发条件自动生效该模式，让出行工作更智能（设置 &gt; 情景模式 &gt; 智感畅行）。</p></li></ul><h3 data-vmark=\"ddf7\">应用</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"be6e\">优化部分应用的使用体验。</p></li></ul></blockquote><p data-vmark=\"62a7\">需要注意的是，华为目前常采用分批的方式进行升级推送，未收到更新的用户需继续等待。</p><p data-vmark=\"0d33\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/d83febed-096a-4637-b13e-efae3da44774.jpg\" w=\"1440\" h=\"960\" data-vmark=\"749b\" data-weibo=\"1\" class=\"no-alt-img\"></p><figcaption>▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍</figcaption><p data-vmark=\"f4ca\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"da24\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/514.htm\">消息称华为星芒 OSTA O1 Pro 手机销量破万，首发价 5499 元起</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/538.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/538.htm"
+    },
+    {
+      "id": 7505,
+      "title": "雷蛇发布 Faker 联名款毒蝰 V4 Pro 及巨甲虫 V2 Pro 鼠标垫，1399/599 元",
+      "summary": "IT之家 12 月 9 日消息，雷蛇官方今日宣布推出两款 Faker 联名外设，拥有 Faker 专属签名 & 定制六星白金饰纹，向《英雄联盟》六冠王李相赫（Faker）致敬。 其中，雷蛇毒蝰 V4 专业版 [Faker 联名款] 售价 1399 元，雷蛇巨甲虫 V2 专业版 [Faker 联名款] 售价 599 元。 此次联名系列由雷蛇与 Faker 合作打造，是双方超过十年合作关系的最新成果。雷蛇表示，Faker 自 2013 年职业生涯开始前便已使用雷蛇鼠标，2015 ",
+      "content": "<p data-vmark=\"5f26\">IT之家 12 月 9 日消息，雷蛇官方今日宣布推出两款 Faker 联名外设，拥有 Faker 专属签名 &amp; 定制六星白金饰纹，向《英雄联盟》六冠王李相赫（Faker）致敬。</p><p style=\"text-align: center;\" data-vmark=\"b053\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e49501b-2fad-4205-8924-b7009b0ecb64.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"900\" data-weibo=\"0\" data-vmark=\"1fae\" class=\"no-alt-img\"></p><p data-vmark=\"40c5\">其中，雷蛇毒蝰 V4 专业版 [Faker 联名款] 售价 1399 元，雷蛇巨甲虫 V2 专业版 [Faker 联名款] 售价 599 元。</p><p data-vmark=\"be68\" style=\"text-align: center;\"><a href=\"https://weibo.com/1926539024/RvbNk61Xo\" class=\"ithome_super_player\" target=\"_blank\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1c1d090b-8fdf-4d4a-b247-4a68a5101de1.jpg\"></a></p><p data-vmark=\"68d2\">此次联名系列由雷蛇与 Faker 合作打造，是双方超过十年合作关系的最新成果。雷蛇表示，Faker 自 2013 年职业生涯开始前便已使用雷蛇鼠标，2015 年正式加入 Razer 大家族。</p><p data-vmark=\"3b27\">毒蝰 V4 专业版鼠标采用白色外壳，搭配金色细节装饰，机身设有六颗金色星星，分别代表 Faker 获得的六次《英雄联盟》全球总决赛冠军，同时印有其签名和金色「大魔王」图案。</p><p style=\"text-align: center;\" data-vmark=\"68c0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/00187512-7c62-4415-a315-1c21cadd7a6e.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-weibo=\"1\" data-vmark=\"958f\" class=\"no-alt-img\"></p><p data-vmark=\"ec60\">性能方面，毒蝰 V4 Pro 搭载 Razer HyperSpeed Wireless Gen-2 无线技术，相比 V3 Pro 延迟降低 55%，续航时间最长可达 180 小时，并支持有线和无线模式下的 8000Hz 回报率。此外，鼠标配备 Focus Pro 50K Optical Sensor Gen-3 光学传感器和光学滚轮。</p><p style=\"text-align: center;\" data-vmark=\"5a7b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6974bd55-927e-45c0-855b-7ba1f814c82d.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-weibo=\"2\" data-vmark=\"2faa\" class=\"no-alt-img\"></p><p data-vmark=\"e4be\">雷蛇巨甲虫 V2 专业版鼠标垫采用与鼠标相反的配色方案，以金色为主体，中央印有白色「大魔王」面部图案，并加入 Faker 签名和雷蛇三头蛇标志。</p><p data-vmark=\"033c\">IT之家从官方获悉，该鼠标垫采用雷蛇 GlideCore Foam 泡棉技术，配备低矮缝边、防滑底面，并采用可卷起且抗变形的设计。</p><p data-vmark=\"50e6\">Faker 表示，此次选择白色是因为它象征着新的开始，六颗星星则代表一路走来的经历。他希望这套联名产品能够让粉丝感受到自己职业生涯的一部分。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mrHIgXv\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m1HGA4G\" data-iosurl=\"https://u.jd.com/mGH1Plk\" data-androidurl=\"https://u.jd.com/mOH83hE\" data-hosnexturl=\"https://u.jd.com/mDHiRlj\" data-hosurl=\"https://u.jd.com/mOHQw2Q\" data-uwpurl=\"https://u.jd.com/mDHOvCh\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmDHtZtD%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mDH1aHw\" data-lpwxurl=\"https://u.jd.com/mGHQ92c\"   data-ncid=\"291367\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/601728/15/1660/94559/6b1797b5F15efe503/0083320320f0c099.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">雷蛇（Razer）毒蝰 V4 Pro 专业版无线鼠标 Faker 联名款</span></span><span class=\"card-abstract\">鎏金六星签名纪念 53g 超轻 8000Hz 无线 50K 传感器 游戏鼠标</span><span class=\"card-controls\"><span class=\"price\"> 1399 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mDH1TKC\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mrHdoEP\" data-iosurl=\"https://u.jd.com/m1Hz4hR\" data-androidurl=\"https://u.jd.com/mOHtAZX\" data-hosnexturl=\"https://u.jd.com/mgHqbmM\" data-hosurl=\"https://u.jd.com/mOHwSgy\" data-uwpurl=\"https://u.jd.com/m1H82zo\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmDHd8Xo%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mGHdzVG\" data-lpwxurl=\"https://u.jd.com/mrH10SR\"  data-ncid=\"291367\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img10.360buyimg.com/pcpubliccms/s1440x1440_jfs/t1/603777/11/573/152284/6b1797bbF3848ea00/00833203200f3819.jpg\" w=\"1440\" h=\"1440\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">雷蛇（Razer）巨甲虫 V2 专业版 Faker 联名 </span></span><span class=\"card-abstract\">电竞鼠标垫 faker 定制编织表层 防滑耐用 500×480×4mm 大尺寸加厚</span><span class=\"card-controls\"><span class=\"price\"> 599 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/039/532.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/532.htm"
+    },
+    {
+      "id": 7506,
+      "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
+      "summary": "IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出。除了可以使用谷歌模型，用户还可以调用 OpenAI 和 Anthropic 的模型。 Gemini 智能体于今年 10 月首次公布，它可以在云端处理多步骤任务，员工合上笔记本电脑后，智能体仍会在云端继续工作。谷歌将该智能体直接嵌入 Workspace（谷歌的办公协作套件，包括 Gmail、文档、表格等应用）。该智能体还能连接 Microsoft 365、Sa",
+      "content": "<p data-vmark=\"cd8a\">IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出。除了可以使用谷歌模型，用户还可以调用 OpenAI 和 Anthropic 的模型。</p><p data-vmark=\"9588\">Gemini 智能体于今年 10 月首次公布，它可以在云端处理多步骤任务，员工合上笔记本电脑后，智能体仍会在云端继续工作。谷歌将该智能体直接嵌入 Workspace（谷歌的办公协作套件，包括 Gmail、文档、表格等应用）。该智能体还能连接 Microsoft 365、Salesforce、Slack 等企业软件。</p><p data-vmark=\"25a6\">模型方面，OpenAI 模型将从下周开始以预览形式提供。同时可用的还有谷歌自家的 Gemini 模型和 Anthropic Claude 模型。智能体可以根据任务自动选择使用哪个模型。</p><p data-vmark=\"0b47\">谷歌云 AI 副总裁兼总经理阿帕尔娜 · 拉马尼（Aparna Ramani）今年 5 月从 Meta 加入谷歌。她在入职后首次接受媒体采访时对 Axios 表示，执行某项任务的模型“可能是谷歌的模型，也可能不是谷歌的模型”。</p><p data-vmark=\"2642\">谷歌还推出了名为“minis”的特定任务 AI 智能体。个人用户可以自己创建 minis，处理准备客户简报、跟踪费用等重复性任务。团队也可以拥有自己的 minis。它们可以作为协作者和组织者参与群聊、跟踪项目，并对共享文档提出修改建议。团队 minis 还会获得独立的企业邮箱地址。另外，个人 minis 于 12 月 9 日开启非公开预览，团队协作功能将在未来几周陆续推出。</p><p data-vmark=\"c492\">拉马尼认为，相比提升个人员工的工作效率，改变整个团队的工作方式存在更大机会。她表示：“工作本质上就是一项团队运动。”</p><p data-vmark=\"7dfd\">定价方面，谷歌为企业提供两种选择：按量付费，或购买包含一定 AI 用量的订阅。企业可以在员工之间共享用量额度，并为个人和团队设定使用上限。</p>",
+      "link": "https://www.ithome.com/1/039/527.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/527.htm"
+    },
+    {
+      "id": 7507,
+      "title": "华擎 Z790 主板 BIOS 更新微码至 0x138：为英特尔 Raptor Lake Next-S 新处理器提供优化支持",
+      "summary": "IT之家 12 月 9 日消息，华擎（ASRock）昨日为旗下 Z790 Pro RS 和 Z790 Pro RS WiFi 主板推出了新版 BIOS，更新 CPU 微码至 0x138，并提供了对“即将推出的处理器”的优化支持。 很显然，此次更新与英特尔即将推出的 Raptor Lake Next-S 桌面处理器有关，意味着部分现有 LGA 1700 主板将继续支持新款处理器。 根据华擎官网公布的信息，Z790 Pro RS 主板的新 BIOS 版本为 20.03，Z790 ",
+      "content": "<p data-vmark=\"ee58\">IT之家 12 月 9 日消息，华擎（ASRock）昨日为旗下 Z790 Pro RS 和 Z790 Pro RS WiFi 主板推出了新版 BIOS，更新 CPU 微码至 0x138，并提供了对“即将推出的处理器”的优化支持。</p><p data-vmark=\"522d\">很显然，此次更新与英特尔即将推出的 Raptor Lake Next-S 桌面处理器有关，意味着部分现有 LGA 1700 主板将继续支持新款处理器。</p><p data-vmark=\"0059\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/60fffd0d-7eec-48e6-9d75-3b38c217b941.png?x-bce-process=image/format,f_auto\" w=\"1248\" h=\"275\" data-weibo=\"0\" data-vmark=\"4039\" class=\"no-alt-img\"></p><p data-vmark=\"37d7\">根据华擎官网公布的信息，Z790 Pro RS 主板的新 BIOS 版本为 20.03，Z790 Pro RS WiFi 主板对应版本为 18.03，两个版本均于当地时间 12 月 8 日发布。更新内容包括升级 CPU 微码至 0x138、更新 Intel ME 固件、增强内存兼容性，以及优化对即将推出的处理器的支持。</p><p data-vmark=\"46f7\">英特尔尚未正式公布这批处理器的具体型号和规格。此前，技嘉已于 10 月 9 日宣布，为旗下 B760 和 H610 系列主板提供即将推出的 LGA 1700 处理器支持，并表示相关处理器预计于 2027 年初上市。技嘉称，相关更新覆盖 DDR4 和 DDR5 主板。</p><p data-vmark=\"82c4\">IT之家注意到，英特尔此前在 Windows Zero Copy Driver 相关文档中出现了 Raptor Lake-S NEXT 字样，进一步增加了这一处理器系列即将推出的可能性。不过，英特尔尚未正式公布该系列产品的发布时间、型号及详细规格。</p><p data-vmark=\"91a3\">此前流出的信息显示，该系列处理器预计将包含 4 款 SKU，部分型号的配置与现有 Raptor Lake Refresh 产品接近，但频率更高。</p><p data-vmark=\"52b6\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"5a82\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/031/325.htm\">无需魔改：微星 Z690/Z790 系列主板新 BIOS 原生跑通英特尔纯大核 Bartlett Lake-S 处理器</a>》</p></li><li><p data-vmark=\"df54\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/037/830.htm\">英特尔酷睿 2000 \"Raptor Lake Next\" 处理器初步阵容曝光</a>》</p></li><li><p data-vmark=\"a2e9\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/037/323.htm\">消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布</a>》</p></li><li><p data-vmark=\"3030\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/033/786.htm\">LGA 1700 老平台将迎新处理器，英特尔 Raptor Lake-S NEXT 已坐实</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/525.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/525.htm"
+    },
+    {
+      "id": 7508,
+      "title": "IBM 与亚马逊 AWS 官宣联手：帮助企业部署 AI 智能体，应对量子风险",
+      "summary": "IT之家 12 月 9 日消息，IBM 公司今日发布公告，宣布与亚马逊 AWS 成立 IBM AWS 转型团队（IATG），助力企业规模化部署经认证的 AI 智能体并应对量子风险。 该团队整合了经 IBM 认证的 AI 智能体、核心系统现代化、面向受监管行业的 AI 驱动业务流程，以及由前置部署的工程单元提供的 IBM 后量子密码（PQC）服务。 IBM 官方表示，各组织正在投入 AI 转型，但其关键业务数据和上下文仍大量存在于支撑业务的核心应用中，与需要这些数据的 AI 系",
+      "content": "<p data-vmark=\"ab06\">IT之家 12 月 9 日消息，IBM 公司今日发布公告，宣布与亚马逊 AWS 成立 IBM AWS 转型团队（IATG），<strong>助力企业规模化部署经认证的 AI 智能体并应对量子风险</strong>。</p><p data-vmark=\"a18d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bce1eb9c-a960-4d78-9eed-2e02833925f4.png\" w=\"1224\" h=\"462\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"02c0\"></p><p data-vmark=\"46cd\">该团队整合了经 IBM 认证的 AI 智能体、核心系统现代化、面向受监管行业的 AI 驱动业务流程，以及由前置部署的工程单元提供的 IBM 后量子密码（PQC）服务。</p><p data-vmark=\"41c0\">IBM 官方表示，各组织正在投入 AI 转型，但其关键业务数据和上下文仍大量存在于支撑业务的核心应用中，与需要这些数据的 AI 系统相隔离。当组织将这些数据与 AI 系统连接起来时，他们不仅必须考虑如何当前保障其安全，<strong>还必须考虑如何防范未来可能出现的量子风险</strong>。</p><p data-vmark=\"1004\">IATG 整合了 IBM 在企业系统、AI 驱动行业解决方案方面的专长，以及在为客户推进后量子保护方面所具备的“领先地位”，并依托 AWS 安全、可扩展的云基础设施与 AI 服务。两家公司在每个客户的环境中协同合作，将助力各组织以安全的方式扩展 AI 能力，并利用其实现对最为重要的业务成果的应用。</p><p data-vmark=\"9134\">“企业正进入一个现代化周期，在这一周期中，AI 将揭示碎片化数据、遗留工作流程以及并非为智能自动化而构建的基础设施的局限性，”IBM 咨询公司高级副总裁兼负责人 Mohamad Ali 表示，“借助 AWS，我们正在帮助客户将人类专业知识与数字劳动力相结合，以升级智能体 AI 所依赖的核心应用和流程。这些基础在未来也都需要得到保障，以保护企业所依赖的 AI 系统及数据，使其免受新兴风险的影响，包括量子计算机所带来的风险。”</p><p data-vmark=\"56ee\">“AI 的好坏完全取决于其背后的数据，”AWS 全球专家与合作伙伴副总裁 Ruba Borno 表示，“对于大多数企业而言，最有价值的数据都存在于支撑其业务的系统中。将 AI 与这些数据连接起来，需要坚实的安全基础。AWS 和 IBM 咨询为客户最敏感的工作负载提供安全、可靠且可扩展的保障，而通过 IBM AWS 转型团队，我们可以帮助客户将这些数据付诸实际应用。”</p><p data-vmark=\"02a2\">IT之家从 IBM 公告获悉，IBM AWS 转型团队（IATG）将提供：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"9b60\"><strong>认证 AI 智能体</strong>：IBM 咨询将针对特定行业构建、训练和认证新的 AI 智能体，利用 AWS 技术如 Amazon Bedrock、Amazon Bedrock AgentCore 和 Amazon Connect，以及 IBM 咨询优势资产如 Process Studio 及其 6,000 个预构建的智能体。每个智能体都将采用企业级安全与治理能力进行设计，以支持客户在其环境中开展的合规工作。这些智能体将在 AWS 市场平台上提供。</p></li><li><p data-vmark=\"ce08\"><strong>企业核心转型</strong>：IATG 将帮助客户对 AI 所依赖的核心应用进行现代化改造，涵盖大型机、SAP 及自定义平台等场景，从而使 AI 智能体能够安全访问其所需的数据与上下文。借助 AWS 服务，包括 AWS Transform，IBM 咨询公司将协助客户对那些能为其带来最大业务价值的应用进行现代化改造。</p></li><li><p data-vmark=\"84e7\"><strong>面向受监管行业的 AI 驱动运营</strong>：对于政府、医疗、能源与公用事业以及工业领域的组织，IATG 将应用 AI 智能体来处理高吞吐量的业务流程。每个流程均旨在支持这些行业所需的审计轨迹、监管管控和治理机制，并在 AWS 安全、可扩展的全球基础设施上运行。</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/517.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/517.htm"
+    },
+    {
+      "id": 7509,
+      "title": "消息称华为星芒 OSTA O1 Pro 手机销量破万，首发价 5499 元起",
+      "summary": "IT之家 12 月 9 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为子品牌星芒手机的销量最新数据： 截至 2026 W48（11.23-11.29）子系 SO-OSTA OSTA O1 Pro 约 1.24 万 参考IT之家此前报道，华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro，12GB+256GB 版本首发价 5499 元，顶配 16GB+1TB 首发 8799 元。 新机提供星芒紫、星云白、星空黑三款配色；配备一块 6",
+      "content": "<p data-vmark=\"012f\">IT之家 12 月 9 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为子品牌星芒手机的销量最新数据：</p><blockquote><p data-vmark=\"d889\">截至 2026 W48（11.23-11.29）子系 SO-OSTA</p><p data-vmark=\"e0d7\"><strong><span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/11/20/fe4e7e2f-dafb-4614-9046-8fed70c7a033.png?x-bce-process=image/format,f_auto\" data-topic-id=\"70626\">OSTA O1 Pro</span> 约 1.24 万</strong></p></blockquote><p style=\"text-align: center;\" data-vmark=\"7bb0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/df93662e-bd29-4fe0-a270-88d1597b625b.png?x-bce-process=image/format,f_auto\" w=\"937\" h=\"305\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5374320500278174%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"bbf8\" class=\"no-alt-img\"></p><p data-vmark=\"527e\">参考IT之家此前报道，<a target=\"_blank\" href=\"https://www.ithome.com/1/030/120.htm\">华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro</a>，12GB+256GB 版本首发价 5499 元，顶配 16GB+1TB 首发 8799 元。</p><p data-vmark=\"c540\">新机提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 50Mp 3.7X RYYB 潜望长焦 + 红枫镜头。</p><p data-vmark=\"84b3\">OSTA O1 Pro 还搭载麒麟 9030S 旗舰 τ 芯片，内置 7000mAh 电池，支持 66W 有线充电 + 无线充电；首发 HarmonyOS 7 AI 先锋版，支持全新 AI 交互、系统主动智能和长期陪伴成长。</p><p style=\"text-align: center;\" data-vmark=\"214f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/ee0127ed-1b60-4d36-b0a4-cf392f4b5b17.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1\" w=\"1440\" h=\"960\" data-vmark=\"e3fd\" data-weibo=\"1\" class=\"no-alt-img\"></p><figcaption>▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍</figcaption>",
+      "link": "https://www.ithome.com/1/039/514.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/514.htm"
+    },
+    {
+      "id": 7510,
+      "title": "群联 11 月营收创同期新高，2027 年 AI 与服务器相关需求依旧强劲",
+      "summary": "IT之家 12 月 9 日消息，群联近日公布 11 月合并营收 302.16 亿新台币（IT之家注：现汇率约合 61.07 亿元人民币），环比减少 4.17%，同比增长 330.32%，创同期新高。 群联累计 2026 年 1-11 月合并营收 2,566.77 亿新台币（现汇率约合 518.74 亿元人民币），同比增长 301.36%，创下历年同期新高。 群联 CEO 潘健成表示，2027 年 AI 与服务器相关需求依旧强劲，企业级 SSD 相关需求依旧供不应求。 此外，群",
+      "content": "<p data-vmark=\"dc28\">IT之家 12 月 9 日消息，群联近日公布 11 月合并营收 302.16 亿新台币<span class=\"exch-money-value\">（IT之家注：现汇率约合 61.07 亿元人民币）</span>，环比减少 4.17%，同比增长 330.32%，创同期新高。</p><p data-vmark=\"bee1\">群联累计 2026 年 1-11 月合并营收 2,566.77 亿新台币<span class=\"exch-money-value\">（现汇率约合 518.74 亿元人民币）</span>，同比增长 301.36%，创下历年同期新高。</p><p data-vmark=\"9e72\">群联 CEO 潘健成表示，<strong>2027 年 AI 与服务器相关需求依旧强劲</strong>，<strong>企业级 SSD 相关需求依旧供不应求</strong>。</p><p data-vmark=\"af2c\">此外，群联将把握零售市场相对低迷的时机，根据客户需求与市场状况，在适当时点审慎提升库存水位，提前做好供应链准备，尽力满足客户 2027 年的整体需求。</p>",
+      "link": "https://www.ithome.com/1/039/507.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/507.htm"
+    },
+    {
+      "id": 7511,
+      "title": "华擎幻影电竞显示器上新：34\" 1500R WQHD 200Hz 双模、27\" QHD 240Hz",
+      "summary": "IT之家 12 月 9 日消息，华擎 (ASRock) 今日宣布推出三款幻影电竞 (Phantom Gaming) 系列显示器新品，分别为 PG34QSR、PG27QSH 与 PG27QSL。 ▲ PG34QSR PG34QSR 采用 34\" 1500R VA 面板，支持 WQHD 200Hz / WHD 400Hz 双模切换，亮度 450nits，获得 VESA DisplayHDR 400 认证，色域 90% DCI-P3，集成 2 个 2W 扬声器。 ▲ PG27QSH",
+      "content": "<p data-vmark=\"60c9\">IT之家 12 月 9 日消息，华擎 (ASRock) 今日宣布推出三款幻影电竞 (Phantom Gaming) 系列显示器新品，分别为 PG34QSR、PG27QSH 与 PG27QSL。</p><p data-vmark=\"b866\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d3e8fae4-a8ed-4706-83be-1eb3c4cbfae3.jpg\" w=\"1200\" h=\"900\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"90ea\" ></p><figcaption>▲ PG34QSR</figcaption><p data-vmark=\"cb94\">PG34QSR 采用 34\" 1500R VA 面板，支持 WQHD 200Hz / WHD 400Hz 双模切换，亮度 450nits，<strong>获得 VESA DisplayHDR 400 认证</strong>，色域 90% DCI-P3，集成 2 个 2W 扬声器。</p><p data-vmark=\"5a68\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8458cdcc-8597-4a71-ae71-84b1ec96622c.png\" w=\"1200\" h=\"1000\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"f765\"></p><figcaption>▲ PG27QSH</figcaption><p data-vmark=\"107f\">PG27QSH 与 PG27QSL 则均采用 27\" QHD 240Hz IPS 面板，亮度 350nits，色域 90% DCI-P3，集成 2 个 2W 扬声器。<strong>PG27QSH 支架可四向调节</strong>、<strong>PG27QSL 则仅可调节俯仰</strong>。</p><p data-vmark=\"35a0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bec39d5e-a4d8-48fe-b9e5-76e9420efd24.png\" w=\"1200\" h=\"1000\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"63e7\"></p><figcaption>▲ PG27QSL</figcaption>",
+      "link": "https://www.ithome.com/1/039/505.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/505.htm"
+    },
+    {
+      "id": 7512,
+      "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+      "summary": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响： 图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。 小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认",
+      "content": "<p data-vmark=\"45bd\">IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：</p><blockquote><p data-vmark=\"efff\"><strong>图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署</strong>，在复杂多变的物理世界场景中输出可靠决策的基石。</p><p data-vmark=\"3a98\">小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，<strong>这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证</strong>。</p><p data-vmark=\"a40f\">得益于提前规划与合规准备，<strong>目前图灵芯片的生产与供应链一切正常</strong>，支撑我们的交付量逆势高速增长，为更多车主带来持续升级的智能体验。</p></blockquote><p data-vmark=\"0a00\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a9f3ba42-3063-4fc4-b581-35ddfac2b35f.png\" w=\"937\" h=\"530\" data-vmark=\"b34d\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5374310180979881%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"f40e\">《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。</p><p data-vmark=\"3fcf\">另据IT之家今日早些时候报道，理想汽车首席技术官谢炎在社交媒体上发文称，<a target=\"_blank\" href=\"https://www.ithome.com/1/039/373.htm\">理想汽车自研芯片马赫 M100 早在一年前就已获得美国商务部的 CCATS 分类认证</a>，目前每月均正常生产和出货，整个生命周期内计划生产超过 200 万颗。此外，理想汽车下一代自研芯片马赫 M200 也已获得 CCATS 认证。</p><p data-vmark=\"9c3c\">本月初，小鹏汽车总裁顾宏地（Brian Gu）在接受 CNBC 采访时表示，小鹏目前卖出的每一台汽车，都搭载自家自研芯片；<a target=\"_blank\" href=\"https://www.ithome.com/1/035/025.htm\">该公司还打算把这项技术对外供给汽车、机器人行业的同行</a>。小鹏正计划把为自研整车配套开发的技术，拓展成覆盖芯片、机器人、自动驾驶的多元化业务。</p><p data-vmark=\"94c5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f39290c2-a552-4ad7-beaf-4ea7aa9b0885.png\" w=\"1440\" h=\"949\" data-vmark=\"705f\" data-weibo=\"1\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"6e64\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"44f1\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/025.htm\">小鹏总裁顾宏地：在售车型全部搭载自研图灵芯片，计划对外向车企、机器人厂商供应该芯片</a>》</p></li><li><p data-vmark=\"a67b\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/373.htm\">理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/502.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/502.htm"
+    },
+    {
+      "id": 7513,
+      "title": "摩托罗拉确认将在产品导入 Pantone 2027 年度代表色“水漾蓝”，双方延长并扩大合作",
+      "summary": "IT之家 12 月 9 日消息，联想 (Lenovo) 旗下 Motorola（摩托罗拉）当地时间 8 日确认，将在明年探索 Pantone 2027 年度代表色 PANTONE 14-4812“水漾蓝”在科技领域的应用。 双方宣布续签并拓展双方的战略合作伙伴关系，合作期限延长至 2028 年。本次合作也将不再局限于摩托罗拉智能手机和配件，而是涵盖联想笔记本电脑、平板电脑、台式电脑。 联想表示，在 IFA 2026 上推出 IdeaPad Vibe 笔记本电脑系列和 Idea",
+      "content": "<p data-vmark=\"4d2a\">IT之家 12 月 9 日消息，联想 (Lenovo) 旗下 Motorola（摩托罗拉）当地时间 8 日确认，将在明年探索 Pantone 2027 年度代表色 PANTONE 14-4812“水漾蓝”在科技领域的应用。</p><p data-vmark=\"1586\">双方宣布续签并拓展双方的战略合作伙伴关系，合作期限延长至 2028 年。本次合作也将<strong>不再局限于摩托罗拉</strong>智能手机和配件，而是涵盖联想笔记本电脑、平板电脑、台式电脑。</p><p data-vmark=\"dbc5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/38e05340-de2b-479b-b1f7-24c283767013.jpg\" w=\"1440\" h=\"810\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"a8b9\"></p><p data-vmark=\"e0e2\">联想表示，在 IFA 2026 上推出 IdeaPad Vibe 笔记本电脑系列和 IdeaCentre AIO i 一体机电脑，均采用 Pantone 色彩研究所的色彩洞察进行研发。</p>",
+      "link": "https://www.ithome.com/1/039/501.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/501.htm"
+    },
+    {
+      "id": 7514,
+      "title": "HWiNFO v8.61 新增英伟达 RTX 60 系列核心架构 Rubin 早期支持",
+      "summary": "IT之家 12 月 9 日消息，Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。 这表明开发团队已经开始为相关新一代 GPU 平台进行适配，引发外界对 GeForce RTX 60 系列显卡的关注。 作为 RTX 60 系列的基础架构，Rubin 已率先面向 AI 和数据中心市场公布。爆料者 Kopite7kimi 此前透露，基于 Rubin 架构的 RTX 6",
+      "content": "<p data-vmark=\"23f8\">IT之家 12 月 9 日消息，Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。</p><p data-vmark=\"4ea4\">这表明开发团队已经开始为相关新一代 GPU 平台进行适配，引发外界对 GeForce RTX 60 系列显卡的关注。</p><p style=\"text-align: center;\" data-vmark=\"d93d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b5c7f010-805a-4574-ac3c-93d261ee2b95.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1067\" data-weibo=\"0\" data-vmark=\"aa0f\" class=\"no-alt-img\"></p><p data-vmark=\"78f0\">作为 RTX 60 系列的基础架构，Rubin 已率先面向 AI 和数据中心市场公布。爆料者 Kopite7kimi 此前透露，基于 Rubin 架构的 RTX 60 系列可能要到 2028 年才会推出。英伟达当时回应称，不会评论传闻或尚未发布的产品。</p><p data-vmark=\"4181\">英伟达目前仍以 RTX 50 系列作为消费级显卡产品线。至于 AMD，相关行业消息则将其下一代 RDNA 5 架构独立显卡的发布时间指向 2028 年，但具体产品规划同样尚未正式公布。</p><p data-vmark=\"df06\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"f276\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/036/831.htm\">HWiNFO 即将新增对 AMD 下一代芯片组的初步支持</a>》</p></li><li><p data-vmark=\"193d\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/199.htm\">英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/497.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/497.htm"
+    },
+    {
+      "id": 7515,
+      "title": "华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述",
+      "summary": "IT之家 12 月 9 日消息，华为官网服务支持页面回应了“钱包刷卡页看到短剧推荐服务”，称已经取消相关推荐服务。 IT之家注意到，华为阅读 App 今日在鸿蒙端 App Gallery 又发布了 3.1.58.300 (30158300) 版本。该版本首次于 12 月 7 日上线，带来了短剧栏目、阅读助手能力升级和集成 AI 评论互动消息能力。而今日重发的新版本去除了关于短剧栏目上线的描述。 IT之家实测，虽然更新日志去除了短剧内容，但阅读 App 仍旧保留相关功能。书架顶",
+      "content": "<p data-vmark=\"adb7\">IT之家 12 月 9 日消息，华为官网服务支持页面回应了“钱包刷卡页看到短剧推荐服务”，<a target=\"_blank\" href=\"https://www.ithome.com/1/039/141.htm\">称已经取消相关推荐服务</a>。</p><p data-vmark=\"3708\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/47f1851e-da58-4c21-9bf6-daff333cbe8b.jpg\" w=\"1440\" h=\"440\" data-vmark=\"9f24\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d169d7bd3fde09a7b403e52a0cd9b23c59929f33c87a571d21e68f2fcee08f0a1d2b7ff4e7896eaf3b\" class=\"no-alt-img\"></p><p data-vmark=\"0cd3\">IT之家注意到，华为阅读 App 今日在鸿蒙端 App Gallery 又发布了 3.1.58.300 (30158300) 版本。该版本首次于 12 月 7 日上线，带来了短剧栏目、阅读助手能力升级和集成 AI 评论互动消息能力。<strong>而今日重发的新版本去除了关于短剧栏目上线的描述</strong>。</p><p data-vmark=\"80c3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d343ab65-acf1-481d-ad92-8396436e626d.jpg\" w=\"1440\" h=\"966\" data-vmark=\"1276\" data-mpos=\"1,0\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1b00fbb636af22bb671161caa540f285da159f69d4ab0a97c4a695a3bdfa04455baf60628cb36e6d4\" class=\"no-alt-img\"></p><p data-vmark=\"4ffc\">IT之家实测，虽然更新日志去除了短剧内容，<strong>但阅读 App 仍旧保留相关功能</strong>。书架顶部的分栏可查看收藏的短剧，书城部分栏目也能查看并播放短剧。</p><p data-vmark=\"129f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2248e3e8-e2b6-4357-82c4-b59c41cb3fa8.jpg\" w=\"1440\" h=\"958\" data-vmark=\"6cb9\" data-weibo=\"2\" data-marks=\"1931fd9d012eb6d18bc90fdef749345de46d2cc8c17e88482cb6ea8bb6b232777ca0c1f4456a7f2d02604b7973444f68\" class=\"no-alt-img\"></p><p data-vmark=\"e532\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d52aa74a-34d6-4d1e-8d38-b682126f5f42.jpg\" w=\"1440\" h=\"963\" data-vmark=\"0771\" data-weibo=\"3\"  class=\"no-alt-img\"></p><p data-vmark=\"d0ac\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"6ab0\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/141.htm\">华为回应“钱包刷卡页看到短剧推荐服务”：已取消相关推荐服务</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/493.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/493.htm"
+    },
+    {
+      "id": 7516,
+      "title": "Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU",
+      "summary": "IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。 IT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。 据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑",
+      "content": "<p data-vmark=\"5627\">IT之家 12 月 9 日消息，据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 Adreno 829 和 Adreno 753 GPU 支持。</p><p style=\"text-align: center;\" data-vmark=\"151b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4342e8e3-eacf-443e-b3ef-59307777c5a4.png\" w=\"650\" h=\"336\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"33a2\"></p><p data-vmark=\"84de\">IT之家注：Adreno 829 是骁龙 8 Gen 5 处理器的 GPU，Adreno 753 则是高通 Nord SoC 可选用的 GPU 之一。</p><p data-vmark=\"b011\">据报道，Linux 7.5 的 MSM 驱动代码还进行了部分核心架构调整，更新了设备树（Device Tree）绑定，改进了支持抢占机制的挂起检测处理，并新增对 SM7250 DPU 的支持，以及控制器端的 DP MST（多流传输）支持。此外，更新还包含多项修复和改进。</p>",
+      "link": "https://www.ithome.com/1/039/489.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/489.htm"
+    },
+    {
+      "id": 7517,
+      "title": "首款第三方品牌入耳式星闪耳机开售：漫步者 Lolli Spark 搭载海思谛听芯片、支持双模连接，379 元",
+      "summary": "IT之家 12 月 9 日消息，漫步者官方今日宣布，首款第三方品牌入耳式星闪耳机 —— Lolli Spark 正式上市，搭载海思谛听芯片、支持星闪 / 蓝牙双模连接，售价 379 元。 京东 漫步者（EDIFIER）Lolli Spark 首款第三方品牌入耳式星闪耳机 379 元 直达链接 星闪、蓝牙双模连接 | 兼容星闪 SLE 2.0 及蓝牙 V6.0 双模协议 Hi-Fi 级无损音质 | 搭载海思谛听芯片，2.3Mbps 高带宽直通 Polar 编码远距离传输 | 传",
+      "content": "<p data-vmark=\"0000\">IT之家 12 月 9 日消息，漫步者官方今日宣布，首款第三方品牌入耳式星闪耳机 —— Lolli Spark 正式上市，<strong>搭载海思谛听芯片、支持星闪 / 蓝牙双模连接</strong>，售价 379 元。</p><p style=\"text-align: center;\" data-vmark=\"acc4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/226c9e6d-e3d2-4593-8f27-bb5d041bc2d6.png\" w=\"798\" h=\"795\" data-vmark=\"6f3f\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d13d6162aac529e1c86896bdfe9bd55d3472f178a6e4c34a6b0adbdd61f2626717fa4c4d9e20ca22be\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F1700145871%2FRvadYnLJq%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"no-alt-img\"></p><dir><a href=\"https://u.jd.com/mDfrXtE\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mGfpACF\" data-iosurl=\"https://u.jd.com/mOfA0us\" data-androidurl=\"https://u.jd.com/mrf3Jjk\" data-hosnexturl=\"https://u.jd.com/m6fcsKR\" data-hosurl=\"https://u.jd.com/mOfjt2a\" data-uwpurl=\"https://u.jd.com/m1fyVd8\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmrfETbD%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mrfYOHs\" data-lpwxurl=\"https://u.jd.com/mGfT1uI\"   data-ncid=\"291306\" contenteditable=\"false\"> <span class=\"card main-site\"> <span class=\"card-logo\"> <img src=\"https://img14.360buyimg.com/pop/jfs/t1/598516/33/3964/35384/6b12811dFd6c62297/008332032024a9be.png\" w=\"800\" h=\"800\"> </span> <span class=\"card-info\"> <span class=\"card-title\"> <span class=\"mall-data\">京东</span> <span class=\"card-name\">漫步者（EDIFIER）Lolli Spark </span> </span> <span class=\"card-abstract\">首款第三方品牌入耳式星闪耳机</span> <span class=\"card-controls\"> <span class=\"price\">379 元</span> <span class=\"card-btn-deep\">直达链接</span> </span> </span> </span> </a></dir><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"f5f0\">星闪、蓝牙双模连接 | 兼容星闪 SLE 2.0 及蓝牙 V6.0 双模协议</p></li><li><p data-vmark=\"34e5\">Hi-Fi 级无损音质 | 搭载海思谛听芯片，2.3Mbps 高带宽直通</p></li><li><p data-vmark=\"b3aa\">Polar 编码远距离传输 | 传输距离近百米</p></li><li><p data-vmark=\"477e\">-50dB 自适应降噪 | 微秒级噪声时延处理</p></li></ul></blockquote><p style=\"text-align: center;\" data-vmark=\"0ee5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79d3cde2-ee4e-4869-afa9-5efb76733076.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"1227\" data-vmark=\"dc54\" data-mpos=\"0,2\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1181f0df1217efe50b82171372fffed0419e6a5ba96d3315dff243b101eb497a561cb1c0a7b61a8dc\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"919f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bc0bff22-9aff-4f88-94cd-75402f461317.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"1227\" data-vmark=\"3fc4\" data-mpos=\"0,2\" data-weibo=\"2\" data-marks=\"1931fd9d012eb6d1464f248e0753757c6af8a14a599c85623a72dc562d7410734194f3d2f67f6249c860bb51e33bddbb\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"b0e9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b9d09c76-7903-428c-acf1-b3bfc24427f6.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"1227\" data-vmark=\"c84b\" data-mpos=\"0,2\" data-weibo=\"3\" data-marks=\"1931fd9d012eb6d168f86d516087c3c1603f24459730e844e33e59c14d450543de734c3f80f5e640ce79caf84e65c248\" class=\"no-alt-img\"></p><p data-vmark=\"0002\">据介绍，Lolli Spark 搭载海思谛听旗舰级音频芯片，采用高性能 DSP + 2 MCU 三核协同架构，支持 48kHz / 24bit Hi-Fi 级无损音质；星闪模式下传输距离约 100 米，约为蓝牙 10 米的 10 倍。</p><p style=\"text-align: center;\" data-vmark=\"ce29\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1c68ad36-546b-4a61-ba4d-c6c1d51afcd5.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"6194\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d143007c2fcaf7abd878723e73c78cb8073eac5edf4b60d219427b22552697f75e3a3d4af9d2e155f4\" class=\"no-alt-img\"></p><p data-vmark=\"0004\">漫步者 Lolli Spark 支持 2.3Mbps 高带宽直通，通过 L2HC 4.0 编解码可实现 Hi-Fi 无损音质传输，并通过 HWA Lossless 金标认证。</p><p style=\"text-align: center;\" data-vmark=\"3002\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d1dc2387-9967-4914-8081-1f90daae6f1e.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"7012\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d18f7ed64ea58199be3e51cf6f77d3c761f05e623881844f8ec22357a6078cd17b2d2790c01a14cdc6\" class=\"no-alt-img\"></p><p data-vmark=\"0006\">连接方面，Lolli Spark 深度集成星闪 SLE 2.0 与蓝牙 V6.0 双模协议栈，无论星闪设备还是蓝牙设备都能兼容。</p><p style=\"text-align: center;\" data-vmark=\"f1af\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2068c581-3192-4ace-a647-c01af59e78fa.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"65c5\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1d3e9b388f15b82b5eda4ade0262d19164dfac26e19b2147b68e8adde91e2b69ab434c84ded3ef999\" class=\"no-alt-img\"></p><p data-vmark=\"0008\">降噪方面，漫步者 Lolli Spark 支持 -50dB 自适应降噪，每秒约 20 万次环境噪声信息采集，提供微秒级噪声时延处理。</p><p style=\"text-align: center;\" data-vmark=\"bdd1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7ccb7924-5f9a-4e07-bce8-bad60c3f1885.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"826a\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c31a5d4e2b03b4d0a055925037203287fd34e31728c479a7a2bf260fd567559c8b02a917d4692019\" class=\"no-alt-img\"></p><p data-vmark=\"000a\">Lolli Spark 还支持 Polar 极化码编码技术，宣称抗干扰与可靠性大幅提升，星闪模式下传输距离约百米。</p><p style=\"text-align: center;\" data-vmark=\"30c3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aba575d5-eba9-4c66-a723-19c9d9ef60e8.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"3d2e\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d185b0455ff6b8f69bc55622bae2be33babfd3d208fcde4666b7bce9082ed808f44c8ec2828b8f994b\" class=\"no-alt-img\"></p><p data-vmark=\"000c\">Lolli Spark 单次续航约 11 小时，搭配充电仓总续航约 36 小时。</p><p style=\"text-align: center;\" data-vmark=\"ae4c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/415647bb-9007-4270-aec1-dbdd0f3e227e.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"5fc9\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d10d73eec94f5540d1535c7571ba4262be745bec73fdbfa888221b585b8a8bf982a44b4e8c72ca1ecb\" class=\"no-alt-img\"></p><p data-vmark=\"000e\">Lolli Spark 还内置 AI 翻译与智能问答功能，支持智能佩戴检测，摘下即停、戴上续播，并可通过 Edifier Connect App 自定义佩戴检测功能。</p><p style=\"text-align: center;\" data-vmark=\"10bf\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3c4c2f66-2bcc-4a08-939f-61b0f6c543ba.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"93ac\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d15a926613164be44eb1502bd0668e22a8b02230da49bf5a1dab50dfe219117b408dda31e9cce74747\" class=\"no-alt-img\"></p><p data-vmark=\"0010\">其他方面，Lolli Spark 配备 99.9% 抗菌耳帽、支持 IP54 级防尘防水、搭载 AI 通话降噪、采用全链路低延时设计 + 珠光肌理设计，提供墨玉黑、珍珠白、天穹蓝三款配色。</p><p style=\"text-align: center;\" data-vmark=\"4940\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6c0de1dc-1312-485b-bfde-97f118a0dd39.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1440\" data-vmark=\"505c\" data-mpos=\"2,0\" data-weibo=\"4\" data-marks=\"1931fd9d012eb6d129b507c432e16a42b0a9b0fe6f12246acbc4de249be69d1322112a6e10056095898308f78c5dfb66\" class=\"no-alt-img\"></p><p data-vmark=\"0014\">IT之家附包装清单及产品参数如下：</p><p style=\"text-align: center;\" data-vmark=\"07c5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/37178fe7-c681-44a5-837c-3f22bf1d73ad.jpg?x-bce-process=image/format,f_auto\" w=\"1014\" h=\"3062\" data-vmark=\"e45e\" data-mpos=\"2,2\"  class=\"no-alt-img\"></p><dir><a href=\"https://u.jd.com/mDfrXtE\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mGfpACF\" data-iosurl=\"https://u.jd.com/mOfA0us\" data-androidurl=\"https://u.jd.com/mrf3Jjk\" data-hosnexturl=\"https://u.jd.com/m6fcsKR\" data-hosurl=\"https://u.jd.com/mOfjt2a\" data-uwpurl=\"https://u.jd.com/m1fyVd8\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmrfETbD%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mrfYOHs\" data-lpwxurl=\"https://u.jd.com/mGfT1uI\"   data-ncid=\"291306\" contenteditable=\"false\"> <span class=\"card main-site\"> <span class=\"card-logo\"> <img src=\"https://img14.360buyimg.com/pop/jfs/t1/598516/33/3964/35384/6b12811dFd6c62297/008332032024a9be.png\" w=\"800\" h=\"800\"> </span> <span class=\"card-info\"> <span class=\"card-title\"> <span class=\"mall-data\">京东</span> <span class=\"card-name\">漫步者（EDIFIER）Lolli Spark </span> </span> <span class=\"card-abstract\">首款第三方品牌入耳式星闪耳机</span> <span class=\"card-controls\"> <span class=\"price\">379 元</span> <span class=\"card-btn-deep\">直达链接</span> </span> </span> </span> </a> </dir>",
+      "link": "https://www.ithome.com/1/039/487.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/487.htm"
+    },
+    {
+      "id": 7518,
+      "title": "1498 元起雷克沙缪斯超薄移动固态硬盘上市：3.8mm 厚、26.5g 重，苹果授权店独家发售",
+      "summary": "IT之家 12 月 9 日消息，雷克沙官方今日宣布推出 Lexar Muse 缪斯超薄移动固态硬盘国行版本。该产品为苹果授权专营店独家发售，提供 512GB 与 1TB 两种规格，售价分别为 1498 元和 2668 元。 该产品最厚处仅 3.8 毫米，边缘厚度 1 毫米，整机重量 26.5 克，采用磁吸触点连接方式，内外兼容 Apple 多设备。 由于其特殊设计，该产品未提供标准形式的 USB 接口，而是通过 Pogo Pin 式的 SnapLink 磁吸触点传输数据，顺序",
+      "content": "<p data-vmark=\"09d9\">IT之家 12 月 9 日消息，雷克沙官方今日宣布推出 Lexar Muse 缪斯超薄移动固态硬盘国行版本。该产品为苹果授权专营店独家发售，提供 512GB 与 1TB 两种规格，售价分别为 1498 元和 2668 元。</p><p data-vmark=\"5178\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f07d206f-3e80-49e4-82da-af0ccf1e7b8e.jpg\" w=\"1200\" h=\"1762\" data-weibo=\"0\" data-vmark=\"335f\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d123959ee2e523fdbfb56f4a4c829d16a83570365d900c9df877071b9e1d2d2596527c3610b7a43af8\"></p><p data-vmark=\"7ee1\">该产品最厚处仅 3.8 毫米，边缘厚度 1 毫米，整机重量 26.5 克，采用磁吸触点连接方式，内外兼容 Apple 多设备。</p><p data-vmark=\"f4a9\">由于其特殊设计，该产品未提供标准形式的 USB 接口，而是通过 Pogo Pin 式的 SnapLink 磁吸触点传输数据，顺序读取可达 1050MB/s、顺序写入则可达 1000MB/s。</p><p data-vmark=\"9c90\">Lexar Muse 适配 iPhone、iPad 及 Mac 等苹果设备，并配备磁吸卡包（兼容 MagSafe）与转接头配件。</p><p data-vmark=\"9e60\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2448f33-e6e4-4a49-a7f7-d90a0baf7138.png\" w=\"1200\" h=\"1214\" data-weibo=\"1\" data-vmark=\"4ab4\" class=\"nowebp no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"a06e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1a603a14-9e71-4e5f-8fa5-9882e95ecad6.jpg\" w=\"1080\" h=\"1129\" data-weibo=\"2\" class=\"nowebp no-alt-img\"  data-vmark=\"bb3c\"></p><p data-vmark=\"d0f5\">雷克沙表示，即日起至 2027 年 1 月 31 日，预约用户凭购买凭证可领取早鸟礼包，并可参与抽奖活动，有机会获得 iPhone 18 Pro。</p><p data-vmark=\"f951\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5cc7a865-746d-406b-987b-97153a8de56a.png\" w=\"1200\" h=\"1774\" data-weibo=\"3\" data-vmark=\"bef3\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"2214\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"a65a\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/031/303.htm\">雷克沙全球最薄移动固态硬盘 Muse 国行将至，512GB 售 1?98 元起</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/039/485.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/485.htm"
+    },
+    {
+      "id": 7519,
+      "title": "华为披露 U6GHz FWA 进展：单小区峰值容量可达 100Gbps，VitaAAU 使覆盖提升约 30%",
+      "summary": "IT之家 12 月 9 日消息，华为官方今日发文披露，在 12 月 8 日迪拜举行的 2026 年海湾信息技术展期间，SAMENA 电信委员会与华为联合举办 2026 全球 FWA 产业演进圆桌暨第六届 FWA 精英会。 会上，华为无线 TDD 产品线副总裁鲁伟栋发表“U6GHz × FWA：开启 10 Gbps FWA 时代”主题演讲，围绕 U6GHz 为 FWA 带来的频谱、能力、体验与场景变化进行解读。 据华为披露，全球已有 20 多个国家和地区推进 U6GHz 频段的",
+      "content": "<p data-vmark=\"a1db\">IT之家 12 月 9 日消息，华为官方今日发文披露，在 12 月 8 日迪拜举行的 2026 年海湾信息技术展期间，SAMENA 电信委员会与华为联合举办 2026 全球 FWA 产业演进圆桌暨第六届 FWA 精英会。</p><p data-vmark=\"5613\">会上，华为无线 TDD 产品线副总裁鲁伟栋发表“U6GHz × FWA：开启 10 Gbps FWA 时代”主题演讲，围绕 U6GHz 为 FWA 带来的频谱、能力、体验与场景变化进行解读。</p><p data-vmark=\"f328\">据华为披露，全球已有 20 多个国家和地区推进 U6GHz 频段的标识与分配（IT之家注：U6GHz 频段位于 6425–7125MHz，拥有 700MHz 连续带宽）。基于 400MHz 带宽的 U6GHz 系统，小区峰值容量可达下行 100Gbps、上行 10Gbps 以上，用户级体验可达下行 10Gbps、上行 1Gbps。</p><p data-vmark=\"bed1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/29bb30a9-713d-4987-9294-29b2a10ed209.png\" w=\"1048\" h=\"766\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"89fb\"></p><p data-vmark=\"1140\">与当前 C-band 的 100MHz 带宽相比，U6GHz 的超大容量可使单小区在同等速率条件下的 FWA 放号规模提升数倍。当前 C-band 100MHz 带宽下的 FWA 套餐速率以 100Mbps 至 300Mbps 为主，U6GHz 部署后，运营商可具备发放 1Gbps 以上 FWA 套餐的能力。</p><p data-vmark=\"f5ae\">覆盖方面，U6GHz 与 C-band 约有 13dB 的覆盖差距（dB 即分贝，13dB 的功率差约相当于 20 倍，传统方案需新增约一倍站点来弥补）。</p><p data-vmark=\"d206\">华为称，其 U6GHz 商用设备 VitaAAU 搭载 RetinaMIMO 技术，以 TTI 级波束扫描重构射频链路拓扑，覆盖范围较传统方案提升约 30%，可在水平与垂直方向与 C-band 对齐，实现共站同覆盖部署。</p><p data-vmark=\"3f23\">容量侧，VitaAAU 以 256TRx、1536 天线阵子配合 400MHz 带宽，支撑上述 10Gbps 级体验。</p><p data-vmark=\"4f53\">鲁伟栋在发言最后表示，华为期待与全球运营商、监管机构及产业伙伴加快 U6GHz 现网部署，推动 FWA 产品与形态升级，共同加速全球 FWA 迈向 10Gbps 时代。</p>",
+      "link": "https://www.ithome.com/1/039/482.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/482.htm"
+    },
+    {
+      "id": 7520,
+      "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
+      "summary": "IT之家 12 月 9 日消息，制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络，起售价 159.99 美元（IT之家注：现汇率约合 1,070 元人民币）。 据介绍，这款手表采用八核心处理器，拥有 4GB 内存，运行完整的 Android 15 操作系统，用户可以自由安装第三方应用程序。 同时，这款手表内置 SIM 卡槽，可独立连接 4G 网络，支持通话短信和移动数据功能。用户也可将",
+      "content": "<p data-vmark=\"88ea\">IT之家 12 月 9 日消息，制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络，<strong>起售价 159.99 美元</strong><span class=\"exch-money-value\">（IT之家注：现汇率约合 1,070 元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"ecbd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0b9ffcb2-7d30-427e-8748-47691196dfae.png\" w=\"1200\" h=\"900\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"b14c\"></p><p data-vmark=\"6abd\">据介绍，这款手表采用八核心处理器，拥有 4GB 内存，运行完整的 Android 15 操作系统，用户可以自由安装第三方应用程序。</p><p data-vmark=\"45d0\">同时，这款手表内置 SIM 卡槽，可独立连接 4G 网络，支持通话短信和移动数据功能。用户也可将手表切换至蓝牙模式，与智能手机搭配使用。支持多种定位方式，具备 IP67 级防水防尘能力。</p><p style=\"text-align: center;\" data-vmark=\"02be\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8564e71a-3f00-4ee6-892a-a9b2e0295045.png\" w=\"1400\" h=\"2905\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"d008\"></p><p data-vmark=\"fb6f\">此外，该手表配备一块 1.75 英寸圆形 OLED 面板，分辨率为 466*466，采用窄边框设计。手表机身内置一颗 500 万像素摄像头，需要使用时可以弹出，支持拍照、扫描二维码以及通过手表进行视频通话。</p>",
+      "link": "https://www.ithome.com/1/039/469.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/039/469.htm"
+    },
+    {
+      "id": 7521,
+      "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
+      "summary": "A sustained drop in NAND flash spot prices has reached a head this week, with TrendForce reporting a drop of over 20% for 512Gb TLC wafers over the past week.",
+      "content": "<article>\n                                <p>After months of skyrocketing prices driven by AI buildouts using up supply, spot prices for 512Gb TLC wafers, the bedrock of SSDs in just about every device, have dropped by 20.46% this week, according to a report from <em>Trendforce</em>. Spot prices have peaked around $22, but over the last month, prices have slipped week over week, with this past week bringing a particularly large drop. Last month, <a href=\"https://www.tomshardware.com/pc-components/ssds/ssds-laptops-and-phones-may-get-cheaper-as-consumer-nand-spot-pricing-drops-20-percent-bank-of-america-expects-contract-price-drops-report-cites-oversupply-in-consumer-market-amid-declining-demand-and-growing-chinese-competition\">a report suggested prices had dropped 20%</a> between October and November, and now they're dropping even further, suggesting the market tide may finally be turning. </p><div  class=\"fancy-box\"><div class=\"fancy_box-title\">Go deeper with TH Premium: AI shortages</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"z53fPgXjpKHTpeGv3RHpqj\" name=\"NVIDIA GB200 NVL72 Compute Tray Press Graphic.png\" caption=\"\" alt=\"Nvidia\" src=\"https://cdn.mos.cms.futurecdn.net/z53fPgXjpKHTpeGv3RHpqj-1920-80.png\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Nvidia)</span></figcaption></figure><p class=\"fancy-box__body-text\"><ul><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/pc-components/storage/perfect-storm-of-demand-and-supply-driving-up-storage-costs?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=ai-shortage\" target=\"_blank\">AI data centers are swallowing the world's memory and storage supply</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/pc-components/cpus/demand-for-data-center-cpus-has-surged-and-ai-agents-are-responsible-why-the-cpu-to-gpu-ratio-is-more-important-than-ever-for-hyperscalers?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=ai-shortage\" target=\"_blank\">Demand for data center CPUs has surged, and AI agents are responsible</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/tech-industry/chip-scarcity-assaults-auto-industry-amid-the-worsening-nexperia-and-dram-crisis?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=ai-shortage\" target=\"_blank\">Chip scarcity assaults auto industry amid the worsening Nexperia and DRAM crisis</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=ai-shortage\" target=\"_blank\">The custom AI ASIC state of play</a></li></ul></p></div></div><p><em>TrendForce </em>claims that inventory levels are \"excessively high,\" and suggests that distributors are facing pressure to raise cash, prompting a sell-off of inventory. Perhaps a ray of hope for PC gamers, the report says that it's \"unlikely\" the drop in price will stabilize soon, suggesting we'll see further cuts to NAND spot prices over the coming weeks. As you can see from our <a href=\"https://www.tomshardware.com/pc-components/ssds/ssd-price-tracking-2026-lowest-price-on-every-m-2-ssd\">SSD price tracker</a>, the cost of drives hasn't corrected. However, a sustained drop in spot price will bring down retail prices eventually. </p><p>Elsewhere, the movement is less pronounced; 64GB eMMC dropped 1% and 64GB Micro SD, 2.2%. 1Gb SLC was flat, while 64Gb MLC rose 0.41%. Of course, that TLC wafer price is what really matters here, serving as the foundation for SSDs in PCs, phones, consoles, and dozens of other devices. </p><p>Although the movement isn't as stark, <em>TrendForce</em> also shows DRAM spot prices falling this week. DDR5 16Gb chips have dropped 4.2% this week, while older DDR4 has seen minor shifts, as well. 16Gb DDR4 dropped 3.5%, while 8Gb DDR4 dropped 1.8%. The report attributes the drop to year-end inventory checks for buyers, suggesting that, due to weak consumer demand, DRAM buyers are looking to clear existing inventory rather than restock. </p><p>Given that dynamic, there's downward pressure on the spot market to correct, which is happening now. Naturally, the correction is much more subdued than what's going on with NAND. With flash, the steep declines signal a sell-off, rather than a weakening market as we see with DRAM. </p><p>As for when we'll see these shifts reflected in retail channels, it's hard to say. The spot price is a reflection of where NAND and DRAM are at currently, and it serves as a directional statement of where prices are headed <em>eventually. </em>For instance, with SSDs, the steep week-over-week declines signal a large sell-off, so there's a high likelihood that we see SSD prices start to drop at retail in short order. </p><p>DRAM is in a different situation. Although prices have dropped, those drops have been gradual. If prices go back up on the spot market over the coming weeks, none of those shifts would ever be reflected in retail. We'd need to see a sustained or sharp drop in spot price, which is upheld week over week, to see that drop reflected at retail. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "k2CCuc9ZqpTJh47TFgKYp5"
+    },
+    {
+      "id": 7522,
+      "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
+      "summary": "A Redditor solved his overheating SSD issue by stacking 14 thermal pads to connect the SSD with the back panel of his chassis, and we discuss why it worked.",
+      "content": "<article>\n                                <p>A PC owner on Reddit faced with SSD temperatures upwards of 80°C under load has shared an extremely novel, and frankly ludicrous, cooling solution to get their storage thermals under control. Redditor 'Acciunt' mounted an M.2-2230 SSD on the back of his desktop motherboard, and the drive was running at concerningly high temperatures. To address this, he did something stupidly clever: he stacked fourteen 1.5mm thermal pads so that they would touch the rear panel when the case was closed, dissipating heat through the metal chassis.</p><p>As they say, if it's stupid and it works, it ain't stupid. Acciunt's idea apparently worked remarkably well, as they claim temperatures dropped from 60°C idle and 80°C load all the way down to 37°C idle and 44°C load. That is a 36°C improvement in load temperatures; assuming the numbers are correct, that is a fantastic success no matter how he achieved it. Of course, how they achieved it is pretty silly, and they've been the target of much (arguably unfair) derision in the Reddit thread.</p><p>The fairest criticism is that, as many users in the thread pointed out, this might be a pretty expensive fix depending on <a href=\"https://www.tomshardware.com/pc-components/thermal-paste/thermal-grizzly-launches-phasesheet-ptm-pro-with-improved-thermal-conductivity-new-thermal-pad-promises-easier-installation-and-better-cooling-performance\" target=\"_blank\">how they purchased these thermal pads</a>. A number of Redditors also seem to believe that they probably could have achieved a similar or better result in various other ways, but I'm not so sure it would have been so easy. </p><p>The stack of thermal pads is compressible and makes it simple to ensure mating with the side panel when closing it up; a regular heatsink that doesn't touch the side panel would offer purely radiative cooling, and it would be a pain to wire up a fan back there for some forced convection. A heatsink that <em>does</em> touch the side panel would have to be very carefully sized; that's not something easily fabricated by an enthusiast.</p><figure><blockquote class=\"reddit-card\"  ><a href=\"https://www.reddit.com/r/pcmasterrace/comments/1yg3xd5/efficiency_loss_who\">Efficiency loss who?</a><figcaption><cite> from <a href=\"https://www.reddit.com/r/pcmasterrace\">r/pcmasterrace</a></cite></figcaption></blockquote></figure><p>Some commenters have expressed doubt that the temperature difference is happening due to thermal transfer to the side of the chassis and believe that instead, the stack of thermal pads is radiating heat. That's probably a factor, but I doubt it's the main source of heat dissipation because again, <a href=\"https://www.tomshardware.com/pc-components/air-cooling/noctua-explores-2-000w-micro-channel-air-cooling-partners-with-forced-physics-to-develop-vacuum-pump-level-airflow-for-desktop-pcs\" target=\"_blank\">there's no airflow back there</a>; the stagnant air is going to be useless for radiative cooling pretty quickly, especially when the CPU is loaded, and the area behind the motherboard starts to heat up.</p><p>It's possible, as discussed in the thread above, that Acciunt has simply added thermal mass to absorb the minimal heat output of the SSD, but a couple of other users have chimed in saying that they did the same thing with similar results. One said that he did something very like Acciunt's arrangement, stacking four 2mm thermal pads to bridge an M.2-2230 SSD to a SATA drive sled, which worked to keep temperatures at safe levels. Meanwhile, another says he stacked two 1.2mm thermal pads <a href=\"https://www.tomshardware.com/reviews/optimizing-graphics-cooling,4838-4.html\" target=\"_blank\">on one of his GPU's memory chips</a> and that it is working well long after.</p><p>The usual advisory against stacking thermal pads is that you're adding more layers of thermal interface, which definitely worsens thermal transfer. However, any thermal transfer is better than none, and when you have a relatively small amount of heat to dissipate, an inefficient thermal interface can be perfectly acceptable. The Redditors' many negative reactions are really a perfect showcase of how people tend to take rules of thumb intended for high-performance or \"hardcore\" applications (like industrial or <a href=\"https://www.tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-of-4-837-ghz-amd-overclocking-team-pushes-mid-range-rdna-4-gpu-to-the-max-under-liquid-nitrogen\" target=\"_blank\">extreme overclocking scenarios</a>) and apply them broadly to situations where it's just not that serious, man. It would be neat to see if /u/Acciunt could measure the case side temperature <a href=\"https://www.tomshardware.com/cameras/korean-researchers-build-usd7-hidden-camera-detector-gadget-uses-led-lights-and-ai-to-separate-reflections-from-lenses\" target=\"_blank\">with a FLIR or something</a>, though.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "M32PQ9tmyzYrJD2iJEXYh"
+    },
+    {
+      "id": 7523,
+      "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
+      "summary": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
+      "content": "<article>\n                                <p>AI model maker MiniMax has <a href=\"https://github.com/MiniMax-AI/MFlashKV\">open-sourced its MFlashKV NVMe I/O engine</a> for accelerators, aimed at taking the load off expensive high-bandwidth memory (HBM), which faces limited supply in China, onto larger and more accessible SSDs. While DeepSeek and Alibaba have moved n-gram lookup tables off the GPU to RAM, MiniMax’s solution moves the key-value (KV) cache itself, that is, the record of the model’s conversation, to flash memory, which can be read directly. In MiniMax’s testing and by its own estimates, $1.25-per-GB SSDs matched $220-per-GB HBM on time per token in a 768-session test on <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits\">its new M4 AI model</a>.</p><p>MFlashKV lets an AI chip read and write an SSD by itself, sending commands straight to the drive with no CPU or operating system in the middle of each read, so the KV cache can live on flash. Typically, the KV cache, which helps the model avoid rereading everything for each new token, relies on fast but limited HBM. The capacity needed grows with context length and, as chips serve multiple people, the number of simultaneous conversations. That can leave memory, rather than computing power, as the limit on how many users a chip can serve.</p><p>Flash memory on SSDs provides far more capacity at a lower price but has nowhere near the speed of RAM, let alone HBM. Normally, if you run out of fast memory and have spillover to slower storage — consider what happens when you run out of system RAM on Windows and start hitting the pagefile — your response time degrades noticeably. The model also constantly needs pieces of the cache, so these longer waits would have an outsized impact. The critical change here is twofold: MFlashKV has the chip fetch those pieces from the SSD directly, and MiniMax has trained its model to know what it needs ahead of time, which hides the wait.  </p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:51.52%;\"><img id=\"MoWEKXMWZ5pnPgPkwYw3Q\" name=\"mflashkv-paper-figure-1-2560x1319\" alt=\"MiniMax chart placing GPU HBM at $220 per GB, host DRAM at $10 to $34, and local and pooled SSDs at $1.25, with MFlashKV marked at HBM-level speed on a pooled SSD tier.\" src=\"https://cdn.mos.cms.futurecdn.net/MoWEKXMWZ5pnPgPkwYw3Q-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1319\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: <a href=\"https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf\">MiniMax</a>)</span></figcaption></figure><p>MiniMax is open about why it is doing this: its M4 AI model launch post says that HBM limits were “a primary constraint on fully utilizing compute during our R&amp;D,” pointing specifically to short HBM supply inside China. The U.S. barred advanced HBM exports to China starting in December 2024, and <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache\">China’s CXMT</a> reportedly only began mass-producing HBM3E in November, at about a 40% yield, per Morgan Stanley, with 50% to 70% expected by the second quarter of 2027. <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits\">Huawei’s Ascend 950DT accelerator</a> has up to 144GB of HBM, from an unnamed maker, which is half of the 288GB per GPU on Nvidia’s GB300.</p><p>In a standard setup, the accelerator or GPU requests the data, which is fetched from the SSD through the operating system, Linux in this case, so every read goes through the CPU. The new kernel module, or driver, instead takes exclusive control of the drive, which means the OS can no longer use it as a normal drive. Then, the AI chip takes over the host’s job: it writes the read commands, sends them over the network via remote direct memory access (RDMA), commands the drive to go, then collects the data into its own memory. This means, according to MiniMax, that the CPU only handles “initialization, registration, and recovery.”</p><p>Each model layer needs scattered pieces of the cache, and these are small 4KiB blocks, with all of them needed before that layer can run. The ability to maximize the number of reads per second is therefore paramount. When you have enough SSDs, the CPU can actually be the bottleneck; in one eight-SSD test by MiniMax, reads issued by the CPU were capped at 20.6 million per second, even as CPU use climbed, while reads issued by the GPU rose to 28.2 million.</p><p>MiniMax’s approach is not currently hardware-agnostic, and it has two versions of the code, one for Nvidia that works on Hopper-generation GPUs or newer, and the other for the Huawei Ascend 950. The first can have SSDs in different servers reached over the network, with no intermediary CPU on each read. The Ascend version connects to storage in the same server, via Huawei’s UDMA, and MiniMax’s Chinese-language announcement specifically covers same-machine SSD reads.</p><p>Currently, the driver only accepts drives from three manufacturers: DapuStor, Samsung, and Huawei. MiniMax presents an all-domestic SSD setup as a way to cut reliance on HBM and DRAM, even though the code also accepts Samsung drives. The published code also only covers the read-and-write engine, not the logic that decides which pieces of the cache to fetch and when, the integration with serving software, or the model itself.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"CMZCLt78Za5HvEh66q2eKM\" name=\"mflashkv-read-path-diagram-2560x1440\" alt=\"Tom’s Hardware diagram: an AI accelerator writes NVMe read commands over the network into an SSD’s queues on a storage server and collects the 4KiB blocks itself; CPUs only handle setup and recovery.\" src=\"https://cdn.mos.cms.futurecdn.net/CMZCLt78Za5HvEh66q2eKM-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware (source: MiniMax))</span></figcaption></figure><p>It takes a little bit of magic to get data sitting on an SSD, which reads in tens of microseconds, to match memory that is 100 to 1,000 times faster. Luckily, a model layer runs in a little under a millisecond, so if the SSD read starts early enough, this slower pull fits within the window, at least in theory.</p><p>MiniMax’s model selects the cache pieces it will need two layers ahead and engages the reads while the chip is otherwise busy with the layer in between. Each piece is sized to one 4KiB SSD read, and, with 256-byte token entries, this means 16 tokens per block, with each missing block needing one read.</p><p>A small index of the cache, compressed with a method MiniMax trained, stays in HBM — much as an SSD keeps its mapping data in DRAM rather than in the flash — so piece selection remains fast. About nine in ten of the pieces the model picked in MiniMax’s replays were already in HBM in steady state, and in its test runs the model spent under 2% of its decode time waiting on the SSD.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"ZW6LC2ruDswEMMysiAEpkN\" name=\"mflashkv-lookahead-timeline-2560x1440\" alt=\"Tom’s Hardware diagram: the AI chip picks cache pieces two model layers early, the SSD read happens during the layer in between, and the pieces are in memory before they are needed.\" src=\"https://cdn.mos.cms.futurecdn.net/ZW6LC2ruDswEMMysiAEpkN-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware (source: MiniMax))</span></figcaption></figure><p>None of this comes free, however. The AI model has to be trained to take advantage of this setup. An early M4 checkpoint without this training fell from 81.8% to 32.8% on a long-context retrieval benchmark. MiniMax says further training brought the scores back, and by its own evaluation the adapted model benchmarks around the same level as the standard version. It’s not a drop-in solution, as another lab would have to train its own model to pick its cache pieces early.</p><p>MiniMax compares it to Janus, an earlier SSD caching system that needs no extra training and instead fetches what it missed after the fact. As MiniMax ran that method on M4, the model waited on reads for about a fifth of decode time.</p><p>MiniMax tested this by playing back recorded coding-agent sessions from the DeepSWE benchmark against its own servers, as if hundreds of people were using its model simultaneously. It kept raising the number of conversations, or sessions, and compared five setups, among them the cache held entirely in HBM, on SSDs with MFlashKV, in DRAM with MFlashKV, and on SSDs with Janus. At 768 sessions, the whole cache still fit in HBM, and the SSD version was just as fast, putting out 38,500 tokens per second against 38,800, as the table below shows.</p><div ><table><caption>MiniMax’s M4 replay: output and median time per token</caption><thead><tr><th class=\"firstcol \" ><p>Sessions</p></th><th  ><p>All-HBM (tokens/s, ms per token)</p></th><th  ><p>MFlashKV, SSD (tokens/s, ms per token)</p></th><th  ><p>MFlashKV, DRAM (tokens/s, ms per token)</p></th><th  ><p>Janus, SSD (tokens/s, ms per token)</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>768</p></td><td  ><p>38.8K, 14.2 ms</p></td><td  ><p>38.5K, 14.2 ms</p></td><td  ><p>37.0K, 15.1 ms</p></td><td  ><p>22.6K, 27.8 ms</p></td></tr><tr><td class=\"firstcol \" ><p>1,152</p></td><td  ><p>2.1K</p></td><td  ><p>47.6K, 17.1 ms</p></td><td  ><p>42.9K, 19.5 ms</p></td><td  ><p>27.0K, 35.5 ms</p></td></tr><tr><td class=\"firstcol \" ><p>1,536</p></td><td  ><p>Not shown</p></td><td  ><p>51.6K, 21.2 ms</p></td><td  ><p>Not shown</p></td><td  ><p>31.8K, 41.1 ms</p></td></tr><tr><td class=\"firstcol \" ><p>1,920</p></td><td  ><p>Not shown</p></td><td  ><p>53.8K, 23.1 ms</p></td><td  ><p>Not shown</p></td><td  ><p>35.7K, 45.9 ms</p></td></tr></tbody></table></div><p>At 1,152 sessions, the cache no longer fit entirely in HBM. The HBM-only setup then had to throw conversations away and redo the work when they returned, and its output collapsed to 2,100 tokens per second. The SSD setup kept going to 1,920 sessions, the most MiniMax ran and 2.5 times the starting load; output kept rising with tokens arriving a little slower.</p><p>Ultimately, the gain is in capacity, not speed, allowing the same number of chips — with limited HBM — to serve more people. With typical sessions holding about 5.5GB of cache, and thousands of paused sessions adding up to as much as 21.9TB, the 4TB of DRAM in the servers can’t hold it all. DRAM, at $10 to $34 per GB by MiniMax’s estimates, also costs far more than SSDs at $1.25, even if less than the same amount of HBM, as the chart below shows.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"KjrocXPLKAiUtx8h32zLgA\" name=\"mflashkv-cost-per-gb-chart-v2-2560x1440\" alt=\"Bar chart of MiniMax’s estimated cost per GB of memory: HBM at $220, DRAM at $10 to $34 and NVMe SSD at $1.25, making HBM 176 times the cost of SSD.\" src=\"https://cdn.mos.cms.futurecdn.net/KjrocXPLKAiUtx8h32zLgA-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware (source: MiniMax))</span></figcaption></figure><p>It’s not clear what chips MiniMax ran on or what SSDs were used, as MiniMax’s paper only says “32 low-latency NVMe SSDs.” In MiniMax’s separate eight-SSD read test, we estimate the drives to be at the <a href=\"https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0\">PCIe 5.0 link limit</a>. It’s also unknown what kind of wear is induced on the SSDs, which have limited endurance; our rough estimate from the paper’s figures is about 4.5TB written per drive, per day, at top load. Power is another factor not detailed.</p><p>MiniMax is not alone among Chinese labs in finding pathways around hardware resource limitations. <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-touts-memory-breakthrough-engram\">DeepSeek’s Engram</a> uses a very large lookup table of learned values that are fetched by matching the last few tokens of text, rather than being computed. This can be <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyer-builds-private-ai-server-with-eight-used-nvidia-v100-gpus-up-to-215-tokens-per-second-to-keep-legal-files-offline-costing-about-usd2-400-per-four-gpu-board\">kept on ordinary system RAM</a> instead of on the GPU, with rows fetched ahead of time. DeepSeek also already <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseeks-latest-ai-model-is-smarter-than-ever-but-its-low-running-costs-come-at-a-price-open-weight-model-is-fit-for-agentic-workloads-but-is-more-prone-to-hallucination-than-proprietary-competitors\">keeps part of its cache on SSD</a>.</p><p>As a local example, more than a third of Alibaba’s Qwen4-35B-A3B model, which can run on a home PC, is an n-gram lookup table that can be run from system RAM or an SSD. DeepSeek’s tables come to about 200GB at 8-bit and Alibaba’s, at 4-bit, to 11.52GB, as the table below shows.</p><div ><table><caption>What three Chinese labs moved out of accelerator memory</caption><thead><tr><th class=\"firstcol \" ><p>Lab, design</p></th><th  ><p>What moved</p></th><th  ><p>Where to</p></th><th  ><p>Size</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>DeepSeek, Engram (V4.1 Flash)</p></td><td  ><p>Lookup tables</p></td><td  ><p>Host RAM</p></td><td  ><p>196B parameters, about 200GB at FP8</p></td></tr><tr><td class=\"firstcol \" ><p>Alibaba, Qwen4-35B-A3B</p></td><td  ><p>Lookup table</p></td><td  ><p>Host RAM or SSD</p></td><td  ><p>20B of 57B parameters, 11.52GB at 4-bit</p></td></tr><tr><td class=\"firstcol \" ><p>MiniMax, M4 with MFlashKV</p></td><td  ><p>KV cache</p></td><td  ><p>Pooled NVMe SSDs</p></td><td  ><p>5.48GB per median session; 9.4–21.9TB across 1,700–4,000 paused sessions</p></td></tr></tbody></table></div><p>The element these share is that you need to know what you need before you need it, and have it fetched while the chip is otherwise busy. With a lookup table, the rows needed are known from the text before the model runs. MiniMax’s solution, where the pieces are known two layers ahead due to how the model is trained, goes beyond a fixed and read-only table, as the cache is written constantly and belongs to a single conversation. It also differs from older SSD cache work by being able to do it from a shared pool of SSDs in other servers, with no CPU relaying each read.</p><p>The potential twist for a tool meant to ease China’s HBM limits is that, as published, it’s most capable on Nvidia hardware at the moment, due to cross-server capabilities. There are also no results given for Huawei’s Ascend or any other named Chinese chip, although MiniMax says the model does run on the Huawei 950DT and Alibaba T-Head’s Zhenwu M890.</p><p>Offloading to cheaper memory is something the Chinese labs are targeting, but they’re not alone. Nvidia has GPU-initiated reads with its <a href=\"https://www.tomshardware.com/pc-components/ssds/nvidias-high-speed-ai-data-center-storage-servers-break-cover-touting-2-9-petabytes-of-storage-and-extreme-pcie-6-0-performance-wiwynn-shows-off-scada-server-with-gpu-accelerated-storage\">SCADA </a>storage I/O software, and its <a href=\"https://www.tomshardware.com/tech-industry/nvidia-launches-bluefield-4-stx-storage-architecture-for-agentic-ai\">BlueField-4 STX</a> puts a data processing unit in front of the SSD. Nvidia’s own 4-bit build of DeepSeek’s V4.1 Flash and the open-source serving software vLLM show the same ideas, adopted outside China.</p><p>No one outside MiniMax has published a test of its results yet, and the published code is insufficient to allow reruns. The model’s weights are also not out, although MiniMax said at launch that it hoped to release them within weeks, which will help settle some of the outstanding questions.</p><p>The demand is there, as requests already exist on GitHub for AMD GPU support and for a DRAM-only version that can run without RDMA, meant for consumer GPUs and workstations. Running on flash is the most interesting part, as it creates an additional working memory tier that is scalable for clusters. This is more of a stopgap for the real problem, scarce memory, but it’s also a logical progression to make better use of a variety of memory.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "KpmdWuwHQHcDLbtrLkWULR"
+    },
+    {
+      "id": 7524,
+      "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+      "summary": "A new study claims the gas turbines that power Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions.",
+      "content": "<article>\n                                <p>A new report claims that the fleet of <a href=\"https://www.tomshardware.com/tech-industry/big-tech/spacexai-says-it-will-remove-all-69-of-its-unpermitted-turbine-power-generators-but-expects-process-to-take-a-year-trailer-mounted-generators-to-be-replaced-by-1-2gw-power-plant\">controversial natural gas turbines that power Elon  Musk's SpaceXSI AI data center</a> in Memphis has generated a plume of nitrogen dioxide so big that it can be detected from space, <em>NYT </em><a href=\"https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html?unlocked_article_code=1.WlE.jehZ.1KLbJSf1uOX3&amp;smid=nytcore-ios-share\" target=\"_blank\">reports</a>. The power infrastructure, located in Mississippi across the state border, has been installed in waves since last August, with capacity now surpassing 1,500 megawatts of power. The company has promised to remove the turbines by July next year. </p><div  class=\"fancy-box\"><div class=\"fancy_box-title\">Go deeper with TH Premium: AI and data centers</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"Vh4nY3pMCcmra2ymXah9S7\" name=\"Microsoft data center in Mount Pleasant, Wisconsin\" caption=\"\" alt=\"Microsoft data center in Mount Pleasant, Wisconsin\" src=\"https://cdn.mos.cms.futurecdn.net/Vh4nY3pMCcmra2ymXah9S7-1920-80.jpg\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Microsoft)</span></figcaption></figure><p class=\"fancy-box__body-text\"><ul><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/pc-components/cooling/the-data-center-cooling-state-of-play-2025-liquid-cooling-is-on-the-rise-thermal-density-demands-skyrocket-in-ai-data-centers-and-tsmc-leads-with-direct-to-silicon-solutions?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=datacenter\" target=\"_blank\">The data center cooling state of play</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=datacenter\" target=\"_blank\">The custom AI ASIC state of play </a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/tech-industry/americas-ai-chip-rules-keep-changing-and-the-rest-of-the-world-is-paying-the-price?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=datacenter\">America’s AI chip rules keep changing — and the rest of the world is paying the price</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/tech-industry/gc-2026-press-q-and-a-transcript?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=datacenter\">GTC 2026: Ian Buck press Q&amp;A transcript — VP of Hyperscale and HPC speaks out on shelving CPX and shipping LPU decode this year</a></li><li><a data-analytics-id=\"inline-link\" href=\"https://www.tomshardware.com/pc-components/cpus/demand-for-data-center-cpus-has-surged-and-ai-agents-are-responsible-why-the-cpu-to-gpu-ratio-is-more-important-than-ever-for-hyperscalers?utm_source=edit-links&amp;utm_medium=boxout&amp;utm_term=datacenter\" target=\"_blank\">Demand for data center CPUs has surged, and AI agents are responsible</a></li></ul></p></div></div><p>The new report cites a study that takes NASA satellite data compiled by researchers at the Massachusetts Institute of Technology and Carbon Mapper, a pollution tracking non-profit. As the report notes,  69 portable gas turbines mounted on trailers were installed to power SpaceXSI's Colossus 2 data center. Faced with a year's wait to connect to the local power grid, Musk's outfit instead simply elected to generate its own power using the portable turbines, 55 of which are said not to feature emission control technology that captures pollution before it is vented into the air. Because the turbines are mobile, they don't require such controls, per the Clean Air Act. </p><p>As such, following the installation of the nearly 70 turbines, the new study tracked a drastic increase in nitrogen dioxide levels in the region directly surrounding the power plant, spreading to the local neighborhoods and schools. Nitrogen dioxide is a pollutant formed when natural gas exhaust meets air, and is linked to heart disease, respiratory illnesses, and premature death. Satellites can't directly track emissions, and rather measure the levels of sunlight reflecting off the ground, generating a \"chemical fingerprint\" of nitrogen dioxide. Even the lowest estimate of emissions would rank the turbines among the 14 largest power plant nitrogen dioxide emitters in the entire United States. Of course, the variance in the data could also indicate the reported findings are underestimates, and the situation is actually much worse. </p><p>The report cites residents on the ground who say the turbines' humming keeps their children awake at night. They also state they have stopped having outdoor family gatherings, and that two of their children have developed respiratory problems since the turbines were installed. As noted, SpaceXSI is winding down use of the turbines, and purportedly deactivated 11 in August, with only 21 expected to be active by the end of the year. </p><p>A graph from the report tracks a rise in nitrogen oxide emissions that correlates almost directly with increased turbine capacity at the site, with nitrogen oxide emissions said to have passed 1,200 kilograms per hour as of August 2026, before turbines started to be decommissioned. An actual nearby powerplant outputted just 21 kg per hour during the same period. The total emissions output of the turbines is around 19 times the maximum rate allowed by the permit for the 41 permanent turbines the site has. Because they're portable, most of these turbines don't have the aforementioned emission control technology, but they're also not subject to the air pollution regulations. </p><p>While it's possible that a small portion of the detected nitrogen oxide could come from vehicles and equipment elsewhere on the site, the study's proponents claim its overall conclusion is clear. Earlier this month, it was reported that up to <a href=\"https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexai-suffers-chemical-spill-at-mississippi-ai-data-center-up-to-6-000-gallons-of-propylene-glycol-heat-transfer-fluid-lost-environment-agency-says-no-threat-to-residents\">6,000 gallons of propylene glycol were leaked in a chemical spill at the Mississippi site</a>, with residents told the incident posed no threat to their health or safety. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "tCfSMpVt4f5PNtGMHuog7J"
+    },
+    {
+      "id": 7525,
+      "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+      "summary": "Intelligence analysts are also trying to figure out if Megaspeed was established for the sole purpose of smuggling AI chips into China.",
+      "content": "<article>\n                                <p>Following Nvidia CEO Jensen Huang's <a href=\"https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls\">grilling by the House and Senate</a> for his company’s involvement in alleged AI chip smuggling into China, U.S. officials say that multiple Megaspeed executives have also been in contact with China’s Ministry of State Security (MSS). According to <a href=\"https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&amp;smid=url-share\"><em>The New York Times</em></a>, this includes both current and former employees at the Singapore-based company, which is currently <a href=\"https://www.tomshardware.com/tech-industry/data-centers/us-government-confirms-criminal-investigation-into-singapore-company-at-the-heart-of-jensen-huang-scandal-megaspeed-identified-over-suspicious-activity-company-placed-on-no-sell-list-by-nvidia\">under criminal investigation</a> by the Justice and Commerce Departments. It also claims that President Trump, aware of the situation, repeatedly spoke of Jensen Huang's \"woman problems,\" rather than national security. </p><p>Megaspeed first entered the news when it was <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/singapore-company-alleged-to-have-helped-china-get-usd2-billion-worth-of-nvidia-ai-processors-report-claims-nvidia-denies-that-the-accused-has-any-china-ties-but-a-u-s-investigation-is-underway\">accused of smuggling $2 billion worth of Nvidia AI chips</a> in October 2025, even though Nvidia insisted that the firm had no ties to China. Almost a year later, it was revealed that Alice Huang, who was once listed as the Managing Director of Megaspeed, <a href=\"https://www.tomshardware.com/tech-industry/policy/nvidia-ceo-jensen-huang-may-have-been-the-target-of-a-spy-plot-through-chinese-intelligence-asset-report-claims-exec-from-firm-under-investigation-for-smuggling-banned-ai-chips-to-china-accused-of-being-a-spy-was-also-feeding-information-to-beijing\">may have been an agent for the MSS</a> and reportedly had an <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/us-intelligence-believes-jensen-huang-had-romantic-relationship-with-chinese-spy-in-honeypot-operation-spy-suspect-linked-to-company-accused-of-smuggling-usd2-billion-in-ai-chips\">affair with Jensen Huang</a>. Even though the Nvidia founder has since <a href=\"https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-confessed-to-more-affairs-before-the-board-reinstated-him-as-nvidia-ceo-report-claims-contrite-chief-disclosed-at-least-two-additional-affairs-beyond-megaspeed-exec\">confessed to multiple affairs</a> before his reinstatement as the CEO of the company, he still hasn’t publicly identified Alice Huang, or anyone else, as his past partner.</p><p>It remains unclear if the said executives, including Alice Huang, are trained Chinese MSS officers, or if they’ve just been tapped by the intelligence agency for its activities. However, it should be noted that Article 7 of the National Intelligence Law of the People’s Republic of China of 2017 says that “All organizations and citizens shall support, assist, and cooperate with national intelligence work in accordance with the law, and keep confidential information they have learned of state intelligence work secrets.”</p><p>U.S. intelligence analysts are also reportedly trying to determine if Megaspeed was established by Chinese intelligence to obtain banned AI chips, specifically those manufactured by Nvidia. A <a href=\"https://www.tomshardware.com/tech-industry/how-shanghai-fund-manager-kang-wei-introduced-his-wife-alice-huang-to-jensen-and-built-usd7-5-billion-nvidia-ai-gpu-smuggling-operation-mistresss-husband-joked-she-was-the-ceos-personal-assistant\">deep dive into Kang Wei</a>, Alice Huang’s husband, shows that he’s been making financial moves since the mid-2010s and was the one who introduced her to Jensen. He allegedly accepted the relationship of the two and even jokingly said that she was the Nvidia founder’s personal assistant. </p><p>Megaspeed itself was established as a data center-focused subsidiary of 7Road Holdings, a Chinese gaming company based in Shenzhen. However, the Biden administration’s ban on AI chip exports forced it to spin it off as 7Road International, with the company being purchased by Huang Le Limited between 2022 and 2023 before being renamed Megaspeed. Incidentally, Huang Le is Alice Huang’s Chinese name.</p><p>While Jensen Huang’s scandal only blew up in November 2026, it seems that the White House has already been aware of the issue over the past year. <em>The New York Times</em> reports that President Donald Trump has often referred to the issue as Jensen’s “woman problems” during meetings at the Oval Office, with advisers saying that he’s more focused on the gossipy details of the relationship than its potential impact on national security. Nevertheless, it seems that both the House and Senate are taking the Nvidia matter into their own hands, with the reinstated Nvidia chief <a href=\"https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang\">accused of “willful blindness”</a> during the private House Select Committee on China hearing, while Senator Jack Reed told him during his public testimony that his only priority is Nvidia’s profits, “U.S. national security be damned.”</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "hem5eHWcHsegJgdmpDFiq5"
+    },
+    {
+      "id": 7526,
+      "title": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329",
+      "summary": "You can save $470 on this Newegg-made ABS Cyclone Aqua gaming PC right now, featuring an RTX 5060, Intel Core i7-14700F, 132GB DDR5, and a 1TB SSD for $1,329.99.",
+      "content": "<article>\n                                <p>There's a $470 saving to be had right now on a budget-friendly gaming PC for 1080p gaming. Newegg have <a href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\">slashed the price of one of its own ABS Cyclone Aqua gaming PCs down to $1,329.99</a>, netting you a rig with a current-gen Nvidia GeForce RTX 5060 and 32GB of DDR5 RAM. You'll need to use the <strong>ABSCM5 </strong>coupon code to get the full discount and score an extra 5% off, however.</p><p>● <a href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\">Check out this deal at Newegg</a></p><p>A pre-built rig like this one, especially with such a large discount, continues to be the best way to enter the PC market given the huge price rises we've seen so far this year. The specs on this machine put it firmly in the 1080p gaming category, thanks to that 8GB RTX 5060, but the extra RAM and the formidable 20-core Intel Core i7-14700F processor make this a solid machine for workstation use, too. The 14700F is still a popular option for pre-builts, despite being a little older these days.</p><div class=\"product star-deal\"><a data-dimension112=\"661f1556-f3c3-11f1-b6f0-25efb0100013\" data-action=\"Star Deal Block\" data-label=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension48=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension25=\"$1329.99\" href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1280px;\"><p class=\"vanilla-image-block\" style=\"padding-top:132.73%;\"><img id=\"Yew8aEharJBk6AazuYG7Uj\" name=\"Cyclone Aqua (RTX 5060 8GB)\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/Yew8aEharJBk6AazuYG7Uj-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1280\" height=\"1699\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><div><span class=\"product__star-deal-label\">5% off with ABSCM5 coupon code</span><p><strong><a href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"661f1556-f3c3-11f1-b6f0-25efb0100013\" data-action=\"Star Deal Block\" data-label=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension48=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension25=\"$1329.99\">Cyclone Aqua (RTX 5060 8GB): was $1799.99 now $1329.99</a></strong><br />This ABS Cyclone Aqua gaming PC is ready for 1080p gaming. It features an Nvidia GeForce RTX 5060 8GB, 32GB DDR5 RAM, a 1TB SSD, and a 20-core Intel Core i7-14700F CPU.<a class=\"view-deal button\" href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"661f1556-f3c3-11f1-b6f0-25efb0100013\" data-action=\"Star Deal Block\" data-label=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension48=\"Cyclone Aqua (RTX 5060 8GB)\" data-dimension25=\"$1329.99\">View Deal</a></p></div></div><p>The RTX 5060 you're getting means you can expect high frame rates at 1080p, even with the best graphics settings applied. You've also got DLSS support, so you've got full access to Nvidia's latest software advancements, including multi-frame generation, which'll give you an AI-generated frame rate boost if you decide to push for even higher resolutions.</p><p>The RTX 5060 will be a big improvement if you're using an older GPU with less VRAM, or if you're stuck with an integrated GPU. It comes with 3,840 CUDA cores, along with 8GB of GDDR7 VRAM. As our <a href=\"https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html\">GPU hierarchy</a> shows, it offers one of the best FPS per dollar ratios at 1080p. 8GB isn't a bottleneck at this resolution, and it has more than enough power for modern games, although you might need to occasionally optimize your settings for any seriously demanding games you play.</p><iframe allow=\"\" height=\"800\" width=\"100%\" id=\"\" style=\"\" class=\"position-center\" data-lazy-priority=\"low\" data-lazy-src=\"https://www.tomshardware.com/embed/bench?embed=true&amp;mode=benchmark&amp;category=GPUs&amp;benchmark=1080p+Ultra+%28Ray+Tracing%29&amp;showPerfPerDollar=false&amp;chartType=bar&amp;theme=dark&amp;isClassicEmbed=true\" src=\"https://www.tomshardware.com/embed/bench?embed=true&amp;mode=benchmark&amp;category=GPUs&amp;benchmark=1080p+Ultra+%28Ray+Tracing%29&amp;showPerfPerDollar=false&amp;chartType=bar&amp;theme=dark&amp;isClassicEmbed=true\"></iframe><p>As for the CPU, while the Intel Core i7-14700F is getting older at this point, this Raptor Lake Refresh CPU is still proving popular at this price point. It comes equipped with 20 cores, along with a max turbo clock speed of 5.4 GHz and a 65W TPD. Across those 20 cores are eight performance cores, which are the ones you'll want for gaming, as well as 12 efficient cores for multi-threaded tasks. With this CPU, you're not going to have a bottleneck at 1080p for gaming.</p><p>Elsewhere, you're also getting a decent set <a href=\"https://www.amazon.com/AmazonBasics-Mattress-Foundation-Tool-Free-Assembly/dp/B082T8QCZS/?th=1\">of</a> RAM. You're skipping older DDR4 for 32GB of TeamGroup T-Force Delta RGB DDR5 memory, offering fast speeds of 6,400 MT/s, double the typical speeds you'd see with DDR4. With high RAM prices, it's nice to see a budget rig that isn't compromising on memory. You're also getting a 1TB Kingston SNV3S SSD included here, offering Gen 4 speeds, along with enough capacity for a couple of big games.</p><p>The <a href=\"https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-geforce-rtx-5060-intel-core-i7-14700f-32gb-2x16gb-ddr5-1tb-nvme-ssd-black/p/N82E16883360950\">$1,329.99 price for this ABS Cyclone Aqua gaming PC</a> lets you save nearly $500 on the price of a new gaming PC, giving you a rig with modern specs for gaming. Make sure to use the <strong>ABSCM5 </strong>coupon code to score that extra 5% off to get the full discount, however.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "z4AQ7sSEmRHSmd8FtXxoBL"
+    },
+    {
+      "id": 7527,
+      "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
+      "summary": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
+      "content": "<article>\n                                <p>Western Digital has announced <a href=\"https://www.westerndigital.com/resources/technical-brief/trackflex-technology-announcement\">its new TrackFlex hard drives</a>, which arrive in an UltraSMR — shingled magnetic recording — mode for up to 25% more capacity than conventional (CMR) mode at the expense of performance, but they can be switched to standard full-performance CMR and back at will with just one command. This allows customers to run the drive either way, for performance or space, depending on software readiness and data center needs. The “buy once, decide later” mechanism has one primary caveat: the drive is erased every time the switch happens.</p><p>Shingled hard drive tracks are overlapped to increase storage density, but the technique comes with slower performance. The tracks can’t be rewritten one at a time, since writing one track clips the adjacent one, which means data has to be applied in order, or sequentially, within each zone, like a tape. WD’s <a href=\"https://www.tomshardware.com/pc-components/hdds/western-digital-unveils-massive-40tb-hdd-that-records-data-using-lasers-plans-100tb-hamr-hard-drives-by-2029\">data center UltraSMR drives</a> are host-managed, which means the server handles it through software, and operators have to build and test that software before it can be relied upon. The resulting decision — whether to buy CMR now with lower capacity, or wait until software is ready for SMR — is what WD’s technology aims to avoid.</p><p>SMR drives are often frowned upon in the consumer and home lab spaces due to the drawbacks, and we have covered these performance issues, or <a href=\"https://www.tomshardware.com/reviews/seagate-barracuda-8tb-hdd-review\">SMR’s write-speed penalty</a>, in some of our reviews. In enterprise it’s a more serious concern because, as IDC research director Ed Burns said in WD’s announcement, “SMR has mostly been used by the most sophisticated data center operators” due to the implied complexity. WD notes that adapting software, specifically for host-managed SMR, has in fact “historically been a long and difficult process.”</p><p>WD addresses this with TrackFlex, which uses a standard HDD command — on SATA drives, MUTATE EXT in the ACS-5 command set — to allow an operator to select between multiple fixed layouts. Common configurations will be 100% CMR, 100% UltraSMR, and 1% CMR / 99% UltraSMR; the last one stays compatible with older host-managed SMR formats.</p><p>The fixed layouts have contiguous logical block addresses — the numbered blocks a computer uses to find data on a drive — across the whole drive, so software does not have to work around any holes. The drive gives up format flexibility in exchange for that unbroken address range. The CMR-mode drive acts normally while an UltraSMR-mode one identifies as SMR, answering to zoned ZAC/ZBC commands, and these can cohabitate. If a drive gets interrupted mid-conversion, such as during power loss, it continues the process when power returns.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"emZyywA9XZUoQZvdNn767X\" name=\"diagram2-trackflex-address-range-2560x1440\" alt=\"Diagram comparing hybrid SMR, whose converted areas leave gaps in a drive's address range, with TrackFlex's three whole-drive presets, each unbroken, and UltraSMR mode holding up to 25% more.\" src=\"https://cdn.mos.cms.futurecdn.net/emZyywA9XZUoQZvdNn767X-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware)</span></figcaption></figure><p>There’s no data at risk in resuming, since the switch already assumes data loss — it requires a full format due to the layout change: “Data must be evacuated from the HDD before changing its configuration.” Moving the data off takes time, and the reformat from UltraSMR to CMR takes roughly one hour per TB — and this is the default direction — but thankfully, going the opposite direction is swift and almost immediate. WD’s current ePMR UltraSMR drives run from 32TB to 40TB, so we are likely talking more than a day per drive.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"ovro3WVKXcXzANdWZrvDUD\" name=\"diagram1-trackflex-switch-2560x1440\" alt=\"Diagram of a TrackFlex drive switching between UltraSMR and CMR modes, taking about an hour per terabyte to reach CMR and almost no time to reach UltraSMR, with every switch erasing the drive.\" src=\"https://cdn.mos.cms.futurecdn.net/ovro3WVKXcXzANdWZrvDUD-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware)</span></figcaption></figure><p>Previous to this, Google proposed “hybrid SMR” drive requirements to the Open Compute Project back in 2017. The ability to switch is something WD and others, like Seagate — which has <a href=\"https://www.tomshardware.com/pc-components/hdds/seagate-exos-m-30tb-hdd-review\">separate CMR and SMR capacities for its high-capacity Mozaic drives</a> — have also spent quite some time on, and the standards bodies even wrote it into the SATA and SAS specifications.</p><p>In fact, WD calls TrackFlex “a modern and simplified version” of that existing technology. Hybrid SMR has even been deployed at scale, but it has the drawback of leaving unusable address ranges after conversion to CMR, which requires software checking. WD also, in a patent granted in 2019 for a “Dynamic hybrid shingled magnetic recording device,” noted that re-formatting a disk between SMR and CMR had to essentially be performed at the factory. Hybrid SMR moved that switch into the data center.</p><div ><table><caption>Hybrid SMR vs. TrackFlex</caption><thead><tr><th class=\"firstcol empty\" ></th><th  ><p>Hybrid SMR</p></th><th  ><p>TrackFlex</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>What converts</p></td><td  ><p>Regions the user picks</p></td><td  ><p>The whole drive, in fixed presets</p></td></tr><tr><td class=\"firstcol \" ><p>Data</p></td><td  ><p>Kept outside converted areas</p></td><td  ><p>Erased on every switch</p></td></tr><tr><td class=\"firstcol \" ><p>Standard</p></td><td  ><p>T10 (SAS) and T13 (SATA)</p></td><td  ><p>MUTATE EXT in ACS-5 (SATA)</p></td></tr><tr><td class=\"firstcol \" ><p>Timeline</p></td><td  ><p>Proposed in 2017</p></td><td  ><p>Samples late December 2026</p></td></tr></tbody></table></div><p>TrackFlex can be enjoyed soon, as samples are to reach customers later this month with volume following in mid-2027. While the technology is currently for WD’s ePMR platforms, it will be carried forward to HAMR as well. The company expects more mixed fleets as its new drive architectures, the <a href=\"https://www.tomshardware.com/pc-components/hdds/western-digital-doubles-the-performance-of-hard-drives-with-dual-actuator-high-bandwidth-with-path-to-8x-performance-increase-power-optimized-hdds-will-reduce-power-by-20-percent\">High Bandwidth Drive and Dual Pivot</a>, arrive. SMR isn’t going anywhere as capacity is always in demand — SSDs, once smaller than HDDs, <a href=\"https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0\">now dwarf the latter in enterprise</a> drive capacity — and the ability to switch is welcome.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "GdQ2bsub7N2fdwKMhZgzY6"
+    },
+    {
+      "id": 7528,
+      "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online — developer shares free live heatmap and flight-path replay",
+      "summary": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density — tracker marked nearly 250 buzzes in a single day",
+      "content": "<article>\n                                <p>Deliveries by drone were once the subject of many jokes, but as the little buzzers' tech got better and cheaper, the concept is here to stay, and now delivery companies are setting up distribution centers in neighborhoods, raising residents' ire. In certain locations, drone air traffic can get a little hectic, and a dev decided to measure exactly how much, by way of <a href=\"https://www.reddit.com/r/homelab/comments/1yg2j7k/passive_remote_id_station_tracking_delivery/\" target=\"_blank\">designing his own</a> drone tracking station. He is also sharing the data in a free online map, complete with a heatmap and a flight path replay.</p><p>As Dom notes, this project is possible because registered commercial drones are mandated by the FAA to have a one-second repeating signal broadcast that transmits over an unlicensed band, meaning in practice that any phone can pick it up via Bluetooth or Wi-Fi. The tracking station is fully passive, just listening to the repeating radio signals, which include a serial number, a GPS position, altitude, speed, and time.</p><p>The dev's device first picked up signals using a repurposed <a href=\"https://www.amazon.com/Plus-ZBDongle-Interface-Pre-Installed-Coordinated-Zigbee2MQTT/dp/B0B6P22YJC/\">Zigbee USB dongle</a> with the <a href=\"https://github.com/nccgroup/Sniffle\" target=\"_blank\">Sniffle firmware</a> installed, resting at roof height. The Bluetooth channel is 39, if you were wondering. The signals travel down a plain USB extender cord to an HP EliteDesk 800 G5 Mini PC, fitted with <a href=\"https://www.amazon.com/Network-AWUS036ACM-Long-Range-Wide-Coverage-High-Sensitivity/dp/B08BJS8FXD/\">an Alfa long-range USB Wi-Fi adapter</a> for LAN connectivity. The contraption sits in an outdoor enclosure and is cooled by a Noctua fan hooked up to an ESP32 board.</p><p>The PC runs Ubuntu, wherein a Python-based software stack collects and parses the information into a plain SQLite database, and publishes it to the internet with the Flask framework and the <a href=\"https://gunicorn.org/\" target=\"_blank\">Gunicorn webserver</a>. You can check out the <a href=\"https://live.airspaceover.com/\" target=\"_blank\">live data here</a>, complete with a heatmap and a flight path replay. Dom notes he saw almost 250 passes in a single day, a fact he attributes to \"a drone delivery company\" opening a distribution center around his neighborhood. </p><p>The project has been running for three months, and Dom now wants to upgrade the tracker with a microphone and eventually an ADS-B receiver for planes and helicopters. He didn't specify why, but a reasonable guess would be an annoying noise level, given there are so many passes near him. One commenter suggested using a decibel meter with A-weighting instead, an idea I subscribe to, as drone whine ranks pretty high on the annoyance factor, right after data centers.</p><p>Dom is considering open-sourcing his project so that other interested folks can monitor their own spots, though he says he needs to clean it up for general consumption first. He's <a href=\"https://www.reddit.com/r/homelab/comments/1yg2j7k/passive_remote_id_station_tracking_delivery/\" target=\"_blank\">welcoming feedback</a> and jokes about his lack of cabling management ability.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "QiCz6oHWQUAeMkZ46DSciN"
+    },
+    {
+      "id": 7529,
+      "title": "(PR) AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "summary": "AMD (NASDAQ: AMD) today announced a series of executive appointments and organizational changes to accelerate its next phase of growth. As demand for compute grows, customers are increasingly turning to AMD for computing platforms that brin",
+      "content": "AMD (NASDAQ: AMD) today announced a series of executive appointments and organizational changes to accelerate its next phase of growth. As demand for compute grows, customers are increasingly turning to AMD for computing platforms that bring together silicon, software, systems and networking. Building on its leadership in high-performance and AI computing, AMD is expanding the roles of proven executives as it scales and sharpens its focus on delivering leadership solutions to customers.<blockquote class=\"quote\"><small>Dr. Lisa Su, AMD chair and CEO</small>&quot;We're entering 2027 with tremendous momentum as demand for EPYC and Instinct grows and we scale Helios production,&quot; &quot;We've built a leadership team with the depth and experience to deliver our ambitious roadmap and lead AMD through our next phase of growth. I'm deeply grateful to Forrest and David for their leadership and all of their contributions to AMD.&quot;</blockquote><div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/lEeRW7zI7HyAH0kh.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/lEeRW7zI7HyAH0kh_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/uASRNaELD2nMnZ6Z.jpg\" target=\"_blank\" data-width=\"817\" data-height=\"490\" ><img src=\"https://tpucdn.com/img/uASRNaELD2nMnZ6Z_thm.jpg\" width=\"217\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/VRI1j7e40wifCHUW.jpg\" target=\"_blank\" data-width=\"821\" data-height=\"495\" ><img src=\"https://tpucdn.com/img/VRI1j7e40wifCHUW_thm.jpg\" width=\"216\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355626/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355626/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "01cb28e186b5b11218bc7f5f779ad929"
+    },
+    {
+      "id": 7530,
+      "title": "(PR) ASRock Expands Its Phantom Gaming Monitor Lineup with 34-Inch Ultrawide Dual Mode and 27-Inch QHD 240Hz Models",
+      "summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, introduces three new Phantom Gaming monitors: the PG34QSR, PG27QSH, and PG27QSL. The 34-inch PG3",
+      "content": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, introduces three new Phantom Gaming monitors: the PG34QSR, PG27QSH, and PG27QSL. The 34-inch PG34QSR combines a curved ultrawide screen with Dual Mode refresh rates of up to 400 Hz, giving players a choice of settings for open-world exploration and fast-paced competition. The 27-inch PG27QSH and PG27QSL pair QHD resolution with a 240 Hz refresh rate for detailed scenery and smooth motion during fast gameplay.<br />\r\n<br />\r\n<b>PG34QSR: A 34-Inch Curved Ultrawide with 200 Hz and 400 Hz Modes</b><br />\r\nThe PG34QSR features a 34-inch curved display with a 21:9 aspect ratio. In racing games that support ultrawide formats, WQHD (3440 × 1440) at 200 Hz brings more of the track and its surroundings into view while keeping motion smooth through tight corners. For competitive matches where tracking fast-moving opponents takes priority, players can switch to WHD at 400 Hz. The PG34QSR is VESA DisplayHDR 400 certified, and its stand offers height, swivel, and tilt adjustments so players can position the ultrawide screen comfortably.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/DuEe9OZfDHFcHrLQ.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/DuEe9OZfDHFcHrLQ_thm.jpg\" width=\"260\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/aoBjzkTHEfUuxo0t.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/aoBjzkTHEfUuxo0t_thm.jpg\" width=\"260\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "1f70fc47eff715d846983f1e486d0eb6"
+    },
+    {
+      "id": 7531,
+      "title": "(PR) Global Retail SSD Shipments Decline 19% YoY in 2025",
+      "summary": "The global retail client SSD market in 2025 was marked by declining shipments, rising prices, and increasing market concentration, according to TrendForce's latest memory industry research. Surging demand for AI servers and data center infr",
+      "content": "The global retail client SSD market in 2025 was marked by declining shipments, rising prices, and increasing market concentration, according to TrendForce's latest memory industry research. Surging demand for AI servers and data center infrastructure began crowding out NAND Flash manufacturers' supply of consumer-grade chips, driving up procurement costs for module makers. <br />\r\n<br />\r\nMeanwhile, weakening demand for both SSDs preinstalled by PC OEMs and consumer device replacements further limited opportunities for retail DIY upgrades. Consequently, global retail SSD shipments declined by 19% YoY in 2025.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/0F46mH6oOBDquaVZ.jpg\" target=\"_blank\" data-width=\"1080\" data-height=\"560\" ><img src=\"https://tpucdn.com/img/0F46mH6oOBDquaVZ_thm.jpg\" width=\"251\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355620/global-retail-ssd-shipments-decline-19-yoy-in-2025\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355620/global-retail-ssd-shipments-decline-19-yoy-in-2025",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "b8bb6d0595fdf210bcc78083874295c8"
+    },
+    {
+      "id": 7532,
+      "title": "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb",
+      "summary": "At the Wells Fargo Technology, Media, and Telecommunications conference yesterday, John Pitzer, Intel's corporate vice president of global treasury and investor relations, shared some unfortunate news for the PC sector as we look toward 202",
+      "content": "At the Wells Fargo Technology, Media, and Telecommunications conference yesterday, John Pitzer, Intel's corporate vice president of global treasury and investor relations, shared some unfortunate news for the PC sector as we look toward 2027. According to internal company projections, PC consumption is expected to decline by 10% in 2027, following a drop of about 12% this year, bringing total shipments to a new low. Pitzer attributed much of this downturn to rising memory costs, which have made it difficult for consumers to purchase new PCs or even upgrade their older ones. He also noted that he doesn't foresee any relief from supply chain pressures, as memory prices are expected to continue climbing into 2027.<br />\r\n<br />\r\nFor those who recall, in the fourth quarter of 2026, one of the largest memory makers, Samsung, <a href=\"https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4\" target=\"_blank\">reportedly increased</a> prices by another 20% compared to the third quarter, adding to an already inflated pricing structure across its product portfolio. The first quarter of 2026 began with a 100% price increase over the fourth quarter of 2025, followed by another 30% hike in the second quarter. Prices then rose by approximately 20% in the third quarter, with the fourth quarter bringing another 20% increase. Assuming these hikes are compounded each quarter, the cumulative increase now stands at approximately 274.4% compared to the fourth quarter of 2025, meaning Samsung's DRAM prices have reached about 3.74 times their original levels.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/EinY8O50lpp48gx0.jpg\" target=\"_blank\" data-width=\"1429\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/EinY8O50lpp48gx0_thm.jpg\" width=\"194\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "f796ba46cdc4007a34d957b71ad8e3d5"
+    },
+    {
+      "id": 7533,
+      "title": "Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs",
+      "summary": "Intel's upcoming 28-core Ultra 9 4950K has started showing up in some Geekbench entries. We now have some CPU scores to go with its Geekbench AI run from yesterday, and the picture is a bit mixed. Leaker HXL shared a Geekbench 4 run of the ",
+      "content": "Intel's upcoming 28-core Ultra 9 4950K has started showing up in some Geekbench entries. We now have some CPU scores to go with its <a href=\"https://www.techpowerup.com/355580/28-core-intel-nova-lake-s-core-ultra-9-4950k-appears-in-geekbench-ai-testing\" target=\"_blank\">Geekbench AI</a> run from yesterday, and the picture is a bit mixed. <a rel=\"nofollow\" href=\"https://x.com/9550pro/status/2130467049143234734\" target=\"_blank\">Leaker HXL</a> shared a <a rel=\"nofollow\" href=\"https://browser.geekbench.com/v4/cpu/19924680\" target=\"_blank\">Geekbench 4</a> run of the 28-core &quot;Nova Lake-S&quot; chip, which scored 11,557 points in single-core and 98,889 in multi-core. There's also a <a rel=\"nofollow\" href=\"https://browser.geekbench.com/v5/cpu/24838847\" target=\"_blank\">Geekbench 5</a> result uploaded from the same Intel reference board on the same day. That one scored 2,643 points in single-core and 28,588 points in multi-core. Both runs used an Insider Preview build of Windows 11.<br />\r\n<br />\r\nSingle-core scores are strong in both. We checked, and most recent Core Ultra 9 285K runs are somewhere around 10,500 to 10,700 in single-core points in Geekbench 4, and between 2,300 and 2,450 in Geekbench 5. So, the Core Ultra 9 4950K sits comfortably ahead in each, at least according to Geekbench scores. Multi-core is a bit of a different story. In Geekbench 5, the 4950K lands just above the 285K's usual 25,500 to 28,000 range. However, in Geekbench 4, it actually trails the typical 285K scores of 107,000 to 110,000 there. <a rel=\"nofollow\" href=\"https://x.com/9550pro/status/2130466274446819787\" target=\"_blank\">HXL also compared</a> the Ultra 9 4950K to the Ryzen 9 9950X, whose multi-core Geekbench 4 score is 117,245. This performance is surprising for a chip with this many cores, but Geekbench scores are often unreliable and should be taken with a grain of salt.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/svXARrMk7R02njTJ.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"675\" ><img src=\"https://tpucdn.com/img/svXARrMk7R02njTJ_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/8KPQdP6twoU1x8up.jpg\" target=\"_blank\" data-width=\"802\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/8KPQdP6twoU1x8up_thm.jpg\" width=\"109\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/hIIRnDSWGWOs0wfa.jpg\" target=\"_blank\" data-width=\"801\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/hIIRnDSWGWOs0wfa_thm.jpg\" width=\"108\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "97fce8669c3d83958654a2375112cb02"
+    },
+    {
+      "id": 7534,
+      "title": "Asus launching new 4K OLED gaming monitor globally with built-in smartphone holder",
+      "summary": "Asus has presented a new 4K OLED gaming monitor. Featuring a built-in smartphone holder and an updated stand, the ROG Strix OLED XG27AQDMES-R replaces a sub-$500 monitor that Asus launched earlier this year.",
+      "content": "Asus has presented a new 4K OLED gaming monitor. Featuring a built-in smartphone holder and an updated stand, the ROG Strix OLED XG27AQDMES-R replaces a sub-$500 monitor that Asus launched earlier this year.",
+      "link": "https://www.notebookcheck.net/Asus-launching-new-4K-OLED-gaming-monitor-globally-with-built-in-smartphone-holder.1473080.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Asus-launching-new-4K-OLED-gaming-monitor-globally-with-built-in-smartphone-holder.1473080.0.html"
+    },
+    {
+      "id": 7535,
+      "title": "Giveaway: Gamers can now win free Lexar 32 GB DDR5 RGB RAM, 1 TB PCIe Gen 5 SSD",
+      "summary": "Deal | Lexar is currently running the \"12 Days of Lexarmas\" sweepstakes. As part of the promotion, Lexar is now giving gamers a chance to win a 32GB Ares RGB 2nd-gen DDR5 kit and a 1 TB Ares Pro PCIe 5.0 NVMe SSD.",
+      "content": "Deal | Lexar is currently running the \"12 Days of Lexarmas\" sweepstakes. As part of the promotion, Lexar is now giving gamers a chance to win a 32GB Ares RGB 2nd-gen DDR5 kit and a 1 TB Ares Pro PCIe 5.0 NVMe SSD.",
+      "link": "https://www.notebookcheck.net/Giveaway-Gamers-can-now-win-free-Lexar-32-GB-DDR5-RGB-RAM-1-TB-PCIe-Gen-5-SSD.1472843.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Giveaway-Gamers-can-now-win-free-Lexar-32-GB-DDR5-RGB-RAM-1-TB-PCIe-Gen-5-SSD.1472843.0.html"
+    },
+    {
+      "id": 7536,
+      "title": "Super-slim portable SSD launches with MagSafe support and magnetic connector",
+      "summary": "The Lexar Muse was introduced in September 2026, and at the time, the company didn't share any details about the price or launch timeline. This super-slim portable SSD is now available to pre-order and is expected to ship in mid-December 20",
+      "content": "The Lexar Muse was introduced in September 2026, and at the time, the company didn't share any details about the price or launch timeline. This super-slim portable SSD is now available to pre-order and is expected to ship in mid-December 2026.",
+      "link": "https://www.notebookcheck.net/Super-slim-portable-SSD-launches-with-MagSafe-support-and-magnetic-connector.1472971.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Super-slim-portable-SSD-launches-with-MagSafe-support-and-magnetic-connector.1472971.0.html"
+    },
+    {
+      "id": 7537,
+      "title": "SSDs too expensive for consumers: NAND wafer prices plunge 20% in one week",
+      "summary": "The steep price hikes caused by the DRAM crisis mean that fewer and fewer consumers are buying SSDs, laptops, and desktop PCs. As a result, the cost of a NAND wafer has now plunged by more than 20 percent in just one week. However, long-ter",
+      "content": "The steep price hikes caused by the DRAM crisis mean that fewer and fewer consumers are buying SSDs, laptops, and desktop PCs. As a result, the cost of a NAND wafer has now plunged by more than 20 percent in just one week. However, long-term contracts are likely to prevent lasting price reductions before 2029.",
+      "link": "https://www.notebookcheck.net/SSDs-too-expensive-for-consumers-NAND-wafer-prices-plunge-20-in-one-week.1473007.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/SSDs-too-expensive-for-consumers-NAND-wafer-prices-plunge-20-in-one-week.1473007.0.html"
+    },
+    {
+      "id": 7538,
+      "title": "AMD Zen 6 desktop: everything we know so far about Ryzen 10000",
+      "summary": "AMD's upcoming Zen 6 desktop processors, expected to launch in 2027, could bring up to 24 cores, 96 MB of standard L3 cache and significantly higher clock speeds. Codenamed Olympic Ridge, the Ryzen 10000 series is also expected to retain AM",
+      "content": "AMD's upcoming Zen 6 desktop processors, expected to launch in 2027, could bring up to 24 cores, 96 MB of standard L3 cache and significantly higher clock speeds. Codenamed Olympic Ridge, the Ryzen 10000 series is also expected to retain AM5 compatibility and DDR5 support while delivering a 10–15% IPC uplift over Zen 5.",
+      "link": "https://www.notebookcheck.net/AMD-Zen-6-desktop-everything-we-know-so-far-about-Ryzen-10000.1472830.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AMD-Zen-6-desktop-everything-we-know-so-far-about-Ryzen-10000.1472830.0.html"
+    },
+    {
+      "id": 7539,
+      "title": "PC300: Compact single-board computer challenges the Raspberry Pi with Intel Core 7 and up to 48 GB of RAM",
+      "summary": "The conga-PC300 is a new single-board computer offered with various Intel SoCs and equipped with up to 48 GB of RAM. An M.2 SSD can be installed.",
+      "content": "The conga-PC300 is a new single-board computer offered with various Intel SoCs and equipped with up to 48 GB of RAM. An M.2 SSD can be installed.",
+      "link": "https://www.notebookcheck.net/PC300-Compact-single-board-computer-challenges-the-Raspberry-Pi-with-Intel-Core-7-and-up-to-48-GB-of-RAM.1472942.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/PC300-Compact-single-board-computer-challenges-the-Raspberry-Pi-with-Intel-Core-7-and-up-to-48-GB-of-RAM.1472942.0.html"
+    },
+    {
+      "id": 7540,
+      "title": "Palm-sized entry-level mini PC launches globally with three M.2 slots and Gigabit Ethernet",
+      "summary": "The Peladn Wi-7 initially launched in China in July 2026, and the palm-sized mini PC has been spotted on the global market. It has an entry-level Intel CPU, one Gigabit Ethernet port, three M.2 slots for storage expansion, and triple-displa",
+      "content": "The Peladn Wi-7 initially launched in China in July 2026, and the palm-sized mini PC has been spotted on the global market. It has an entry-level Intel CPU, one Gigabit Ethernet port, three M.2 slots for storage expansion, and triple-display output support. The base configuration is pretty affordable as well.",
+      "link": "https://www.notebookcheck.net/Palm-sized-entry-level-mini-PC-launches-globally-with-three-M-2-slots-and-Gigabit-Ethernet.1472702.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Palm-sized-entry-level-mini-PC-launches-globally-with-three-M-2-slots-and-Gigabit-Ethernet.1472702.0.html"
+    },
+    {
+      "id": 7541,
+      "title": "Intel Hammer Lake brings Hyper-Threading back to LGA1954",
+      "summary": "After dropping Simultaneous Multithreading across Lunar Lake, Arrow Lake, and upcoming Nova Lake chips, Intel reportedly plans a major architectural reversal. A new leak points to Hammer Lake reviving Hyper-Threading on Socket LGA1954 along",
+      "content": "After dropping Simultaneous Multithreading across Lunar Lake, Arrow Lake, and upcoming Nova Lake chips, Intel reportedly plans a major architectural reversal. A new leak points to Hammer Lake reviving Hyper-Threading on Socket LGA1954 alongside unified processor cores.",
+      "link": "https://www.notebookcheck.net/Intel-Hammer-Lake-brings-Hyper-Threading-back-to-LGA1954.1472899.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-Hammer-Lake-brings-Hyper-Threading-back-to-LGA1954.1472899.0.html"
+    },
+    {
+      "id": 7542,
+      "title": "Leak: Samsung Galaxy S27 combats price increases with surprising downgrade",
+      "summary": "The Samsung Galaxy S27 is apparently getting a major downgrade, at least for the base model, according to an entry in an import database. Samsung appears to be making compromises to avoid raising the starting price too sharply amid the DRAM",
+      "content": "The Samsung Galaxy S27 is apparently getting a major downgrade, at least for the base model, according to an entry in an import database. Samsung appears to be making compromises to avoid raising the starting price too sharply amid the DRAM crisis.",
+      "link": "https://www.notebookcheck.net/Leak-Samsung-Galaxy-S27-combats-price-increases-with-surprising-downgrade.1472872.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Leak-Samsung-Galaxy-S27-combats-price-increases-with-surprising-downgrade.1472872.0.html"
+    },
+    {
+      "id": 7543,
+      "title": "Nvidia replaces RTX 5090 FE discarded by shop",
+      "summary": "After an external repair workshop contracted by retailer Proshop discarded a customer's defective GeForce RTX 5090 Founders Edition without permission, the shop initially offered only a refund. Nvidia eventually intervened directly to let t",
+      "content": "After an external repair workshop contracted by retailer Proshop discarded a customer's defective GeForce RTX 5090 Founders Edition without permission, the shop initially offered only a refund. Nvidia eventually intervened directly to let the buyer purchase a new unit at its original launch price.",
+      "link": "https://www.notebookcheck.net/Nvidia-replaces-RTX-5090-FE-discarded-by-shop.1472870.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Nvidia-replaces-RTX-5090-FE-discarded-by-shop.1472870.0.html"
+    },
+    {
+      "id": 7544,
+      "title": "Giveaway alert: HyperX gaming PC, OLED monitor up for grabs, fully free to enter",
+      "summary": "Deal | AMD is teaming up with HyperX to give away a HyperX Omen 35L desktop gaming PC, a HyperX Omen 34 OLED gaming monitor, and a plethora of gaming peripherals. The contest runs till December 17th and requires no purchases of any kind.",
+      "content": "Deal | AMD is teaming up with HyperX to give away a HyperX Omen 35L desktop gaming PC, a HyperX Omen 34 OLED gaming monitor, and a plethora of gaming peripherals. The contest runs till December 17th and requires no purchases of any kind.",
+      "link": "https://www.notebookcheck.net/Giveaway-alert-HyperX-gaming-PC-OLED-monitor-up-for-grabs-fully-free-to-enter.1472823.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Giveaway-alert-HyperX-gaming-PC-OLED-monitor-up-for-grabs-fully-free-to-enter.1472823.0.html"
+    },
+    {
+      "id": 7545,
+      "title": "Windows 11 sleep update brings 30% faster wake-ups",
+      "summary": "Microsoft has overhauled the Adaptive Hibernate policy in Windows 11 to stop laptops from entering slow hibernation when plenty of battery remains. The dynamic update also caps standby power drain across notebooks and Windows gaming handhel",
+      "content": "Microsoft has overhauled the Adaptive Hibernate policy in Windows 11 to stop laptops from entering slow hibernation when plenty of battery remains. The dynamic update also caps standby power drain across notebooks and Windows gaming handhelds.",
+      "link": "https://www.notebookcheck.net/Windows-11-sleep-update-brings-30-faster-wake-ups.1472848.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Windows-11-sleep-update-brings-30-faster-wake-ups.1472848.0.html"
+    },
+    {
+      "id": 7546,
+      "title": "Nintendo has been quietly using its own AI upscaler over DLSS – but why?",
+      "summary": "Since the Switch 2 is based on Nvidia hardware, it also supports DLSS. Nevertheless, Nintendo has developed its own AI-based upscaling technology called NDSR and has apparently been using it since the launch of the Switch 2 without anyone n",
+      "content": "Since the Switch 2 is based on Nvidia hardware, it also supports DLSS. Nevertheless, Nintendo has developed its own AI-based upscaling technology called NDSR and has apparently been using it since the launch of the Switch 2 without anyone noticing. Why? That's what the community is currently discussing.",
+      "link": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Nintendo-s-own-AI-upscaler-has-gone-unnoticed-since-the-Switch-2-launch.1472841.0.html"
+    },
+    {
+      "id": 7547,
+      "title": "Lenovo promises colorful laptops, tablets and PCs through Pantone partnership",
+      "summary": "Motorola smartphones have been available in eye-catching Pantone colors for years. Now Lenovo is expanding the partnership and plans to offer laptops, tablets, and desktop PCs in bold colors as well. The IdeaPad Vibe offers a preview of the",
+      "content": "Motorola smartphones have been available in eye-catching Pantone colors for years. Now Lenovo is expanding the partnership and plans to offer laptops, tablets, and desktop PCs in bold colors as well. The IdeaPad Vibe offers a preview of these colors.",
+      "link": "https://www.notebookcheck.net/Lenovo-promises-colorful-laptops-tablets-and-PCs-through-Pantone-partnership.1472833.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lenovo-promises-colorful-laptops-tablets-and-PCs-through-Pantone-partnership.1472833.0.html"
+    },
+    {
+      "id": 7548,
+      "title": "Back 4 Blood 2 leaks ahead of The Game Awards",
+      "summary": "Five years after the original game's release, Back 4 Blood 2 has surfaced on SteamDB. The listing reveals closed beta references and promotional artwork. An official announcement could follow at The Game Awards 2026.",
+      "content": "Five years after the original game's release, Back 4 Blood 2 has surfaced on SteamDB. The listing reveals closed beta references and promotional artwork. An official announcement could follow at The Game Awards 2026.",
+      "link": "https://www.notebookcheck.net/Back-4-Blood-2-leaks-ahead-of-The-Game-Awards.1472025.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Back-4-Blood-2-leaks-ahead-of-The-Game-Awards.1472025.0.html"
+    },
+    {
+      "id": 7549,
+      "title": "ZeroHook trims Windows 11 RAM use by up to 6.2 GB",
+      "summary": "Amid elevated DDR5 memory prices, the free open-source Windows utility ZeroHook targets background overlays and vendor bloatware to free up system RAM and GPU video memory. Developer benchmarks show notable memory relief alongside important",
+      "content": "Amid elevated DDR5 memory prices, the free open-source Windows utility ZeroHook targets background overlays and vendor bloatware to free up system RAM and GPU video memory. Developer benchmarks show notable memory relief alongside important caveats for anti-cheat compatibility.",
+      "link": "https://www.notebookcheck.net/ZeroHook-trims-Windows-11-RAM-use-by-up-to-6-2-GB.1472811.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/ZeroHook-trims-Windows-11-RAM-use-by-up-to-6-2-GB.1472811.0.html"
+    },
+    {
+      "id": 7550,
+      "title": "Asus ROG Strix G16 gaming laptop with RTX 5070, 165 Hz panel gets $700 discount",
+      "summary": "Deal | Walmart has discounted the Asus ROG Strix G16 (2025) gaming laptop by a big 31%. The laptop is powered by an Intel Core i7-14650HX CPU, an Nvidia GeForce RTX 5070 laptop GPU, and 16 GB of DDR5 RAM. For the display, the ROG Strix G16 ",
+      "content": "Deal | Walmart has discounted the Asus ROG Strix G16 (2025) gaming laptop by a big 31%. The laptop is powered by an Intel Core i7-14650HX CPU, an Nvidia GeForce RTX 5070 laptop GPU, and 16 GB of DDR5 RAM. For the display, the ROG Strix G16 carries a 16-inch IPS panel with a 165 Hz refresh rate.",
+      "link": "https://www.notebookcheck.net/Asus-ROG-Strix-G16-gaming-laptop-with-RTX-5070-165-Hz-panel-gets-700-discount.1471710.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Asus-ROG-Strix-G16-gaming-laptop-with-RTX-5070-165-Hz-panel-gets-700-discount.1471710.0.html"
+    },
+    {
+      "id": 7551,
+      "title": "New Android 15 smartwatch with pop-up 5MP camera launched",
+      "summary": "Rogbid's Model V is an Android 15 smartwatch powered by a MediaTek MT6769 octa-core chipset with 4GB of RAM and up to 64GB of storage. It pairs a 1.75-inch 466 x 466 AMOLED display with a pop-up 5MP camera and a SIM slot for standalone 4G.",
+      "content": "Rogbid's Model V is an Android 15 smartwatch powered by a MediaTek MT6769 octa-core chipset with 4GB of RAM and up to 64GB of storage. It pairs a 1.75-inch 466 x 466 AMOLED display with a pop-up 5MP camera and a SIM slot for standalone 4G.",
+      "link": "https://www.notebookcheck.net/New-Android-15-smartwatch-with-pop-up-5MP-camera-launched.1472639.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-Android-15-smartwatch-with-pop-up-5MP-camera-launched.1472639.0.html"
+    },
+    {
+      "id": 7552,
+      "title": "Refreshed AMD mini PC launches with triple M.2 slots, OCuLink, and dual 2.5GbE ports",
+      "summary": "Aoostar has refreshed the Maco H255 and launched it under a new name in China: the Work H255. All the core specs remain the same, and it's just the chassis design that has seen a notable change. The AMD mini PC still retains the OCuLink por",
+      "content": "Aoostar has refreshed the Maco H255 and launched it under a new name in China: the Work H255. All the core specs remain the same, and it's just the chassis design that has seen a notable change. The AMD mini PC still retains the OCuLink port, dual 2.5GbE ports, and triple M.2 slots.",
+      "link": "https://www.notebookcheck.net/Refreshed-AMD-mini-PC-launches-with-triple-M-2-slots-OCuLink-and-dual-2-5GbE-ports.1472689.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Refreshed-AMD-mini-PC-launches-with-triple-M-2-slots-OCuLink-and-dual-2-5GbE-ports.1472689.0.html"
+    },
+    {
+      "id": 7553,
+      "title": "Intel Core Ultra 9 4950K Nova Lake processor shows up on Geekbench with promising CPU performance",
+      "summary": "Intel's upcoming Core Ultra 9 4950K has been spotted in two previously undiscovered Geekbench listings. The 28-core Nova Lake-S desktop CPU outperforms its predecessors in both single and multi-core workloads, although some caveats apply.",
+      "content": "Intel's upcoming Core Ultra 9 4950K has been spotted in two previously undiscovered Geekbench listings. The 28-core Nova Lake-S desktop CPU outperforms its predecessors in both single and multi-core workloads, although some caveats apply.",
+      "link": "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-processor-shows-up-on-Geekbench-with-promising-CPU-performance.1472057.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-processor-shows-up-on-Geekbench-with-promising-CPU-performance.1472057.0.html"
     },
     {
       "id": 7295,
