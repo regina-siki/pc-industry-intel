@@ -1,7 +1,695 @@
 {
-  "updatedAt": "2026-12-10",
-  "total": 7643,
+  "updatedAt": "2026-12-11",
+  "total": 7703,
   "list": [
+    {
+      "id": 7644,
+      "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
+      "summary": "IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元（IT之家注：现汇率约合 1.52 万亿元人民币），同比增长 97.3%，是该机构统计以来的最高单季数字，比第二季度的 1,663 亿美元（现汇率约合 1.11 万亿元人民币）又涨了 36.8%。 按加速类型拆分，GPU 加速服务器贡献 1,304 亿美元（现汇率约合 8,721.41 亿元人民币），占总收入的 57.3%；采用",
+      "content": "<p data-vmark=\"4b62\">IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 1.52 万亿元人民币）</span>，<strong>同比增长 97.3%，是该机构统计以来的最高单季数字</strong>，比第二季度的 1,663 亿美元<span class=\"exch-money-value\">（现汇率约合 1.11 万亿元人民币）</span>又涨了 36.8%。</p><p data-vmark=\"1792\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b6e0c707-3917-4b20-aa5d-5f8e7f92703a.png\" w=\"894\" h=\"406\" alt=\"图片 2\" data-weibo=\"0\" class=\"nowebp\" data-vmark=\"3a48\"></p><p data-vmark=\"cc44\">按加速类型拆分，GPU 加速服务器贡献 1,304 亿美元<span class=\"exch-money-value\">（现汇率约合 8,721.41 亿元人民币）</span>，占总收入的 57.3%；采用其他加速芯片的服务器为 273 亿美元<span class=\"exch-money-value\">（现汇率约合 1,825.88 亿元人民币）</span>，同比涨幅 134%。</p><p data-vmark=\"0ad5\">非加速服务器则同比增长 102.2%，达 69.9 亿美元<span class=\"exch-money-value\">（现汇率约合 467.51 亿元人民币）</span>。</p><p data-vmark=\"14a8\">非 x86 服务器（同比增长 187.1%）的收入占比已到 48.7%，与 x86 服务器（同比增长 52.1%）接近平分，<strong>明年有望超越 x86 系统</strong>。</p><p data-vmark=\"02de\">IDC 认为，AI 基础设施投资依然是推动市场继续增长的主导驱动力，本季度的增长既反映了单位出货量增速的显著回升，也反映了加速和非加速系统平均售价的持续上涨。</p><p data-vmark=\"a26e\"><strong>今年第三季度服务器的全球出货量为 552 万台，同比增长 30.7%</strong>，高于 2026 年第二季度 15.4% 的同比增速。</p><p data-vmark=\"f898\">定价仍是第三季度的关键主题。GPU 加速服务器的平均售价从约 13.88 万美元<span class=\"exch-money-value\">（现汇率约合 92.8 万元人民币）</span>升至约 21.39 万美元<span class=\"exch-money-value\">（现汇率约合 143.1 万元人民币）</span>（+54.2%），同时 GPU 出货量增长了 22.3%。</p><p data-vmark=\"ef57\">非加速服务器方面，平均售价从约 10,100 美元<span class=\"exch-money-value\">（现汇率约合 67,551 元人民币）</span>升至约 15,500 美元<span class=\"exch-money-value\">（现汇率约合 10.4 万元人民币）</span>（+53.0%），同时出货量增长了 32.2%，这凸显出价格和销量都在为增长作出贡献。</p><p data-vmark=\"8a94\">供应商继续将 DRAM 和 NAND 闪存价格以及组件配置视为这些上涨的主要驱动因素。IDC 认为，这是 2026 年第一季度首次指出的供应受限环境的延续，因为买家进一步提前获取组件和成品系统，以应对进一步的价格上涨和配置风险。</p><p data-vmark=\"8f09\">从地区来看，2026 年第三季度全球各区域表现总体积极，IDC 所有九个跟踪地区均实现了同比营收增长。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"d407\">美国仍是主导市场，实现 1,576 亿美元<span class=\"exch-money-value\">（现汇率约合 1.05 万亿元人民币）</span>营收（同比增长 109.2%），占全球总营收的 69.3%；</p></li><li><p data-vmark=\"da74\"><strong>中国达到 353 亿美元<span class=\"exch-money-value\">（现汇率约合 2,360.93 亿元人民币）</span>营收（同比增长 59.8%），仍位居第二大区域</strong>；</p></li><li><p data-vmark=\"77a7\">亚太其他地区同比增长 71.4%，达 134 亿美元<span class=\"exch-money-value\">（现汇率约合 896.22 亿元人民币）</span>；</p></li><li><p data-vmark=\"3c5c\">西欧地区同比增长 114.0%，达 119 亿美元<span class=\"exch-money-value\">（现汇率约合 795.9 亿元人民币）</span>；</p></li><li><p data-vmark=\"c3fe\">中欧及东欧地区增长 70.0%，达 7 亿美元<span class=\"exch-money-value\">（现汇率约合 46.82 亿元人民币）</span>；</p></li><li><p data-vmark=\"c768\">中东和非洲地区（+173.1%）是全球增长最快的区域；</p></li><li><p data-vmark=\"4ae6\">日本同比增长 119.5%，达 45 亿美元<span class=\"exch-money-value\">（现汇率约合 300.97 亿元人民币）</span>，较 2026 年第二季度 11.1% 的增长出现显著加速；</p></li><li><p data-vmark=\"0bc2\">加拿大同比增长 64.4%，达 15 亿美元<span class=\"exch-money-value\">（现汇率约合 100.32 亿元人民币）</span>，较 2026 年第二季度的 202.6% 有所放缓；</p></li><li><p data-vmark=\"dc3f\">拉丁美洲同比增长 49.6%。</p></li></ul><p data-vmark=\"bebb\">IDC 还放出了 2026 年第三季度全球服务器市场各公司排名：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"3051\">戴尔依然排名第一，份额为 14.0%，营收同比增长 243.7%；</p></li><li><p data-vmark=\"419a\">Supermicro 位居第二，份额为 7.9%，<strong>营收同比增长 301.6%</strong> —— 在前五名供应商中增速最快；</p></li><li><p data-vmark=\"e735\">联想保持第三位，份额为 5.1%，营收同比增长 187.5%；</p></li><li><p data-vmark=\"e37c\">HPE 慧与公司则位列第四，份额为 3.3%，营收同比增长 118.1%；</p></li><li><p data-vmark=\"291a\">浪潮信息跻身第五名，份额为 2.2%，营收同比增长 23.2%。</p></li></ul><p data-vmark=\"05a1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8dd6a3a8-8c95-4e26-9559-1f7b9a2baba9.png\" w=\"703\" h=\"940\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"8435\"></p>",
+      "link": "https://www.ithome.com/1/040/783.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/783.htm"
+    },
+    {
+      "id": 7645,
+      "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
+      "summary": "IT之家 12 月 11 日消息，外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造的。 外媒表示，更多细节预计将在明年 1 月 6 日的 CES 2027 联想科技创新大会上公布。 报道称，摩托罗拉尚未公布这款耳机的名称，从设计来看显然是 Moto Buds Loop 的下一代，外媒猜测命名为 Moto Buds Loop 27，以呼应摩托罗拉近期为 Moto Buds ",
+      "content": "<p data-vmark=\"1ea5\">IT之家 12 月 11 日消息，外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，<strong>可以看到耳机上搭载了摄像头</strong>，报道称很可能是为联想 AI 助手 Qira 打造的。</p><p style=\"text-align: center;\" data-vmark=\"195f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/495adae0-89db-4a7f-b2ad-0479be7b81c6.png\" w=\"1118\" h=\"634\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"6f4a\"></p><p data-vmark=\"674b\">外媒表示，更多细节预计将在明年 1 月 6 日的 CES 2027 联想科技创新大会上公布。</p><p data-vmark=\"8698\">报道称，摩托罗拉尚未公布这款耳机的名称，从设计来看显然是 Moto Buds Loop 的下一代，外媒猜测命名为 Moto Buds Loop 27，以呼应摩托罗拉近期为 Moto Buds Ultra 27 和 Signature 27 所采用的命名方式。</p><p data-vmark=\"b228\">综合IT之家此前报道，在今年的 CES 2026 展会期间，<a href=\"https://www.ithome.com/0/911/245.htm\" target=\"_blank\">联想推出了全新 AI 助手 Qira</a>。联想将 Qira 定义为一种“环境感知型”（Ambient）智能助手，通过组合智能体（Agents）与其他任务，跨越设备界限（从 PC 到手机）持续“跟随”并服务用户，打造全天候的数字化伴侣。</p><p data-vmark=\"3adc\">联想当时还公布了一个名为 <strong>Project Maxwell</strong> 的概念产品，这是一个鹅卵石形状的挂件 / 吊坠，配有摄像头和麦克风，可充当 AI 感知伴侣。它能看见你所见的一切，听到你所听到的声音。</p><p style=\"text-align: center;\" data-vmark=\"6260\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8d3a2d7c-42d2-4fb9-996b-9b4c7d072623.png\" w=\"786\" h=\"1282\" class=\"nowebp no-alt-img\" data-vmark=\"bb6d\"></p><p data-vmark=\"8f81\">值得一提的是，已经有多方爆料苹果将推出一款带摄像头的 AirPods 耳机。<a href=\"https://www.ithome.com/0/991/874.htm\" target=\"_blank\">彭博社的马克 · 古尔曼（Mark Gurman）曾表示</a>，带摄像头的 AirPods 耳机内部代号为 B790，<strong>苹果公司计划在 2027 年发布</strong>。该耳机将依托 Visual Intelligence，通过摄像头识别现实环境中的物品，并触发相应操作。</p>",
+      "link": "https://www.ithome.com/1/040/782.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/782.htm"
+    },
+    {
+      "id": 7646,
+      "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相",
+      "summary": "IT之家 12 月 11 日消息，技嘉今晚公布了其面向英特尔下一代 Nova Lake-S 桌面平台的 Mini-ITX 主板 AORUS Z990I Pro。 该主板采用英特尔 Z990 芯片组和 LGA 1954 插槽，面向英特尔酷睿 Ultra 系列 4 处理器，完整信息将于 2027 年 1 月 5 日公布。 这款主板采用 Mini-ITX 板型，较为特别的是配备了一块垂直安装的 M.2 扩展子板。该模块位于 LGA 1954 插槽与 PCIe x16 插槽之间，安装",
+      "content": "<p data-vmark=\"508d\">IT之家 12 月 11 日消息，技嘉今晚公布了其面向英特尔下一代 Nova Lake-S 桌面平台的 Mini-ITX 主板 AORUS Z990I Pro。</p><p data-vmark=\"f79d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3e149e3d-5692-47be-8df0-ac8e35d879da.jpg\" w=\"894\" h=\"1224\" data-weibo=\"0\" data-vmark=\"de1d\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" ></p><p data-vmark=\"3a60\">该主板采用英特尔 Z990 芯片组和 LGA 1954 插槽，面向英特尔酷睿 Ultra 系列 4 处理器，完整信息将于 2027 年 1 月 5 日公布。</p><p data-vmark=\"5110\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3dba68c0-e16e-4d5d-8c94-dfd97e31d825.jpg?x-bce-process=image/format,f_auto\" w=\"901\" h=\"1596\" data-weibo=\"1\" data-vmark=\"f77b\" class=\"no-alt-img\"></p><p data-vmark=\"4e3d\">这款主板采用 Mini-ITX 板型，较为特别的是配备了一块垂直安装的 M.2 扩展子板。该模块位于 LGA 1954 插槽与 PCIe x16 插槽之间，安装后可提供两个 M.2 SSD 插槽，并由带有鳍片的铝制散热片覆盖，外侧采用银色装饰。主板后置 I/O 装饰罩下方还可以看到用于供电模块的主动散热结构。</p><p data-vmark=\"c4df\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4783b500-238f-4877-9dbe-6f5079e5332a.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-weibo=\"2\" data-vmark=\"7d8d\" class=\"no-alt-img\"></p><p data-vmark=\"5e77\">从技嘉公布的外观图来看，这款主板采用了双 8Pin EPS CPU 供电接口，并使用 RL-ILM 扣具。此外，主板预计配备免按键式 PCIe EZ-Latch Plus 显卡快拆结构，方便用户拆卸显卡。</p><p data-vmark=\"11d9\">IT之家此前报道，技嘉已向欧亚经济联盟注册了多款 Z990 主板型号，其中就包括 Mini-ITX 规格的 AORUS Z990I Pro。</p><p data-vmark=\"3c08\">除技嘉外，华硕、微星、华擎也已预热面向英特尔 Nova Lake-S 处理器的 Z990 Nova WiFi 主板，七彩虹则展示了新一代兼容该平台的硬件产品。</p><p data-vmark=\"49d1\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"2110\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/036/608.htm\">技嘉 AORUS Z990 MASTER DUO X 主板亮相：2 内存插槽设计</a>》</p></li><li><p data-vmark=\"2637\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/036/248.htm\">华硕预热英特尔 Z990 主板新品，包含五大产品线</a>》</p></li><li><p data-vmark=\"82b2\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/226.htm\">微星预热 MPG Z990 CARBON 主板：RGB 龙盾徽标灯效迎更新</a>》</p></li><li><p data-vmark=\"5da9\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/220.htm\">铭瑄 MS-iCraft Z990 Vertex 主板亮相：万兆网口，双 USB 80Gbps</a>》</p></li><li><p data-vmark=\"b108\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/038/519.htm\">英特尔酷睿 Ultra 4 预告将至，七彩虹 Z990 系列主板即将登场</a>》</p></li><li><p data-vmark=\"33f2\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/037/232.htm\">两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/781.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/781.htm"
+    },
+    {
+      "id": 7647,
+      "title": "汇丰香港 App 鸿蒙版上架华为应用市场",
+      "summary": "IT之家 12 月 11 日消息，据IT之家小伙伴反馈，汇丰香港 App 鸿蒙版上架华为应用市场，名称为“香港汇丰流动理财应用程序尝鲜版”。 应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随地处理日常理财需要。主要功能： 新客户可以通过应用程序开立账户，无需亲身前往分行（只限香港客户）； 以应用程序内置的流动保安编码及生物认证功能，安全地登录及确认交易； 轻松付款及转账到亲友和自己的账户； 账户余额、信用卡结欠、保单详情及强",
+      "content": "<p data-vmark=\"905b\">IT之家 12 月 11 日消息，据IT之家小伙伴反馈，<strong>汇丰香港 App 鸿蒙版上架华为应用市场</strong>，名称为“香港汇丰流动理财应用程序尝鲜版”。</p><p data-vmark=\"b34d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/12aa1fdc-7983-43be-9d79-9f7aa21c3705.jpg?x-bce-process=image/format,f_auto\" w=\"787\" h=\"689\" data-mpos=\"2,0\" data-weibo=\"0\"  data-vmark=\"0a53\" class=\"no-alt-img\"></p><p data-vmark=\"7f61\">应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随地处理日常理财需要。主要功能：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"79a0\">新客户可以通过应用程序开立账户，无需亲身前往分行（只限香港客户）；</p></li><li><p data-vmark=\"7288\">以应用程序内置的流动保安编码及生物认证功能，安全地登录及确认交易；</p></li><li><p data-vmark=\"d9ea\">轻松付款及转账到亲友和自己的账户；</p></li><li><p data-vmark=\"63db\">账户余额、信用卡结欠、保单详情及强积金，一目了然；</p></li><li><p data-vmark=\"22b9\">一站式查阅投资表现及快速处理交易。</p></li></ul><p data-vmark=\"7b33\">该应用采用<strong>鸿蒙版全新首页</strong>，为在香港使用而设计，由香港上海汇丰银行有限公司（“汇丰香港”）提供。</p><p data-vmark=\"e63f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/77616ae5-3b92-4291-86cc-6f3322240833.png\" w=\"1080\" h=\"1920\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"8e61\"></p><p data-vmark=\"e8d8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ad4605de-3f46-4289-b405-2691ce45f6ac.png\" w=\"1080\" h=\"1920\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"e861\"></p><p data-vmark=\"7a8a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78e80d16-415b-45ee-8727-bcea4c56d299.png\" w=\"1080\" h=\"1920\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"227d\"></p><p data-vmark=\"70ce\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8979351a-71e9-4737-916f-014e9df219cf.png\" w=\"1080\" h=\"1920\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"1f27\"></p>",
+      "link": "https://www.ithome.com/1/040/768.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/768.htm"
+    },
+    {
+      "id": 7648,
+      "title": "腾讯云通报 HashiCorp 安全事件：Terraform Provider不受影响，但客户需立即轮换HCP Terraform凭据",
+      "summary": "IT之家 12 月 11 日消息，腾讯云今日发布安全通告，就 HashiCorp 安全事件（HCSEC-2026-64）的影响作出说明。 腾讯云表示，其官方维护的 Terraform Provider 不受本次事件直接影响，但使用 HCP Terraform 管理腾讯云资源的客户，需立即排查并轮换相关凭据。 此次事件源于 HashiCorp 在 12 月 5 日监测到其 CI 系统存在未授权活动，随后于 12 月 7 日发布安全通告 HCSEC-2026-64。 12 月 9",
+      "content": "<p data-vmark=\"54af\" class=\"v-focus\">IT之家 12 月 11 日消息，腾讯云今日发布安全通告，就 HashiCorp 安全事件（HCSEC-2026-64）的影响作出说明。</p><p data-vmark=\"8379\">腾讯云表示，其官方维护的 Terraform Provider 不受本次事件直接影响，但使用 HCP Terraform 管理腾讯云资源的客户，需立即排查并轮换相关凭据。</p><p style=\"text-align: center;\" data-vmark=\"5c9c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8824cbc0-cf1f-4a63-8109-cf3b674c982c.jpg\" w=\"1440\" h=\"692\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"802e\"></p><p data-vmark=\"3327\">此次事件源于 HashiCorp 在 12 月 5 日监测到其 CI 系统存在未授权活动，随后于 12 月 7 日发布安全通告 HCSEC-2026-64。</p><p data-vmark=\"e0c6\">12 月 9 日的后续通报进一步确认，HCP Terraform（原 Terraform Cloud）环境存在未授权访问，HashiCorp 已暂停相关服务以遏制影响。有报道指出，攻击者可能获取了包括发布签名密钥在内的凭据，这将对依赖其签名机制的下游用户构成供应链风险。</p><p data-vmark=\"6cd2\">针对这一情况，腾讯云解释称，其 Terraform Provider（<span class=\"link-text-start-with-http\">tencentcloudstack/tencentcloud</span>）由腾讯云在自有 GitHub 组织中独立构建与发布，不参与 HashiCorp 的 CI 与签名流程，因此其制品完整性不受本次事件波及。</p><p data-vmark=\"9c32\">IT之家注：Terraform Provider 是 Terraform 用来管理特定云平台（如腾讯云）资源的插件，其安全性直接关系到基础设施编排的安全。</p><p data-vmark=\"06ae\">尽管 Provider 本身未受影响，腾讯云仍指出了两项需要客户重点关注的风险：一是存储在 HCP Terraform 中的腾讯云凭据（如 SecretId/SecretKey）可能因 SaaS 环境被未授权访问而暴露；二是从 HashiCorp 发布站点获取 Provider 制品的链路可能因签名密钥泄露而存在被篡改的风险。</p><p data-vmark=\"3956\">为此，腾讯云建议客户立即采取 P0 级处置措施：排查并轮换 HCP Terraform 中配置的所有腾讯云 API 密钥及 CAM 角色信任关系，同时回溯 2026 年 12 月 5 日以来的云审计日志，排查异常调用行为。</p><p data-vmark=\"6159\">在加固层面，客户应锁定.<span class=\"link-text-start-with-http\">terraform.lock.hcl</span> 依赖文件，并在 CI/CD 流水线中启用只读初始化，避免运行时静默拉取到被篡改的组件。</p><p data-vmark=\"39eb\"><span class=\"referenceTitle \">参考资料：</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"dad8\">《<a target=\"_blank\" href=\"https://cloud.tencent.com/announce/detail/2621\">【安全通告】HashiCorp 安全事件风险通告（HCSEC-2026-64）</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/766.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/766.htm"
+    },
+    {
+      "id": 7649,
+      "title": "899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2",
+      "summary": "IT之家 12 月 11 日消息，铭瑄 MS-eSport B850M PRO WIFI6E「大天王星」主板已正式开售，京东售价为 899 元，学生 879 元。 京东铭瑄 MS-eSport B850M PRO WIFI6E 大天王星主板支持 7800X3D/9800X3D/9700X (AMD B850/socket AM5)899 元直达链接 该主板采用标准 Micro ATX 板型，尺寸为 245×245mm，外观方面采用「冰蓝星环」设计语言，黑色 PCB 搭配银灰色",
+      "content": "<p data-vmark=\"0000\">IT之家 12 月 11 日消息，铭瑄 MS-eSport B850M PRO WIFI6E「大天王星」主板已正式开售，京东售价为 899 元，学生 879 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mDxTiCl\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m1x7R7h\" data-iosurl=\"https://u.jd.com/mDx45vJ\" data-androidurl=\"https://u.jd.com/m6xcfHV\" data-hosnexturl=\"https://u.jd.com/m6xxWZ1\" data-hosurl=\"https://u.jd.com/mOxlliy\" data-uwpurl=\"https://u.jd.com/m1xTCk2\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmrxN7c5%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mGxAH6u\" data-lpwxurl=\"https://u.jd.com/max9EjE\"   data-ncid=\"293302\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/590884/15/243/112897/6affc4c7F77d3341e/0083320320f2cd9d.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">铭瑄 MS-eSport B850M PRO WIFI6E 大天王星主板</span></span><span class=\"card-abstract\">支持 7800X3D/9800X3D/9700X (AMD B850/socket AM5)</span><span class=\"card-controls\"><span class=\"price\">899 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p data-vmark=\"0002\">该主板采用标准 Micro ATX 板型，尺寸为 245×245mm，外观方面采用「冰蓝星环」设计语言，黑色 PCB 搭配银灰色阳极散热装甲，并提供 3 年质保。</p><p data-vmark=\"5bee\">它提供了 4 条内存插槽，搭载 10+2+1 相 55A DrMOS 供电，提供 2 组 8-Pin EPS CPU 供电接口，兼容锐龙 7000 / 8000 / 9000 系列处理器，三个 M.2 盘位全面覆盖金属散热装甲。</p><p data-vmark=\"9b0c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/745a1cfd-4d95-4c8a-bf0b-00e05dca2283.png\" w=\"800\" h=\"800\" data-weibo=\"0\" alt=\"主板整体外观图\" data-vmark=\"c4ae\"></p><p data-vmark=\"0004\">供电规格上，主板采用 <strong>10+2+1 相 55A <span class=\"link-text-start-with-http\">Dr.Mos</span></strong> 供电设计，并配备双 8 Pin +12V CPU 供电接口，官方称可稳定释放 R9 9850X3D / R9 9900X3D 处理器的全部潜力。</p><p data-vmark=\"e927\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7f0b3048-18ce-4e45-89c6-f87d6cf76b59.jpg\" w=\"790\" h=\"1172\" data-weibo=\"1\" alt=\"主板供电模块示意图\" data-vmark=\"c318\"></p><p data-vmark=\"0006\">内存方面，主板提供 4 条 DDR5 DIMM 插槽，支持双通道，容量最高 256GB，频率覆盖 4800 / 5200 / 5600 (OC) / 6000 (OC) / 6400 (OC) / 6800 (OC) / 7000 (OC) / 7200 (OC) / 7600 (OC) / 8000 (OC)MHz。</p><p data-vmark=\"359c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4416102c-bb90-4258-9f22-5e56a84efdf9.jpg\" w=\"790\" h=\"1141\" data-weibo=\"2\" alt=\"DDR5 内存插槽示意图\" data-vmark=\"e9c3\"></p><p data-vmark=\"0008\">扩展方面，主板提供 1 条 PCIe 5.0 x16 显卡插槽（第一槽位）与 1 条 PCIe x16（4.0 x4 模式）插槽；存储方面配备 3 个 M.2 插槽，其中 1 条为 PCIe 5.0 x4，2 条为 PCIe 4.0 x4，均覆盖金属散热装甲，另有 2 个 SATA 6Gb/s 接口。</p><p data-vmark=\"de8c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/c49a6753-8676-4d62-b596-a0ef91de88bb.png\" w=\"800\" h=\"600\" data-vmark=\"a6eb\" data-weibo=\"3\" class=\"no-alt-img\"></p><p data-vmark=\"000a\">网络方面，主板配备 2.5G 有线网卡（Realtek RTL8125B）与 MediaTek MT7922 无线网卡，支持 Wi-Fi 6E 与蓝牙 5.2。</p><p data-vmark=\"e1c8\">其他方面，该主板采用升级版 M.2 全覆盖式金属散热装甲，覆盖供电、M.2 等关键发热区域；全板共计 <strong>14 个 USB 接口</strong>，包含前置 5Gbps Type-C、后置 10Gbps Type-C、6 个 USB 5Gbps 接口与 6 个 USB 2.0 接口；后置 I/O 还提供 HDMI、DP、RJ45 网口、Wi-Fi 天线与 3.5mm 音频接口。</p><p data-vmark=\"42b4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/33239656-aeea-4180-a6af-1a8028f97e66.jpg\" w=\"600\" h=\"240\" data-vmark=\"c32e\" data-weibo=\"4\"  class=\"no-alt-img\"></p><p data-vmark=\"0011\">这款主板板载 2 个 5V ARGB 接针，支持 MAXSUN Sync 灯效同步软件，可自定义灯效；同时采用全新 PTM UI BIOS，采用卡片化布局与「心流式」交互设计，并支持一键收藏用户预设。</p><p data-vmark=\"0013\">人性化设计方面，主板配备显卡易拆卡扣、自带 M.2 散热马甲，以及分布在 CPU / VGA / DDR / BOOT 区域的分布式 Debug 诊断灯，便于快速排查故障。</p><p data-vmark=\"0015\">IT之家附详细参数如下：</p><p data-vmark=\"1630\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ce2e99c2-2ee3-42ee-846b-7173f9bd3573.jpg\" w=\"790\" h=\"1585\" data-weibo=\"5\" alt=\"主板规格参数表\" data-vmark=\"2434\"></p>",
+      "link": "https://www.ithome.com/1/040/760.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/760.htm"
+    },
+    {
+      "id": 7650,
+      "title": "雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深",
+      "summary": "IT之家 12 月 11 日消息，雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。 雷鸟 iO+ 宣称首次在彩色 AI 眼镜上实现了层次丰富的玳瑁效果，可选星云、摩卡两款配色，整机重量 45 克。 配置方面，雷鸟 iO+ 将首发第四代彩色光学系统，搭载萤火光引擎 2.0 和蓝湖光波导 DUV；拥有 2 米等效 32 英寸的显示尺寸，1:1 方形屏幕，峰值亮度达 2,200 尼特。 雷鸟 iO+ 支持双目全彩、单目全彩两种显示模式快速切换： 走路外出的时候",
+      "content": "<p data-vmark=\"9af4\">IT之家 12 月 11 日消息，雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。</p><p data-vmark=\"bcc4\">雷鸟 iO+ 宣称首次在彩色 AI 眼镜上实现了层次丰富的玳瑁效果，可选星云、摩卡两款配色，<strong>整机重量 45 克</strong>。</p><p data-vmark=\"765c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/06199d3e-d907-4bba-b775-57b4177159b7.jpg\" w=\"1108\" h=\"605\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"41dd\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1326aab8f66bc98e4bbc4f79d92d578eb503ab380b7aef638eced9ebd9fae21445b8844b399615c06\"></p><p data-vmark=\"b373\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1614b02d-1af9-473c-9259-5281add145b5.jpg\" w=\"1082\" h=\"592\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"d7f6\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d15dae7bd28016587109b6104da9dc752880772eeb26cbd2c39f718d6a3c2a65d6690896d02ee54047\"></p><p data-vmark=\"9452\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/07194841-9087-47a5-9802-807d8bea4051.jpg\" w=\"1094\" h=\"597\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"dbda\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d1868f31fa178453a29fb92673385d8d7e8b7f1d2a621f17e0a38c22faa57a45dbbbcc595e7e81d166\"></p><p data-vmark=\"d12e\">配置方面，<a href=\"https://www.ithome.com/1/040/739.htm\" target=\"_blank\"><strong>雷鸟 iO+ 将首发第四代彩色光学系统</strong></a>，搭载萤火光引擎 2.0 和蓝湖光波导 DUV；拥有 2 米等效 32 英寸的显示尺寸，1:1 方形屏幕，峰值亮度达 2,200 尼特。</p><p data-vmark=\"4fe8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/46b5084c-715f-44a7-8339-345f2645568b.jpg\" w=\"1089\" h=\"597\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"511b\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1c63d363cc8b2f6792eb8d9ea81a41d150c77daea6d0b88191c43c1662672dcdcdae55cc784ba2df5\"></p><p data-vmark=\"2e59\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/787a882f-b47e-409d-9d7a-0d6a087c274d.jpg\" w=\"1102\" h=\"606\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"7e46\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d12b493ac735506e31c86fb2c8eed2bbced0e59e9b82f92a46f148b7e3e52a85d20436d0ae41100417\"></p><p data-vmark=\"144d\">雷鸟 iO+ 支持<strong>双目全彩、单目全彩</strong>两种显示模式快速切换：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"8c93\">走路外出的时候可以打开双目全彩，获取更清晰的地图导航信息；</p></li><li><p data-vmark=\"6c29\">骑车的时候可以切换到单目全彩，更好地看清前方路面。</p></li></ul><p data-vmark=\"719f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4d4c390f-e44f-446f-8656-740f29a6ba9d.jpg\" w=\"1094\" h=\"597\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-vmark=\"bec5\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d172c4368d98b30378f854c112921c16b9f52af9b29668df90cf489d0418872e0921a28626516df305\"></p><p data-vmark=\"68cb\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c84326c9-7c6b-4281-9905-2e509a0cb71a.jpg\" w=\"1102\" h=\"605\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-vmark=\"39c1\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d16d4245c37e8e93b1b4c99fb2f1023accdc664685841ba03163f857c46f0d1a93d5edd4eefe404691\"></p><p data-vmark=\"4047\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a41d9b91-ad25-48bd-8fb4-64df3434318f.jpg\" w=\"1094\" h=\"601\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-vmark=\"a7a7\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d125ca685cc5d48dccd19faec29718c4270821a055feb1b0ef7ad4c0470c4ab91bbf997f95dc71a065\"></p><p data-vmark=\"5e58\">此外，雷鸟 iO+ 的显示界面拥有了<strong>全新的空间景深效果</strong>，重要信息会像 3D 画面一样浮现在最上层。</p><p data-vmark=\"bd19\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/233cfcad-702b-45af-8dc0-59805e9236f7.jpg\" w=\"1091\" h=\"610\" data-weibo=\"8\" class=\"nowebp no-alt-img\" data-vmark=\"51e7\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d18aa9dcb1cb4fb98995731a96b50c4d89a26d1957e525047c69283a128abfee3c486b3affa8edc8b5\"></p><p data-vmark=\"e1f5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/04b6f7a0-051a-4e5d-a843-331c1461fff5.jpg\" w=\"1106\" h=\"603\" class=\"nowebp no-alt-img\" data-vmark=\"04a8\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d14c30cd2d0438bfb903b90ec35e75230848822aa5f53e6d30953f55eabdc778a440f26df943ce297c\"></p><p data-vmark=\"d1d7\">雷鸟 iO+ 还搭载了更聪明的行为预测引擎，能及时把航班信息、打车信息等需要及时关注的内容，<strong>以卡片的形式展现在镜片上</strong>，节省用户时间。</p><p data-vmark=\"a31a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/399518e1-f19f-424d-a94e-513667fd6a11.jpg\" w=\"1088\" h=\"604\" class=\"nowebp no-alt-img\" data-vmark=\"43f7\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d193d59f0179a443cd28de0868c288a3bdf7bb89746f7055c23784106cd932258f705604f73a53a095\"></p><p data-vmark=\"d166\" style=\"text-align: justify;\">雷鸟 iO+ 将于春季正式发布，IT之家小伙伴可以期待一下最终定价信息。</p><p data-vmark=\"d38c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dd869b39-c113-44f2-9ff4-f411a8757522.jpg\" w=\"1104\" h=\"609\" class=\"nowebp no-alt-img\" data-vmark=\"96ec\" data-mpos=\"0,2\" ></p>",
+      "link": "https://www.ithome.com/1/040/750.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/750.htm"
+    },
+    {
+      "id": 7651,
+      "title": "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6",
+      "summary": "IT之家 12 月 11 日消息，恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。 据介绍，该芯片采用 6nm 制程工艺，集成多核 CPU 与大容量存储，算力较此前产品有所提升，同时集成双模蓝牙和低功耗 Wi-Fi 6。 恒玄科技表示，BES2800BP 芯片面向智能穿戴设备应用，支持多核处理能力，并集成无线连接功能，可为小米 AI 眼镜 Pro 提供计算与通信支持。 IT之家此前报道，全新小米 AI 眼镜 Pro 号称“",
+      "content": "<p data-vmark=\"1aff\">IT之家 12 月 11 日消息，恒玄科技今日宣布，小米昨日刚刚发布的小米 AI 眼镜 Pro 搭载的正是其 BES2800BP 芯片。</p><p data-vmark=\"5172\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/65b33574-22de-4a7f-b392-80101d2da55e.png\" w=\"1080\" h=\"1920\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"5cd3\"></p><p data-vmark=\"d4c3\">据介绍，该芯片采用 6nm 制程工艺，集成多核 CPU 与大容量存储，算力较此前产品有所提升，同时集成双模蓝牙和低功耗 Wi-Fi 6。</p><p data-vmark=\"d873\">恒玄科技表示，BES2800BP 芯片面向智能穿戴设备应用，支持多核处理能力，并集成无线连接功能，可为小米 AI 眼镜 Pro 提供计算与通信支持。</p><p data-vmark=\"2d82\">IT之家此前报道，全新小米 AI 眼镜 Pro 号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，建议零售价 2799 元，首发国补价 2379.15 元，以旧换新至高补贴 100 元。</p><p data-vmark=\"24f2\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"f362\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/115.htm\">2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/747.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/747.htm"
+    },
+    {
+      "id": 7652,
+      "title": "任天堂推出《黄昏血族》限定版 Switch 2，2027 年 3 月 18 日发售",
+      "summary": "IT之家 12 月 11 日消息，任天堂宣布将与 FromSoftware 合作推出《黄昏血族》主题限定版 Switch 2 主机，计划于 2027 年 3 月 18 日发售，含税建议零售价为 62,980 日元（IT之家注：现汇率约合 2,608 元人民币），日版为日语专用版，包装不包含游戏本体。 除此之外，任天堂美国也公布了《黄昏血族》Switch 2 限定版主机，售价 519.99 美元（现汇率约合 3,478 元人民币），很显然为多语言国际版。 这款限定版主机搭配深红",
+      "content": "<p data-vmark=\"409f\">IT之家 12 月 11 日消息，任天堂宣布将与 FromSoftware 合作推出《黄昏血族》主题限定版 Switch 2 主机，计划于 2027 年 3 月 18 日发售，含税建议零售价为 62,980 日元<span class=\"exch-money-value \">（IT之家注：现汇率约合 2,608 元人民币）</span>，日版为日语专用版，包装不包含游戏本体。</p><p data-vmark=\"c0fa\">除此之外，任天堂美国也公布了《黄昏血族》Switch 2 限定版主机，售价 519.99 美元<span class=\"exch-money-value \">（现汇率约合 3,478 元人民币）</span>，很显然为多语言国际版。</p><p style=\"text-align: center;\" data-vmark=\"cc08\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/425bb054-2a50-44ce-903c-9ef64be3d6de.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"675\" data-vmark=\"09a1\" data-weibo=\"0\" class=\"no-alt-img\"></p><p data-vmark=\"8f4a\">这款限定版主机搭配深红色 Joy-Con 2 手柄，主机底座则印有游戏中的「血之轮」（Wheel of Blood）图案。</p><p style=\"text-align: center;\" data-vmark=\"44e7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/287a2c88-1d8c-4061-ab3b-43ca4fe75cf2.png\" w=\"1440\" h=\"810\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"f803\"></p><p style=\"text-align: center;\" data-vmark=\"7e6e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b5684936-ab7b-4c5a-b89a-4c22bd59d445.png\" w=\"1440\" h=\"1428\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"d9b3\"></p><p style=\"text-align: center;\" data-vmark=\"4f46\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/69c23bb3-8ddb-40bb-a162-7a1ee040e8f9.png\" w=\"1440\" h=\"768\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"2881\"></p><p data-vmark=\"516a\">除了限定版主机，任天堂还公布了《黄昏血族》收藏版，其中包含一款原创手办，游戏则通过游戏密钥卡（Game-Key Card）形式提供。</p><p data-vmark=\"b6d3\">此外，任天堂还计划于 2027 年推出名为 Pteromus, Keeper of the House of Night 的 amiibo 配件，但具体售价、发售日期以及 amiibo 在游戏中的功能尚未公布。</p><p style=\"text-align: center;\" data-vmark=\"1b23\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0863f69c-2ff1-4225-897c-6b4e4d00fa73.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"808\" data-vmark=\"652c\" data-weibo=\"4\" class=\"no-alt-img\"></p><p data-vmark=\"facc\">《黄昏血族》原计划于 2026 年内发售，后调整至 2027 年 3 月 18 日。开发团队表示需要根据此前 8 月进行的网络测试结果，进一步调整游戏规则和平衡性。</p><p data-vmark=\"7312\">《黄昏血族》是一款在线 PvPvE 多人游戏，最多支持 8 名玩家同场参与对战。玩家将扮演名为 Bloodsworn 的超人类战士。游戏由曾执导《黑暗之魂》系列和《艾尔登法环》的宫崎英高担任导演，为 Nintendo Switch 2 独占作品。</p><p data-vmark=\"7fb0\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"8224\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/278.htm\">Switch 2 独占〈黄昏血族〉游戏新预告放出，2027 年 3 月 18 日发行</a>》</p></li><li><p data-vmark=\"5adc\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/019/788.htm\">FS 社旗下 Switch 2 独占游戏〈黄昏血族〉跳票，2027 年发售</a>》</p></li><li><p data-vmark=\"2eaa\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/993/307.htm\">宫崎英高确认〈黄昏血族〉游戏将包含匹配机制，保护新手免受高手虐菜</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/744.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/744.htm"
+    },
+    {
+      "id": 7653,
+      "title": "SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音",
+      "summary": "IT之家 12 月 11 日消息，据《华尔街日报》今日报道，SpaceX 旗下 AI 部门 SpaceXSI 计划在美国密西西比州南黑文市、为 Colossus 数据中心供电的发电厂周围建造高 64 英尺（约 19.5 米，约六层楼） 的隔音墙，以缓解周边居民的噪音投诉。 报道称，南黑文市市长 Darren Musselwhite 表示，这面墙可能是密西西比州德索托县有史以来最大的墙体，预计 2027 年 1 月底前投入使用。 除建墙外，公司还计划削减临时燃气轮机数量：11 ",
+      "content": "<p data-vmark=\"205a\">IT之家 12 月 11 日消息，据《华尔街日报》今日报道，SpaceX 旗下 AI 部门 SpaceXSI 计划在美国密西西比州南黑文市、为 Colossus 数据中心供电的发电厂周围建造高 <strong>64 英尺（约 19.5 米，约六层楼）</strong> 的隔音墙，以缓解周边居民的噪音投诉。</p><p data-vmark=\"3303\">报道称，南黑文市市长 Darren Musselwhite 表示，这面墙可能是密西西比州德索托县有史以来最大的墙体，预计 2027 年 1 月底前投入使用。</p><p style=\"text-align: center;\" data-vmark=\"cb51\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c32271be-6140-4d87-b4d0-3e6fdc22ef3c.png\" w=\"849\" h=\"513\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"6d12\"></p><p data-vmark=\"ec3f\">除建墙外，公司还计划削减临时燃气轮机数量：11 月 30 日现场有 45 台，计划先降至 21 台，12 月底降至 12 台。据市长介绍，SpaceXSI 将从田纳西河谷管理局（TVA）获得至多 1GW 供电，全部 69 台临时轮机将于 2027 年 7 月前拆除。</p><p data-vmark=\"17c4\">据报道，附近居民 Jason Haley 已就噪音问题提起诉讼，称一年多来持续的噪音如同“折磨”，“你会以为有架飞机即将降落，但它永远不会降落”。他本人并不相信隔音墙能够起效。</p><p data-vmark=\"bb21\">IT 之家注意到，SpaceXSI 8 月曾表示，公司已投入数百万美元用于建设隔音墙、安装消声器以及配备先进降噪技术的新一代涡轮机，并否认发电厂和数据中心构成公共滋扰。</p>",
+      "link": "https://www.ithome.com/1/040/736.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/736.htm"
+    },
+    {
+      "id": 7654,
+      "title": "英特尔发布 32.0.101.9261 WHQL 显卡驱动更新",
+      "summary": "IT之家 12 月 11 日消息，英特尔 Graphics Software 32.0.101.9261 WHQL 认证版显卡驱动（适用于 Arc）今日发布，为英特尔锐炫 B 系列、A 系列独立显卡以及酷睿 Ultra 内置核显提供游戏支持与多项问题修复。 新游戏支持与性能优化 新增对《流放之路 2》（DX12）的 Game On 驱动支持 新增对《白银之城》（DX12）的 Game On 驱动支持 问题修复 《Stalzone》（OpenGL）在教程结束后出现应用程序崩溃（",
+      "content": "<p data-vmark=\"0000\">IT之家 12 月 11 日消息，<a href=\"https://www.intel.com/content/www/us/en/download/785597/934965/intel-arc-graphics-windows.html\" target=\"_blank\">英特尔 Graphics Software 32.0.101.9261 WHQL 认证版显卡驱动</a>（适用于 Arc）今日发布，为英特尔锐炫 B 系列、A 系列独立显卡以及酷睿 Ultra 内置核显提供游戏支持与多项问题修复。</p><p style=\"text-align: center;\" data-vmark=\"afe8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5d081578-fb1e-40c7-a204-c690773646bd.png\" w=\"1011\" h=\"423\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"4ff4\"></p><h2 data-vmark=\"8435\"><strong>新游戏支持与性能优化</strong></h2><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"4935\">新增对《流放之路 2》（DX12）的 Game On 驱动支持</p></li><li><p data-vmark=\"2ee1\">新增对《白银之城》（DX12）的 Game On 驱动支持</p></li></ul><h2 data-vmark=\"00ab\"><strong>问题修复</strong></h2><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"5440\">《Stalzone》（OpenGL）在教程结束后出现应用程序崩溃（覆盖酷睿 Ultra 1/2/3 系列核显、锐炫 B 系列及 A 系列产品）</p></li><li><p data-vmark=\"49bd\">《魔兽世界经典怀旧服》（DX12）与《魔兽世界：巨龙时代》（DX12）启用光线追踪后出现树木阴影闪烁（覆盖酷睿 Ultra 1/2/3 系列核显、锐炫 B 系列产品）</p></li><li><p data-vmark=\"5aef\">《EA SPORTS FC 27》（DX12）在部分酷睿 2 系列平台上出现应用程序崩溃</p></li><li><p data-vmark=\"65b3\">《NBA 2K26》（DX12）首次启动时出现应用程序崩溃</p></li><li><p data-vmark=\"3e0e\">英特尔显卡控制中心性能调优页的风扇与温度调节目标转速未按预期修改风扇速度</p></li><li><p data-vmark=\"ec3a\">英特尔显卡控制中心性能页部分指标显示数值不正确</p></li></ul><h2 data-vmark=\"dd7d\"><strong>已知问题</strong></h2><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"67bd\">《霍格沃茨之遗》（DX12）在酷睿 Ultra 3 系列核显上，启用 XeFG 且光线追踪设为高时加载游戏会崩溃</p></li><li><p data-vmark=\"1d9c\">《四海兄弟：故乡》（DX12）在酷睿 Ultra 3 系列核显上游戏过程中可能崩溃</p></li><li><p data-vmark=\"2192\">《无人深空》（Vulkan）在酷睿 Ultra 3 系列核显上加载游戏时可能崩溃</p></li><li><p data-vmark=\"3923\">《流放之路 2》（DX12）在多平台上可交互对象高亮显示存在画面损坏</p></li><li><p data-vmark=\"2ecf\">Procyon AI 图像生成基准测试在酷睿 Ultra 1/2/3 系列核显上可能输出空白图像</p></li><li><p data-vmark=\"6ce5\">《Arena Breakout Infinite》（DX12）在锐炫 A/B 系列产品上开启地形曲面细分时可能崩溃</p></li><li><p data-vmark=\"c703\">《堡垒之夜》（DX12）在锐炫 B 系列及酷睿 Ultra 2 系列核显上地图部分区域纹理缺失</p></li><li><p data-vmark=\"889a\">PugetBench for DaVinci Resolve Studio 在锐炫 A/B 系列产品上运行基准测试时可能间歇性崩溃，官方建议将超时滑块调至 1500 秒或以上</p></li><li><p data-vmark=\"0981\">英特尔显卡控制中心共享 GPU 内存覆盖值可能无法反映实际分配给 GPU 的共享内存数值</p></li><li><p data-vmark=\"0313\">英特尔显卡控制中心克隆显示模式下，显示设置页可能显示错误的显示器数量</p></li></ul><p data-vmark=\"0005\">该驱动为 WHQL 正式认证版本，支持 Windows 10 及 Windows 11 系统，覆盖锐炫 A 系列（Alchemist）、锐炫 B 系列（Battlemage）独立显卡，以及搭载锐炫核显的酷睿 Ultra 1/2/3 系列处理器（Meteor Lake、Lunar Lake、Arrow Lake 等平台）。</p><p data-vmark=\"10e2\">驱动包还包含英特尔 Media SDK Runtime 21.0.1.35、oneVPL GPU Runtime 21.0.2.17、Vulkan 3 Runtime 安装器等组件。</p>",
+      "link": "https://www.ithome.com/1/040/728.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/728.htm"
+    },
+    {
+      "id": 7655,
+      "title": "NAND 闪存价格持续下跌，三星、SK 海力士、美光考虑削减资本支出",
+      "summary": "IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。 这一担忧已经反映在现货市场价格上。TrendForce 数据显示，截至 12 月 7 日当周，512Gb TLC NAND Flash 晶圆现货均价降至 10.069 美元，单周跌幅达到 20.46%。 TrendForce",
+      "content": "<p data-vmark=\"731b\">IT之家 12 月 11 日消息，据 @jukan05 援引摩根士丹利最新研究报告，随着 NAND Flash 闪存市场价格持续下跌，三星、SK 海力士、美光等主要存储厂商正在考虑削减资本支出（CapEx），并重新评估产能扩张计划以避免未来市场供应过剩。</p><p data-vmark=\"66b0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/be65cf37-d1de-42c7-975b-d36ed3e3ef68.jpg\" w=\"891\" h=\"873\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"8c3d\"></p><p data-vmark=\"5902\">这一担忧已经反映在现货市场价格上。TrendForce 数据显示，截至 12 月 7 日当周，512Gb TLC NAND Flash 晶圆现货均价降至 10.069 美元，单周跌幅达到 20.46%。</p><p data-vmark=\"2784\">TrendForce 将此轮下跌归因于终端需求疲软、库存偏高，以及贸易商和模组厂商为缓解资金压力而集中抛售库存。该机构认为，短期内 NAND 现货价格下行趋势仍难以稳定。</p><p data-vmark=\"0eaf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/22fcf64e-baae-4eeb-a3c4-f83022ddc7a7.jpg\" w=\"1311\" h=\"746\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"41cc\"></p><p data-vmark=\"735a\">与韩国厂商考虑收缩投资形成对比的是，中国厂商仍在推进大规模扩产计划。</p><p data-vmark=\"e568\">市场研究机构 Omdia 预计，长江存储 2027 年第四季度的 NAND Flash 晶圆投入量将达到 66.6 万片，较 2026 年第一季度的 34.5 万片接近翻倍。</p><p data-vmark=\"65db\">相比之下，SK 海力士（包括 Solidigm）预计到 2027 年底每季度投入的 NAND Flash 晶圆约为 45 万片，低于 2024 年第一季度约 52.5 万片的水平。</p><p data-vmark=\"1859\">按照 Omdia 的预测，长江存储届时的季度晶圆投入量将超过 SK 海力士。长江存储新增产能释放后，铠侠（Kioxia）等存储厂商也可能受到影响，全球 NAND Flash 市场价格和竞争格局或将面临进一步变化。</p><p data-vmark=\"0877\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"0c66\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/034/951.htm\">Counterpoint：今年 Q3 全球 NAND 闪存营收环比增 23% 创新高，三星领跑</a>》</p></li><li><p data-vmark=\"8fee\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/029/510.htm\">TrendForce 预测：2027Q1 起 NAND 闪存合约价格将转向下跌</a>》</p></li><li><p data-vmark=\"a708\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/028/814.htm\">TrendForce 预测：NAND 价格 2027Q2 有望下跌，通用 DRAM 价格仍维持上行</a>》</p></li><li><p data-vmark=\"4dc1\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/037/270.htm\">Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%</a>》</p></li><li><p data-vmark=\"5164\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/757.htm\">CounterPoint：第三季度全球 NAND 市场三星以 28% 份额居首，铠侠超越美光跃居第三</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/734.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/734.htm"
+    },
+    {
+      "id": 7656,
+      "title": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
+      "summary": "IT之家 12 月 11 日消息，阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0，而是先推出 Seedance 2.6，依旧提升了长视频生成能力，对标 HappyWan 主打的 45 秒单次生成。 IT之家注意到，AI 视频生成模型 HappyWan 支持单次原生生成最长 45 秒的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 ",
+      "content": "<p data-vmark=\"7731\">IT之家 12 月 11 日消息，阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0，<strong>而是先推出 Seedance 2.6</strong>，依旧提升了长视频生成能力，对标 HappyWan 主打的 45 秒单次生成。</p><p data-vmark=\"0530\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ed2b9776-f494-42c3-a7a3-db889126e82d.png\" w=\"1022\" h=\"600\" data-weibo=\"0\" data-vmark=\"3992\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"5df4\">IT之家注意到，AI 视频生成模型 HappyWan 支持单次原生生成<strong>最长 45 秒</strong>的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 0.3 元，按 45 秒计算一段成片仅需 13.5 元起。目前，HappyWan 已在官网、千问 AI 平台、千问办公、千问 App、LibTV 以及 Flova 等平台上线。</p><p data-vmark=\"c8d9\">此前有消息称，火山引擎曾告知客户，若参与首发 HappyWan，将有可能失去后续 Seedance 新版本的首发权和优惠折扣，一位匿名的创作平台人士称，已经收到火山引擎相关通知。</p><p data-vmark=\"37f0\">12 月 10 日，火山引擎相关负责人回应蓝鲸科技表示，公司没有向客户发布此通知。<strong>Seedance 3.0 模型面向客户的 API 服务将在统一时间上线开放</strong>，没有首发权，也没有优惠折扣计划。</p>",
+      "link": "https://www.ithome.com/1/040/731.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/731.htm"
+    },
+    {
+      "id": 7657,
+      "title": "微软 .NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒",
+      "summary": "IT之家 12 月 11 日消息，微软 .NET Framework 高危远程代码执行漏洞 CVE-2026-142748（又称 NemesIIS）已出现实际攻击活动，未经身份验证的攻击者可通过发送特制 HTTP 请求，在目标服务器执行任意代码。 国家信息安全漏洞共享平台（CNVD）已收录该漏洞，提醒受影响单位立即升级至微软发布的安全版本。由于漏洞技术细节和概念验证程序（PoC）已经公开，相关服务器面临进一步攻击风险。 根据安全公告 CNTA-2026-0009，CNVD 于",
+      "content": "<p data-vmark=\"c430\">IT之家 12 月 11 日消息，微软 .NET Framework 高危远程代码执行漏洞 CVE-2026-142748（又称 NemesIIS）已出现实际攻击活动，未经身份验证的攻击者可通过发送特制 HTTP 请求，在目标服务器执行任意代码。</p><p data-vmark=\"4da2\">国家信息安全漏洞共享平台（CNVD）已收录该漏洞，提醒受影响单位立即升级至微软发布的安全版本。由于漏洞技术细节和概念验证程序（PoC）已经公开，相关服务器面临进一步攻击风险。</p><p data-vmark=\"dc28\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ef530a99-4d2b-41f7-acc4-1daa98300227.jpg\" w=\"650\" h=\"300\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"403d\"></p><p data-vmark=\"e78b\">根据安全公告 CNTA-2026-0009，CNVD 于 2026 年 12 月 9 日收录该漏洞，编号为 CNVD-2026-50953，对应 CVE-2026-142748。该漏洞综合评级为高危，影响微软 .NET Framework 及基于传统 <span class=\"link-text-start-with-http\">ASP.NET</span> 框架构建的 Web 应用程序。</p><p data-vmark=\"37ce\">微软于当地时间 12 月 8 日发布安全更新修复该漏洞。根据微软官方技术说明，攻击者可利用 <span class=\"link-text-start-with-http\">ASP.NET</span> 动态编译过程中的代码注入缺陷，通过构造特殊 HTTP 请求，在无需账号和密码的情况下实现远程代码执行，权限范围为受影响 Web 应用程序的运行权限。</p><p data-vmark=\"cd7b\">漏洞成因与 <span class=\"link-text-start-with-http\">ASP.NET</span> 处理请求路径规范化、URL 重写及运行时动态编译时的逻辑缺陷有关。攻击者可以构造特殊 HTTP 请求，绕过前置安全校验，并利用动态生成程序源代码时缺少必要路径转义处理的问题，将恶意代码注入编译过程，最终以 Web 应用程序权限在服务器执行代码。</p><p data-vmark=\"c352\">据欧盟网络安全应急响应团队（CERT-EU）12 月 9 日发布的安全公告，微软最初披露漏洞时尚未确认存在实际利用活动，但此后漏洞研究机构 Searchlight Cyber 报告称，网络上已经出现公开 PoC，GreyNoise 也监测到了真实环境中的漏洞利用活动。美国网络安全和基础设施安全局（CISA）已于 12 月 9 日将该漏洞加入已知遭利用漏洞目录（KEV）。</p><p data-vmark=\"705e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c4a9199f-37cc-46ee-8cca-0fde7166e1e0.png\" w=\"1440\" h=\"920\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"bd17\"></p><p data-vmark=\"26e5\">此次漏洞主要影响运行传统 <span class=\"link-text-start-with-http\">ASP.NET</span> 应用程序的 .NET Framework 环境，涉及 .NET Framework 3.5、4.6.2、4.7、4.7.1、4.7.2、4.8 和 4.8.1 等版本，具体受影响范围取决于 Windows 操作系统版本及对应的 .NET Framework 服务分支。采用 <span class=\"link-text-start-with-http\">ASP.NET</span> Core、.NET Core 和 .NET 5 及更高版本的应用程序不受此次漏洞影响。</p><p data-vmark=\"630a\">IT之家提醒，受影响范围并不局限于企业自行开发的网站。Microsoft Exchange Server（OWA）、Microsoft SharePoint、WSUS、RD Web Access、AD FS、Citrix StoreFront 等采用传统 <span class=\"link-text-start-with-http\">ASP.NET</span> 技术的服务，以及其他基于 <span class=\"link-text-start-with-http\">ASP.NET</span> Web Forms 的业务系统，也需要排查底层运行环境是否受到影响。</p><p data-vmark=\"4e61\">根据 CNVD 公布的版本信息，部分修复版本包括：.NET Framework 3.5（Windows 10 1607、Windows Server 2016 分支）升级至 2.0.50727.8990 或更高版本；Windows 10 1809、Windows Server 2019 分支升级至 2.0.50727.9077 或更高版本；Windows 10 21H2/22H2、Windows 11 23H2/24H2/25H2/26H2 及 Windows Server 2022/2025 等对应分支升级至 2.0.50727.9192 或更高版本。其他 .NET Framework 版本也需要根据对应操作系统分支安装修复更新。</p><p data-vmark=\"63a4\">微软已通过 12 月 8 日发布的 .NET Framework 累积更新修复漏洞。微软官方更新说明确认，本次更新包含针对 CVE-2026-142748 的安全修复，并建议用户为运行 <span class=\"link-text-start-with-http\">ASP.NET</span> 应用程序的服务器安装最新安全更新，完成后重启系统。</p><p data-vmark=\"f5dd\">CNVD 建议相关单位立即开展资产排查，重点检查对互联网开放的 IIS 服务器及运行传统 <span class=\"link-text-start-with-http\">ASP.NET</span> 应用程序的业务系统，按照 Windows 操作系统和 .NET Framework 版本安装对应补丁。对于使用第三方 <span class=\"link-text-start-with-http\">ASP.NET</span> 应用程序的单位，还应确认相关软件是否需要同步升级。</p><p data-vmark=\"1b3a\"><span class=\"referenceTitle\">参考资料：</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"3045\">《<a href=\"https://www.cnvd.org.cn/webinfo/show/13011\" target=\"_blank\">关于 Microsoft .NET Framework 存在远程代码执行漏洞的安全公告</a>》</p></li><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"b8f1\">《<a href=\"https://learn.microsoft.com/zh-cn/dotnet/framework/release-notes/2026/12-08-december-cumulative-update\" target=\"_blank\">December 2026 cumulative update - .NET Framework | Microsoft Learn</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/723.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/723.htm"
+    },
+    {
+      "id": 7658,
+      "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+      "summary": "IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315，质量仅 887.5g，厚度仅 14.85mm。 Epoch Air 14 SE 拥有淡金色镁合金机身，板载 55Whr 电池，支持 22W 性能释放；集成 12GB LPDDR5X-7467 内存，拥有 512GB PCIe Gen3 ×4 存储；无线网卡为支持 Wi-Fi 6 (160MHz) 和 BT",
+      "content": "<p data-vmark=\"bab0\">IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315，<strong>质量仅 887.5g</strong>，<strong>厚度仅 14.85mm</strong>。</p><p data-vmark=\"3b4e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7d6b2ba1-c1b3-4315-b6ec-f3b4aa0e2ef6.jpg\" w=\"960\" h=\"540\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"3f86\"></p><p data-vmark=\"15ca\">Epoch Air 14 SE 拥有淡金色<strong>镁合金机身</strong>，板载 55Whr 电池，支持 22W 性能释放；集成 12GB LPDDR5X-7467 内存，拥有 512GB PCIe Gen3 ×4 存储；无线网卡为支持 Wi-Fi 6 (160MHz) 和 BT 5.2 的瑞昱 RTL8852BE。</p><p data-vmark=\"9d51\">比较可惜的是，其搭载的 14\" 1920×1200 60Hz 300nits 屏幕色域仅有 60% NTSC。考虑到 72% NTSC 大致与 100% sRGB 相当，<strong>这款显示面板委实算不上“高色域”</strong>。</p><p data-vmark=\"80af\">该轻薄本提供 2 个 USB-A 5Gbps、1 个 USB-C 5Gbps（全功能）、1 个 USB-A 480Mbps、1 个 USB-C 480Mbps、1 个 HDMI 2.0、1 个二合一 3.5mm 音频插孔；提供 1.2mm 键程键盘、5.5\" 触控板；集成双 2W 扬声器、FHD 摄像头。</p>",
+      "link": "https://www.ithome.com/1/040/691.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/691.htm"
+    },
+    {
+      "id": 7659,
+      "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
+      "summary": "IT之家 12 月 11 日消息，大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。 该芯片系列命名为 Lambda 51°，将经过设计以满足集团的特定车辆需求。 大众汽车集团将不再针对标准芯片进行软件适配，而是专门为其软件设计芯片，从而在集团整个车系产品中实现更好的性能、更丰富的功能。 这些芯片的研发工作将集中安排在德国德累斯顿的 Transparent Factory 透明工厂，随着该工厂迎来成立 25 周年，它将承担一项新的职能。 Tran",
+      "content": "<p data-vmark=\"4802\">IT之家 12 月 11 日消息，大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。</p><p data-vmark=\"1539\">该芯片系列命名为 <strong>Lambda 51°</strong>，将经过设计以满足集团的特定车辆需求。</p><p data-vmark=\"d388\"><strong>大众汽车集团将不再针对标准芯片进行软件适配</strong>，而是专门为其软件设计芯片，从而在集团整个车系产品中实现更好的性能、更丰富的功能。</p><p style=\"text-align: center;\" data-vmark=\"f119\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/18ea4635-b3f8-4d90-a3d1-9c04ed492022.jpg\" w=\"739\" h=\"953\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\"  data-vmark=\"5b2e\"></p><p data-vmark=\"c06c\">这些芯片的研发工作将集中安排在德国德累斯顿的 Transparent Factory 透明工厂，随着该工厂迎来成立 25 周年，它将承担一项新的职能。</p><p data-vmark=\"0437\">Transparent Factory 透明工厂将新建一个创新园区。芯片研发将在该园区内进行，并可能扩展至原型制作环节，<strong>而制造环节则由外部负责</strong>。透明工厂还将继续接待访客、举办商业活动，并成为大众汽车在德国的第二大车辆交接中心。</p><p data-vmark=\"57e0\">Lambda 51° 名称中的 Lambda（λ）代表光的波长，而 51 则指德累斯顿地理纬度为北纬 51°。</p><p data-vmark=\"2217\">大众汽车集团还表示，芯片项目建立在与合作伙伴的良好合作基础上，例如与 Rivian 的 RV Tech 就车辆架构和软件开展合作，<strong>以及与地平线就高度自动驾驶领域开展合作，其中包括针对中国市场的芯片开发工作</strong>。Lambda 51° 则进一步丰富了在中国现有的 SoC 开发活动。</p><p data-vmark=\"a908\">IT之家从公告获悉，该项目将重点关注用于高级驾驶辅助系统、信息娱乐、远程信息和 AI 应用的精选可复用模块，<strong>首批配备这些芯片的车辆预计将在 2030 年代上半叶投入使用</strong>。</p>",
+      "link": "https://www.ithome.com/1/040/689.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/689.htm"
+    },
+    {
+      "id": 7660,
+      "title": "华为智慧屏支持苹果 iOS 一键投屏，新增光影画框和艺术廊边框编辑、嵌入式专项调音等功能",
+      "summary": "IT之家 12 月 11 日消息，华为官方今日发文，宣布近期针对多款智慧屏机型推送了包含 iOS 设备快捷投屏、光影画框和嵌入式专项调音等在内的多项新功能及体验优化。 在投屏方面，本次更新新增了对 iOS 设备的快捷投屏支持。用户安装“小柚投屏”应用后，可通过 iOS 设备控制中心里的“屏幕镜像”功能实现一键投屏。 照片墙新增光影画框，边框支持自定义为拍立得样式；艺术廊同步新增边框编辑功能，提供多款风格边框供用户挑选，以便个性化展示图片。 语音功能方面，呼叫小艺设置定时关机功",
+      "content": "<p data-vmark=\"5607\">IT之家 12 月 11 日消息，华为官方今日发文，宣布近期针对多款智慧屏机型推送了包含 iOS 设备快捷投屏、光影画框和嵌入式专项调音等在内的多项新功能及体验优化。</p><p data-vmark=\"a479\">在投屏方面，本次更新新增了对 iOS 设备的快捷投屏支持。用户安装“小柚投屏”应用后，可通过 iOS 设备控制中心里的“屏幕镜像”功能实现一键投屏。</p><p data-vmark=\"f62d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e0f9e909-dce5-4c4b-8834-ac9366e74ca4.png\" w=\"1440\" h=\"12492\" data-weibo=\"0\" data-vmark=\"3f7d\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"3698\">照片墙新增光影画框，边框支持自定义为拍立得样式；艺术廊同步新增边框编辑功能，提供多款风格边框供用户挑选，以便个性化展示图片。</p><p data-vmark=\"6b8b\">语音功能方面，呼叫小艺设置定时关机功能得到优化。用户唤醒小艺并说出“两分钟后关机”，智慧屏将在指定时间自动关机。</p><p data-vmark=\"e39f\">本次更新还新增了嵌入式安装专项调音模式，针对嵌入式安装场景改善音质表现。此外，系统支持绑定插入式微型机顶盒，并可通过智慧屏遥控器操控电视盒子、游戏机等外接设备。</p><p data-vmark=\"0707\">外接设备操控功能需在智慧屏和外接设备上均开启 CEC 控制开关（IT之家注：CEC 即消费电子控制，允许用户用一个遥控器控制通过 HDMI 连接的多台设备）。</p><p data-vmark=\"19d5\">性能方面，此次更新提升了整机可用内存，并优化了预加载机制，使开机及日常操作更为流畅。系统会通过手动检查或待机自动更新的方式向兼容机型推送。</p><p data-vmark=\"01e4\">此次升级覆盖华为智慧屏 S7、Vision 智慧屏 6 SE 系列、Vision 智慧屏 5 Pro 系列、V5 Max 110、智慧屏 5 及 Vision 智慧屏 5 等多款机型。不同机型对应的软件版本号有所区别，如部分机型升级至 4.3.0.260SP2 及以上，另一部分则为 4.3.0.260SP1 及以上。</p>",
+      "link": "https://www.ithome.com/1/040/682.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/682.htm"
+    },
+    {
+      "id": 7661,
+      "title": "微软承认 Win11 更新引发 Windows Hello 故障：面部识别、指纹和 PIN 码均受影响",
+      "summary": "IT之家 12 月 11 日消息，根据微软向 Microsoft 365 客户发送的服务运行状况通知（编号 MO1587500），2026 年 12 月 Windows 安全更新 KB5135566 发布后，部分 Windows 11 设备出现 Windows Hello 身份验证故障，用户可能无法通过面部识别、指纹或 PIN 码登录系统。 此次问题主要影响通过 Microsoft Intune 管理、且启用了 EnableESSwithSupportedPeripheral",
+      "content": "<p data-vmark=\"30e0\">IT之家 12 月 11 日消息，根据微软向 Microsoft 365 客户发送的服务运行状况通知（编号 MO1587500），2026 年 12 月 Windows 安全更新 KB5135566 发布后，部分 Windows 11 设备出现 Windows Hello 身份验证故障，用户可能无法通过面部识别、指纹或 PIN 码登录系统。</p><p data-vmark=\"35f0\">此次问题主要影响通过 Microsoft Intune 管理、且启用了 <code>EnableESSwithSupportedPeripherals</code> 策略的 Windows 11 设备，并非所有安装 KB5135566 的用户都会受到影响。目前微软正在调查问题，并针对受影响用户测试临时解决方案，正式修复补丁尚未公布。</p><p data-vmark=\"b31c\">微软表示，问题与近期 Windows 增强型登录安全（Enhanced Sign-in Security，ESS）要求更新有关。此次调整导致部分此前受支持的生物识别设备无法正常完成身份验证，影响方式包括面部识别、指纹识别和 PIN 码登录。</p><p data-vmark=\"363b\">IT之家注：Windows Hello 是 Windows 内置的无密码身份验证功能，支持通过面部识别、指纹和 PIN 码登录。此次故障可能影响企业设备的日常登录，尤其是依赖外接生物识别设备进行身份验证的用户。</p><p data-vmark=\"d1fc\">微软正在部分受影响用户中验证一种临时解决方案，并表示将在正式修复方案完成前继续推进相关测试。目前尚未公布正式修复时间，也没有确认是否会通过独立补丁解决。</p><p data-vmark=\"353b\">微软官方支持文档显示，KB5135566 于 12 月 8 日发布，适用于 Windows 11 26H2、25H2，以及企业版和教育版 24H2。</p><p data-vmark=\"0aeb\">除了 Windows Hello 之外，该更新还导致部分设备蓝牙免提通话功能异常，部分用户虽然能够正常连接蓝牙设备，却无法通过相关应用拨打或接听电话。微软已表示正在处理这一问题，计划通过后续 Windows 更新修复。</p><p data-vmark=\"3019\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"f826\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/177.htm\">微软承认 Win11 更新引发蓝牙问题：无法正常拨打和接听电话，正着手修复</a>》</p></li><li><p data-vmark=\"cdd5\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/032/421.htm\">部分第三方产品不兼容 11 月微软 Win11 更新，导致身份验证故障</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/680.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/680.htm"
+    },
+    {
+      "id": 7662,
+      "title": "消息称英特尔计划于 \"Razor Lake\" 世代导入 Wi-Fi 8 支持，\"AX\" 变体首发",
+      "summary": "IT之家 12 月 11 日消息，X 平台消息人士 @jaykihn0 北京时间本月 9 日表示，Intel（英特尔）计划于 \"Razor Lake\" 世代将 Wi-Fi 8 (802.11bn) 无线连接作为平台新特性导入，而 \"Razor Lake AX\" 将是首发产品。 Wi-Fi 8 (802.11bn) 生态系统目前仍处于构建的早期阶段，尚未实现标准定案，目前的已有产品均基于预发布的草案。待到 \"Razor Lake\" 面世时，该生态的成熟度将进一步提速，英特尔预计",
+      "content": "<p data-vmark=\"88a0\">IT之家 12 月 11 日消息，X 平台消息人士 @jaykihn0 北京时间本月 9 日表示，Intel（英特尔）<strong>计划于 \"Razor Lake\" 世代将 Wi-Fi 8 (802.11bn) 无线连接作为平台新特性导入</strong>，而 \"Razor Lake AX\" 将是首发产品。</p><p data-vmark=\"2d5d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6213632d-5fea-49d6-8753-8018bfc4d0f6.jpg\" w=\"600\" h=\"450\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"22bd\" ></p><p data-vmark=\"b13d\">Wi-Fi 8 (802.11bn) 生态系统目前仍处于构建的早期阶段，<strong>尚未实现标准定案</strong>，目前的已有产品均基于预发布的草案。待到 \"Razor Lake\" 面世时，该生态的成熟度将进一步提速，英特尔预计也将推出自家的 Wi-Fi 8 无线网卡。</p><p data-vmark=\"cbdf\">值得注意的是，英特尔在 Wi-Fi 7 世代引入了新的 CNVio3 无线网卡接口。考虑到 Wi-Fi 7 → Wi-Fi 8 的改进主要体现在可靠性上，这一系统接口是否需要再次更新仍存疑。</p>",
+      "link": "https://www.ithome.com/1/040/655.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/655.htm"
+    },
+    {
+      "id": 7663,
+      "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+      "summary": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力，Radeon AI PRO R9700 专业显卡在视频、图片、音乐生成上都实现了大幅提速。 ComfyUI 在今年 9 月发布了 0.37.0 版本，11 月更新的 0.44.2 引入了 ComfyKitchen Attention 注意力后端，受支持的工作流可受益于 AMD 的 INT8 GEMM 优化。即",
+      "content": "<p data-vmark=\"fd13\">IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力，<strong>Radeon AI PRO R9700 专业显卡在视频、图片、音乐生成上都实现了大幅提速</strong>。</p><p data-vmark=\"d7f3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/728f1f4f-d64c-43ec-8d6c-10ddecbd43d1.png\" w=\"1200\" h=\"675\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"55ee\"></p><p data-vmark=\"038e\">ComfyUI 在今年 9 月发布了 0.37.0 版本，11 月更新的 0.44.2 引入了 ComfyKitchen Attention 注意力后端，<strong>受支持的工作流可受益于 AMD 的 INT8 GEMM 优化</strong>。即使 ComfyUI 使用其默认注意力机制实现，这些优化也能带来显著的性能提升。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"587f\"><strong>视频生成</strong>：对于 MiniMax H3 模型，Radeon AI PRO R9700 的视频生成用时从 5 分 20 秒缩短至 2 分 54 秒，提速幅度达 84%；</p></li><li><p data-vmark=\"62d7\"><strong>图片生成</strong>：该显卡在 Ideogram V4、Z Image Turbo、Qwen Image 2.1、Krea 2 上分别实现了 66%、40%、37%、32% 的生成速率改进；</p></li><li><p data-vmark=\"ae48\"><strong>音乐生成</strong>：该显卡在 Stable Music 3 中生成提速 54%，而 YuE2 Frontier Music 上的提升则有 13%。</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/622.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/622.htm"
+    },
+    {
+      "id": 7664,
+      "title": "消息称中国移动成立星地互联事业部，系三大运营商首个",
+      "summary": "IT之家 12 月 11 日消息，据 C114 通信网今日报道，继年初设立算力专项办公室、数智事业部之后，业内人士透露，中国移动近期在集团层面新设“星地互联事业部”，成为三大运营商中首个在集团总部专门设立的卫星互联网独立机构。 报道提到，新设立的星地互联事业部，定位是业务管理与统筹部门，统一规划集团星地融合整体业务，相当于在集团总部补上了顶层统筹的一环。 中国移动在星地融合领域此前由多方分头推进：研究院负责技术预研，控股公司国电高科承担商业化运营，各省公司推动行业落地。新设事",
+      "content": "<p data-vmark=\"634d\">IT之家 12 月 11 日消息，据 C114 通信网今日报道，继年初设立算力专项办公室、数智事业部之后，业内人士透露，中国移动近期在集团层面新设“星地互联事业部”，成为<strong>三大运营商中首个</strong>在集团总部专门设立的卫星互联网独立机构。</p><p data-vmark=\"b779\">报道提到，新设立的星地互联事业部，定位是业务管理与统筹部门，<strong>统一规划集团星地融合整体业务</strong>，相当于在集团总部补上了顶层统筹的一环。</p><p data-vmark=\"b81e\">中国移动在星地融合领域此前由多方分头推进：研究院负责技术预研，控股公司国电高科承担商业化运营，各省公司推动行业落地。新设事业部的用意，是把产品体系、行业方案与生态合作节奏收拢到集团层面统筹。</p><p data-vmark=\"647b\">IT之家注意到，中国移动今年 7 月战略入股卫星物联网运营商国电高科，投后持股比例为 39.85%，<strong>成为其最大单一股东</strong>；随后选派中国移动终端公司总经理顾健华、中国移动研究院星地融合技术研究所所长邓伟等进驻。今年年初，中国移动还设立了算力专项办公室与数智事业部。</p>",
+      "link": "https://www.ithome.com/1/040/589.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/589.htm"
+    },
+    {
+      "id": 7665,
+      "title": "惠普正考虑为中国大陆所销售 PC 引入国产内存，未来或扩展至海外市场",
+      "summary": "IT之家 12 月 11 日消息，惠普正考虑在中国大陆市场销售的 PC 中采用中国本土厂商生产的内存，并不排除未来将相关方案扩展至海外其他市场的可能。 随着全球内存供应紧张、价格持续上涨，惠普计划从明年起与内存制造商签订 LTA 协议，并希望通过引入新的供应商保障 PC 产品的内存供应稳定性。 在当地时间 12 月 9 日于美国西雅图举行的 HP Amplify 大会上，惠普全球商用系统、安全及显示解决方案高级副总裁兼部门总裁加甘 · 辛格（Gagan Singh）表示，期待",
+      "content": "<p data-vmark=\"95f1\">IT之家 12 月 11 日消息，惠普正考虑在中国大陆市场销售的 PC 中采用中国本土厂商生产的内存，并不排除未来将相关方案扩展至海外其他市场的可能。</p><p data-vmark=\"1701\">随着全球内存供应紧张、价格持续上涨，惠普计划从明年起与内存制造商签订 LTA 协议，并希望通过引入新的供应商保障 PC 产品的内存供应稳定性。</p><p style=\"text-align: center;\" data-vmark=\"3a71\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dd8431a3-2e9a-4819-8e66-8a3f275a21a1.png?x-bce-process=image/format,f_auto\" w=\"700\" h=\"534\" data-weibo=\"0\" data-vmark=\"60b9\" class=\"no-alt-img\"></p><p data-vmark=\"863f\">在当地时间 12 月 9 日于美国西雅图举行的 HP Amplify 大会上，惠普全球商用系统、安全及显示解决方案高级副总裁兼部门总裁加甘 · 辛格（Gagan Singh）表示，期待内存价格回到几年前水平并不现实。</p><p data-vmark=\"667a\">“从明年起，与内存制造商的交易方式将发生根本性变化，这将有助于缓解此前经历的内存供需波动”。“如果我们还在等待内存价格回到 2020 年至 2022 年的水平，那么那个时代已经过去了。我们目前追求的是价格的稳定性和可预测性。”</p><p data-vmark=\"b5a5\">他表示，惠普还计划推进内存半导体合作伙伴的多元化。中国厂商生产的内存也将纳入采购考量范围，前提是产品必须符合其自身的质量标准。即使采购中国产内存，是否将其应用于中国内需市场的 PC，或是搭载在其他国家销售的产品中，仍需进一步评估。</p><p style=\"text-align: center;\" data-vmark=\"00df\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/7/d6fd27ea-e604-4c65-af52-14b493a155e5.png?x-bce-process=image/format,f_auto/auto-orient,o_1\" w=\"750\" h=\"528\" data-vmark=\"6564\" data-weibo=\"1\" class=\"no-alt-img\"></p><p data-vmark=\"eb0b\">辛格表示，惠普目前追求的是内存价格的稳定性和可预测性，而不是单纯寻找价格最低的供应商。对公司而言，只要内存供应能够保持稳定、产品价格具有可预测性，就有利于 PC 业务的正常运营。</p><p data-vmark=\"49dc\">受内存成本上涨影响，惠普还将继续在入门级 PC 产品中提供 8GB DRAM 配置。目前售价在 599 至 799 美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 4,006 至 5,344 元人民币）</span>的 PC 产品中，8GB 内存配置有所增加。</p><p data-vmark=\"b267\">随着微软继续针对 8GB 内存 PC 推进系统优化，未来一年内，8GB 内存配置可能继续出现在更多笔记本电脑、台式机乃至一体机产品中。</p><p data-vmark=\"6468\">《日经亚洲》在今年 2 月曾报道称，惠普已经开始对长鑫存储的 DRAM 产品进行验证，并考虑在美国以外市场引入相关内存。惠普未立即回应置评请求。此次 HP Amplify 大会披露的计划，进一步反映了惠普为应对内存供应压力而探索多元化采购渠道的动向。</p><p data-vmark=\"39d7\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"9eda\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/985/460.htm\">消息称 PC 大厂惠普、华硕、宏碁已开始使用长鑫内存芯片</a>》</p></li><li><p data-vmark=\"d8da\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/978/303.htm\">苹果联想戴尔惠普优先拿货，曝长鑫存储 DRAM 订单已排至 2027 年底</a>》</p></li><li><p data-vmark=\"6db5\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/909/414.htm\">内存供应危机：三星被曝优先为苹果、联想等四大 PC 巨头供货</a>》</p></li><li><p data-vmark=\"67b3\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/986/176.htm\">消息称长鑫拒绝苹果压价，坚持要求内存采购价不低于三星电子和 SK 海力士</a>》</p></li><li><p data-vmark=\"995a\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/987/678.htm\">消息称苹果正测试长鑫内存芯片，用于 iPhone 和 MacBook</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/040/578.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/040/578.htm"
+    },
+    {
+      "id": 7666,
+      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+      "summary": "We build a dual Intel Arc Pro B70 machine at the Micro Center grand opening in Austin, Texas and show you the system The post Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget appeared first on ServeTheHome.",
+      "content": "<p>We build a dual Intel Arc Pro B70 machine at the Micro Center grand opening in Austin, Texas and show you the system</p>\n<p>The post <a href=\"https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/\">Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=107908"
+    },
+    {
+      "id": 7667,
+      "title": "Intel Arc Pro B70 Review: Fighting For Workstation Inference",
+      "summary": "Today we are taking a loot at Intel's top workstation video card for graphics and AI inference, the Arc Pro B70. With 32GB of VRAM and a hefty Battlemage GPU at its core, this is Intel's fastest AI inference card yet The post Intel Arc Pro ",
+      "content": "<p>Today we are taking a loot at Intel's top workstation video card for graphics and AI inference, the Arc Pro B70. With 32GB of VRAM and a hefty Battlemage GPU at its core, this is Intel's fastest AI inference card yet</p>\n<p>The post <a href=\"https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/\">Intel Arc Pro B70 Review: Fighting For Workstation Inference</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=107418"
+    },
+    {
+      "id": 7668,
+      "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+      "summary": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
+      "content": "<article>\n                                <p>Nvidia is making new moves to prevent chip smuggling and diversion. In notes prepared by embattled CEO Jensen Huang for a closed-door hearing in front of the United States House Intelligence Committee, he wrote that new compliance measures will lead to a policy that means Nvidia will effectively lease, rather than sell, AI systems to regional cloud providers, starting with Vera Rubin. </p><p>\"For regional cloud providers, we plan to adopt an end- to-end compliance business model for delivering NVIDIA AI infrastructure. Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang's statement read.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2131099545027101055\"><p lang=\"en\" dir=\"ltr\">JENSEN HUANG set to say in his opening statement to House Intel committee: \"In the past, I held security clearances. I am working with my team to understand the processes by which they were obtained and maintained.\" https://t.co/MUl2DAFz4S<a href=\"https://twitter.com/cantworkitout/status/2131099545027101055\">December 10, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>Typically, Nvidia sells chips to its customers, who build systems, and Nvidia's role ends there. The new policies will also mean Nvidia will perform physical inspections to make sure its property is where it is expected to be and use software to verify the systems. Cloud providers will need to provide lists of end users and obtain licenses from the US Department of Commerce before giving them remote access.<br /><br />\"Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework,\" Huang wrote, claiming that resellers would not be able to sell equipment that they do not actually own.<br /><br />The <a href=\"https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china\"><em>South China Morning Post</em> reports </a>that Nvidia's actions aren't changing China's position on chip exports, with Chinese foreign ministry spokeswoman Mao Ning claiming that the country needs to rely on its own homegrown innovations. Huang's note also apologizes further for his affair with Alice Huang, a former executive at Megaspeed, for which he resigned from his role as chief executive before returning less than two weeks later. U.S. intelligence officials have <a href=\"https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security\">tied Megaspeed to a chip smuggling operation, </a>and the Department of Commerce <a href=\"https://www.tomshardware.com/tech-industry/us-blacklists-megaspeed-but-leaves-potential-loophole-for-lower-performance-chips-company-at-center-of-jensen-huang-affair-scandal-added-to-entity-list\">added the company to its Entity List</a>. </p><p>This closed-door hearing marks Huang's third time facing Congress in two weeks. The statement also confirms that Huang held security clearances.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "8bTECcECfvvdfS3e8jF9z3"
+    },
+    {
+      "id": 7669,
+      "title": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
+      "summary": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors.",
+      "content": "<article>\n                                <p>Southaven Mayor Darren Musselwhite has revealed during a city meeting that SpaceXSI is planning to construct a wall around the powerplant that supplies power to its Colossus I and II data centers near the border of Tennessee and Mississippi. According to <a href=\"https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3?st=RHHkCZ&amp;reflink=desktopwebshare_permalink\" target=\"_blank\"><em>The Wall Street Journal</em></a>, the proposed wall, which is planned to be constructed by the end of January 2027, will stand 64 feet tall and should help reduce the amount of noise that the facility produces and that affects the neighborhood. Musselwhite said that the project is set to be “the largest wall that’s probably ever been in DeSoto County, Mississippi.” By comparison, the U.S.-Mexico border wall is only 30 feet high at its tallest section, while the Great Wall of China only reaches heights of up to 46 feet. </p><p>Many communities have been complaining about the noise generated by data center projects, especially those that bring their own power supply. Because of this, several sites are facing lawsuits, including <a href=\"https://www.tomshardware.com/tech-industry/data-centers/wisconsin-residents-file-class-action-lawsuit-against-microsofts-worlds-most-powerful-ai-data-center-due-to-data-center-noise-plaintiffs-also-mention-construction-noise-and-extreme-light-pollution-from-usd7-3-billion-facility\">Microsoft’s project in Wisconsin</a> and a data center in Dowagiac, Michigan, which residents say “<a href=\"https://www.tomshardware.com/tech-industry/data-centers/it-sounds-like-someone-set-up-a-vacuum-like-in-your-living-room-michigan-residents-sue-ai-data-center-emitting-noise-24-7-company-fined-for-industrial-noise-ordinance-violations-offers-to-buy-homes-from-residents\">sounds like someone set up a vacuum, like in your living room</a>.” SpaceX itself is facing a potential class-action lawsuit over noise pollution, with the company <a href=\"https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacex-buying-out-418-homes-near-flagship-ai-data-center-but-only-if-they-drop-participation-in-lawsuit-report-claims-the-company-is-targeting-an-entire-neighborhood-but-will-only-buy-from-people-who-dont-pursue-noise-pollution-complaints\">offering buyouts to its residential neighbors</a> provided that they do not join the case.</p><p>The tall barriers would absorb some of the vibrations generated by the various machinery located in the compound and supposedly reduce the noise that residents hear. This, alongside the <a href=\"https://www.tomshardware.com/tech-industry/big-tech/spacexai-says-it-will-remove-all-69-of-its-unpermitted-turbine-power-generators-but-expects-process-to-take-a-year-trailer-mounted-generators-to-be-replaced-by-1-2gw-power-plant\">planned reduction of its unpermitted turbine generators</a> from 45 to 21, should help cut down on noise pollution. It was recently revealed that the <a href=\"https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions\">portable gas turbines powering the site emit so much nitrogen dioxide that the plume can be detected from space</a>. SpaceXSI is in the process of removing the turbines, which do not have emission-control technology fitted. </p><p>SpaceXSI has previously claimed that it “invested millions of dollars in sound walls, silencers, and next-gen turbines with advanced quieting technologies.” However, some people are skeptical of the effectiveness of the wall, saying that the company’s previous efforts haven’t worked, and that the wall would likely become an eyesore as people would start spray painting all over it. It’s also unclear if the walls will reduce complaints about <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/data-centers-face-increasing-infrasound-complaints-from-neighboring-communities-sounds-do-not-register-on-decibel-meters-but-irritate-local-citizens\">inaudible but “felt” infrasound</a>, which some say could cause adverse health effects.</p><p><a href=\"https://www.tomshardware.com/tech-industry/data-centers/polls-show-us-data-center-resistance-is-due-to-concerns-over-object-level-local-environmental-impact-beliefs-and-political-affiliation-had-minimal-impact-on-ai-data-center-views\">Noise pollution and utility hikes</a> are the two biggest concerns that drive opposition against data centers, but they’re also the same problems that large data campus developers must contend with. Since these projects often require gigawatts of power to run at full capacity, they often end up causing increases in electricity prices as the utility providers’ investments in grid upgrades are often passed on equally to everyone, including residential consumers. But if the developers bring their own power, like what Elon Musk did with his data centers in Memphis and Southaven, they then could potentially produce so much noise that they become a nuisance to the community.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "mmUVgHeq48hWUi7KSBzkui"
+    },
+    {
+      "id": 7670,
+      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+      "summary": "The Stampede data center in Temple, Texas, is one of the few projects that were reclassified and not give then green light to connect to the grid after ERCOT's audit.",
+      "content": "<article>\n                                <p>Stampede, a 400-megawatt data center under construction in Temple, Texas, is currently facing a delay as its operator, Rowan Digital Infrastructure Pty, worries if power will be available in time for the project. <a href=\"https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a\"><em>Bloomberg</em></a> reports<em> </em>that this is the second major U.S. data center project to pause progress after UK-based Nscale announced that it will halt construction on its West Virginia data center due to issues with its financing. </p><p>The Temple data center is part of Rowan Digital’s plan to build a $4.2-billion campus in Texas, with the company saying that it has already made “substantial investments” towards its progress. However, outgoing Republican Governor Greg Abbot <a href=\"https://www.tomshardware.com/tech-industry/data-centers/texas-slams-on-the-breaks-for-1-800-data-centers-power-grid-requirements-are-five-times-higher-than-peak-record-demand-474-gigawatts-of-power-requests-are-now-subject-to-new-moratorium\">announced a moratorium on all data center approvals in August,</a> as it was projected that electricity demand would outstrip supply five-to-one. This would be disastrous if not managed carefully, as it could overwhelm the grid, resulting in unreliable power and substantially higher utility costs for all users. So, during this pause in approvals, the Electric Reliability Council of Texas (ERCOT) — the state’s independent grid operator — audited large load projects including data centers to study their impact on the electric grid and the community at large.</p><p>“The AI infrastructure investment cycle is not simply a question of how much capital is available or how much computing capacity customers want,” Persistence Analytics Group founder Neil Osnato told the publication. “It is also a question of whether the physical infrastructure necessary to monetize those investments can be delivered within the assumed timelines and economics.” Meta founder and CEO Mark Zuckerberg called this more than two years ago after he said that <a href=\"https://www.tomshardware.com/tech-industry/ai-gpu-bottleneck-has-eased-but-now-power-will-constrain-ai-growth-warns-zuckerberg\">power will constrain AI growth</a> once the AI GPU bottleneck has eased, with the International Energy Agency estimating that <a href=\"https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-power-demand-will-double-by-2030-thanks-to-usd4-trillion-in-spending-adding-an-entire-great-britain-to-energy-strain-93-large-ai-factories-with-projected-capacity-of-around-50-gigawatts\">AI data center power demand will double by 2030</a>.</p><p>Texas has already <a href=\"https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival\">lifted the moratorium</a> that the governor announced in August, saying that ERCOT has completed its investigation. Out of the 252 proposed large facilities that it audited, only 234 “met the criteria for proceeding under their selected interconnection paths.” It seems that the Stampede project is among the 18 projects that were not given the green light to connect to the grid, which is why Rowan Digital, alongside other affected developers, have lodged complaints about ERCOT’s audit, accusing it of a flawed process and unfair categorization.</p><p>The company says that it will hold construction until its complaint against the grid operator has been resolved. “ERCOT’s reclassification means Rowan no longer has certainty on when the project can connect to the grid at full capacity,” company CEO Charley Daitch said to <em>Bloomberg</em>. “That uncertainty is limiting how fast the project can advance and has a real impact on the livelihood of Texans living in Temple.” This uncertainty is further compounded by Texas Governor-Elect Gina Hinojosa’s tighter stance on data center construction, especially as she takes office in January 2027.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "wsBqpykBxCL9rrzWSq6NSa"
+    },
+    {
+      "id": 7671,
+      "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
+      "summary": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep. Rick Crawford (R-Ark.) told reporters.",
+      "content": "<article>\n                                <p>Just days after his <a href=\"https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal\">reinstatement as Nvidia CEO</a>, Jensen Huang attended a classified, closed-door hearing with the House Permanent Select Committee on Intelligence on December 10, with lawmakers trying to get to the bottom of his love interest Alice Huang’s identity and identify how Megaspeed obtained chips to smuggle into China, among other national security concerns related to Nvidia’s AI GPUs. Despite Huang’s cooperation, <a href=\"https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html?taid=261b117c-820c-40e1-86b1-382bcd55a57c\"><em>CNBC</em></a> reported that the representatives present at the meeting were largely unsatisfied with the reinstated CEO’s answers, and even called for him to step down again. </p><p>“I was hoping to come out of this and be less concerned, and I’m not less concerned,” Rep. Dan Crenshaw (R-Texas) told reporters after the hearing. Rep. Pat Fallon (R-Texas) also said, “I’m saddened by his answers. I don’t think he should be CEO,” while Rep. Jim Himes (D-Conn.) commented, “We still don’t know precisely who Alice Huang is. She’s called a spy. She had contact apparently with the MSS. The answer to that question is unknown.”</p><p>This is the third congressional hearing that Jensen Huang has to face in the past ten days. The embattled CEO was <a href=\"https://www.tomshardware.com/tech-industry/big-tech/nvidia-ceo-jensen-huang-summoned-to-congressional-committee-over-affair-with-alleged-chinese-spy-says-recent-reports-raise-concerns-over-security-protocols-and-ties-to-chinese-intelligence\">first invited to Capitol Hill by the House Select Committee on China</a> after his affair with former Megaspeed executive Alice Huang turned into a full-blown scandal <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/us-intelligence-believes-jensen-huang-had-romantic-relationship-with-chinese-spy-in-honeypot-operation-spy-suspect-linked-to-company-accused-of-smuggling-usd2-billion-in-ai-chips\">after U.S. intelligence sources revealed the relationship</a>. This led to his <a href=\"https://www.tomshardware.com/tech-industry/the-downfall-of-jensen-huang\">resignation from the company</a> that he founded and subsequent reinstatement some 11 days later with <a href=\"https://www.tomshardware.com/tech-industry/policy/trump-pressured-nvidia-to-bring-jensen-back-called-into-board-meeting-to-push-reinstatement-reports-claim-president-concerned-over-falling-stock-prices-with-huangs-return-reversing-slide\">pressure from President Donald Trump</a>.</p><p>The congressional hearings are supposed to determine how China keeps getting Nvidia’s AI chips even though the White House has imposed export controls on them, but the lawmakers often come up frustrated with Jensen’s answers. Although Mr. Huang finally admitted to AI chip diversion, backtracking on his previous denials that AI chip smuggling did not happen, members of the Select House Committee on China still <a href=\"https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang\">accused him of “willful blindness”</a> over “the crossroads of national security and his chips.” They were also dissatisfied with how often the Nvidia chief said “I do not know” or “I do not recall” to their questions during the 12-hour December 1 meeting.</p><p>A couple of days after that, Mr. Huang faced a shorter but no less <a href=\"https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned\">intense public hearing with the Senate Banking Committee</a>, with the senators asking him about export control compliance, national security concerns, AI chip exports, and his relationship with the Trump administration. Criticisms from the lawmakers were far harsher this time, with Sen. Jack Reed (D-R.I.) telling him, “Your only priority is Nvidia’s profits and U.S. national security be damned.” He also added, “It seems you believe you are above the law, above Congress, and the president seems to concur with you because you avoid all accountability under Donald Trump.</p><p>In response to the scrutiny and criticism that Nvidia is facing from the public, Huang said the company will introduce a program for smaller chip buyers that allows them access to the company’s advanced AI hardware even as Nvidia retains ownership of the chips. “Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,” the CEO said in a written statement. While he did not give details of this arrangement yet, it seems like Nvidia will transition to a subscription model for its AI GPUs, at least for customers who buy fewer chips.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "4xdos4Gq8Zbqf8LeayKyDF"
+    },
+    {
+      "id": 7672,
+      "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+      "summary": "Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and wher",
+      "content": "<article>\n                                <p>Flash memory made headlines again this week, with <em>TrendForce </em>reporting more than <a href=\"https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent\"><u>a 20% drop in spot prices</u></a> for TLC 512Gb wafers week over week, and a larger downward trend in spot prices over the course of the month. Murmurs of a weakening flash market have been circulating, and the decline in spot price is a reflection of that. But, of course, SSDs aren’t 20% cheaper this week than they were last week, and if prices slip another 20% next week (which is unlikely), that won’t show up in retail prices either. We’re trying to drill down on when that might happen, which, by our estimates, may be in 2028 for consumers.</p><p>There are plenty of conventional timelines in the flash and DRAM supply chain for estimating the cyclical boom-or-bust nature of the business, but these aren’t conventional circumstances. Storage and memory are several times more expensive today than they were 18 months ago. So, instead of relying on those timelines, we’re going to look at incoming supply, as well as what analysts are saying about the market, to try and establish a timeline. </p><p>An analysis of the flash market needs to carry a disclaimer that there’s extreme volatility in many areas. Major shake-ups in U.S. politics could shift AI buildout plans; the <a href=\"https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned\"><u>controversy at the heart of the AI industry</u></a> is still unresolved, and given the full-stack approach of AI buildouts, one loose screw could have a significant ripple effect. </p><h2 id=\"three-markets-for-flash\">Three markets for flash</h2><p>When looking at flash prices, we’re mainly looking at three different markets: spot, contract, and retail. The spot market is the volatile, day-to-day value of a particular chip. The contract market is dictated by what buyers pay companies like Micron and SK hynix, usually with a range of pricing for a set period of time, avoiding the volatility of the spot market. And finally, there’s retail, where customers buy the final products. That could be an enterprise buying enterprise SSDs, mind you, but we’re naturally more concerned with consumer SSDs here. </p><p>It’s important to separate these markets. Spot pricing is dropping steeply on one hand, and on the other, module houses and flash companies suggest the market will remain supply-constrained. Both can be true at the same time, largely due to long-term agreements (LTAs) that have become more common amid the AI boom. These can lock up supply for years depending on the terms of the contract. Supply can still be temporarily, constrained even if demand on the other side of that supply is weakening, which is certainly the case in the consumer market. </p><p>Before digging deeper, let’s look at the shifts in these markets: </p><div ><table><thead><tr><th class=\"firstcol \" ><p><strong>Spot market</strong></p></th><th  ><p><strong>-20% WoW, (TrendForce)</strong></p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p><strong>Contract market</strong></p></td><td  ><p><strong>Declining, starting in Q1 2027 by up to 5% (TrendForce)</strong></p></td></tr><tr><td class=\"firstcol \" ><p><strong>Retail market</strong></p></td><td  ><p><strong>Flat, roughly 2x to 4x previous lows</strong></p></td></tr></tbody></table></div><p>The spot market is declining rapidly, which is a signal of where the broader flash market is heading, not a definitive trend. According to TrendForce, it expects the contract price for flash to decline between 0% and 5% starting in the first quarter of next year and “potentially widening as the year progresses.” There are two factors driving this, the firm says. For starters, supply is increasing.  Bit supply is expected to increase by up to 30% YoY in 2027, as well as a 26.7% increase in CapEx among flash outfits, signaling even more supply coming online. Concurrently, regional demand is decreasing. </p><p>Chinese CSPs, facing tight inventory of other components, have reduced orders for 2027, so much so that even increased demand in North America doesn’t make up for the shortfall. There are additional pressures, as well: weak consumer demand and, in turn, an unwillingness from module makers to purchase more supply (“rock bottom” is how TrendForce described it). Additionally, consumer devices have opted for less memory, like the MacBook Neo and Dell's newest XPS 13, to constrain pricing, subduing consumer demand for flash, and some vendors have resorted to older memory technologies, again driving demand for the latest memory technologies down. </p><p>The report suggests inventory for low-spec memory and storage is tightening, which will drive prices up and demand among consumers down, once again placing pressure upstream to reduce cost. The primary effects here are lower demand from Chinese CSPs (<a href=\"https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0\">enterprise SSDs</a> are still very much in demand broadly) combined with volatility on the spot market due to weak consumer demand and potential oversupply. The knock-on effects, however, are still unfolding. </p><p>Our best guiding light is contract prices, which, outside of an LTA, are usually determined on a quarterly basis. If things keep going the way they are now, SSD prices will come down, but the question is <em>when </em>that will happen. They certainly aren’t cheap today. We’re getting into the area of speculation here, so keep that in mind. If there’s anything we’ve learned over the past two years, it’s that market conditions can change rapidly. </p><p>The tension is between module makers and the lack of demand in the consumer market. A 5% decline in contract prices won’t tank the price of SSDs, but each quarter that demand remains weak in the consumer market, there’s a better chance of a tide shift in pricing. The report suggests the market will enter a downward price cycle in Q2 2027, which will, eventually, be reflected in retail. </p><p>We’re unlikely to see any effect of that until the second half of 2027 at the earliest, and that effect is likely to be subtle at first. A true drop in prices will come as a result of more capacity coming online. The various factors impacting spot and contract prices just seem to be accelerating toward that capacity coming online. For that capacity, we’re looking at 2028 for major projects currently under construction. </p><p><a href=\"https://www.tomshardware.com/pc-components/ssds/micron-starts-building-new-3d-nand-fab-in-singapore-fab-10b-promises-to-more-than-double-the-companys-local-flash-production-capacity\"><u>Micron’s Fab 10B, which will produce 3D NAND</u></a>, is expected to take over 10 years to build, but wafers are set to start coming out of the facility in the second half of 2028. Additionally, <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/ymtc-planms-two-additional-wuhan-fabs\"><u>China’s YMTC is expanding its 3D NAND capacity</u></a> currently, which is expected to ramp capacity throughout 2027 and into 2028. </p><p>This dynamic of increased supply coming online right as demand weakens is nothing new for the flash market, and some steps are already being taken to soften that landing. Just last week, SK hynix subsidiary Solidigm dropped plans for a $45 billion fab in New York, partially due to cooling in the NAND market, <a href=\"https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/\"><u>according to </u><u><em>Reuters</em></u></a><em>. </em></p><h2 id=\"dram-doesn-t-necessarily-follow\">DRAM doesn’t necessarily follow</h2><p>Although the NAND market is softening, that doesn’t necessarily mean DRAM prices will follow, and unfortunately, we’re not seeing the same signals from DRAM as we are from NAND. There are some bullish opinions about where DRAM is heading — <a href=\"https://www.tomshardware.com/pc-components/dram/acer-ceo-says-memory-makers-are-hyping-2030-shortage-fears-to-protect-margins-pc-prices-set-to-decline-by-late-2027-cheaper-chinese-capacity-coming-online-delivers-lower-memory-prices\"><u>Acer CEO Jason Chen suggested</u></a> the idea of a shortage until 2030 is an attempt to protect margins, for instance — but the spot market isn’t showing volatility, and demand isn’t dropping off in the same way as NAND. </p><p>First, supply. Like NAND, there are several projects underway for DRAM. Micron has fabs under construction in New York and Idaho, expected to come online around 2030; SK hynix’s Yongin Y1 fab is expected to open in February of 2027, and SK hynix is reportedly set to break ground on a DRAM fab in Ohio before the end of the year. Although that facility isn’t confirmed, the earliest it would come online is 2032. As should be obvious, the timelines are a little bit longer with DRAM than they are with flash. DRAM relies on advanced lithography and packaging, curbing the ability to scale once a fab comes online in the same way as NAND. </p><p>Additionally, although TrendForce<a href=\"https://www.trendforce.com/presscenter/news/20261127-13327.html\"><u> says</u></a> that Chinese CSPs are softening on DRAM alongside NAND, North American demand has “largely absorbed the resulting supply availability.” This stability is reflected in the spot market. In the same week that TLC 512Gb wafers dropped more than 20%, DDR5 dropped a comparatively modest 4%. That’s still a notable drop, but it’s not a sign of a sell-off quite like what’s happening with NAND. There’s weariness — this week, Bernstein analyst Mark Li lowered his rating slightly on Micron, triggering a stock dip — but nothing prompting large, double-digit shifts in spot pricing.</p><p>The dynamics are similar. More capacity is coming online, consumer demand has cratered due to high pricing, and there’s plenty of uneasiness in the AI sphere <a href=\"https://www.tomshardware.com/tech-industry/the-downfall-of-jensen-huang\"><u>for a variety of reasons</u></a>. However, the specifics are different. Capacity is expected to take longer to come online, there doesn’t appear to be imminent risk of oversupply, and, perhaps most critically, HBM for AI accelerators takes up about three times as much wafer space as DDR5, creating another bottleneck in an already tight ecosystem. </p><p>There isn’t a smoking gun for DRAM, and there are practical reasons supply will struggle to catch up. Short of some market-moving event, we’re looking at high DRAM prices at least through 2027 and likely through 2028, hopefully leveling off late next year. </p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "sfuGTWNxx9NSAVmjjziZYK"
+    },
+    {
+      "id": 7673,
+      "title": "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?",
+      "summary": "We test DDR5-4800 to 8000 MT/s on the Ryzen 9 9900X and Ryzen 7 9800X3D to see where faster memory pays off, where it doesn't, and whether spending extra is worth the expense.",
+      "content": "<article>\n                                <p>When you’re building a PC, memory speed is sometimes treated as an afterthought, especially when prices are downright outrageous; the decision often comes down to price alone. Pick a capacity and speed that work and go. We know <a href=\"https://www.tomshardware.com/news/amd-confirms-ddr5-6000-ram-is-the-sweet-spot-for-ryzen-7000-cpus\"><u>AMD’s sweet spot</u></a> between performance and price for memory is in the range of 6,000-6,400 MT/s, but what effect does memory speed have on performance between an X3D and a non-X3D chip? Does one respond better than the other because of the increased cache?</p><p>We’ll compare the Ryzen 9 9900X, a 12c/24t processor with a more conventional cache, which means it depends more on how quickly data can be fetched from system memory since the cache size is smaller. The Ryzen 7 9800X3D takes a different approach, with its stacked 3D V-cache keeping much more data closer to the cores. This means the CPU reaches out to the slower system RAM less frequently. In theory, that should make it less sensitive to memory speeds, and brings up the question of whether or not buying premium RAM is worth it for an X3D chip, but the effect depends on the workload.</p><p>The intent of this article is to compare how each processor behaves across four different memory configurations. We'll test everything from the JEDEC-specified DDR5-4800 to a speedy DDR5-8000 for the desktop processor, and up to 7200 MT/s for the X3D, since our specific motherboard and CPU combination couldn’t handle DDR5-8000 or 7600 kits, alongside the common 6000 MT/s sweet spot. We’ll run these tests against our comprehensive AMD motherboard testing suite, which covers productivity benchmarks, encoding, photo/video editing, and a handful of games, to see where faster memory pays off, where it doesn’t, and what that means for buying memory today on the AM5 platform with single-CCD 3D V-cache processors.</p><h2 id=\"our-testing-setup\">Our testing setup</h2><p>We’ll use our full motherboard testing suite, which consists of rendering with Cinebench and Blender, encoding in LAME (audio) and HandBrake (video), office productivity using UL’s Procyon benchmark that includes video and photo editing with Adobe products, compression/decompression with 7-Zip, along with two synthetic 3D benchmarks from UL, Speed Way and Steel Nomad, and two games in <em>F1 24</em> and <em>Cyberpunk 2077</em>. This set of tests should give us a general look at the performance gains from the base JEDEC spec to the Kingston Fury Beast DDR-6000 kit and up to DDR5-8000.</p><p>It’s the same semi-automated script we use for our AMD-based test system, though we updated the video card driver and Windows for these tests. Keep in mind that results will vary depending on the applications and games tested. These benchmarks provide a general idea of how memory speeds affect performance across our test suite, but results can differ with other workloads and system configurations.</p><p>Both of these CPUs officially support up to DDR5-5600. Anything further is considered overclocking, so always check your motherboard's QVL to find compatible high-speed memory. </p><ul><li>CPU - <a href=\"https://www.newegg.com/amd-ryzen-9-9900x-ryzen-9-9000-series-granite-ridge-socket-am5-processor/p/N82E16819113842\">AMD Ryzen 9 9900X</a>, Ryzen 7 9800X3D</li><li>Cooling - <a href=\"https://www.newegg.com/arctic-liquid-cooling-system/p/13C-000P-000R3\">Arctic Liquid Freezer II 420</a></li><li>Storage - <a href=\"https://www.amazon.com/Crucial-2024-T705-PCIe-Gen5/dp/B0CTRVZKG7\">Crucial 2TB T705 M.2 PCIe 5.0 NVMe SSD</a></li><li>RAM - <a href=\"https://www.amazon.com/Kingston-Desktop-Infrared-Technology-KF560C36BBEAK2-32/dp/B0BD5XBFS6\">Kingston Fury Beast DDR5-6000 CL36</a> - $479 (KF560C36BBEAK2-32)</li><li>RAM - <a href=\"https://www.newegg.com/team-32gb-ddr5-7200/p/N82E16820331923\">Teamgroup T-Force Delta DDR5-7200 CL34</a> - $649 (FF3D518G7200HC34ABK)</li><li>RAM - <a href=\"https://www.amazon.com/KLEVV-2x16GB-8000MHz-Desktop-KD5AGUA80-80R380S/dp/B0C6LLSR94\">Klevv Cras XR5 RGB DDR5-8000 CL38</a> - $1079 (KD5AGUA80-80R380S)</li><li>GPU - Nvidia RTX 4080 FE (Driver 621.14)</li><li>PSU - <a href=\"https://www.newegg.com/evga-supernova-p6-220-p6-0850-x1-850w/p/N82E16817438219?Item=N82E16817438219&amp;Description=supernova%20p6%20850w&amp;cm_re=supernova_p6%20850w-_-17-438-219-_-Product&amp;quicklink=true\">EVGA Supernova 850W P6</a>Windows 11 64-bit (26H2)</li></ul><div ><table><thead><tr><th class=\"firstcol \" ><p>Test / Benchmark</p></th><th  ><p>Version</p></th><th  ><p>Settings</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>Synthetic Benchmarks and Settings</p></td></tr><tr><td class=\"firstcol \" ><p>Procyon</p></td><td  ><p>2.8.1352 64</p></td><td  ><p>Office 365, Video Editing (Premiere Pro 24.6.1), Photo Editing (Photoshop 25.1.2, Lightroom Classic 13.5.1)</p></td></tr><tr><td class=\"firstcol \" ><p>3DMark</p></td><td  ><p>2.29.8294.0 64</p></td><td  ><p>Speed Way and Steel Nomad (Default)</p></td></tr><tr><td class=\"firstcol \" ><p>Cinebench R24</p></td><td  ><p>2024.1.0</p></td><td  ><p>Open GL Rendering Benchmark - Single and Multi-threaded</p></td></tr><tr><td class=\"firstcol \" ><p>Blender</p></td><td  ><p>4.2.0</p></td><td  ><p>Full benchmark (all 3 tests)</p></td></tr><tr><td class=\"firstcol \" ><p>Application Tests and Settings</p></td></tr><tr><td class=\"firstcol \" ><p>LAME MP3</p></td><td  ><p>SSE2_2019</p></td><td  ><p>Mixed 271MB WAV to mp3: Command: -b 160 --nores (160Kb/s)</p></td></tr><tr><td class=\"firstcol \" ><p>HandBrake CLI</p></td><td  ><p>1.8.2</p></td><td  ><p>Sintel Open Movie Project: 4.19GB 4K mkv to x264 (light AVX) and x265 (heavy AVX)</p></td></tr><tr><td class=\"firstcol \" ><p>Corona 1.4</p></td><td  ><p>1.4</p></td><td  ><p>Custom benchmark</p></td></tr><tr><td class=\"firstcol \" ><p>7-Zip</p></td><td  ><p>24.08</p></td><td  ><p>Integrated benchmark (Command Line)</p></td></tr><tr><td class=\"firstcol \" ><p>POV-Ray</p></td><td  ><p>3.7</p></td><td  ><p>Integrated benchmark (Command Line)</p></td></tr><tr><td class=\"firstcol \" ><p>Game Tests and Settings</p></td></tr><tr><td class=\"firstcol \" ><p>Cyberpunk 2077</p></td><td  ><p>—</p></td><td  ><p>Ultra RT: - 1920 x 1080, DLSS - Balanced.</p></td></tr><tr><td class=\"firstcol \" ><p>F1 2024</p></td><td  ><p>—</p></td><td  ><p>Ultra High Preset - 1920 x 1080, 16xAF/TAA, Great Britain (Clear/Dry), FPS Counter ON</p></td></tr></tbody></table></div><h2 id=\"results\">Results</h2><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:711px;\"><p class=\"vanilla-image-block\" style=\"padding-top:74.96%;\"><img id=\"RiUHXP9r3LNY7PMymk7gkA\" name=\"image067\" alt=\"X3D Chips memory speeds performance difference benchmark\" src=\"https://cdn.mos.cms.futurecdn.net/RiUHXP9r3LNY7PMymk7gkA-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"711\" height=\"533\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>Starting with the overall results, you can see the percent differences versus the compatible-with-all JEDEC DDR5-4800 specification; increases were in the low to mid-single digits for these processors across our suite of tests. The cache-heavy 9800X3D barely differed by what we’d consider more than a margin of error or about 1%. The extra cache, which is much faster than system RAM, lets the chip do more work instead of sending it out to RAM. In turn, this makes your system less reliant on RAM speeds, as the L3 can balloon with data from L2 and L1 rather than shipping it back to memory to be fetched again later.</p><p>Starting with the 9900X, the first chart below shows an increase to DDR5-6000 with a lower CL rating, averaging a 5% uplift across 20 tests. Moving to a faster DDR5-7200 with a lower CL rating yielded a 6% increase. Finally, our fastest kit at DDR5-8000 CL38, a bit higher, showed a 6.3% increase vs. DDR5-4800. Once we pass DDR5-6400, the 1:1 memory controller ratio (UCLK:MCLK) drops to 2:1, which adds latency. In a nutshell, you need much faster memory speeds to offset the desync between these clock domains. Where that point is could be another article in itself, though it does vary by motherboard, BIOS, and other factors.</p><p>The 9800X3D, on the other hand, barely moved the needle. The jump to DDR5-6000 was only a 1.5% difference, not much more than normal benchmark variation. Moving to DDR5-7200 shows a 2.1% difference, but we’re still not talking much. Unfortunately, the IMC (Integrated Memory Controller) on our X3D CPU can’t handle such high memory speeds. We even tried another DDR5-7600 kit, but it didn’t play nice with this chip/motherboard combo either.</p><p>Keep in mind that the charts show averages across all three tested speeds, or, in the case of the 9800X3D, two memory speeds. Because different applications react differently to cache capacity and memory bandwidth, looking at the individual results is essential to identify nuances between benchmarks. You’ll see that the biggest difference and reason for a lot of the uptick is due to the games and their larger increases.</p><p>The charts below break down the results for each benchmark and memory configuration. The takeaway is that DDR5-6000 offers a big boost, and once you cross that 1:1 UCLK:MCLK threshold, you don’t see nearly as significant an increase. In fact, in our test kits and benchmarks, it’s barely more than the margin of error. Sadly, we don’t have a 32GB DDR5-6400 kit handy to see if there’s any performance boost just by hitting the end of that 1:1 ratio. I tried to tweak the 6000 MT/s kit but couldn’t get there without raising the CL too high for my liking for this testing.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/eHQxkHGyapeEFQWA9wXh83-1920-80.png\" alt=\"RAM Speed Differences on CPUs \" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/ZTxKkfuCjBwRrRoGBEuGC3-1920-80.png\" alt=\"RAM Speed Differences on CPUs \" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/ujfpfH5b9eUm98ycZ8GWF3-1920-80.png\" alt=\"RAM Speed Differences on CPUs \" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/nBzQFH4LDMvBFRrkpTg7J3-1920-80.png\" alt=\"RAM Speed Differences on CPUs \" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/mDjKV6pue8mUSSZCWCfyL3-1920-80.png\" alt=\"RAM Speed Differences on CPUs \" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure></figure><p>Among all the memory speeds, the 9900X saw significant increases in 7-Zip compression tests, reaching just over 15%, as well as in our actual games. Cyberpunk jumped 14.5% and 15.5% in minimum and average frames per second. In comparison, F1 24 received a huge jump in minimums (arguably a better measure of smooth gameplay) of almost 22%, while the average increased by close to 9%. The rest of the results were low single-digit percentages. Notable, but probably not something you’ll buy, especially in today’s market.</p><p>The 9800X3D responded very little to most tests. 7-Zip compression tests showed the biggest increase, over 8%, with Cyberpunk minimum FPS managing over a 4% boost. Where the increase in games propped up the 9900X, it doesn’t do so here with the 3D V-Cache 9800X3D.</p><p>Looking at the games in more detail, we see notable increases in both minimum and average frames per second with the 9900X. In fact, the DDR5-8000 kit was 19% and 18% faster than the JEDEC-spec kit in <em>Cyberpunk 2077</em>. F1 24 also responded positively with even bigger uplifts. The 9800X3D saw a couple-to-a-few-percent increase in minimums, but not much in average. At least for these two games using the REDengine 4 and Codemasters’ EGO engine. Results can vary dramatically by title, and this is a CPU-limited testing scenario where the X3D chip shines brightest.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1084px;\"><p class=\"vanilla-image-block\" style=\"padding-top:100.00%;\"><img id=\"sBtK7uDAtzqC4Z4UXaEDFc\" name=\"image076\" alt=\"Gaming Benchmarks across two CPUs with different RAM kits\" src=\"https://cdn.mos.cms.futurecdn.net/sBtK7uDAtzqC4Z4UXaEDFc-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1084\" height=\"1084\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>In the Procyon tests, the 9900X again showed more significant improvements than the 9800X3D. While the office tests didn’t show much improvement, the Video editing position saw an increase of almost 6% for DDR5-6000 and nearly 8% for the DDR5-8000 kit. Photo editing also saw worthwhile increases, but it responded best to the DDR5-7200 kit with the increased bandwidth and tight timings. </p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1128px;\"><p class=\"vanilla-image-block\" style=\"padding-top:99.02%;\"><img id=\"bdVsPqaUanCHq6PbFCJzG5\" name=\"image078\" alt=\"Proycon Office tests across different CPUs and RAM kits at different speeds and latencies.\" src=\"https://cdn.mos.cms.futurecdn.net/bdVsPqaUanCHq6PbFCJzG5-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1128\" height=\"1117\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>For rendering and ray tracing, results were all over the place. Starting with Cinebench, the single-core tests showed an uplift on both processors, but it took DDR5-7200 to match the increases from the 9900X. The multi-core tests also saw an uplift, this time to 5% on the 9900X and almost 3% for the 9800X3D. Blender, another rendering benchmark, also didn’t show significant gains. The 9900X was up 1-2% while the 9800X3D saw absolutely nothing. And last, for this type of work is Corona, where again the 9900X saw larger increases than the 9800X3D, but none significant — only a couple of percentage points.</p><p>POV-Ray ray tracing tests were a bit of an outlier and were about the same, or negligibly slower, across both processors and all memory kits. POV-Ray doesn’t respond well to memory speeds and is quite compute-bound (scales with core count and FPU throughput).</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1085px;\"><p class=\"vanilla-image-block\" style=\"padding-top:102.76%;\"><img id=\"z9fqJbnMVMpVqDaKE5PkSM\" name=\"image77a\" alt=\"POV Ray, Blender and Corona Benchmarks across different RAM kits and CPUs\" src=\"https://cdn.mos.cms.futurecdn.net/z9fqJbnMVMpVqDaKE5PkSM-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1085\" height=\"1115\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p>Below, we’ve included all the raw data charts our averages came from so you can see the actual increases instead of percentages.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/EiawskZmDcapCbFZSxMSQX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/2UoNb8XnBTbSDx93XUvaRX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/yyQufDhaTsKS5DvvQZw5TX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/J2HusKfEbqJaukJvRsEfUX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/YA36YQqcLZrd6fuLn2nhWX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/ZSnVTLyWjHEUgNCyzTtrXX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/cuyhiuAW8HhuSSLEnNrHZX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/sx93ApFmjgZKcQbk6vhdaX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/qwqSLbfJECMqERSvSQQubX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/33QWoYdpyPzGhj58UfzDdX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/mXfexB58JgRrvHcnaQ8SeX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/mw4aWGXh4DubXybosupKfX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/Nc22b9QWB2AjRdhxLC7EgX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/mF9jXC4oWQBZvLRdiA92hX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/onrSmPr7whw48e86e4ZViX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/FL9NsYianKMniHEH86k7jX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/xRamki9jrqdN9ZE3GqPmkX-1920-80.png\" alt=\"Benchmarks for CPUs with different speeds of RAM kits\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/8Yx6Ke8ovpjKw4GwMN23kX-1920-80.png\" alt=\"Benchmarks ",
+      "link": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "RqEBJiSngPGysFbw7Kk7Ne"
+    },
+    {
+      "id": 7674,
+      "title": "Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost",
+      "summary": "You can save $1,500 on this Skytech gaming PC with an RTX 5090 and 9800X3D, along with 32GB of DDR5 RAM and a 2TB SSD, now priced at just $8,099.99.",
+      "content": "<article>\n                                <p>A massive $1,500 discount on an RTX 5090 gaming PC could be yours if you're quick about it. Newegg has <a href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\">cut this Skytech Gaming Blaze 5 rig down to $8,099.99 right now</a>, netting you a formidable set of specs for a top-spec gaming PC that can do it all, thanks to the inclusion of the AMD Ryzen 7 9800X3D. </p><p>●<a href=\"https://www.hp.com/us-en/shop/pdp/omen-35l-gaming-desktop-gt17-0050m-pc\"> </a><a href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\">Check out this deal on Newegg's website</a></p><p>You're getting one of the best spec'd machines for gaming that you can buy right now, and at a cost that is just 14% more than the GPU's current standalone cost. Yes, unfortunately, the cost of the latest Nvidia GPUs has skyrocketed over the last year, and that's had an impact on rigs like this. That said, the $1,500 discount here takes some of the sting away, and you'd find it almost impossible to price up matching parts to build a similar spec yourself for this price, making it a very good deal given the current market conditions.</p><p>Picking this Skytech machine means getting you a 4K gaming PC that can do it all. The almost-unbeatable combination of the RTX 5090 and 9800X3D means it'll handle any game you want to play, with the best graphics presets, and leading performance for years into the future.</p><div class=\"product\"><a data-dimension112=\"968ad368-f550-11f1-9d6a-999c398969ad\" data-action=\"Deal Block\" data-label=\"Blaze 5\" data-dimension48=\"Blaze 5\" data-dimension25=\"$8099.99\" href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1280px;\"><p class=\"vanilla-image-block\" style=\"padding-top:100.00%;\"><img id=\"a25y7uYpwTqfarEesSkd2S\" name=\"skytech-gaming-blaze-5-gaming-pc-amd-ryz-57edb799-2aea-4088-b1a6-87fb31490830.jpg\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/a25y7uYpwTqfarEesSkd2S-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1280\" height=\"1280\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><p><strong><a href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"968ad368-f550-11f1-9d6a-999c398969ad\" data-action=\"Deal Block\" data-label=\"Blaze 5\" data-dimension48=\"Blaze 5\" data-dimension25=\"$8099.99\">Blaze 5: was $9599.99 now $8099.99</a></strong><br />A seriously powerful 4K gaming PC, fitted with an Nvidia GeForce RTX 5090, AMD Ryzen 7 9800X3D, 32GB DDR5-6000 RAM and a 2TB Gen 4 SSD.<a class=\"view-deal button\" href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"968ad368-f550-11f1-9d6a-999c398969ad\" data-action=\"Deal Block\" data-label=\"Blaze 5\" data-dimension48=\"Blaze 5\" data-dimension25=\"$8099.99\">View Deal</a></p></div><p>While the entire spec sheet on this machine is formidable, you will struggle to find a better combo than the potent duo of the Nvidia GeForce RTX 5090 and AMD Ryzen 7 9800X3D. As our <a href=\"https://www.tomshardware.com/pc-components/cpus/amd-ryzen-7-9800x3d-review-devastating-gaming-performance\">9800X3D review</a> makes clear, this eight-core, 16-thread Zen 5 CPU is a powerhouse for gamers, and you can thank AMD's second-generation 3D V-Cache technology for that.</p><p>It increases the L3 cache to 96MB, which doesn't sound like a huge improvement, but it makes a massive difference: your CPU doesn't need to fall back on the slower system RAM so much while it's crunching mid-game. This means better and more stable frame rates while you're gaming for longer, giving you a huge performance boost. The 9800X3D is still the<a href=\"https://www.tomshardware.com/reviews/best-cpus,3986.html\"> best CPU</a> in our recommendations for the average gamer. Few CPUs can match it, as the Bench charts below confirm, and those that can, like the 9850X3D, are only able to beat it by a few percentage points, requiring a lot more power.</p><iframe allow=\"\" height=\"500\" width=\"100%\" id=\"\" style=\"\" class=\"position-center\" data-lazy-priority=\"low\" data-lazy-src=\"https://www.tomshardware.com/embed/bench?embed=true&amp;mode=benchmark&amp;category=GPUs&amp;benchmark=1080p+Ultra+%28Ray+Tracing%29&amp;showPerfPerDollar=false&amp;chartType=bar&amp;theme=dark&amp;isClassicEmbed=true\" src=\"https://www.tomshardware.com/embed/bench?embed=true&amp;mode=benchmark&amp;category=GPUs&amp;benchmark=1080p+Ultra+%28Ray+Tracing%29&amp;showPerfPerDollar=false&amp;chartType=bar&amp;theme=dark&amp;isClassicEmbed=true\"></iframe><p>The 9800X3D is well matched with the RTX 5090 here. This is the best-performing GPU on the market for gamers, as our <a href=\"https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html\">GPU benchmarks</a> will confirm, sitting as Nvidia's flagship in the current generation. It has  21,760 CUDA cores, which is more than double the RTX 5080's count, along with 32GB of GDDR7 VRAM and a huge 512-bit memory bus.</p><p>You can't do better than this for gaming right now. It's a performance beast, and as a current-gen Blackwell GPU, it comes with the full functionality of DLSS, too. You can unlock the lot with this: 4K gaming, with ray tracing, with the best graphics presets applied, and without much trouble.</p><p>Elsewhere, you're getting 32GB of DDR5 memory, rated for speeds of 6,000 MT/s in a dual-channel configuration to ensure double the bandwidth between the RAM and CPU. There's also a 2TB NVMe M.2 SSD included, offering Gen 4 speeds; the 2TB is a nice capacity boost over 1TB drives, giving you an extra bit of clearance for a bigger game collection alongside Windows. This machine is liquid-cooled and comes with a 1000W PSU to power these hungry components.</p><p>The<a href=\"https://www.newegg.com/skytech-gaming-desktop-pcs-geforce-rtx-5090-amd-ryzen-7-9800x3d-32gb-ddr5-2tb-nvme-ssd-st-blaze5-3304-b-al-black/p/3D5-000Z-00454?Item=9SIA1HJM281574\"> $1,500 discount on this Skytech gaming PC, bringing it down to $8,099.99</a>, is a serious one to consider in the current market. If you want the best specs for gaming, this is the sort of machine you'll want. You won't be able to build a machine this good yourself with current prices, especially with the $7,000+ RTX 5090 costs, so pick it up while you can. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. </em></p><p><em>For more Cyber Monday savings, check out our </em><a href=\"https://www.tomshardware.com/news/best-deals-on-tech\"><em>Best PC Hardware deals</em></a><em> overall, or dive deeper into specialized </em><a href=\"https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts\"><em>SSD and Storage Deals,</em></a><em> </em><a href=\"https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-amazon\"><em>Hard Drive deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/monitors/best-gaming-monitor-deals\"><em>Gaming Monitor deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/features/best-cpu-deals\"><em>CPU deals,</em></a><em> </em><a href=\"https://www.tomshardware.com/desktops/gaming-pcs/best-gaming-pc-deals\"><em>Gaming PC deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/desktops/gaming-pcs/best-ram-combo-deals-2026-make-pc-builds-and-upgrades-more-affordable-with-the-best-ram-bundle-deals-available\"><em>RAM combo deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/news/best-3d-printer-deals\"><em>3D printer deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/pc-components/ram/best-ram-deals\"><em>RAM deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/news/best-gaming-laptop-deals\"><em>Gaming laptop deals</em></a><em>, </em><a href=\"https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals\"><em>Wi-Fi Router deals</em></a><em>,</em><a href=\"https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals\"><em> GPU deals</em></a><em>, and </em><a href=\"https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals\"><em>Gaming chair deals</em></a><em> pages.</em></p><p><em>* The listed previous prices can vary based on retailer, as many use different metrics, like 90-day rolling averages or ‘estimated value’ due to ongoing shortages and price hikes.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "BxLD7HG9dysYjk2UyCYonU"
+    },
+    {
+      "id": 7675,
+      "title": "Intel Releases Arc GPU Graphics Drivers 101.9261 WHQL",
+      "summary": "Intel today released its latest Arc GPU drivers, version 101.9261 WHQL, providing game-ready support for multiple titles. First in line is support for Path of Exile 2 with DirectX 12, which the latest drivers now handle without any issues. ",
+      "content": "Intel today released its latest Arc GPU drivers, version 101.9261 WHQL, providing game-ready support for multiple titles. First in line is support for Path of Exile 2 with DirectX 12, which the latest drivers now handle without any issues. Next is support for Silver Palace with DirectX 12 optimizations, included in the latest driver. This release also addresses persistent problems across all Intel Arc GPU generations, specifically in the Stalzone open-world MMO shooter, which previously crashed right after the tutorial. World of Warcraft Classic and World of Warcraft Dragonflight, which used to exhibit in-game flickering, have now been patched, and NBA 2K26 and EA SPORTS FC 27 are working fine on Intel Core Ultra Series 2 iGPUs. A few issues remain in Hogwarts Legacy, Mafia, and No Man's Sky, and you should check out the complete list below.<br />\r\n<br />\r\n<b>DOWNLOAD</b>: <a href=\"https://www.techpowerup.com/download/intel-graphics-drivers/\" target=\"_blank\">Intel Arc GPU Graphics Drivers 101.9261 WHQL</a>.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/tkTvIQy9S8n3hkiX.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/tkTvIQy9S8n3hkiX_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/D5UZsNZLwRIwLSno.jpg\" target=\"_blank\" data-width=\"1280\" data-height=\"720\" ><img src=\"https://tpucdn.com/img/D5UZsNZLwRIwLSno_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "65ad14a5c5bed56743fffd6d86137aa1"
+    },
+    {
+      "id": 7676,
+      "title": "(PR) COLORFUL Introduces Epoch Air 14 SE AI Laptop Weighing Just 888g",
+      "summary": "Colorful Technology Company Limited, a leading brand in gaming PC components, gaming laptops, and Hi-fi audio products, announces the launch of the COLORFUL Epoch Air 14 SE, an ultra-lightweight AI laptop designed for users who value portab",
+      "content": "Colorful Technology Company Limited, a leading brand in gaming PC components, gaming laptops, and Hi-fi audio products, announces the launch of the COLORFUL Epoch Air 14 SE, an ultra-lightweight AI laptop designed for users who value portability, style, and everyday productivity. Weighing just 888 g and measuring only 14.85 mm thick, the Epoch Air 14 SE combines an exceptionally compact design with Intel's latest processing technology and integrated AI capabilities. Complementing its lightweight construction is an elegant light gold finish that brings a clean, modern aesthetic suited to students, young professionals, and everyday users.<br />\r\n<br />\r\nPowered by the Intel Core 5 Processor 315, the Epoch Air 14 SE features a built-in NPU delivering up to 15 TOPS of AI performance. Its lightweight CNC-machined magnesium alloy chassis, high-resolution display, and fast-charging battery make it a portable computing solution for productivity and multitasking on the go.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/pMZ8oSgTUSjW19Di.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/pMZ8oSgTUSjW19Di_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/piDYt28vxBJkpo9p.jpg\" target=\"_blank\" data-width=\"2133\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/piDYt28vxBJkpo9p_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355716/colorful-introduces-epoch-air-14-se-ai-laptop-weighing-just-888g\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355716/colorful-introduces-epoch-air-14-se-ai-laptop-weighing-just-888g",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "5f60586d7a909ed3f45f1e138ad3f70d"
+    },
+    {
+      "id": 7677,
+      "title": "(PR) Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD",
+      "summary": "Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering ",
+      "content": "Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering higher data transfer rates and enhanced performance, the new specification is designed to meet the demands of next-generation overclocking and high-performance computing, underscoring Team Group's extensive R&amp;D expertise in memory overclocking and its readiness for the emerging 10,000+ MT/s DDR5 era.<br />\r\n<br />\r\nAs demand for high-speed computing and digital applications continues to grow, the T-FORCE XTREEM CKD DDR5 delivers greater memory bandwidth through upgraded frequencies, supporting smoother performance under demanding workloads and meeting a wide range of desktop computing needs, from learning to entertainment. To maintain stability during high-frequency operation, the T-FORCE XTREEM CKD DDR5 incorporates an advanced Clock Driver (CKD) to enhance clock signal integrity. It also features a 2 mm-thick heat spreader paired with high-thermal-conductivity silicone pads to improve heat transfer and dissipation, providing reliable thermal support for 10400 MT/s operation.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/9Fbjx5MhoAwZVXBn.jpg\" target=\"_blank\" data-width=\"1040\" data-height=\"1040\" ><img src=\"https://tpucdn.com/img/9Fbjx5MhoAwZVXBn_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/3I7afVnrCYbZLVGV.jpg\" target=\"_blank\" data-width=\"800\" data-height=\"435\" ><img src=\"https://tpucdn.com/img/3I7afVnrCYbZLVGV_thm.jpg\" width=\"239\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "ec758674286caa08669ad74af7de5621"
+    },
+    {
+      "id": 7678,
+      "title": "SK hynix Explores HBM With Built-In Compute to Take Load Off GPUs",
+      "summary": "Apparently, most of the math in AI inference is simple enough that the memory could probably handle it on its own, and SK hynix is reportedly looking into exactly that. According to Korea's Chosun Biz, the company is reviewing a next-genera",
+      "content": "Apparently, most of the math in AI inference is simple enough that the memory could probably handle it on its own, and SK hynix is reportedly looking into exactly that. According to Korea's <a rel=\"nofollow\" href=\"https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/\" target=\"_blank\">Chosun Biz</a>, the company is reviewing a next-generation HBM design that adds compute logic to the base die, which is the layer at the bottom of the stack that mostly handles I/O today. The idea is that the HBM would take care of simple multiply-accumulate (MAC) operations, which reportedly make up most of the inference work. That would leave GPUs to handle the complex stuff. Since moving data eats up so much power in these systems, it would cut power draw significantly if only the results were sent back. Moreover, it could also speed up the process and reduce heat under the DRAM dies.<br />\r\n<br />\r\nA source familiar with the company compared today's HBM to a warehouse feeding a distant factory. In this analogy, the new logic would act as a small workbench on the warehouse floor. However, it looks like software would be the bigger hurdle. Compilers and system software need to know exactly what can be offloaded, and without a common standard in place, designs may end up having to be customized for each customer. <a rel=\"nofollow\" href=\"https://news.samsung.com/global/samsung-brings-in-memory-processing-power-to-wider-range-of-applications\" target=\"_blank\">Samsung also tried something similar</a> with HBM-PIM back in 2021, though that never went mainstream. SK hynix already plans to let customers put <a href=\"https://www.techpowerup.com/352169/sk-hynix-eyes-intel-foundry-for-hbm4e-base-die-manufacturing\" target=\"_blank\">custom logic on HBM4E base dies</a>, and apparently it is eyeing around 2030 for the commercialization of this new idea.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/MM5K8VkiZ3IWTt6q.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"900\" ><img src=\"https://tpucdn.com/img/MM5K8VkiZ3IWTt6q_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355707/sk-hynix-explores-hbm-with-built-in-compute-to-take-load-off-gpus",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "4676227b563b38c61c93eaef49ef92af"
+    },
+    {
+      "id": 7687,
+      "title": "Dell releases new 14-inch laptop in the US with 120 Hz display",
+      "summary": "Dell has started selling a new 14-inch laptop in the US. Also available in Canada, the Dell Pro 14 Essential PV14265 combines various configuration options with a 120 Hz display and user-upgradeable memory.",
+      "content": "Dell has started selling a new 14-inch laptop in the US. Also available in Canada, the Dell Pro 14 Essential PV14265 combines various configuration options with a 120 Hz display and user-upgradeable memory.",
+      "link": "https://www.notebookcheck.net/Dell-releases-new-14-inch-laptop-in-the-US-with-120-Hz-display.1475257.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Dell-releases-new-14-inch-laptop-in-the-US-with-120-Hz-display.1475257.0.html"
+    },
+    {
+      "id": 7688,
+      "title": "Panther Lake-powered 14-inch Lenovo laptop launches with 120Hz display and 64GB RAM support",
+      "summary": "Lenovo has launched the Panther Lake-equipped Ruitian 14 in China. It has a spec sheet very similar to that of the IdeaPad Slim 5i 14IPH11 released for the global market, but with 64GB of DDR5 RAM support.",
+      "content": "Lenovo has launched the Panther Lake-equipped Ruitian 14 in China. It has a spec sheet very similar to that of the IdeaPad Slim 5i 14IPH11 released for the global market, but with 64GB of DDR5 RAM support.",
+      "link": "https://www.notebookcheck.net/Panther-Lake-powered-14-inch-Lenovo-laptop-launches-with-120Hz-display-and-64GB-RAM-support.1474966.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Panther-Lake-powered-14-inch-Lenovo-laptop-launches-with-120Hz-display-and-64GB-RAM-support.1474966.0.html"
+    },
+    {
+      "id": 7689,
+      "title": "GPD's Strix Halo handheld laptop has a freezing bug, and the fix isn't automatic",
+      "summary": "GPD says the GPDTool software that ships with the WIN Max 3 can freeze its Strix Halo handheld and make the keyboard lag. The fix is GPDTool 1.70, but owners have to install it manually because version 1.66 turned off automatic updates.",
+      "content": "GPD says the GPDTool software that ships with the WIN Max 3 can freeze its Strix Halo handheld and make the keyboard lag. The fix is GPDTool 1.70, but owners have to install it manually because version 1.66 turned off automatic updates.",
+      "link": "https://www.notebookcheck.net/GPD-s-Strix-Halo-handheld-laptop-has-a-freezing-bug-and-the-fix-isn-t-automatic.1475079.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/GPD-s-Strix-Halo-handheld-laptop-has-a-freezing-bug-and-the-fix-isn-t-automatic.1475079.0.html"
+    },
+    {
+      "id": 7690,
+      "title": "Intel’s Ryzen X3D2 competitor shows up on Geekbench for the first time",
+      "summary": "AMD redefined gaming CPUs with its Ryzen X3D offerings that bring significantly higher cache than previous generations. Intel has since been trying to catch up, and its Nova Lake-S CPUs are expected to be the response Intel fans have been w",
+      "content": "AMD redefined gaming CPUs with its Ryzen X3D offerings that bring significantly higher cache than previous generations. Intel has since been trying to catch up, and its Nova Lake-S CPUs are expected to be the response Intel fans have been waiting for.",
+      "link": "https://www.notebookcheck.net/Intel-s-Ryzen-X3D2-competitor-shows-up-on-Geekbench-for-the-first-time.1475240.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-s-Ryzen-X3D2-competitor-shows-up-on-Geekbench-for-the-first-time.1475240.0.html"
+    },
+    {
+      "id": 7691,
+      "title": "Affordable AMD mini PC with two M.2 slots, Gigabit Ethernet, and 32GB RAM support launches globally",
+      "summary": "The Peladn WO5 with the Ryzen 5 3500U has been launched in the global market. This entry-level AMD mini PC has a relatively affordable starting price, and it can be equipped with two SSDs and up to 32GB of DDR4 RAM.",
+      "content": "The Peladn WO5 with the Ryzen 5 3500U has been launched in the global market. This entry-level AMD mini PC has a relatively affordable starting price, and it can be equipped with two SSDs and up to 32GB of DDR4 RAM.",
+      "link": "https://www.notebookcheck.net/Affordable-AMD-mini-PC-with-two-M-2-slots-Gigabit-Ethernet-and-32GB-RAM-support-launches-globally.1474977.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Affordable-AMD-mini-PC-with-two-M-2-slots-Gigabit-Ethernet-and-32GB-RAM-support-launches-globally.1474977.0.html"
+    },
+    {
+      "id": 7692,
+      "title": "Modular BlackBerry-style handheld PC launches with touchscreen and USB-C",
+      "summary": "With TypixDeck Pro, a brand-new handheld PC that supports both Linux and Windows 11 is launching on a crowdfunding platform. The device looks like an old-fashioned smartphone with a backlit keyboard, but its wide range of ports is meant to ",
+      "content": "With TypixDeck Pro, a brand-new handheld PC that supports both Linux and Windows 11 is launching on a crowdfunding platform. The device looks like an old-fashioned smartphone with a backlit keyboard, but its wide range of ports is meant to let it replace a desktop PC, at least for users with modest performance needs.",
+      "link": "https://www.notebookcheck.net/Modular-BlackBerry-style-handheld-PC-launches-with-touchscreen-and-USB-C.1474958.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Modular-BlackBerry-style-handheld-PC-launches-with-touchscreen-and-USB-C.1474958.0.html"
+    },
+    {
+      "id": 7693,
+      "title": "Super-light 14-inch laptop launches with 1.95 lbs weight, LPDDR5X RAM, 1200p IPS display",
+      "summary": "Colorful has launched the Epoch Air 14 SE laptop with a super-light and thin CNC-machined Magnesium alloy chassis, an Intel Wildcat Lake CPU, PCIe Gen 4 storage, and more. The laptop carries a 14-inch IPS display.",
+      "content": "Colorful has launched the Epoch Air 14 SE laptop with a super-light and thin CNC-machined Magnesium alloy chassis, an Intel Wildcat Lake CPU, PCIe Gen 4 storage, and more. The laptop carries a 14-inch IPS display.",
+      "link": "https://www.notebookcheck.net/Super-light-14-inch-laptop-launches-with-1-95-lbs-weight-LPDDR5X-RAM-1200p-IPS-display.1474941.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Super-light-14-inch-laptop-launches-with-1-95-lbs-weight-LPDDR5X-RAM-1200p-IPS-display.1474941.0.html"
+    },
+    {
+      "id": 7694,
+      "title": "Teamgroup takes DDR5 memory beyond the 10,000 MT/s barrier",
+      "summary": "Teamgroup has announced a new 10,400 MT/s specification for its T-Force Xtreem CKD DDR5 memory. Samples are undergoing motherboard compatibility validation. Pricing and commercial availability remain undisclosed for now.",
+      "content": "Teamgroup has announced a new 10,400 MT/s specification for its T-Force Xtreem CKD DDR5 memory. Samples are undergoing motherboard compatibility validation. Pricing and commercial availability remain undisclosed for now.",
+      "link": "https://www.notebookcheck.net/Teamgroup-takes-DDR5-memory-beyond-the-10-000-MT-s-barrier.1474915.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Teamgroup-takes-DDR5-memory-beyond-the-10-000-MT-s-barrier.1474915.0.html"
+    },
+    {
+      "id": 7695,
+      "title": "Premium lightweight laptop with 32 GB RAM, 16-core CPU and 2.8K OLED screen goes up for preorder",
+      "summary": "Colorful has listed the Air 14 Ultra 2026 on JD.com ahead of its December 20 sale. The 14-inch laptop weighs 960 g and is powered by Intel's latest Panther Lake chips.",
+      "content": "Colorful has listed the Air 14 Ultra 2026 on JD.com ahead of its December 20 sale. The 14-inch laptop weighs 960 g and is powered by Intel's latest Panther Lake chips.",
+      "link": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-16-core-CPU-and-2-8K-OLED-screen-goes-up-for-preorder.1474699.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-16-core-CPU-and-2-8K-OLED-screen-goes-up-for-preorder.1474699.0.html"
+    },
+    {
+      "id": 7696,
+      "title": "You can try Discord's Phoenix preview without paying for Nitro",
+      "summary": "Discord users without a paid Nitro subscription can still try Phoenix, a lighter, faster version of Discord's desktop and mobile apps rebuilt in Rust.",
+      "content": "Discord users without a paid Nitro subscription can still try Phoenix, a lighter, faster version of Discord's desktop and mobile apps rebuilt in Rust.",
+      "link": "https://www.notebookcheck.net/Discord-opens-early-access-to-its-Rust-based-Phoenix-client-to-Nitro-subscribers-including-on-Android.1474745.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Discord-opens-early-access-to-its-Rust-based-Phoenix-client-to-Nitro-subscribers-including-on-Android.1474745.0.html"
+    },
+    {
+      "id": 7697,
+      "title": "Ultra-slim smartphone teased with 7-inch 2K AMOLED display and 7,000mAh battery",
+      "summary": "Doogee has revealed the B20 Air, a slim smartphone with a large 2K AMOLED display and a 7,000 mAh battery. It also features a small dot-matrix display on the back for notifications, pixel artwork and simple games.",
+      "content": "Doogee has revealed the B20 Air, a slim smartphone with a large 2K AMOLED display and a 7,000 mAh battery. It also features a small dot-matrix display on the back for notifications, pixel artwork and simple games.",
+      "link": "https://www.notebookcheck.net/Ultra-slim-smartphone-teased-with-7-inch-2K-AMOLED-display-and-7-000mAh-battery.1473849.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-11",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Ultra-slim-smartphone-teased-with-7-inch-2K-AMOLED-display-and-7-000mAh-battery.1473849.0.html"
+    },
     {
       "id": 7554,
       "title": "传英伟达复产RTX 3070 Ti 预计最快本月底开始出货",
@@ -995,6 +1683,201 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Ultra-compact-Linux-mini-PC-with-up-to-96-GB-RAM-and-16-TB-storage-arrives-on-shelves.1472033.0.html"
+    },
+    {
+      "id": 7679,
+      "title": "MAXSUN iCraft Z990 Vertex Motherboard Teased With Dual 80 Gbps USB-C Ports",
+      "summary": "It looks like MAXSUN's next flagship motherboard is set to bring 80 Gbps USB-C to Intel's Z990 platform. The company posted a 16-second teaser of the iCraft Z990 Vertex motherboard on X, calling it \"Maxsun's flagship.\" UNIKO's Hardware was ",
+      "content": "It looks like MAXSUN's next flagship motherboard is set to bring 80 Gbps USB-C to Intel's Z990 platform. The company posted a <a rel=\"nofollow\" href=\"https://x.com/MaxsunOfficial/status/2131011048589103406\" target=\"_blank\">16-second teaser</a> of the iCraft Z990 Vertex motherboard on X, calling it &quot;Maxsun's flagship.&quot; <a rel=\"nofollow\" href=\"https://x.com/unikoshardware/status/2131035558445207762\" target=\"_blank\">UNIKO's Hardware</a> was quick to zoom in and spot something interesting on the rear I/O. The frames show two ports labeled &quot;USB-C 80G,&quot; along with what appears to be a 10G LAN port and an &quot;ICRAFT&quot; branded heatsink. MAXSUN hasn't confirmed if those ports are Thunderbolt 5 or USB4 v2, and either way, they would most likely run of a separate controller on board.<br />\r\n<br />\r\nFor comparison's sake, the Z890 Vertex topped out at two USB4 40 Gbps ports and 5 GbE LAN, so that means the new flagship is effectively doubling those figures. The older board was also built around memory overclocking, with just two DDR5 slots and a 20+1+1 phase VRM. UNIKO describes the new one as an extreme OC board as well, so that DNA seems to have been preserved. MAXSUN hasn't confirmed the specs yet, but it would be interesting to see what other manufacturers will bring to the table to compete with the Z990 Vertex and its dual 80 Gbps USB-C ports. They are not sitting idly by, as <a href=\"https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased\" target=\"_blank\">ASUS</a>, <a href=\"https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard\" target=\"_blank\">GIGABYTE</a>, <a href=\"https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased\" target=\"_blank\">ASRock</a>, and <a href=\"https://www.techpowerup.com/355394/msi-teases-mag-z990-tomahawk-motherboard-for-intel-nova-lake\" target=\"_blank\">MSI</a> have all shown off their upcoming Z990 motherboards for Intel's Nova Lake-S processors.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/4GxFkTcsAUzOzCDM.jpg\" target=\"_blank\" data-width=\"540\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/4GxFkTcsAUzOzCDM_thm.jpg\" width=\"73\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/OAmtOsbP4XzNYkUv.jpg\" target=\"_blank\" data-width=\"540\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/OAmtOsbP4XzNYkUv_thm.jpg\" width=\"73\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/7t0TvDGcBVfsxn5s.jpg\" target=\"_blank\" data-width=\"1187\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/7t0TvDGcBVfsxn5s_thm.jpg\" width=\"161\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355705/maxsun-icraft-z990-vertex-motherboard-teased-with-dual-80-gbps-usb-c-ports",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "22307f15a8b15b12ced31be0f7d09308"
+    },
+    {
+      "id": 7680,
+      "title": "Unreal Engine 5.9 Is Out, Adds Browser Builds and a Stack of AI Tools",
+      "summary": "Epic has released Unreal Engine 5.9, which adds the web as a build target next to the usual platforms. That means Unreal Engine projects can run in a web browser again, at least experimentally. It uses WebAssembly and WebGPU, so players don",
+      "content": "Epic has <a rel=\"nofollow\" href=\"https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available\" target=\"_blank\">released Unreal Engine 5.9</a>, which adds the web as a build target next to the usual platforms. That means Unreal Engine projects can run in a web browser again, at least experimentally. It uses WebAssembly and WebGPU, so players don't need to install anything. There are some strings attached, though. The web build uses a mobile renderer, and it currently needs a source build of the engine and a C++ project. Although iPhones also work, Epic lists a known issue where the UI fails to draw on iOS 26.0.1. This is an interesting turnaround since Epic removed HTML5 support with Unreal Engine 4.24, which left developers to rely on community plugins or cloud streaming.<br />\r\n<br />\r\nThe rest of the update talks a lot about AI, which <a href=\"https://www.techpowerup.com/353649/epic-games-switches-to-ai-first-game-development-starting-with-unannounced-disney-shooter\" target=\"_blank\">isn't surprising from Epic Games</a>. Unreal Assistant lets agents like Claude Code, Codex, and Cursor work inside the editor. Unreal MCP and Unreal Canvas both arrive as experimental features, and Python scripting apparently now covers far more of the engine. The web target itself was largely built that way too. Epic says a handful of engineers directed fleets of AI agents to implement it. That's not really promising news since Epic also boasted about <a href=\"https://www.techpowerup.com/353725/new-vibe-coded-epic-games-launcher-claimed-to-launch-46-faster-than-steam\" target=\"_blank\">&quot;vibe-coding&quot; their new launcher</a>, and it has not been performing particularly well according to reports. Epic had <a href=\"https://www.techpowerup.com/350071/unreal-engine-5-8-paves-way-for-better-optimization-in-ue6\" target=\"_blank\">billed 5.8</a> as the last major Unreal Engine 5 update before UE6, so this update is a bit of a surprise.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/hhMv0ZMXEgb8QbaB.jpg\" target=\"_blank\" data-width=\"1274\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/hhMv0ZMXEgb8QbaB_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/lodcAR99HwereCze.jpg\" target=\"_blank\" data-width=\"1633\" data-height=\"909\" ><img src=\"https://tpucdn.com/img/lodcAR99HwereCze_thm.jpg\" width=\"234\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355703/unreal-engine-5-9-is-out-adds-browser-builds-and-a-stack-of-ai-tools\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355703/unreal-engine-5-9-is-out-adds-browser-builds-and-a-stack-of-ai-tools",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "5177e7f6d4bf671845e391820eca148c"
+    },
+    {
+      "id": 7681,
+      "title": "MSI Teases Another Nova Lake Motherboard: The MPG Z990 Carbon WiFi7",
+      "summary": "MSI has just posted a short teaser on X for the MPG Z990 Carbon WIFI7 motherboard. This will replace the MPG Z890 Carbon and sit above the MAG Z990 Tomahawk the company teased earlier this month. This makes it the second confirmed motherboa",
+      "content": "MSI has just posted a <a rel=\"nofollow\" href=\"http://x.com/msigaming/status/2130829855088673199\" target=\"_blank\">short teaser on X</a> for the MPG Z990 Carbon WIFI7 motherboard. This will replace the MPG Z890 Carbon and sit above the <a href=\"https://www.techpowerup.com/355394/msi-teases-mag-z990-tomahawk-motherboard-for-intel-nova-lake\" target=\"_blank\">MAG Z990 Tomahawk</a> the company teased earlier this month. This makes it the second confirmed motherboard in MSI's lineup for Intel Nova Lake-S CPUs. The clip doesn't give a lot away, though we can spot the new LGA1954 socket, a large M.2 heatsink with a lit &quot;Carbon&quot; logo, a big heatsink covering the chipset area, and two metal-reinforced PCIe slots. It keeps the usual black styling we have come to expect from Carbon motherboards, but there's also refreshed RGB lighting and a new MSI Dragon logo.<br />\r\n<br />\r\nMSI hasn't shared any specifications yet, so we don't yet know what kind of power delivery is present on the Carbon, or what the rear I/O looks like. For reference, the Z890 Carbon came with a 20-phase VRM, five M.2 slots, two Thunderbolt 4 ports, and 5 GbE LAN. It's reasonable to expect an improvement in at least some areas here. <a href=\"https://www.techpowerup.com/346111/intel-900-series-desktop-motherboard-chipset-specs-leak\" target=\"_blank\">Leaked 900-series specs</a> also suggest that Z990 will be the first desktop chipset with PCIe Gen 5 downstream lanes. Other manufacturers are getting their boards ready as well. We have already spotted Z990 motherboards from <a href=\"https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased\" target=\"_blank\">ASUS</a>, <a href=\"https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard\" target=\"_blank\">GIGABYTE</a>, and <a href=\"https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased\" target=\"_blank\">ASRock</a>, well before Intel has even officially announced Nova Lake.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/bqAgURRFh4OQ9sJ3.jpg\" target=\"_blank\" data-width=\"609\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/bqAgURRFh4OQ9sJ3_thm.jpg\" width=\"82\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/FWw4ATFFzBPoCf3r.jpg\" target=\"_blank\" data-width=\"637\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/FWw4ATFFzBPoCf3r_thm.jpg\" width=\"86\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/DOfLKIXY1Nx8Fthc.jpg\" target=\"_blank\" data-width=\"585\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/DOfLKIXY1Nx8Fthc_thm.jpg\" width=\"79\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "b60bb19959ab69fc96b963d57b995951"
+    },
+    {
+      "id": 7682,
+      "title": "Linux 7.5 Adds Initial Support for Apple M4 and M5-Series MacBook Air and Pro Devices",
+      "summary": "Linux 7.5 is still a way out, with the official merge window only opening sometime in late-December, however, it's lining up to be an important release for hardware support, with patches already suggesting initial AMD RDNA 5 support is due ",
+      "content": "Linux 7.5 is still a way out, with the official merge window only opening sometime in late-December, however, it's lining up to be an important release for hardware support, with <a href=\"https://www.techpowerup.com/355263/amds-rdna-5-set-for-linux-kernel-7-5-support\" target=\"_blank\">patches already suggesting initial AMD RDNA 5 support is due</a> in the new kernel version. It seems as though it's also Apple's turn, as a new series of pull requests is slated to bring initial support for a handful of Apple devices based on the M4 and M5 SoCs. The pull request specifically notes that hardware support is limited, but it is a start towards wider support.<blockquote class=\"quote\">The device trees have a minimal set of devices limited to CPU cores, interrupt controller, watchdog, serial, pin controllers, i2c and framebuffer.</blockquote><div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/gNVbEADmYVIgNRqN.jpg\" target=\"_blank\" data-width=\"1618\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/gNVbEADmYVIgNRqN_thm.jpg\" width=\"219\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355695/linux-7-5-adds-initial-support-for-apple-m4-and-m5-series-macbook-air-and-pro-devices\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355695/linux-7-5-adds-initial-support-for-apple-m4-and-m5-series-macbook-air-and-pro-devices",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "c86d921935ed2a75abb731db3e116a99"
+    },
+    {
+      "id": 7683,
+      "title": "Keychron Diverges from Mechanical Keyboards with B0 Max Ultra-Slim Wireless Num Pad",
+      "summary": "Keychron is ordinarily a brand name known for its highly customizable premium mechanical and magnetic gaming keyboards that target both productivity users and gamers alike. However, the peripherals brand also maintains a line-up of scissor-",
+      "content": "Keychron is ordinarily a brand name known for its highly customizable premium mechanical and magnetic gaming keyboards that target both productivity users and gamers alike. However, the peripherals brand also maintains a line-up of scissor-switch (rubber dome) keyboards for those looking for an extra-slim design without losing the programmability and customization benefits. The latest in that series of products is the B0 Max, a new wireless num pad designed around Keychron's scissor-on-membrane switch mechanism for quieter operation. It is available for <a rel=\"nofollow\" href=\"https://www.keychron.com/products/keychron-b0-max-ultra-slim-wireless-number-pad-with-knob\" target=\"_blank\">$29.99 on Keychron's online shop</a>. <br />\r\n<br />\r\nThe B0 Max measures just 11 mm at its thickest, not including the keycaps, and it has a standard num pad layout with a row of function keys—escape, delete, tab, and back—above the num pad, as well as a programmable knob and a left-most column containing four macro keys and an fn key for layered functions. Keychron claims that the B0 Max is capable of up to 350 mAh on a single charge, and it features both Bluetooth 5.4 and 2.4 GHz wireless connectivity—the latter featuring 1 kHz polling—with a physical toggle switch along the top edge for power and connectivity mode. It also has indicator LEDs for num lock, battery level, and connectivity mode.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/TqUVGkQR1b8VRFYv.jpg\" target=\"_blank\" data-width=\"1729\" data-height=\"958\" ><img src=\"https://tpucdn.com/img/TqUVGkQR1b8VRFYv_thm.jpg\" width=\"235\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/i9jwysHSVYgwnoio.jpg\" target=\"_blank\" data-width=\"965\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/i9jwysHSVYgwnoio_thm.jpg\" width=\"131\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/mvF2wRLyJsTK8ZVc.jpg\" target=\"_blank\" data-width=\"1108\" data-height=\"837\" ><img src=\"https://tpucdn.com/img/mvF2wRLyJsTK8ZVc_thm.jpg\" width=\"172\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Jx0NsvLlfdUnJOSX.jpg\" target=\"_blank\" data-width=\"500\" data-height=\"417\" ><img src=\"https://tpucdn.com/img/Jx0NsvLlfdUnJOSX_thm.jpg\" width=\"156\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355690/keychron-diverges-from-mechanical-keyboards-with-b0-max-ultra-slim-wireless-num-pad\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355690/keychron-diverges-from-mechanical-keyboards-with-b0-max-ultra-slim-wireless-num-pad",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "8985709eeb112c579804af33c2cb2df0"
+    },
+    {
+      "id": 7684,
+      "title": "(PR) Biwin Joins as the Third Sponsor for the Next 3DMark GPU Benchmark",
+      "summary": "We're pleased to announce the third and final sponsor of our upcoming benchmark: Biwin. Founded in 2010, they produce high-quality flash storage and memory for gamers, professionals and home users. Biwin shares our love for high-performance",
+      "content": "We're pleased to announce the third and final sponsor of our upcoming benchmark: Biwin. Founded in 2010, they produce high-quality flash storage and memory for gamers, professionals and home users. Biwin shares our love for high-performance PC components and created its OC Lab team to select parts specifically for use by overclockers. As a sponsor, their logo will be featured in the benchmark for its entire lifetime, visible to millions of gamers, overclockers, tech-heads, tech media and more. We're excited to have assembled an excellent team of reputable sponsors for this benchmark, who share our love of pushing gaming PCs to their limits.<br />\r\n<br />\r\nA next-gen benchmark, still within reach. This new benchmark is designed to push the latest gaming PCs as hard as the most demanding games coming in the next few years. Its target hardware is the highest end of PC gaming hardware available now. However, we also know it can be difficult to get hold of high-end PC gaming hardware at the moment. - it's been frustrating for us when trying to upgrade our own personal gaming PCs too!<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/H8tJzC2mgAy2JbM5.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/H8tJzC2mgAy2JbM5_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "4acff7c79261b0944a3495fc462905e0"
+    },
+    {
+      "id": 7685,
+      "title": "JGINYUE Launches B850I NIGHT DEVIL WIFI AM5 Motherboard with OCuLink Support",
+      "summary": "JGINYUE has launched the B850I NIGHT DEVIL WIFI, a Mini-ITX motherboard for AMD AM5 processors. Based on the B850 chipset, the board came with an 8+2+1-phase DR MOS power delivery design, measures 170 x 170 mm and features a black-and-red d",
+      "content": "JGINYUE has launched the B850I NIGHT DEVIL WIFI, a Mini-ITX motherboard for AMD AM5 processors. Based on the B850 chipset, the board came with an 8+2+1-phase DR MOS power delivery design, measures 170 x 170 mm and features a black-and-red design adorned with the Night Devil character. The two DDR5 DIMM dual-channel memory slots support up to 96 GB, with speeds exceeding 8,000 MT/s (OC). The motherboard has one M.2 PCIe 5.0 x4 slot and two SATA 3.0 ports, while on the back of the PCB there are two additional M.2 PCIe 4.0 x4 slots. A full-length PCIe 5.0 x16 slot is ready for a dedicated graphics card. Interestingly, the JGINYUE motherboard came with a rather rare and unusual feature for a consumer desktop model. It has a rear-mounted OCuLink connector enabling use of external GPUs. However, it connects to the B850 chipset through a PCIe 3.0 x4 link, rather than the PCIe 4.0 x4 connection commonly used by external GPU docks. This method provides just half the theoretical bandwidth of a PCIe 4.0 x4 OCuLink connection.<br />\r\n<br />\r\nNetworking includes 2.5 GbE (Realtek RTL8125BG) and Wi-Fi (MediaTek MT7902) with an external antenna. Other connectivity comprises HDMI, DisplayPort, four USB 2.0 ports, three USB 3.2 ports, USB Type-C, and S/PDIF audio output. The board also features a Realtek ALC897 audio codec, two ARGB headers, and a BIOS reset button. The JGINYUE B850I NIGHT DEVIL WIFI reportedly costs CNY 699 (around $105) in China. Worldwide availability and pricing are yet to be known.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Cvf5miZiLCV6qQuT.jpg\" target=\"_blank\" data-width=\"898\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Cvf5miZiLCV6qQuT_thm.jpg\" width=\"122\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Iw0iibslpki8Sjlo.jpg\" target=\"_blank\" data-width=\"992\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Iw0iibslpki8Sjlo_thm.jpg\" width=\"134\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/b4GqdWAB2V4JSOh6.jpg\" target=\"_blank\" data-width=\"962\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/b4GqdWAB2V4JSOh6_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/ppzRG7RN7LShV8Pe.jpg\" target=\"_blank\" data-width=\"369\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/ppzRG7RN7LShV8Pe_thm.jpg\" width=\"50\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355688/jginyue-launches-b850i-night-devil-wifi-am5-motherboard-with-oculink-support",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "7cf221b1a5e5689c3d9b025cebd21373"
+    },
+    {
+      "id": 7686,
+      "title": "AMD's RDNA 5 Changes Cache Structure, No More Infinity Cache?",
+      "summary": "AMD's RDNA 5 graphics card generation is approaching, and we're receiving more microarchitecture details from the Linux patches submitted by AMD GPU firmware engineers working on its enablement. One of the most surprising features is the po",
+      "content": "AMD's RDNA 5 graphics card generation is approaching, and we're receiving more microarchitecture details from the Linux patches submitted by AMD GPU firmware engineers working on its enablement. One of the most surprising features is the potential removal of AMD's signature Infinity Cache—a last-level cache situated between the L2 cache and VRAM, acting as a buffer to boost memory bandwidth and reduce latency. In the previous RDNA 4, the Infinity Cache had a pool of up to 64 MB alongside 8 MB of L2 cache. However, RDNA 5 does not feature the Memory Attached Last Level Cache (MALL), which is associated with the presence of Infinity Cache. In the latest RDNA 5 version, the L2 cache is treated as the fast last-level cache instead, suggesting that AMD might be compensating with a larger L2 cache and possibly removing the Infinity Cache altogether. We are still in the early stages, so we can't be certain, but it seems the cache structure has undergone a significant revamp.<br />\r\n<br />\r\nAdditionally, from the submitted code, we find that AMD has doubled the number of compute user Scalar General-Purpose Registers (SGPRs) from 16 to 32. These SGPRs are used for storing values by all threads that the GPU is executing for scalar operations. Furthermore, the maximum Local Data Share (LDS) has been increased from 64 KB in RDNA 4 to 96 KB in RDNA 5 per compute unit, a 50% increase. There is now also a maximum size of LDS per workgroup processor of 192 KB, up from 128 KB previously. All these changes aim to enhance compute workloads that RDNA 5 will power, as this will be AMD's unified architecture for both gaming enthusiasts and data center customers.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/53VdEZSuUpiopG8l.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"675\" ><img src=\"https://tpucdn.com/img/53VdEZSuUpiopG8l_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355687/amds-rdna-5-changes-cache-structure-no-more-infinity-cache\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355687/amds-rdna-5-changes-cache-structure-no-more-infinity-cache",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "aeda304f67b85f74c39109d7ec18f0c9"
+    },
+    {
+      "id": 7698,
+      "title": "New 10,000mAh smartphone revealed with dual AMOLED displays",
+      "summary": "Doogee has revealed key highlights of its new smartphone, the B20 Power. It features a large battery, dual AMOLED displays, and a 108MP primary camera.",
+      "content": "Doogee has revealed key highlights of its new smartphone, the B20 Power. It features a large battery, dual AMOLED displays, and a 108MP primary camera.",
+      "link": "https://www.notebookcheck.net/New-10-000mAh-smartphone-revealed-with-dual-AMOLED-displays.1473848.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-10-000mAh-smartphone-revealed-with-dual-AMOLED-displays.1473848.0.html"
+    },
+    {
+      "id": 7699,
+      "title": "Japanese brand launches pocket-sized wireless mouse with up to 69 days of battery life",
+      "summary": "Nakabayashi has launched the Digio² MUS-BKT263, a small wireless mouse weighing just 30 g. It comes with quiet buttons, USB-C charging and Bluetooth 5.4 support, allowing users to switch between three devices.",
+      "content": "Nakabayashi has launched the Digio² MUS-BKT263, a small wireless mouse weighing just 30 g. It comes with quiet buttons, USB-C charging and Bluetooth 5.4 support, allowing users to switch between three devices.",
+      "link": "https://www.notebookcheck.net/Japanese-brand-launches-pocket-sized-wireless-mouse-with-up-to-69-days-of-battery-life.1473847.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Japanese-brand-launches-pocket-sized-wireless-mouse-with-up-to-69-days-of-battery-life.1473847.0.html"
+    },
+    {
+      "id": 7700,
+      "title": "AMD is giving away 10 Lenovo Legion Go 2 handhelds, 10 PlayStation 5 consoles, and more to celebrate The Game Awards 2026",
+      "summary": "Deal | AMD has partnered with The Game Awards 2026 to host a massive giveaway featuring 40 prizes, including 10 Lenovo Legion Go 2 handhelds, 10 PS5 consoles, and more. Entries are currently open but will close on December 17.",
+      "content": "Deal | AMD has partnered with The Game Awards 2026 to host a massive giveaway featuring 40 prizes, including 10 Lenovo Legion Go 2 handhelds, 10 PS5 consoles, and more. Entries are currently open but will close on December 17.",
+      "link": "https://www.notebookcheck.net/AMD-is-giving-away-10-Lenovo-Legion-Go-2-handhelds-10-PlayStation-5-consoles-and-more-to-celebrate-The-Game-Awards-2026.1474346.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AMD-is-giving-away-10-Lenovo-Legion-Go-2-handhelds-10-PlayStation-5-consoles-and-more-to-celebrate-The-Game-Awards-2026.1474346.0.html"
+    },
+    {
+      "id": 7701,
+      "title": "Fitbit Air gets three upgrades and 12 new workouts in December update",
+      "summary": "Google’s affordable screenless health and fitness tracker is receiving one of its biggest updates yet. After the December patch, Fitbit Air can not only track twelve new sports but also monitor heart rate while swimming and provide more rel",
+      "content": "Google’s affordable screenless health and fitness tracker is receiving one of its biggest updates yet. After the December patch, Fitbit Air can not only track twelve new sports but also monitor heart rate while swimming and provide more reliable statistics.",
+      "link": "https://www.notebookcheck.net/Fitbit-Air-gets-three-upgrades-and-12-new-workouts-in-December-update.1474339.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Fitbit-Air-gets-three-upgrades-and-12-new-workouts-in-December-update.1474339.0.html"
+    },
+    {
+      "id": 7702,
+      "title": "Up to 128 GB RAM: Powerful laptops arrive with 12-core AMD Zen 5 APU and lots of ports",
+      "summary": "Slimbook has revealed its new Evo 14 and Evo 15 laptops, equipped with up to 128 GB RAM and a powerful Ryzen AI 9 HX 470 \"Gorgon Point\" APU. The laptop also features a healthy array of ports, including gigabit Ethernet.",
+      "content": "Slimbook has revealed its new Evo 14 and Evo 15 laptops, equipped with up to 128 GB RAM and a powerful Ryzen AI 9 HX 470 \"Gorgon Point\" APU. The laptop also features a healthy array of ports, including gigabit Ethernet.",
+      "link": "https://www.notebookcheck.net/Up-to-128-GB-RAM-Powerful-laptops-arrive-with-12-core-AMD-Zen-5-APU-and-lots-of-ports.1473320.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Up-to-128-GB-RAM-Powerful-laptops-arrive-with-12-core-AMD-Zen-5-APU-and-lots-of-ports.1473320.0.html"
     },
     {
       "id": 7410,
@@ -5056,6 +5939,21 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Pricey-compact-12-inch-laptop-with-16-GB-RAM-shows-up-ahead-of-time.1470613.0.html"
+    },
+    {
+      "id": 7703,
+      "title": "Japanese brand launches MacBook Air-like fanless laptop with up to 32 GB RAM",
+      "summary": "Mouse Computer has introduced the A4-I5U01SR-C, a passively cooled Windows laptop with replaceable memory and storage. The laptop weighs 1.27 kg (2.8 lb) and offers approximately nine hours of video playback.",
+      "content": "Mouse Computer has introduced the A4-I5U01SR-C, a passively cooled Windows laptop with replaceable memory and storage. The laptop weighs 1.27 kg (2.8 lb) and offers approximately nine hours of video playback.",
+      "link": "https://www.notebookcheck.net/Japanese-brand-launches-MacBook-Air-like-fanless-laptop-with-up-to-32-GB-RAM.1470409.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Japanese-brand-launches-MacBook-Air-like-fanless-laptop-with-up-to-32-GB-RAM.1470409.0.html"
     },
     {
       "id": 7236,
