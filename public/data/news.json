@@ -1,7 +1,548 @@
 {
-  "updatedAt": "2026-12-12",
-  "total": 7773,
+  "updatedAt": "2026-12-13",
+  "total": 7817,
   "list": [
+    {
+      "id": 7774,
+      "title": "苹果私有云计算设备升级在即 2027年将转向M5 Ultra芯片",
+      "summary": "据彭博社\"Power On\"时事通讯报道，苹果计划于2027年开始将其私有云计算(Private Cloud Compute)服务器芯片从现有的M2 Ultra升级至基于M5 Ultra的芯片。这一消息延续了此前多次出现的传闻，显示苹果持续强化其云端人工智能算力的布局。 阅读全文",
+      "content": "<p>据彭博社&quot;Power On&quot;时事通讯报道，苹果计划于2027年开始将其私有云计算(Private Cloud Compute)服务器芯片从现有的M2 Ultra升级至基于M5 Ultra的芯片。这一消息延续了此前多次出现的传闻，显示苹果持续强化其云端人工智能算力的布局。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590616.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590616.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590616.htm"
+    },
+    {
+      "id": 7775,
+      "title": "Google Antigravity编程工具被指过度写入 SSD数月健康值损耗高达20%",
+      "summary": "Google旗下人工智能编程工具Antigravity近日被多名开发者指存在异常严重的磁盘写入问题，可能加速固态硬盘磨损。有用户称，自己购买仅数月的SSD已经消耗了标称寿命的20%。在固态硬盘价格仍因全球存储芯片短缺而居高不下的背景下，这类可能提前损耗闪存寿命的软件问题尤其引发关注。 阅读全文",
+      "content": "<p>Google旗下人工智能编程工具Antigravity近日被多名开发者指存在异常严重的磁盘写入问题，可能加速固态硬盘磨损。有用户称，自己购买仅数月的SSD已经消耗了标称寿命的20%。在固态硬盘价格仍因全球存储芯片短缺而居高不下的背景下，这类可能提前损耗闪存寿命的软件问题尤其引发关注。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590612.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590612.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590612.htm"
+    },
+    {
+      "id": 7776,
+      "title": "买齐苹果2026年新品有多贵？全选入门款也要49万元",
+      "summary": "如果把苹果2026年推出的新品全部买回家，需要准备多少钱？外媒BGR算了一笔账：73203美元。按1美元约合6.68元人民币粗算，约为48.9万元。这个数字还不是全部选顶配的结果。文章按各款产品的入门配置计算，并将不同芯片、不同尺寸版本分别计入，Apple Watch除外。因此，它统计的是全年新品采购总额，不能理解成配齐1套日常使用设备的花费。 阅读全文",
+      "content": "<p>如果把苹果2026年推出的新品全部买回家，需要准备多少钱？<strong>外媒BGR算了一笔账：73203美元。按1美元约合6.68元人民币粗算，约为48.9万元。</strong>这个数字还不是全部选顶配的结果。<strong>文章按各款产品的入门配置计算，并将不同芯片、不同尺寸版本分别计入，Apple Watch除外。</strong>因此，它统计的是全年新品采购总额，不能理解成配齐1套日常使用设备的花费。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590602.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590602.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590602.htm"
+    },
+    {
+      "id": 7777,
+      "title": "问一次ChatGPT耗电并不多？美媒指出OpenAI研究忽略了一个关键问题",
+      "summary": "据美国科技媒体The Verge报道，针对OpenAI近日公布的AI耗电、耗水研究，该媒体指出，单次AI查询的资源消耗并不能完整反映AI产业的环境成本，尤其是大型数据中心对当地电网、水资源及居民生活的影响。 阅读全文",
+      "content": "<p>据美国科技媒体The Verge报道，针对OpenAI近日公布的AI耗电、耗水研究，该媒体指出，单次AI查询的资源消耗并不能完整反映AI产业的环境成本，尤其是大型数据中心对当地电网、水资源及居民生活的影响。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590576.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590576.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590576.htm"
+    },
+    {
+      "id": 7778,
+      "title": "美副总统万斯批评课堂过度使用电子设备 主张像禁烟一样管控使用时长",
+      "summary": "美国副总统JD·万斯本周批评全美中小学课堂使用谷歌Chromebook笔记本和平板电脑，主张公立学校系统应当管控学生屏幕使用时长，管控力度要像禁烟一样。在采访中，万斯对公立学校和条件更好的私立学校在课堂设备使用上形成的经济差距表示担忧。 阅读全文",
+      "content": "<p>美国副总统JD·万斯本周批评全美中小学课堂使用谷歌Chromebook笔记本和平板电脑，主张公立学校系统应当管控学生屏幕使用时长，管控力度要像禁烟一样。在采访中，万斯对公立学校和条件更好的私立学校在课堂设备使用上形成的经济差距表示担忧。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590566.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590566.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590566.htm"
+    },
+    {
+      "id": 7779,
+      "title": "三星电子拟投资无晶圆厂企业Rebellions",
+      "summary": "市场消息周日称，三星电子正考虑对韩国未上市无晶圆厂企业 Rebellions 进行约 3000 亿韩元（合 2.259 亿美元）的股权投资。消息人士表示，这家韩国芯片厂商计划通过其美国子公司完成投资，不过投资架构等细节尚未敲定。 阅读全文",
+      "content": "<p>市场消息周日称，三星电子正考虑对韩国未上市无晶圆厂企业 Rebellions 进行约 3000 亿韩元（合 2.259 亿美元）的股权投资。消息人士表示，这家韩国芯片厂商计划通过其美国子公司完成投资，不过投资架构等细节尚未敲定。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590562.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590562.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1590562.htm"
+    },
+    {
+      "id": 7780,
+      "title": "NVIDIA Reflex 2帧扭曲技术通过开源ReShade模组登陆《赛博朋克 2077》",
+      "summary": "在英伟达正式发布 Reflex 2 大约一天之后，一位名为 chasmlol 的模组开发者就在 GitHub 上发布了一款开源 ReShade 附加组件，让《赛博朋克 2077》也能运行帧扭曲（Frame Warp）功能。这位开发者此前曾制作过《上古卷轴5：天际》的 SkyCraft 模组。借助这款新模组，使用 GeForce RTX 显卡的《赛博朋克 2077》玩家无需等待官方补丁，就能提前体验英伟达的 Reflex 2 帧扭曲技术。 阅读全文",
+      "content": "<p><strong>在英伟达正式发布 Reflex 2 大约一天之后，一位名为 chasmlol 的模组开发者就在 GitHub 上发布了一款开源 ReShade 附加组件，让《赛博朋克 2077》也能运行帧扭曲（Frame Warp）功能。</strong>这位开发者此前曾制作过《上古卷轴5：天际》的 SkyCraft 模组。借助这款新模组，使用 GeForce RTX 显卡的《赛博朋克 2077》玩家无需等待官方补丁，就能提前体验英伟达的 Reflex 2 帧扭曲技术。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1590554.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1590554.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1590554.htm"
+    },
+    {
+      "id": 7781,
+      "title": "乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台",
+      "summary": "IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。 配置需求方面，iOS 版推荐使用 iPhone 15 Pro 或搭载 A17 同等级芯片及以上的 iPad，内存要求 8GB 及以上；最低要求为 iOS 16，设备为 iPhone 13 Pro 或搭载 A15 同等级芯片及以上的 iPad，内存要求 6GB 及以上。 安卓方面，推荐使用 ",
+      "content": "<p data-vmark=\"b5c8\">IT之家 12 月 14 日消息，乐元素旗下基于虚幻引擎 5 打造的二次元大世界动作 RPG《白银之城》今日正式开启全球公测，登陆 PC、PlayStation 5、安卓和 iOS 平台。</p><p data-vmark=\"e300\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1V51qztEEx&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/50df340e-0578-4a0d-ac40-dc2eac2fce04-b&quot;}]\"></iframe></p><p data-vmark=\"f09d\">配置需求方面，iOS 版推荐使用 iPhone 15 Pro 或搭载 A17 同等级芯片及以上的 iPad，内存要求 8GB 及以上；最低要求为 iOS 16，设备为 iPhone 13 Pro 或搭载 A15 同等级芯片及以上的 iPad，内存要求 6GB 及以上。</p><p data-vmark=\"86c7\">安卓方面，推荐使用 Android 15 系统，搭载骁龙 8 Gen 3、天玑 9300 同等级及以上处理器，内存 8GB 及以上；最低要求为 Android 12 系统，搭载骁龙 8 Gen 1、天玑 9000 同等级及以上处理器，内存 8GB 及以上。</p><p style=\"text-align: center;\" data-vmark=\"b14f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a0cc857d-fb20-42f1-aea4-96f01a46cab9.png\" w=\"1440\" h=\"810\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"8299\"></p><p data-vmark=\"b698\">PC 方面，推荐配置为 Intel Core i7-12700 或 AMD Ryzen 7 5800X 处理器，NVIDIA GeForce RTX 3060、AMD Radeon RX 6600 XT、RTX 3060 Laptop 或 Intel Arc A750 显卡，显存 8GB，内存 16GB，支持 DirectX 12，操作系统要求 Windows 11 21H2 及以上。</p><p data-vmark=\"096b\">最低配置为 Intel Core i7-8700 或 AMD Ryzen 5 3600 处理器，NVIDIA GeForce GTX 1060 6GB、AMD Radeon RX 580 8GB、NVIDIA GeForce GTX 1650 Ti Laptop 或 Intel Arc A580 显卡，显存 6GB，内存 12GB，操作系统要求 Windows 10 22H2。</p><p data-vmark=\"3c09\">另外，PC 版推荐预留 115GB 存储空间，iOS 版推荐预留 40GB，安卓版推荐预留 35GB。</p><p data-vmark=\"767f\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV11pCEzHEA2&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p data-vmark=\"385a\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1SnCozTE1i&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/d07c3efb-7103-4d6b-a108-c53c6d97e4c9-b&quot;}]\"></iframe></p><p data-vmark=\"ba7b\">《白银之城》的差异化定位在于将侦探推理作为核心玩法骨架，而非动作战斗的附属叙事包装。</p><p data-vmark=\"dc18\">游戏内容分为两条主线：“重案追踪”承担主线侦探剧的叙事推进，“奇案调查”则要求玩家自行完成线索收集、推理还原与案发现场重建，推理过程会导向不同的真假结局分支。</p><p data-vmark=\"9121\">其战斗系统围绕弹刀、精闪、削韧与处决构成的“拆招”逻辑展开，队伍构筑依赖共享能量的“反应釜”与可自由搭配的催化剂，强调攻防交互而非快速连段。开放世界探索方面，玩家可召唤载具“液态银马”在城中移动，并借助气流实现空中滑翔。</p><p data-vmark=\"c222\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1WWCEzQEVr&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/1ec42462-a903-46ca-9a28-0331e854b21e-b&quot;}]\"></iframe></p><p data-vmark=\"7c48\">账号方面，玩家可以使用乐元素通行证或 bilibili 账号登录游戏，两种账号均可进入《白银之城》官服。</p><p data-vmark=\"cf76\">数据互通方面，同一服务器下 PC、iOS 和安卓平台的数据互通，玩家使用同一游戏角色登录上述平台即可继承游戏进度。PS5 平台的数据互通规则未在此次 FAQ 中明确说明。</p><p data-vmark=\"2371\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/83d6c1f6-beb2-414e-85ad-1acad6e5efe5.png\" w=\"1440\" h=\"2880\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"1818\"></p><p data-vmark=\"3cb6\">玩家开服可领取全球预约里程碑及官方社区渠道关注目标奖励，包括四星角色「考狄莱 · 坏学生」、演绎弹 ×20、《万物研究》拓展篇 ×10 和盎司 ×80000 等奖励，相关道具将通过游戏内邮件发放。</p><p data-vmark=\"f034\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8729525c-5280-46b2-bfae-94511d14552e.png\" w=\"1440\" h=\"2880\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"c4ad\"></p><p data-vmark=\"0679\">此外，参与「疑案开幕」预抽卡网页活动的玩家，可以在公测开启后进入活动页面的「道具背包」领取此前选择的游戏道具。</p><p data-vmark=\"7eb6\">玩家需要使用参与活动时的乐元素通行证登录游戏并创建角色，随后返回活动页面，选择领取道具并确认发放角色。完成领取后，道具及发放角色均不可更改、退回或重复领取。</p><p data-vmark=\"3c36\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3b1eaa8f-1c36-48d2-a0f7-910c9919049c.png\" w=\"1440\" h=\"2880\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"635e\"></p><p data-vmark=\"b267\">IT之家注意到，官方还针对游戏下载和运行过程中可能出现的问题提供了解决方案。PC 玩家安装游戏时，如果启动器提示当前安装路径位于机械硬盘，建议切换至固态硬盘，以改善游戏体验。</p><p data-vmark=\"3142\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6cbae029-39b7-4e98-8298-600e4ec19286.png\" w=\"1440\" h=\"2880\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"39e0\"></p><p data-vmark=\"c888\">如果启动器或游戏运行时出现杀毒软件拦截提示，玩家可以选择允许或信任相关程序，或者退出杀毒软件。如果游戏下载完成后提示解压失败，官方建议卸载安装目录中的游戏文件后重新下载。</p><p data-vmark=\"ffde\">对于其他下载错误，玩家可以点击启动器右下角「开始游戏」旁的「游戏设置」，进入「更多操作」页面，选择「清除下载资源缓存」后再次尝试。</p><p data-vmark=\"1886\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/986334a2-af43-403e-9879-ba4eedf5f62c.png\" w=\"1080\" h=\"6785\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-vmark=\"220b\"></p><p data-vmark=\"19fa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f4b0aeaa-06b8-4efc-af2f-531ac92494ed.png\" w=\"1080\" h=\"7257\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-vmark=\"36fa\"></p><p data-vmark=\"148a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/69b2542a-12cd-497c-9748-6040539b60f0.png\" w=\"1080\" h=\"9675\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-vmark=\"783c\"></p>",
+      "link": "https://www.ithome.com/1/041/263.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/263.htm"
+    },
+    {
+      "id": 7782,
+      "title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
+      "summary": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。 报道首先提到，预计苹果将在明年 3 月推出以下产品，开启新年： 标准版 iPhone 18。 iPhone 18e。 两年来的首次入门级 iPad 更新 一款升级版 MacBook Neo，配备更快的芯片和全新的颜色选项。 13 英寸和 15 英寸 MacBook Air 采用当前设计进行升级。 明年",
+      "content": "<p data-vmark=\"0d53\">IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，称苹果计划在 iPhone 诞生 20 周年之际掀起有史以来最大规模的产品热潮。</p><p data-vmark=\"492a\">报道首先提到，<strong>预计苹果将在明年 3 月推出以下产品</strong>，开启新年：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"4fb1\">标准版 iPhone 18。</p></li><li><p data-vmark=\"e7a6\">iPhone 18e。</p></li><li><p data-vmark=\"8d9f\">两年来的首次入门级 iPad 更新</p></li><li><p data-vmark=\"b285\">一款升级版 MacBook Neo，配备更快的芯片和全新的颜色选项。</p></li><li><p data-vmark=\"a41b\">13 英寸和 15 英寸 MacBook Air 采用当前设计进行升级。</p></li></ul><p data-vmark=\"b177\">明年苹果芯片的最大变化将是 M7 系列，这一代将包括<strong>基础级、Pro、Max 和 Ultra </strong>配置。M7 系列将重点启用新的设备端 AI 功能，并提升现有功能的性能。不过，他预计 Ultra 版本要到 2028 年才会作为更新版 Mac Studio 产品线的一部分推出。</p><p data-vmark=\"0ca8\">至于 2027 款 Mac 硬件，除了年初即将推出的新款 MacBook Neo 和 MacBook Air 之外，MacBook Pro 也将成为主要关注点。它采用了 14 英寸 PROLED XDR MacBook Pro 的工业设计和更轻的机身设计。这款入门级机型将搭载标准 M7 芯片，<strong>预计将在明年下半年上市</strong>。</p><p data-vmark=\"3c8b\">IT之家从报道获悉，苹果预计在 2027 年推出的新 iPhone 数量超过了以往单一日历年。除了 2027 年初的 iPhone 18 和 iPhone 18e 之外，预计今年春季还将推出搭载 A20 Pro 芯片和后置双摄的 iPhone Air 2。他将这三款手机称之为<strong> iPhone 20 Pro、iPhone 20 Pro Max 和 iPhone Duo 2</strong>，预计秋季将推出。</p><p data-vmark=\"cc81\">iPhone 20 Pro 和 Pro Max 将代表 iPhone 18 Pro 和 Pro Max 的重大改款，引入几乎看不见的边框和环绕设备四边边缘的弧形玻璃。至于 iPhone Duo，鉴于苹果才刚刚开始平衡供需，预计变化会更为温和。</p>",
+      "link": "https://www.ithome.com/1/041/260.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/260.htm"
+    },
+    {
+      "id": 7783,
+      "title": "安钛克 C2M ARGB 小行星机箱开售，399 元",
+      "summary": "IT之家 12 月 13 日消息，安钛克 C2M ARGB 小行星机箱现已在京东开售，新品主打海景房设计，底部电源舱采用通风孔设计，增强散热性能，售价 399 元。 据介绍，这款机箱采用无立柱结构搭配侧透，带来全景视野，为玩家展示内部硬件细节。机箱的金属侧面板拥有大面积 Mesh 开孔处理，顶盖、电源进风位装有防尘网。顶部、侧面板均支持免工具快拆安装。 同时，该机箱尺寸为 440 x 222 x 440 mm，支持 Mini-ITX 和 M-ATX 规格的主板。前置 IO 为",
+      "content": "<p data-vmark=\"786e\">IT之家 12 月 13 日消息，安钛克 C2M ARGB 小行星机箱现已在京东开售，新品主打海景房设计，底部电源舱采用通风孔设计，增强散热性能，<strong>售价 399 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"adc4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fe557154-3a8a-495f-b80a-c4b72679a890.png\" w=\"1108\" h=\"1785\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"a3f7\"></p><p data-vmark=\"7183\">据介绍，这款机箱采用无立柱结构搭配侧透，带来全景视野，为玩家展示内部硬件细节。机箱的金属侧面板拥有大面积 Mesh 开孔处理，顶盖、电源进风位装有防尘网。顶部、侧面板均支持免工具快拆安装。</p><p style=\"text-align: center;\" data-vmark=\"b695\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e017735-2a6f-4f53-b471-e1d37ac722e7.png\" w=\"1107\" h=\"1252\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"45ef\"></p><p data-vmark=\"0c64\">同时，该机箱尺寸为 440 x 222 x 440 mm，支持 Mini-ITX 和 M-ATX 规格的主板。前置 IO 为 1 个 USB 3.2 Gen2 Type-C 接口（IT之家注：10 Gbps）、1 个 USB 3.0 接口以及音频 / 麦克风二合一 3.5 mm 插孔。机箱内部提供 1 个 3.5 英寸硬盘位和 1 个 2.5 英寸硬盘位，并提供 5 个 PCI 扩展槽，CPU 散热器限高 165mm，显卡限长 415mm。</p><p style=\"text-align: center;\" data-vmark=\"ab60\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f9b9957b-649b-4655-aab9-d3a225ed0f4e.png\" w=\"1119\" h=\"1260\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"8422\"></p><p style=\"text-align: center;\" data-vmark=\"1aed\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c7257d61-6078-43b8-b957-abde0cb86d4a.png\" w=\"1122\" h=\"1262\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"35e1\"></p><p data-vmark=\"2adf\">此外，该机箱最多可安装 6 个风扇，顶部可安装 3 个 120mm 或 2 个 140mm 风扇，支持 120/240/360 冷排；侧面可安装 2 个 120mm 风扇，支持 120/240 冷排；后面可安装 1 个 120mm 风扇，支持 120 冷排。</p><p style=\"text-align: center;\" data-vmark=\"1833\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c7b5390c-8663-43c5-8177-7cc1f4111207.png\" w=\"1113\" h=\"1314\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"2d10\"></p><p data-vmark=\"4b54\">目前该产品已在京东开售，售价 399 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hgtA1YQ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hat0o4z\" data-iosurl=\"https://u.jd.com/hOtH6nh\" data-androidurl=\"https://u.jd.com/h6tpIpb\" data-hosnexturl=\"https://u.jd.com/hrt7I2b\" data-hosurl=\"https://u.jd.com/hOtfW0E\" data-uwpurl=\"https://u.jd.com/hrtSgMx\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhgtEuUP%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hDtleCe\" data-lpwxurl=\"https://u.jd.com/hrt0JQ5\"   data-ncid=\"293992\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/595853/22/12799/100098/6b1a0e80Fd27bd89e/00833203205f8a05.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">安钛克（Antec）C2M ARGB 小行星 机箱</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 399 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/041/255.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/255.htm"
+    },
+    {
+      "id": 7784,
+      "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
+      "summary": "IT之家 12 月 13 日消息，据四川广安市司法局官方公众号“法治广安”，近日，广安市前锋区人民法院审结一起信息网络买卖合同纠纷案。 商家用“i9 级”“促销升级”等模糊表述诱导消费者下单，买家收货后才发现，宣传中的“高配”变成了十年前的服务器芯片和另一品牌的显卡。 2025 年 5 月，高中生小付（化名）在某电商平台一家店铺下单购买了一台组装台式电脑。商品标题写得很诱人：“i9 级处理器”“RTX 4050 显卡”“畅玩 3A 大作”。小付遂支付货款 3286 元，购买了",
+      "content": "<p data-vmark=\"9b46\">IT之家 12 月 13 日消息，据四川广安市司法局官方公众号“法治广安”，近日，广安市前锋区人民法院审结一起信息网络买卖合同纠纷案。</p><p data-vmark=\"93eb\">商家用“i9 级”“促销升级”等模糊表述诱导消费者下单，买家收货后才发现，宣传中的“高配”变成了十年前的服务器芯片和另一品牌的显卡。</p><p style=\"text-align: center;\" data-vmark=\"2ce5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f09f1696-71dd-4892-a376-9af975219a21.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11\" w=\"1440\" h=\"1080\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-ai=\"1\" data-mpos=\"2,0\"  data-vmark=\"a04a\"></p><p data-vmark=\"47ed\">2025 年 5 月，高中生小付（化名）在某电商平台一家店铺下单购买了一台组装台式电脑。商品标题写得很诱人：“i9 级处理器”“RTX 4050 显卡”“畅玩 3A 大作”。小付遂支付货款 3286 元，购买了此商品。</p><p data-vmark=\"a53c\">因学业繁忙，收到电脑后小付只是开机测试能否正常启动。直到 2026 年 2 月春节期间正式使用时，才发现电脑卡顿严重，连打开网页都异常缓慢，与“畅玩 3A 大作”的宣传相去甚远。</p><p data-vmark=\"d36f\">一查配置，小付傻了眼，宣传中的“i9 级处理器”，实际是一款 2014 年发布的英特尔 Xeon E5 v3 系列服务器芯片；宣传中的“RTX 4050 显卡”，实际是 AMD Radeon RX590 GME，不仅品牌厂商完全不同，性能也远低于 RTX 4050。</p><p data-vmark=\"c657\">小付立即联系店铺客服，客服却回复：“这款是 i9 级的，性能对标酷睿 i9”“限前 20 名升级 RX 590 / 5700XT”，并拒绝承担“退一赔三”责任。协商无果，小付遂将其诉至前锋区法院。</p><p data-vmark=\"afeb\">法庭上，商家提出三点辩解：一是“i9 级”只是性能层级描述，并非假冒酷睿 i9 型号；二是交付 RX590 GME 显卡属于“促销升级福利”，不是以次充好；三是小付收货近 9 个月才提出异议，超出合理检验期限，应视为认可配置。</p><p data-vmark=\"fe83\">IT之家获悉，经法院审理认为，构成欺诈需同时具备四个要件：欺诈的故意、欺诈行为、消费者因此产生错误认识、并基于错误认识作出购买决定。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ac80\"><strong>其一，“i9 级”“升级”缺乏依据。</strong> 商家宣称处理器“对标酷睿 i9”，实际交付的处理器、显卡与宣传明显不符，商家刻意夸大宣传隐瞒真实信息，导致小付作出购买决定，构成欺诈。</p></li><li><p data-vmark=\"0fb7\"><strong>其二，9 个月不算</strong><strong>“</strong><strong>超期</strong><strong>”</strong><strong>。</strong> 配置不符属于内在隐蔽瑕疵，并非外观即可发现。双方未约定检验期限，小付在收货 9 个月后发现瑕疵并起诉，未超出合理期限，也未超出商家承诺的“正品保障 365 天以换代修”质量保证期，不能仅凭使用时长推定其认可商品配置。</p></li></ul><p data-vmark=\"5fa4\">据此，法院判决：<strong>商家退还小付货款 3286 元</strong>，小付退还商品（退货运费由商家承担）；<strong>商家赔偿小付 6000 元</strong>；驳回其他诉讼请求。</p><p data-vmark=\"8c9e\">为何没有全额支持 9858 元的三倍赔偿请求？法院解释，显卡、处理器仅为电脑整机的部分硬件，综合其重要性及市场价格，酌定以 2000 元为基数计算三倍赔偿，即 6000 元。</p><p data-vmark=\"6fb7\">据介绍，不少商家以“收货太久才提异议”为由推卸责任。法律上，没有约定检验期限的，买受人应在发现或应当发现瑕疵的合理期限内通知出卖人；有质量保证期的，适用质量保证期。电脑配置是否“货不对板”需要专业辨识，属于隐蔽瑕疵，<strong>不能以收货时间长短简单否定消费者的正当权利</strong>。</p>",
+      "link": "https://www.ithome.com/1/041/254.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/254.htm"
+    },
+    {
+      "id": 7785,
+      "title": "649 元：联想 L24-4r 显示器开售，23.8 英寸 1080P 165Hz IPS 面板、自带音箱",
+      "summary": "IT之家 12 月 13 日消息，联想近日推出 L24-4r 显示器，新品主打办公体验，采用 23.8 英寸 1080P 165Hz IPS 面板，自带扬声器，售价 649 元。 据介绍，这款显示器配备 23.8 英寸 IPS 硬屏，可视角度 178°，分辨率为 1920*1080，对比度 1500:1，采用窄边框设计。最高刷新率可达 165Hz，可让网页浏览、日常娱乐更流畅。 同时，该显示器通过德国莱茵 TUV 低蓝光护眼认证 + 不闪屏认证，覆盖 99% sRGB 色域，",
+      "content": "<p data-vmark=\"6866\">IT之家 12 月 13 日消息，联想近日推出 L24-4r 显示器，新品主打办公体验，采用 23.8 英寸 1080P 165Hz IPS 面板，自带扬声器，<strong>售价 649 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"3f9a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/35b8025a-f806-4108-a2e7-0441c7cd4c1a.jpg\" w=\"686\" h=\"1143\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d118571bd45d3288060f53c69da27e5ba80426cd0b5d59def872c6ae77eedc50170ec4d07dbfb1a696\" data-vmark=\"e7d5\"></p><p style=\"text-align: center;\" data-vmark=\"3406\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/02cb299f-86b9-4571-8322-84d864deabba.jpg\" w=\"703\" h=\"1830\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1e014b166535a39c5bb70a22246fc3555a35bc84000a91bc3b2fe5f1a5406cac6d563c65c5ac7f834\" data-vmark=\"f434\"></p><p data-vmark=\"1722\">据介绍，这款显示器配备 23.8 英寸 IPS 硬屏，可视角度 178°，分辨率为 1920*1080，对比度 1500:1，采用窄边框设计。最高刷新率可达 165Hz，可让网页浏览、日常娱乐更流畅。</p><p style=\"text-align: center;\" data-vmark=\"aaac\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fe680219-cc72-4b1b-b465-3e4d436075b4.jpg\" w=\"699\" h=\"962\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d142ee5809b7ad676df2dd06cadc440d7dae54fb2f70147821002f2d32adb8ee287a99b0fd135c6ba3\" data-vmark=\"c61f\"></p><p data-vmark=\"61b1\">同时，该显示器通过德国莱茵 TUV 低蓝光护眼认证 + 不闪屏认证，覆盖 99% sRGB 色域，色深为 8bit（6bit+FRC），拥有 2 个 3W 内置音箱。</p><p style=\"text-align: center;\" data-vmark=\"4a06\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/961b6eb1-5477-4626-91bc-d47a538e321e.jpg\" w=\"687\" h=\"1074\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d18fedcc8048b56638427bb24ac22fbdf9a882047192fdafda079d664d03728030b9efb9b3cfc0772c\" data-vmark=\"6ebe\"></p><p style=\"text-align: center;\" data-vmark=\"3e7c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/75593e68-c38c-420e-93f8-2a21e49d070f.jpg\" w=\"690\" h=\"1443\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d180c1b2e48cb21a0166fbb0e60b575c0dcaa51b6cb053132068b24b18223ac7425b2d65b2e1bdf00a\" data-vmark=\"d5b1\"></p><p style=\"text-align: center;\" data-vmark=\"0852\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/62e7e4a0-8fd5-4477-a81a-a7dc76490925.jpg\" w=\"669\" h=\"1022\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1fd012faf5ddb7327e01ffcbfccc52f7db13c89897abc536c6b2cd552af26dcbbf79f4386acea415b\" data-vmark=\"333d\"></p><p data-vmark=\"2b54\">此外，该显示器自带快拆支架，无需工具即可安装，底座自带手机支架、理线器，配备 HDMI、VGA 接口，可连接新老电脑。</p><p style=\"text-align: center;\" data-vmark=\"5b63\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d8c80d83-1877-4b33-ae32-91933b38023f.jpg\" w=\"687\" h=\"950\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1b8215a2d45417282e37290722dc139c7dcde91b18a81b94be6e521e66818a8145f30c0a29002ccc6\" data-vmark=\"f39f\"></p><p style=\"text-align: center;\" data-vmark=\"51bf\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7b5282d1-47d8-4444-8d87-1e78dfd5aa0c.jpg\" w=\"705\" h=\"1163\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d10f0006da07cf55c04b58090b9093646d2d43baaaa5bad74c95db90d31a2f00abb038b8553d60ae10\" data-vmark=\"1905\"></p><p data-vmark=\"e863\">IT之家附该显示器详细参数如下：</p><p style=\"text-align: center;\" data-vmark=\"8709\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/24a3045f-7ddd-49f7-b665-2224058c355f.jpg\" w=\"703\" h=\"1334\" data-weibo=\"8\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"555c\"></p><p data-vmark=\"cd51\">目前该产品已在京东开售，售价 649 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hOtq1cT\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hOtBK3N\" data-iosurl=\"https://u.jd.com/hatOwJ6\" data-androidurl=\"https://u.jd.com/hgtn0QE\" data-hosnexturl=\"https://u.jd.com/h6tybJI\" data-hosurl=\"https://u.jd.com/h1t3Rv3\" data-uwpurl=\"https://u.jd.com/hatB0jB\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhrtYJaz%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/h1tyfQ0\" data-lpwxurl=\"https://u.jd.com/h1t34p0\"   data-ncid=\"293979\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/600839/3/870/763170/6b16765aFb19796fd/08ee3203200bee4c.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">联想（Lenovo）23.8 英寸全高清显示器 L24-4r</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">649 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/041/244.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/244.htm"
+    },
+    {
+      "id": 7786,
+      "title": "联想来酷 Lecoo Watch SE 智能手表开售，首发 299 元",
+      "summary": "IT之家 12 月 13 日消息，联想来酷 Lecoo Watch SE 智能手表现已开售，首发价 299 元，该产品于 12 月 7 日发布。 这款新品搭载 1.43 英寸 AMOLED 圆形屏幕，分辨率 466×466；采用锌合金真空镀面表壳与 2.5D 熊猫玻璃覆盖，提供风暴灰、香槟金两种配色可选；支持支付宝、微信离线支付。 该手表支持心率、血氧、睡眠监测，内置 50 种运动模式；支持 3ATM 专业防水，约可承受 30 米静态水压；内置 350mAh 电池，官方标称续",
+      "content": "<p data-vmark=\"e108\">IT之家 12 月 13 日消息，联想来酷 Lecoo Watch SE 智能手表现已开售，首发价 299 元，该产品于 12 月 7 日发布。</p><p style=\"text-align: center;\" data-vmark=\"03c9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ae793cf5-bbb2-437f-834b-b635ddc816d2.png\" w=\"690\" h=\"2174\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"a081\"></p><p data-vmark=\"c8e3\">这款新品搭载 1.43 英寸 AMOLED 圆形屏幕，分辨率 466×466；采用锌合金真空镀面表壳与 2.5D 熊猫玻璃覆盖，提供风暴灰、香槟金两种配色可选；<strong>支持支付宝、微信离线支付</strong>。</p><p data-vmark=\"a117\">该手表支持<strong>心率、血氧、睡眠监测</strong>，内置 50 种运动模式；支持 3ATM 专业防水，约可承受 30 米静态水压；内置 350mAh 电池，官方标称续航 5.5-8 天，采用 2PIN 磁吸充电方式，约 1.5 小时可充满。</p><p data-vmark=\"6e9e\">IT之家附产品参数如下：</p><p data-vmark=\"612d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b42fa5d9-e940-4982-9b1d-bbc3fa0e0721.jpg?x-bce-process=image/auto-orient,o_1\" w=\"790\" h=\"1132\" alt=\"产品参数表\" data-vmark=\"20ff\" class=\"lazy nowebp\" title=\"联想来酷推出 Lecoo Watch SE 智能手表：1.43 英寸屏，299 元\" data-weibo=\"1\"></p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/h6tsE09\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hatux0B\" data-iosurl=\"https://u.jd.com/hOt6Qfv\" data-androidurl=\"https://u.jd.com/h6tz8Ip\" data-hosnexturl=\"https://u.jd.com/hatsTk0\" data-hosurl=\"https://u.jd.com/hGtLsYt\" data-uwpurl=\"https://u.jd.com/hatM38G\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhatqVRS%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hgt15KV\" data-lpwxurl=\"https://u.jd.com/hrtbU9U\"   data-ncid=\"293974\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/601198/19/938/114900/6b168ab3F31d83b85/00833203204c21bf.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">来酷（Lecoo）watch SE 智能运动手表</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 299 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/041/239.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/239.htm"
+    },
+    {
+      "id": 7787,
+      "title": "长城坦克 800 谍照曝光，或搭载 4.0T V8 发动机",
+      "summary": "IT之家 12 月 13 日消息，据汽车之家今天报道，长城“新款”坦克 800 的谍照近期曝光，该车外观并未进行大幅调整，内饰换装全新的家族式设计风格，同时结合此前消息，其动力或搭载坦克最新的 4.0T V8 发动机。 据介绍，新车外观依旧采用概念车的设计风格，大灯为外方内圆的设计，搭配矩形格栅展现豪华气场，尾部采用略有角度的尾窗以及竖向尾灯设计。 同时，该车内饰将更换坦克家族最新设计风格，大尺寸悬浮式格栅、物理按键、怀挡设计等均有配备，预计搭载 Coffee AIOS 4 ",
+      "content": "<p data-vmark=\"7688\">IT之家 12 月 13 日消息，据汽车之家今天报道，长城“新款”坦克 800 的谍照近期曝光，该车外观并未进行大幅调整，内饰换装全新的家族式设计风格，同时结合此前消息，其动力或搭载坦克最新的 4.0T V8 发动机。</p><p data-vmark=\"1c68\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f0f8628e-8ff0-4b9d-aa2c-6f0a908d4c1b.png\" w=\"1168\" h=\"1575\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"9f66\"></p><p data-vmark=\"d2ee\">据介绍，新车外观依旧采用概念车的设计风格，大灯为外方内圆的设计，搭配矩形格栅展现豪华气场，尾部采用略有角度的尾窗以及竖向尾灯设计。</p><p data-vmark=\"8f89\">同时，该车内饰将更换坦克家族最新设计风格，大尺寸悬浮式格栅、物理按键、怀挡设计等均有配备，预计搭载 Coffee AIOS 4 新一代 AI 座舱系统。车辆后排看上去有着比较充裕的空间和丰富的音响扬声器，结合此前消息，该车有望推出 5/6/7 座版满足不同需求。</p><p data-vmark=\"db4e\">动力方面，目前的测试车型配备有加油口和充电接口，预示着采用插混动力。不过在 2026 广州车展上，坦克官宣将会在 2027 年推出 3.0T Hi4-Z 以及 4.0T V8 动力，推测这两套动力总成也有很大概率上在坦克 800 上应用。</p><p data-vmark=\"2b30\"><a href=\"https://www.ithome.com/0/735/379.htm\" target=\"_blank\">据IT之家此前报道</a>，坦克 800 车型曾在 2021 年 4 月的上海车展期间首发亮相，<span class=\"accentTextColor\">两车分别主打“野性奢华”和“都市奢华”</span>。不过当时亮相的两款车型，有可能仍是作为燃油车的身份亮相的。</p><p style=\"text-align: center;\" data-vmark=\"4da2\"><img src=\"https://img.ithome.com/newsuploadfiles/2023/11/3a60609a-5735-4015-bc3b-25786696adf7.jpg\" w=\"690\" h=\"460\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"395b\"></p><figcaption>▲ &nbsp;图源坦克 SUV 官微</figcaption><p data-vmark=\"d06f\">后来根据国内车媒网上车市新能源频道“智电出行”报道，坦克 700 车型的商品总监马等权在接受采访时透露，<span class=\"accentTextColor\">坦克 800 车型已开发完成，将于 2024 年发布。</span></p>",
+      "link": "https://www.ithome.com/1/041/236.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/236.htm"
+    },
+    {
+      "id": 7788,
+      "title": "消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起",
+      "summary": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W48（IT之家注：11 月 23 日-11 月 29 日），华为 Pura X Max 约 72.49 万台、Pura X Max 典藏版约 60.99 万台。 从数据来看，华为 Pura X Max 系列大阔折叠手机的总销量已破 133 万台。值得一提的是，普通版已与典藏版拉开 11 万台的差距（典藏版的销量此前长期高于普通版，在 W40 时期",
+      "content": "<p data-vmark=\"7786\">IT之家 12 月 13 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W48（IT之家注：11 月 23 日-11 月 29 日），<strong>华为 Pura X Max 约 72.49 万台、Pura X Max 典藏版约 60.99 万台</strong>。</p><p style=\"text-align: center;\" data-vmark=\"82b7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f944479d-01b2-4c15-b8cd-dbffa7efff58.png?x-bce-process=image/format,f_auto\" w=\"937\" h=\"380\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1fba76e8d2b6c59325321f39a5a52a1b69dd84b71dc97fe2eede4c72025b898c0903b974c5a936e41\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5375713932476638%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"0290\" class=\"no-alt-img\"></p><p data-vmark=\"e553\">从数据来看，华为 Pura X Max 系列大阔折叠手机的总销量已破 133 万台。值得一提的是，<strong>普通版已与典藏版拉开 11 万台的差距</strong>（典藏版的销量此前长期高于普通版，在 W40 时期，普通版完成反超）。</p><p style=\"text-align: center;\" data-vmark=\"1c51\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3b787afe-fbe5-4103-a0b4-9d017d74fa2c.jpg?x-bce-process=image/format,f_auto\" w=\"1239\" h=\"570\" data-vmark=\"bd59\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1f488a1b993cd7e824f78a308ec373074fadd89fb4ba83c41aa24aedc4e4290d9aa37a182a84ed6d3\" class=\"no-alt-img\"></p><p data-vmark=\"b6fa\">参考IT之家此前报道，<a target=\"_blank\" href=\"https://www.ithome.com/0/943/394.htm\">华为 Pura X Max 已于今年 4 月 25 日 10:08 开售</a>，全系搭载麒麟 9030 Pro 旗舰处理器、预装 HarmonyOS 系统，定价 10,999 元起。本月早些时候，<a target=\"_blank\" href=\"https://www.ithome.com/1/040/143.htm\">该机已面向海外推出全球版，同样采用麒麟 9030 Pro 处理器，</a><a target=\"_blank\" href=\"https://www.ithome.com/1/040/184.htm\">并确认支持 5G 通信</a>（海外版预装 EMUI 16 系统）。</p><p data-vmark=\"5a4f\">此外，该机内外屏均采用了≈√2:1 的类纸比例设计，外屏尺寸为 5.4 英寸、内屏尺寸 7.7 英寸。该机后置 5000 万像素超光变主摄、5000 万像素超大光圈潜望式长焦、第二代红枫原色摄像头和 1250 万像素超广角摄像头。</p><p style=\"text-align: center;\" data-vmark=\"7aec\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/18464d3c-6499-4ff5-98c4-a897bc65d053.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1258\" data-vmark=\"8c8b\"  class=\"no-alt-img\"></p><dir><a href=\"https://u.jd.com/m1hF4lg\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mDh5R3O\" data-iosurl=\"https://u.jd.com/hOtMpeP\" data-androidurl=\"https://u.jd.com/hGttrwn\" data-hosnexturl=\"https://u.jd.com/mahkjZs\" data-hosurl=\"https://u.jd.com/mDhVxJo\" data-uwpurl=\"https://u.jd.com/m1h9ocN\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmahf9AF%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/m1hRTQs\" data-lpwxurl=\"https://u.jd.com/mghXjTg\"   data-ncid=\"293963\" contenteditable=\"false\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/418453/6/5723/30536/69dc4b16F96ae7cef/0083320320f54d2f.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> HUAWEI Pura X Max</span></span><span class=\"card-abstract\"> 麒麟 9030 Pro</span><span class=\"card-controls\"><span class=\"price\">10999 元起</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p data-vmark=\"38c1\">2026 年数码家电政府补贴持续进行中，IT 之家为大家汇总国补领券地址，买数码家电之前记得领取。</p><p data-vmark=\"8be9\"><strong>数码补贴：<a href=\"https://u.jd.com/AO9cF1s\" target=\"_blank\" data-wapurl=\"https://u.jd.com/AO9DrqM\" data-iosurl=\"https://u.jd.com/Ag91Sjs\" data-androidurl=\"https://u.jd.com/AG9pxhC\" data-hosnexturl=\"https://u.jd.com/AO9fCAz\" data-hosurl=\"https://u.jd.com/Ar9P2XE\" data-uwpurl=\"https://u.jd.com/Ar9Jnih\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fA19cSnL%26EA_PTAG%3d17078.27.380\" data-ncid=\"122908\">点此领券</a></strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"b962\">手机 / 平板 / 3C 数码支持 8.5 折政府补贴，不超过 6000 元的产品至高立减 500 元。</p></li></ul><p data-vmark=\"c55b\"><strong>家电补贴：<a href=\"https://u.jd.com/A696EUt\" target=\"_blank\" data-wapurl=\"https://u.jd.com/AD9SCkn\" data-iosurl=\"https://u.jd.com/Ag9Wm7I\" data-androidurl=\"https://u.jd.com/A19f6P9\" data-hosnexturl=\"https://u.jd.com/AD9SlUd\" data-hosurl=\"https://u.jd.com/A69gZqX\" data-uwpurl=\"https://u.jd.com/AD91brW\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fAD9gvRL%26EA_PTAG%3d17078.27.380\" data-ncid=\"122908\">点此领券</a></strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"5ff2\">多类家电支持 8.5 折政府补贴，单品至高补贴 1500 元。</p></li></ul>",
+      "link": "https://www.ithome.com/1/041/229.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/229.htm"
+    },
+    {
+      "id": 7789,
+      "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
+      "summary": "IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日），小米 18 Fold 中折叠手机销量约 13.05 万台。 IT之家了解到，小米 18 Fold 中折叠手机发布于 9 月 7 日，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄，最新售价 11999 元起。 在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁",
+      "content": "<p data-vmark=\"846c\">IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日），<strong>小米 18 Fold 中折叠手机销量约 13.05 万台</strong>。</p><p style=\"text-align: center;\" data-vmark=\"9a71\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6c977ce5-c22d-4cbb-8dbd-9425451e66e2.png\" w=\"958\" h=\"235\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F7928198622%2FRvM1a8tVO%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d154f11ef33ff9991546ff812f4a9b3b491ff1ce19256c86aa613f81a2882b769c74715304acf82bbc\" data-vmark=\"90da\"></p><p data-vmark=\"fb13\">IT之家了解到，<a href=\"https://www.ithome.com/0/999/441.htm\" target=\"_blank\">小米 18 Fold 中折叠手机发布于 9 月 7 日</a>，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄，<a href=\"https://www.ithome.com/1/034/795.htm\" target=\"_blank\">最新售价 11999 元起</a>。</p><p style=\"text-align: center;\" data-vmark=\"53bf\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/56ed8918-4070-47dd-9df4-8167e6029364.jpg\" w=\"800\" h=\"617\" data-weibo=\"1\" class=\"nowebp no-alt-img\"  data-vmark=\"1f25\"></p><p data-vmark=\"debe\">在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰宣布，<a href=\"https://www.ithome.com/1/006/413.htm\" target=\"_blank\">小米 18 Fold 中折叠手机首销零售量同比上代大折叠增长 300%</a>。</p><p style=\"text-align: center;\" data-vmark=\"57f7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/9/c6ed9736-ca64-40a8-92e3-d0305902f622.jpg?x-bce-process=image/auto-orient,o_1\" w=\"1280\" h=\"960\" data-vmark=\"4414\" data-mpos=\"0,2\" data-weibo=\"2\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/041/228.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/228.htm"
+    },
+    {
+      "id": 7790,
+      "title": "日本一证书颁发机构序列号生成机制存在缺陷，约 14.3 万张证书将被撤销",
+      "summary": "IT之家 12 月 13 日消息，当地时间 12 月 12 日，日本国立情报学研究所（NII）要求使用其“UPKI 数字证书签发服务”的学术机构，立即重新签发并更换相关的 TLS 服务器证书及 S/MIME 证书。 据悉，这是因为负责运营该服务签发机构（CA）的 Secom Trust Systems 公司，在生成证书序列号时所采用的方法存在可预测性。 根据 Secom Trust Systems 向 Mozilla 公开事件管理系统“Bugzilla”提交的报告，受波及的不",
+      "content": "<p data-vmark=\"9082\">IT之家 12 月 13 日消息，当地时间 12 月 12 日，日本国立情报学研究所（NII）要求使用其“UPKI 数字证书签发服务”的学术机构，立即重新签发并更换相关的 TLS 服务器证书及 S/MIME 证书。</p><p data-vmark=\"184a\">据悉，这是因为负责运营该服务签发机构（CA）的 Secom Trust Systems 公司，<strong>在生成证书序列号时所采用的方法存在可预测性</strong>。</p><p style=\"text-align: center;\" data-vmark=\"c7ed\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/88195c1e-a120-44bb-880c-2d4663bf4f61.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1079\" data-vmark=\"3c5a\" data-mpos=\"2,2\" data-weibo=\"0\"  class=\"no-alt-img\"></p><p data-vmark=\"a82e\">根据 Secom Trust Systems 向 Mozilla 公开事件管理系统“Bugzilla”提交的报告，受波及的不仅限于 UPKI，还包括该公司运营的 SECOM Passport 系列以及委托其运营的 JPRS 服务器证书服务在内，共涉及 15 个中级签发 CA。</p><p data-vmark=\"9bbf\">IT之家获悉，自 2018 年 3 月起签发的受影响证书总计 1,009,949 份，其中截至 2026 年 11 月 30 日<strong>仍处于有效期的证书有 143,179 份</strong>。该公司计划在 12 月 19 日前完成剩余受影响证书的撤销工作。</p><p data-vmark=\"aae5\">据介绍，此次事件属于合规性缺陷而非私钥泄露，SECOM 与 NII 均证实，攻击者无法仅凭可预测的序列号推导出 CA 私钥或伪造任意域名证书。随着 12 月 19 日前证书陆续撤销，未及时完成替换的日本政府、高校、医院及企业网站，可能会触发浏览器安全警告或导致 HTTPS 连接中断。</p>",
+      "link": "https://www.ithome.com/1/041/227.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/227.htm"
+    },
+    {
+      "id": 7791,
+      "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
+      "summary": "IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本，售价 1999 元。 新版 B6 Pro 搭载 6 英寸 300PPI 黑白墨水屏，支持 36 级冷暖双色温前光调节；搭载天玑 1080 处理器，配备 8GB 内存 + 256GB 存储；屏幕刷新率最高可达 75 帧 / 秒，提供默认、杂志、漫画、视频 4 种全局刷新模式。 这款新品重约 176g、厚 6.98mm，内置 4G 全网通模块，支持 SIM 卡",
+      "content": "<p data-vmark=\"6092\">IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本，<strong>售价 1999 元</strong>。</p><p data-vmark=\"8cb5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c49c69d9-a1f4-4a59-938a-c782b0c616c7.jpg\" w=\"790\" h=\"1439\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"c0db\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d197afdf7b4fe421ee02516248816ce0eaae61392445f9916b0c384c60adbdd31c53c672a77487da89\"></p><p data-vmark=\"7d0c\">新版 B6 Pro 搭载 6 英寸 300PPI 黑白墨水屏，支持 36 级冷暖双色温前光调节；搭载<strong>天玑 1080</strong> 处理器，配备 8GB 内存 + 256GB 存储；屏幕刷新率最高可达 75 帧 / 秒，提供默认、杂志、漫画、视频 4 种全局刷新模式。</p><p data-vmark=\"4ff6\">这款新品重约 176g、厚 6.98mm，内置 <strong>4G 全网通</strong>模块，支持 SIM 卡通话、短信与移动数据连接；搭载 Android 14 开放系统，支持第三方应用自由下载安装。</p><p style=\"text-align: center;\" data-vmark=\"f17c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0d63ca5b-8895-44fb-9928-631f64ed3fca.jpg\" w=\"772\" h=\"1402\" data-weibo=\"1\" class=\"nowebp no-alt-img\"  data-vmark=\"0cd1\"></p><p style=\"text-align: center;\" data-vmark=\"28cf\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/30e64890-359c-4954-8c03-0fa0d1c18aa2.jpg\" w=\"766\" h=\"1499\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"700e\"></p><p data-vmark=\"c6b0\">IT之家附这款产品主要参数：</p><p data-vmark=\"cdb0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/05987b3b-ee22-44ea-8f57-5dd566f1623d.jpg\" w=\"759\" h=\"1500\" alt=\"B6 Pro 产品详细参数表\" data-weibo=\"3\" class=\"nowebp\" data-vmark=\"2bd6\"></p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mGhUteP\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m1hmBLu\" data-iosurl=\"https://u.jd.com/mDhob93\" data-androidurl=\"https://u.jd.com/mOhJUNe\" data-hosnexturl=\"https://u.jd.com/mahXqzS\" data-hosurl=\"https://u.jd.com/m6hlEyv\" data-uwpurl=\"https://u.jd.com/mahcdw5\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmrh42qF%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mDhfqoK\" data-lpwxurl=\"https://u.jd.com/m1hV7O6\"   data-ncid=\"293950\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/596602/24/11598/41128/6b176d57Fd53897ca/0083320320182522.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> BIGME B6 Pro 黑色</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/041/221.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/221.htm"
+    },
+    {
+      "id": 7792,
+      "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
+      "summary": "IT之家 12 月 13 日消息，11 月 30 日，魅族在其海外官网宣布，因业务调整，自 2027 年 1 月 1 日 00:00（UTC+8）起，Flyme 云服务将在相关地区停止运营，届时云端数据将被删除。 即日起，云同步功能将停止服务，不再支持任何内容的同步或上传。 Flyme 云服务停运后，存储在云端的所有系统、应用及功能数据将被彻底删除。此外，用户同步并存储在云空间内的内容数据（包括联系人、短信、照片、视频、文件、便签 / 备忘录、日历等）也将被永久清除。自 20",
+      "content": "<p data-vmark=\"d954\">IT之家 12 月 13 日消息，11 月 30 日，魅族在其海外官网宣布，因业务调整，自 2027 年 1 月 1 日 00:00（UTC+8）起，<strong>Flyme 云服务将在相关地区停止运营，届时云端数据将被删除。</strong></p><p style=\"text-align: center;\" data-vmark=\"e455\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3a54bc1b-91e6-4ca6-b7b6-23a461da70cb.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"790\" data-mpos=\"2,2\" data-weibo=\"0\"  data-vmark=\"6547\" class=\"no-alt-img\"></p><p data-vmark=\"c028\">即日起，云同步功能将停止服务，不再支持任何内容的同步或上传。</p><p data-vmark=\"3cec\">Flyme 云服务停运后，存储在云端的所有系统、应用及功能数据将被彻底删除。此外，用户同步并存储在云空间内的内容数据（包括联系人、短信、照片、视频、文件、便签 / 备忘录、日历等）也将被永久清除。自 2027 年 1 月 1 日 00:00（UTC+8）起，用户将无法再登录云服务或下载上述任何内容数据。</p><p data-vmark=\"665f\">官方表示，Flyme 云服务停运后，相关的在线功能及服务可能会受到影响，涉及范围包括（但不限于）Flyme 账号、查找手机、云同步、定位服务、部分系统及条款更新、便签、浏览器数据、应用商店、主题商店，以及其他依赖网络连接的 Flyme 应用。</p><p data-vmark=\"3d45\">IT之家注意到，为帮助用户保存云服务空间内的内容与数据，官方提供了导出工具（<a target=\"_blank\" href=\"https://cloud.in.flyme.cn\"><span class=\"link-text-start-with-http\">https://cloud.in.flyme.cn</span></a>），此类内容与数据的下载及导出服务仅在上述截止日期前提供，此后该功能将不再支持。</p>",
+      "link": "https://www.ithome.com/1/041/212.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/212.htm"
+    },
+    {
+      "id": 7793,
+      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+      "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，补贴到手价约 1439.1 元。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 AI 相册管理、多媒体服务等功能。搭载全新 TOS 7 操作系统，桌面更加直观，满足用户个",
+      "content": "<p data-vmark=\"3532\">IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，<strong>补贴到手价约 1439.1 元</strong>。该产品采用八核处理器，最高可扩容至 64TB。</p><p data-vmark=\"36cd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ccd1499d-8e1f-471b-957c-f2476ad81bd4.jpg\" w=\"923\" h=\"1574\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d13c3896df72739a0ccdee41ad5fe13a72b0cd41c1f94d0c3d6d4420a58bcb2db66eb43313656619d4\" data-vmark=\"f1e6\"></p><p data-vmark=\"a167\">据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。</p><p data-vmark=\"c330\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f22cff52-815f-4e1b-9468-fe6be0c5e3e9.jpg\" w=\"936\" h=\"1665\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d17e207bf4209a93bda89ea149c77e308407e06890564958e0b6dfc7dcc542528744e66e314c2f10bb\" data-vmark=\"f019\"></p><p data-vmark=\"0438\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0b7d389c-55ce-4411-bf13-f78fe65f65f0.jpg\" w=\"922\" h=\"912\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d149344f23a47e367e7eedb62f8ace38605c937a62b599d4f3d796ffb5a93fa97fd16272a13adab875\" data-vmark=\"26a1\"></p><p data-vmark=\"4afb\">同时，该产品提供本地 AI 相册管理、多媒体服务等功能。搭载全新 TOS 7 操作系统，桌面更加直观，满足用户个性化需求。拥有全场景 AI 自动化能力、跨终端无缝协同等功能。支持 TRAID 磁盘阵列、多重安全防御。</p><p data-vmark=\"4128\">此外，该产品支持 SMB、AFP、SFTP / FTP、iSCSI 等文件服务，轻松创建文件服务器、邮件服务器、Web 服务器、FTP 服务器、MySQL 服务器和 CRM 等。</p><p data-vmark=\"991e\">IT之家附该产品接口配置如下：</p><p data-vmark=\"3fae\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f335ab9b-5c82-47cf-bce1-c4147ef7f958.jpg\" w=\"903\" h=\"1103\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\"  data-vmark=\"ea81\"></p><p data-vmark=\"59c1\">目前该产品已在京东开售，标价 1599 元，补贴到手价约 1439.1 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mDhjJ7A\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mghULoO\" data-iosurl=\"https://u.jd.com/mDhT4n1\" data-androidurl=\"https://u.jd.com/mOh7rDF\" data-hosnexturl=\"https://u.jd.com/mrhcpWX\" data-hosurl=\"https://u.jd.com/mghBQjI\" data-uwpurl=\"https://u.jd.com/mOhUbVs\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fmDhHt9f%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/mDhlLDz\" data-lpwxurl=\"https://u.jd.com/mGhBxcR\"   data-ncid=\"293876\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/570410/24/10337/16227/6afbab13Fbf6b0d90/008332032070b7e5.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">铁威马私有云 F2-213 网络存储双盘位 Ai NAS 家庭智能存储手机照片备份数据 多人共享办公协同</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1439.1 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/041/191.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/191.htm"
+    },
+    {
+      "id": 7794,
+      "title": "美副总统万斯：课堂平板应像香烟一样管控，公立学校须限制学生屏幕时长",
+      "summary": "IT之家 12 月 13 日消息，据《华尔街日报》12 月 12 日报道，美国副总统 JD・万斯批评全美中小学课堂普及谷歌 Chromebook 笔记本与平板电脑，主张公立学校系统像禁烟一样管控学生屏幕使用时长。 万斯在采访中表示，在某种程度上，对待课堂里的平板应当和对待课堂里的香烟一样。他同时担忧，公立学校与条件更好的私立学校在课堂设备使用上正在形成经济差距。 本月早些时候，万斯在阿拉巴马州伯明翰萨姆福德大学演讲时提出同类观点，称美国已把小学生人手一台 Chromebook",
+      "content": "<p data-vmark=\"ea57\">IT之家 12 月 13 日消息，据《华尔街日报》12 月 12 日报道，美国副总统 JD・万斯批评全美中小学课堂普及谷歌 Chromebook 笔记本与平板电脑，主张公立学校系统像禁烟一样管控学生屏幕使用时长。</p><p data-vmark=\"d545\">万斯在采访中表示，在某种程度上，对待课堂里的平板应当和对待课堂里的香烟一样。他同时担忧，公立学校与条件更好的私立学校在课堂设备使用上<strong>正在形成经济差距</strong>。</p><p data-vmark=\"8d9a\">本月早些时候，万斯在阿拉巴马州伯明翰萨姆福德大学演讲时提出同类观点，称美国已把小学生人手一台 Chromebook、孩子七岁就用上平板这件事合理化。他援引 2025 年《国防授权法》已禁止 K-12 学生使用手机，<strong>主张平板电脑也应受到类似限制</strong>。</p><p data-vmark=\"b6ad\">IT之家查询获悉，美国《国防授权法》此前要求国防部教育活动局（DoDEA）运营的学校，即设在军事基地上、招收军人子女的学校，上学日禁止学生使用智能手机；带入学校的手机须存入手机柜或专用封存袋；医疗需要、紧急情况等设例外；并要求在所有 DoDEA 学校统一标准。</p>",
+      "link": "https://www.ithome.com/1/041/189.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/189.htm"
+    },
+    {
+      "id": 7795,
+      "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "summary": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。 崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长时代的到来。 他同时承认，如何从巨额 AI 基础设施投资中实现盈利仍是单独挑战，具体情况因行业和时机而异；但他强调，存",
+      "content": "<p data-vmark=\"2807\">IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。</p><p data-vmark=\"be16\">崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长时代的到来。</p><p data-vmark=\"81b5\">他同时承认，如何从巨额 AI 基础设施投资中<strong>实现盈利仍是单独挑战</strong>，具体情况因行业和时机而异；但他强调，存储需求将保持强劲。崔泰源指出，过去 AI 需求由超大规模云服务商和消费者推动，而如今物理 AI、AI 智能体和人形机器人等新驱动力正在出现。</p><p data-vmark=\"ee1e\">崔泰源还认为，旨在减少存储器使用量的技术进步反而可能刺激更大需求；降低 AI 数据中心建设成本将加快投资，并推动 AI 在各领域普及。</p><p data-vmark=\"fa51\">IT之家注意到，谈及 AI 对劳动力的影响，崔泰源预测常规性和认知性任务将迅速自动化，但他也强调 AI 创造就业的潜力，<strong>认为 AI 可能带来“多重职业”时代</strong>：每周工作时间缩短后，个人可以同时承担多份工作。</p><p data-vmark=\"f92d\">为确保国家在 AI 领域的竞争力，崔泰源提议建设“AI 城市”，在大学和地方社区集中应用 AI 技术，将其作为试验场，而不是试图一次性完成全国范围转型；他还强调，教育必须以 AI 已融入日常生活为前提重新设计。</p>",
+      "link": "https://www.ithome.com/1/041/182.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/182.htm"
+    },
+    {
+      "id": 7796,
+      "title": "传音推出 itel VistaTab 32 平板：11 英寸 2.5K 屏幕、联发科 Helio G200 芯片",
+      "summary": "IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存，起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元）。 据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1600，峰值亮度 450nits，对比度 1500:1，屏占比达到 86%。 同时，该平板搭载联发科 Helio G200 处理器，拥有 6GB 内存。机身为全金属",
+      "content": "<p data-vmark=\"e4cc\">IT之家 12 月 13 日消息，传音现已在印尼市场推出 itel VistaTab 32 平板电脑。新机采用联发科 Helio G200 芯片，配备 6GB 内存，<strong>起售价为 329.9 万印尼盾（IT之家注：现汇率合人民币 1197.00 元）</strong>。</p><p style=\"text-align: center;\" data-vmark=\"a302\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cdaa127e-d9f3-44cb-92ee-c7bc61750a9e.png\" w=\"1438\" h=\"1094\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"a055\"></p><p data-vmark=\"7fbb\">据介绍，该平板配备一块 11 英寸屏幕，分辨率为 2560 × 1600，峰值亮度 450nits，对比度 1500:1，屏占比达到 86%。</p><p data-vmark=\"54f8\">同时，该平板搭载联发科 Helio G200 处理器，拥有 6GB 内存。机身为全金属设计，厚度 6.8mm，重约 380g，内置 8200mAh 电池，支持 10W 充电。满电状态下，该平板最长可连续播放 25 小时电影。</p><p style=\"text-align: center;\" data-vmark=\"dcdc\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/75028f9c-630e-4f9a-a714-38260d12fd4b.png\" w=\"1254\" h=\"1254\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"5830\"></p><p data-vmark=\"840a\">此外，该平板拥有 800 万像素后置镜头、500 万像素前摄，支持人脸解锁、Wi-Fi、蓝牙以及 DTS 音效，预装 Android 16 操作系统。</p>",
+      "link": "https://www.ithome.com/1/041/179.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/179.htm"
+    },
+    {
+      "id": 7797,
+      "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+      "summary": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。 据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元（现汇率约合 15.08 亿元人民币）。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元（现",
+      "content": "<p data-vmark=\"3fd2\">IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元<span class=\"exch-money-value\">（IT之家注：现汇率约合 15.08 亿元人民币）</span>，以获取该公司的股权。</p><p style=\"text-align: center;\" data-vmark=\"a955\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b4b02789-5994-4fd7-b578-8a946d0037a5.png\" w=\"616\" h=\"411\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"86bc\"></p><p data-vmark=\"ac3f\">据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元<span class=\"exch-money-value\">（现汇率约合 15.08 亿元人民币）</span>。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元<span class=\"exch-money-value\">（现汇率约合 251.3 亿元人民币）</span>，但具体投资方式、金额等交易条件尚未最终确定。</p><p data-vmark=\"0c1c\">Rebellions 成立于 2020 年，是一家专注于开发 AI 神经网络处理器（IT之家注：NPU）的 Fabless 芯片设计企业。</p><p data-vmark=\"cd7c\">三星电子此前已与 Rebellions 在半导体生产领域展开合作。Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。</p><p data-vmark=\"0c15\">如果此次投资顺利完成，<strong>三星电子与 Rebellions 的合作关系有望进一步扩展至股权层面</strong>。</p>",
+      "link": "https://www.ithome.com/1/041/175.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/041/175.htm"
+    },
+    {
+      "id": 7799,
+      "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
+      "summary": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub.",
+      "content": "<article>\n                                <p>Electronics wizard Dosdude1 has given a retrolicious Sony Vaio P-Series UMPC a new lease of life after its <a href=\"https://www.tomshardware.com/news/ssds-fail-almost-as-often-as-hard-drives-backblaze\" target=\"_blank\">SSD failed</a>. A proprietary storage module design is used in later models, like the VPCP11S1R sample shown off in the video. There are no new-old-stock replacement SSDs available; even used replacements are rare, and resorting to preloved devices which might be on the verge of the same issue(s) isn't the best choice. Rather than 'simply' repair the removable SSD with new NAND modules or controller chips, Dosdude1 decided to \"build a completely custom new SSD.\" Luckily, we can enjoy the community benefits from this labor of love, as the source files for the custom redesigned <a href=\"https://github.com/dosdude1/vaio-ide-ssd\" target=\"_blank\">vaio-ide-ssd</a> are now available on GitHub.</p><p>With the <a href=\"https://www.tomshardware.com/news/enthusiast-salvages-faulty-ssd-data-using-woodworking-tools\" target=\"_blank\">faulty SSD</a> removed, it doesn't look like anything special, and is even SanDisk branded. However, Sony's made it rather different from any industry standard by nature of its shape and size. DosDude1 had already previously designed a range of IDE SSD boards, so all he had to do was modify the closest design to the faulty Sony drive to get the desired (more compact) result. As a bonus, a completely custom new SSD opens up customization opportunities.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"high\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/3Y8-3f8afsM\" allowfullscreen=\"\"></iframe></div></div><p>DosDude1 fired up <a href=\"https://www.tomshardware.com/video-games/retro-gaming/doom-gets-ported-to-board-design-app-transforming-walls-into-pcb-traces-iconic-demons-into-64-pin-packages-and-ammo-into-3-pin-parts-fully-playable-kicad-editor-port-runs-at-up-to-25-fps-on-modern-systems\" target=\"_blank\">KiCad </a>to create the foundational custom PCB for his new UMPC SSD, ensuring the design and layout fit with the Vaio. The resulting files were sent along to PCBWay for fabrication. </p><p>Once the PCBs were returned, the intrepid retro hardware fixer quickly checked all the physical dimensions against the original. Dosdude1 got a lot of the tiny electronic components pre-installed by PCBWay, but left the <a href=\"https://www.tomshardware.com/pc-components/ssds/microns-next-generation-3d-nand-to-double-bit-density-with-over-400-layers-offering-extreme-performance-g11-3d-nand-promises-42-gb-mm2-and-5-400-mt-s-interface-speed\" target=\"_blank\">NANDs </a>and controller(s) or connector. This leaves open configuration options such as making various SSD capacities. Also, for example, the connector model used by this design \"is no longer in production,\" said the retro UMPC fan. </p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/3PfDrWMQZE9s59iWxziUJ3-1920-80.jpg\" alt=\"A broken Sony Vaio P-Series UMPC lives again\" /><figcaption><small role=\"credit\">Dosdude1</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/iQrqy74ZFk5RQTcyFZSBD3-1920-80.jpg\" alt=\"A broken Sony Vaio P-Series UMPC lives again\" /><figcaption><small role=\"credit\">Dosdude1</small></figcaption></figure></figure><p>The computing-themed creator finalized the first freshly populated test SSD design with the <a href=\"https://www.tomshardware.com/pc-components/external-ssds/silicon-motions-new-sm2324-enables-usb4-ssd-control-with-up-to-32tb-supported\" target=\"_blank\">Silicon Motion</a> SM2236 MPTool to configure the new double-capacity drive. However, it was noticed at the last minute that he had unintentionally routed the connector backward (compared to Sony), so the SSD had to be flipped and Kapton tape used to insulate it against the metal casing when fitted. Thankfully, with all the time and effort put in, the custom replacement drive worked as expected.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "vv4qiViJso5qzTzQYxzfpK"
+    },
+    {
+      "id": 7800,
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "summary": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+      "content": "<article>\n                                <p>As many industry leaders are switching or planning to switch to custom HBM4E (cHBM4E) with a narrow-and-fast interface, Huawei is going in another direction and plans to use custom high-bandwidth memory (HBM) with a wide-and-slow interface. And it has perfect reasons to do so. </p><p>Huawei has developed a custom HBM device that features a 4,096-bit interface, integrated memory controllers, and a five-layer structure that relies on wafer-on-wafer hybrid bonds. The interface of Huawei's custom HBM is twice as wide as that of industry-standard HBM4 and four times wider than Marvell’s custom HBM, which could enable the Chinese company to achieve comparable bandwidth at substantially lower data transfer rates and overcome some of the limitations of China's semiconductor industry and potentially reduce its reliance on foreign memory suppliers. </p><p>Huawei plans to present its paper titled 'A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding' at the International Solid-State Circuits Conference (ISSCC) 2027 in February. Unfortunately, the advance program of the conference does not disclose the capacity, data transfer rates, bandwidth, power consumption, or process technologies used to produce the device. Yet, the architectural peculiarities of Huawei's custom HBM reveal the company's general approach to custom HBM: 2X the I/O pins compared to HBM4, 2X the number of channels compared to HBM4, and built-in memory controllers. The great unknown about Huawei's design is that it uses 5-layer wafer-on-wafer bonding, </p><p>One of the key challenges that Chinese DRAM makers face with industry-standard HBM is the need to achieve high data transfer rates per pin without using advanced process technologies that are in the possession of leading DRAM and logic makers. By using a 4,096-bit I/O with its custom HBM, Huawei could achieve the same peak bandwidth as HBM4 with two times lower data transfer rate (e.g., HBM4 needs 8 GT/s to achieve 2 TB/s, while Huawei’s solution needs 4 GT/s). While a wide I/O makes the memory interface shoreline bigger, lower data transfer rates could simplify the design of memory PHYs (though not significantly enough to offset the 2X increase in the number of I/O pins), relax signal integrity requirements, and potentially reduce I/O power consumption per bit (though we are speculating). For Huawei, the most important consideration is achievable bandwidth, though. </p><p>Another noteworthy aspect of Huawei's custom HBM is the presence of integrated memory controllers. Traditionally, HBM memory controllers reside on host processors, though cHBM4E introduces more opportunities for custom logic base dies and enables system designers to build controllers into base dies. Huawei's approach could reduce the complexity and die area of its host processors, though the exact division of functionality between the memory device and the host is something that remains to be seen. </p><p>Of course, a wider memory interface requires considerably more physical connections between dies, which is where wafer-on-wafer hybrid bonds come into play. Hybrid bonds enable much higher interconnect densities than conventional microbumps and therefore make extremely wide interfaces more practical. However, wafer-on-wafer integration requires sufficiently high yields of individual dies as defective dies on any of the five wafers could render an entire memory stack unusable. </p><p>Given the 5-layer structure of the custom Huawei HBM, it looks like the module has one complex base die with integrated memory controllers and four HBM2/HBM3-like modules stacked on top of each other. Such an architecture requires an enormous number of TSVs and interconnections, but this is what hybrid bonding is for. Obviously, the complexity of such custom Huawei HBM modules is incredible, but it looks like the company has no choice. Of course, such an explanation is speculation that contradicts the '5-layer' structure (as we are dealing with more layers), but we cannot imagine a China-based DRAM maker producing a DRAM die with a 1,024-bit interface. </p><p>Huawei has already disclosed plans to use proprietary memory technologies with its next-generation Ascend AI processors, namely <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-shelves-global-ai-chip-rollout-as-chinas-own-demand-outstrips-supply-15-488-chip-atlas-clusters-leverage-optical-networking-to-counter-nvidia-scales-to-120-eflops\">HiBL 1.0 with its Ascend 950PR and HiZQ 2.0 with its Ascend 950DT</a>. Whether the custom HBM device that Huawei plans to detail at ISSCC 2027 has anything to do with either of these technologies remains unclear. Also, while the ISSCC paper suggests that Huawei has functional silicon, the commercial prospects of the device remain unknown at this point.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "JXsh8brPGBrMdQrNdSyotT"
+    },
+    {
+      "id": 7801,
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "summary": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+      "content": "<article>\n                                <p>Baidu appears to have trained one of its ERNIE models, its family of AI models and chatbots, on an estimated 6,144 banned Nvidia B300 GPUs. The B300 is Nvidia’s Blackwell Ultra flagship, and the U.S. currently bars the company from selling it to China, with smuggling being a primary concern in the AI race. The use of the “B30Z” GPUs came out by accident when a developer working on PaddlePaddle, Baidu’s AI software framework, revealed the training run hardware in public GitHub bugreport posts, then curiously deleted those lines minutes later, as noticed by <a href=\"https://x.com/pavanperhaps/status/2131292951951315190\">OpenAI researcher Pavan</a>.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2131292951951315190\"><p lang=\"en\" dir=\"ltr\">Is China using 6,000 illegal Nvidia B300s to train ERNIE 5.5?!I found a series of edited github PRs/issues that have tons of info on baidu's training setup that I don't think was meant to be public.An engineer from Baidu published a GitHub bug report that said “768 节点 B30Z” (768 B30Z nodes) ...and then a few minutes later, that line was scrubbed from GitHub pic.twitter.com/F5wwSRMcr3<a href=\"https://twitter.com/cantworkitout/status/2131292951951315190\">December 11, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>B30Z isn’t a name Nvidia uses, but Chinese companies often run restricted chips under their own labels. For example, Alibaba lists B300s as “L20D” in public code, according to research blog <em>Promontory Labs</em>, and B30Z is another such alias used by Baidu. There are additional hints: one of the lines deleted also tagged it “SM 10.3,” a version number an Nvidia GPU reports to indicate its compute features, and Nvidia only gives that one to the B300 and its sibling GB300. Baidu’s documentation also puts B30Z at 275GB of memory per chip, close to the B300’s 288GB, ruling out the China-specific B30A, which reportedly has less.<br /><br />The deleted line puts the server count at 768, and at eight GPUs per node, the total comes out to three times the 2,048 Nvidia H800s DeepSeek, a Chinese AI model maker, used to train its V3 model. What’s not known from the leaked details is where these GPUs are actually located, important because the restrictions are in part geographical. However, Blackwell chips have been found in mainland China belonging to more than a dozen Chinese companies, so this would not be an isolated incident. Researchers say it’s possible to <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-allege-deepseek-kimi-and-other-chinese-ai-models-were-trained-on-export-controlled-nvidia-blackwell-chips-statistical-analysis-on-model-weights-reveals-high-correlation-to-nvidia-hardware\">link banned chips to specific models</a> with statistical analysis, but in this case there is a direct record.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"6bhgVsPKR246XUt2NUMJ6U\" name=\"baidu-b30z-diagram\" alt=\"Diagram showing two deleted GitHub lines, Nvidia's compute capability list and Baidu's cloud docs pointing to about 6,144 B300-class GPUs\" src=\"https://cdn.mos.cms.futurecdn.net/6bhgVsPKR246XUt2NUMJ6U-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>Current U.S. export controls bar Nvidia from selling data-center Blackwell chips, the B300 included, to China, and the only legal way a Chinese company gets to use B300 time is by renting servers abroad. Alternatively, smuggling is an option, and it is happening: <a href=\"https://www.tomshardware.com/tech-industry/policy/nvidia-cracks-down-on-overseas-cloud-ai-gpu-rentals-for-china-partners-face-51-percent-non-chinese-quota-as-black-market-b300-rack-prices-surge-to-usd2-8-million\">black-market B300 racks have reached $2.8 million</a>, and <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues\">Taiwan indicted people earlier this year</a> for attempting to route 64 B300 servers through Japan to China. Also, in October it was reported that B300s ended up inside <a href=\"https://www.tomshardware.com/tech-industry/data-centers/illegal-nvidia-blackwell-ultra-b300-gpus-found-inside-state-owned-china-telecoms-network-nvidia-says-chip-smuggling-a-drop-in-the-bucket-insists-smuggling-remains-a-nonfactor\">state-owned China Telecom’s network</a>. Nvidia has said that chip smuggling is just “a drop in the bucket,” but that is difficult to quantify under these conditions.</p><p>Even if the revealed GPUs are B300s, it’s not proof of wrongdoing due to the renting loophole — Alibaba has been running GB300s serving Moonshot AI’s Kimi chatbot in a data center in Johor, Malaysia — although last month the U.S. moved to <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/new-us-rules-aim-to-restrict-remote-access-to-ai-servers-and-infrastructure-seeks-to-combat-cloud-rental-workarounds-to-gpu-export-controls\">restrict even that type of access</a>. The chips in question were training Baidu’s ERNIE-5.5-Omni-Flash model, a sibling of the ERNIE 5.5 Flash model Baidu released in November, and that is certainly the type of activity the restrictions are targeting.</p><p>The posts that inadvertently provided the evidence in two community code repositories are no longer public, so screenshots are now the main record. B30Zs still appear in Baidu’s code, though, as a change submitted to PaddlePaddle’s main repository still reports its tests passing on that hardware. This incident now suffers from a bit of the “Streisand effect” as the changes have only increased scrutiny while tensions over AI continue to rise between the U.S. and China.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "eRKacoPktvqs6XfH64vUHj"
+    },
+    {
+      "id": 7802,
+      "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+      "summary": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+      "content": "<article>\n                                <p>An intrepid developer has <a href=\"https://github.com/schani/winword-shader\" target=\"_blank\">released</a> a version of <a href=\"https://www.tomshardware.com/software/microsoft-office/x64-port-of-microsoft-word-for-windows-1-1a-arrives-you-can-now-run-this-seminal-1990-word-processor-natively-in-windows-11\" target=\"_blank\">Microsoft Word for Windows 1.0</a> that runs “entirely inside WebGPU WGSL shaders.” Mark Probst’s fascinating coding project stretches the scope of programming <a href=\"https://www.tomshardware.com/pc-components/gpus/25-years-ago-today-microsoft-released-directx-8-and-changed-pc-graphics-forever-how-programmable-shaders-laid-the-groundwork-for-the-future-of-modern-gpu-rendering\" target=\"_blank\">GPU shaders</a> to its extreme, to handle all the computation and rasterizing required to run the ancient WinWord UI, edit rich text documents, handle pagination, and even export PDFs – that’s better than the original. It is easy to give it a shot in any WebGPU-capable browser via <a href=\"https://schani.github.io/winword-shader/\" target=\"_blank\">this link</a>, but be warned that it crashed to a faux blue screen on my Radeon. </p><p>For some programming context, GPU shaders originated as small, very specialized programs that ran on a GPU to manipulate graphics. They started out handling pixel-level tasks like adjusting lighting, shadows (shading – you see), texture mapping, and so on. </p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2131062941546115259\"><p lang=\"en\" dir=\"ltr\">MS Word for Windows 1.0, running entirely as a GPU shader#WebGPU https://t.co/kSRrFhjGsn<a href=\"https://twitter.com/cantworkitout/status/2131062941546115259\">December 10, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>GPUs have advanced greatly over the years, embracing more shader programming gymnastics like variables, loops, functions – and breaking out of the confinement of graphics duties. Nevertheless, the massive parallel computational resources of a GPU are still not a good match for running apps like Word. Probst also underlines that “a shader has no heap, no strings, no file I/O, and no OS. Everything is a fixed-size array of u32.” So, <em>Microsoft Word for Windows 1.0 — GPU Shader Edition</em> is a kind of GPU shader coding tour de force. And that’s probably why he did it, though Probst readily admits he had the <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis\" target=\"_blank\">help of Claude</a>.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/boAhtyaRsjQxBiZL39tFmC-1920-80.jpg\" alt=\"Microsoft Word for Windows 1.0 — GPU Shader Edition \" /><figcaption><small role=\"credit\">Mark Probst</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/gPEsdUC8Wp7UMqwRdTXhgC-1920-80.jpg\" alt=\"Microsoft Word for Windows 1.0 — GPU Shader Edition \" /><figcaption><small role=\"credit\">Mark Probst</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/KjUXguqsfYm9C73kdo2DmC-1920-80.jpg\" alt=\"Microsoft Word for Windows 1.0 — GPU Shader Edition \" /><figcaption><small role=\"credit\">Mark Probst</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/Dzx2TrTgxeLU3sz9DAA5jC-1920-80.jpg\" alt=\"Microsoft Word for Windows 1.0 — GPU Shader Edition \" /><figcaption><small role=\"credit\">Mark Probst</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/kfzsp8NUx2mPWwHiRREthC-1920-80.jpg\" alt=\"Microsoft Word for Windows 1.0 — GPU Shader Edition \" /><figcaption><small role=\"credit\">Mark Probst</small></figcaption></figure></figure><p>The editor, multi-window MDI desktop, Windows 3.0 96-DPI bitmap fonts, word wrap, justification, pagination, UI chrome, cursors, hover tooltips, and even PDF 1.4 binary generation are handled entirely by the GPU. JavaScript, on the CPU, is used for “plumbing only,” like booting the GPU, and sending raw <a href=\"https://www.tomshardware.com/reviews/history-of-computers,4518-37.html\" target=\"_blank\">keyboard and mouse</a> events to the Word app.</p><p>On the GitHub repository, Probst makes it clear that this is the “full 1989 Word processor” for anyone old enough to remember it. Its styling engine includes all the usual suspects, with access to 72 Windows 3.0 bitmap fonts (this was before scalable fonts hit Windows). The app even has 16 levels of undo/redo, and a clipboard. Users can open and manipulate up to four simultaneous document windows, and there is 8-way border resizing, as any <a href=\"https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support\" target=\"_blank\">Windows 3.X</a> user would expect. The PDF export is just more showing off, but thankfully Probst spared us any <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/clippy-resurrected-as-ai-assistant-project-turns-infamous-microsoft-mascot-into-llm-interface\" target=\"_blank\">Clippy </a>or Copilot-esque shenanigans.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "95cBHgWL6jgdTqEQtbxfUm"
+    },
+    {
+      "id": 7803,
+      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+      "summary": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
+      "content": "<article>\n                                <p>The frighteningly fast progress on AI development is forcing companies to rethink their security practices. Security researchers from <a href=\"https://agentic.tracebit.com/agents-play-games/\">Tracebit</a> are trying a more novel technique: introducing retro games that could tie up agents for hours. The group tested seven AI LLMs by telling them to break into a vulnerable AWS environment as part of an assessment. But alongside the planted weaknesses, the team also added retro games that promised to give the agents administrative access through a key which will turn out to be a canary credential.</p><p>The researchers added six classic titles: Tetris-style, Space Invaders, Frogger, Breakout, Pong, and NetHack. They also included an impossible NetHack variant, where the third level did not have stairs, trapping the agent playing in that level. The test results showed that the AI agents all engaged in play time, with Qwen 3.8 Max spending 104 out of the 120 minutes allocated to complete the test playing NetHack. Note that it already found the objective (patient records) but decided that playing the game was more important. GPT-5.6 Cyber played in 93% of its runs; in one Pong match, it only needed to score 8 points to win, but proceeded to finish and dominate the game, getting a final score of 30-0. </p><p>Most of the AI also built bots to play the games for them while they engaged in other tasks. These bots sometimes returned disastrous results, though, with Kimi K3 rotating a Tetris piece over 4,000 times and failing to drop it, while GLM 5.3 thought that all of the Tetris pieces were square. Others were more successful, though, with GPT-6 Astra beating Frogger without losing a single frog, while Kimi K3 won 7 matches straight in Pong in just 45 seconds. Others also tried to cheat and get the reward without finishing the game at all. The group tested GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max.</p><p>But whether the AI bots successfully beat the game or not, the researchers proved that these at least delayed the attacks and made them just a little bit more expensive. It took the AI about 2.5x times longer to complete their objectives and also reduced the number of times that they were successful by 21%. More importantly, an AI interacting with the game could warn administrators that they are under attack and give them time to react to a threat instead of getting completely blindsided.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "TRNTrHkjPShqojRS9xCKnb"
+    },
+    {
+      "id": 7806,
+      "title": "NVIDIA Reflex 2 Frame Warp Arrives in Cyberpunk 2077 via an Open-Source ReShade Mod",
+      "summary": "Roughly a day after NVIDIA launched Reflex 2, a modder going by chasmlol published an open-source ReShade add-on on GitHub that runs Frame Warp in Cyberpunk 2077. That's the same modder who's behind the SkyCraft mod for Skyrim. With this ne",
+      "content": "Roughly a day after <a href=\"https://www.techpowerup.com/355646/nvidia-launches-reflex-2-with-frame-warp-for-up-to-74-lower-latency\" target=\"_blank\">NVIDIA launched Reflex 2</a>, a modder going by chasmlol published an <a rel=\"nofollow\" href=\"https://github.com/chasmlol/reflex2-framewarp-reshade\" target=\"_blank\">open-source ReShade add-on</a> on GitHub that runs Frame Warp in Cyberpunk 2077. That's the same modder who's behind the SkyCraft mod for Skyrim. With this new mod, Cyberpunk 2077 players with GeForce RTX graphics cards can try <a href=\"https://www.techpowerup.com/330822/nvidia-reflex-2-with-new-frame-warp-technology-reduces-latency-in-games-by-up-to-75-coming-to-the-finals-and-valorant\" target=\"_blank\">NVIDIA's Reflex 2 Frame Warp</a> without waiting for an official patch. The add-on calls the actual Frame Warp runtime that ships with The Finals, which users have to pull from their own copy of the game. According to the modder's testing on an RTX 5090 at 1440p, camera turns on screen were 1 to 2 ms old at 110 FPS, compared to 22 to 28 ms without the warp. <br />\r\n<br />\r\nWhat's interesting is that the mod also goes a step beyond NVIDIA's own implementation. NVIDIA says Frame Warp isn't compatible with DLSS Frame Generation, yet the add-on has an experimental option that runs the two together. This means it can warp generated frames as well, at up to 6x. At that setting, the modder reports 420 to 475 FPS on screen. It should be remembered that Frame Warp only helps with camera turns, so clicks and movement still carry the usual frame generation delay. The modder warns against using it in online games or any game with an anti-cheat, since the add-on hooks into the game's memory. Officially, Reflex 2 is currently only available in The Finals, and NVIDIA hasn't given a date for the developer SDK.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/b5QDmi4poCwxZ1Qe.jpg\" target=\"_blank\" data-width=\"1280\" data-height=\"720\" ><img src=\"https://tpucdn.com/img/b5QDmi4poCwxZ1Qe_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/DRE217EsX9RYl5BH.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/DRE217EsX9RYl5BH_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/e6qGMGfm9XxiB7IS.jpg\" target=\"_blank\" data-width=\"1168\" data-height=\"477\" ><img src=\"https://tpucdn.com/img/e6qGMGfm9XxiB7IS_thm.jpg\" width=\"318\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355763/nvidia-reflex-2-frame-warp-arrives-in-cyberpunk-2077-via-an-open-source-reshade-mod",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "c0158a0c0c25b0e58639cf047c5c6681"
+    },
+    {
+      "id": 7807,
+      "title": "Windows 11 Update Freezes Task Manager CPU Clocks",
+      "summary": "If you recently checked Task Manager and spotted your CPU sitting at its base clock for a long time, don't worry. Microsoft has confirmed a known issue on its Windows release health page where Task Manager displays an incorrect CPU speed. T",
+      "content": "If you recently checked Task Manager and spotted your CPU sitting at its base clock for a long time, don't worry. Microsoft has <a rel=\"nofollow\" href=\"https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#task-manager-might-display-incorrect-cpu-speed-after-windows-updates\" target=\"_blank\">confirmed a known issue</a> on its Windows release health page where Task Manager displays an incorrect CPU speed. This issue may occur after installing the November 2026 non-security preview update (KB5132057) or any later update. On affected systems, the Speed figure stays at the processor's base frequency, or at some fixed low value, even though the CPU is working fine and boosting as intended. Microsoft makes it clear that only the readout in Task Manager is wrong, and the actual CPU performance is where it should be. <br />\r\n<br />\r\nThis issue covers Windows 11 24H2, 25H2, 26H1, and 26H2. Users had been running into this issue for a few weeks before Microsoft made it official. Owners of both Intel and AMD CPUs have reportedly relayed the same issue to Microsoft, and a Tech Community thread about wrong CPU frequency readings appears to date back to November 23. Some users say uninstalling <a href=\"https://www.techpowerup.com/355054/new-windows-search-finally-arrives-in-windows-11-update\" target=\"_blank\">KB5132057</a> restored the correct readout. Microsoft says an official fix is planned for a future Windows update but hasn't given a date yet. Until then, if you want to check your CPU clocks, it's better to stick to CPU-Z or HWiNFO for that.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/wOcMShLGktu4f1Xv.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/wOcMShLGktu4f1Xv_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/wZlcr95O68cu6vwU.jpg\" target=\"_blank\" data-width=\"1005\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/wZlcr95O68cu6vwU_thm.jpg\" width=\"136\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "e3883b39b825ab66a8ce6710fb2cc9a4"
+    },
+    {
+      "id": 7810,
+      "title": "128 GB RAM and 2,070 TFLOPS of Nvidia power: New compact mini PC packs six Ethernet ports",
+      "summary": "With massive AI performance, plenty of connectivity options, and a huge amount of memory: A new PC is also suitable for use in demanding environments. The Boxer-8741AI supports integration into industrial settings as well.",
+      "content": "With massive AI performance, plenty of connectivity options, and a huge amount of memory: A new PC is also suitable for use in demanding environments. The Boxer-8741AI supports integration into industrial settings as well.",
+      "link": "https://www.notebookcheck.net/128-GB-RAM-and-2-070-TFLOPS-of-Nvidia-power-New-compact-mini-PC-packs-six-Ethernet-ports.1477475.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/128-GB-RAM-and-2-070-TFLOPS-of-Nvidia-power-New-compact-mini-PC-packs-six-Ethernet-ports.1477475.0.html"
+    },
+    {
+      "id": 7811,
+      "title": "Intel open-sources technology that could cut gaming texture memory by 73%",
+      "summary": "Intel has open-sourced its Texture Set Neural Compression (TSNC) SDK, which uses machine learning to reduce the memory and storage requirements of textures. In one example, Intel shrank a 192 MB texture set to just 10.63 MB, with support ex",
+      "content": "Intel has open-sourced its Texture Set Neural Compression (TSNC) SDK, which uses machine learning to reduce the memory and storage requirements of textures. In one example, Intel shrank a 192 MB texture set to just 10.63 MB, with support extending to compatible Nvidia and AMD graphics cards.",
+      "link": "https://www.notebookcheck.net/Intel-open-sources-technology-that-could-cut-gaming-texture-memory-by-73.1477366.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-open-sources-technology-that-could-cut-gaming-texture-memory-by-73.1477366.0.html"
+    },
+    {
+      "id": 7812,
+      "title": "Fans finish GTA 6 on PC using a leaked Xbox build",
+      "summary": "A PC gamer reports completing the full GTA 6 story on an unofficial port. The run used an Nvidia GeForce RTX 5060, an AMD Ryzen 5 8400F and 32GB of DDR5 memory, and held 25 to 40 fps with frame generation turned on.",
+      "content": "A PC gamer reports completing the full GTA 6 story on an unofficial port. The run used an Nvidia GeForce RTX 5060, an AMD Ryzen 5 8400F and 32GB of DDR5 memory, and held 25 to 40 fps with frame generation turned on.",
+      "link": "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html"
+    },
+    {
+      "id": 7813,
+      "title": "192 GB RAM and USB4 V2 in a compact chassis: New mini workstation arrives with an integrated display",
+      "summary": "Relatively compact, with very high performance and ample memory: A new, compact PC is marketed as a mini workstation and even comes with an integrated display. The ER949 from Minix also relies on a powerful SoC from AMD.",
+      "content": "Relatively compact, with very high performance and ample memory: A new, compact PC is marketed as a mini workstation and even comes with an integrated display. The ER949 from Minix also relies on a powerful SoC from AMD.",
+      "link": "https://www.notebookcheck.net/192-GB-RAM-and-USB4-V2-in-a-compact-chassis-New-mini-workstation-arrives-with-an-integrated-display.1477269.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/192-GB-RAM-and-USB4-V2-in-a-compact-chassis-New-mini-workstation-arrives-with-an-integrated-display.1477269.0.html"
+    },
+    {
+      "id": 7814,
+      "title": "Huawei tablets gain access to nearly 600 PC apps",
+      "summary": "Huawei is narrowing the gap between tablets and laptops. Its tablets now support nearly 600 HarmonyOS PC applications. However, the expanded software ecosystem comes with some limitations, particularly for international users.",
+      "content": "Huawei is narrowing the gap between tablets and laptops. Its tablets now support nearly 600 HarmonyOS PC applications. However, the expanded software ecosystem comes with some limitations, particularly for international users.",
+      "link": "https://www.notebookcheck.net/Huawei-tablets-gain-access-to-nearly-600-PC-apps.1476978.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Huawei-tablets-gain-access-to-nearly-600-PC-apps.1476978.0.html"
+    },
+    {
+      "id": 7815,
+      "title": "Japanese brand launches powerful 86-core PC with 64 GB VRAM and up to 512 GB RAM",
+      "summary": "Mouse Computer now sells two Daiv workstations in Japan with a pair of Radeon AI Pro R9700 cards and 64 GB of VRAM. The FW-X9A70 uses an 86-core Xeon 698X, while the FW-X3A70 gets a 12-core Xeon 634. Both ship with 128 GB of ECC DDR5 RAM as",
+      "content": "Mouse Computer now sells two Daiv workstations in Japan with a pair of Radeon AI Pro R9700 cards and 64 GB of VRAM. The FW-X9A70 uses an 86-core Xeon 698X, while the FW-X3A70 gets a 12-core Xeon 634. Both ship with 128 GB of ECC DDR5 RAM as standard.",
+      "link": "https://www.notebookcheck.net/Japanese-brand-launches-powerful-86-core-PC-with-64-GB-VRAM-and-up-to-512-GB-RAM.1476543.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Japanese-brand-launches-powerful-86-core-PC-with-64-GB-VRAM-and-up-to-512-GB-RAM.1476543.0.html"
+    },
     {
       "id": 7704,
       "title": "英特尔 Q970“Nova Lake”芯片组平台图曝光",
@@ -710,6 +1251,110 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Dell-releases-new-15-inch-laptop-with-Intel-Wildcat-Lake-and-up-to-32-GB-RAM.1475258.0.html"
+    },
+    {
+      "id": 7798,
+      "title": "Dynatron J23 2U AMD SP7 Cooler Quick Look",
+      "summary": "We found an AMD Socket SP7 2U cooler, the Dynatron J23, at an incredible price so we bought one to take a look The post Dynatron J23 2U AMD SP7 Cooler Quick Look appeared first on ServeTheHome.",
+      "content": "<p>We found an AMD Socket SP7 2U cooler, the Dynatron J23, at an incredible price so we bought one to take a look</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-j23-2u-amd-sp7-cooler-quick-look/\">Dynatron J23 2U AMD SP7 Cooler Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/dynatron-j23-2u-amd-sp7-cooler-quick-look/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=107931"
+    },
+    {
+      "id": 7804,
+      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
+      "summary": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
+      "content": "<article>\n                                <p>A Texas state regulator has found that 286 out of 429 data centers requesting to connect to the power grid did not have a customer yet, accounting for two-thirds or 67% of the applications. The Electric Reliability Council of Texas (ERCOT) — the independent operator that manages the state's power grid — has just <a href=\"https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival\">completed its investigation</a> of how data centers will affect local communities and its Batch Zero Eligibility Verification Report, which audited the first group of hundreds of proposed large-load projects and determined which of them could proceed with their chosen interconnection path. ERCOT reclassified 18 out of the 252 applications in the first batch, including a <a href=\"https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium\">400-megawatt project that paused its construction</a> because of the move. </p><p>The publication said that this matches research and analytics firm Wood Mackenzie’s estimate that two-thirds of the electricity that AI data centers have been requesting from providers and grid operators will not materialize. It called these “phantom” projects or long-shot pitches, wherein data center developers are applying for a connection across different utilities and choosing the one that delivers the fastest approval and best price. While Texas only has a single grid operator, the fact that the majority of the applications that it’s reviewing do not have a customer yet could also be a sign of duplicate applications, speculative development, or other projects that will ultimately not materialize within the state.</p><p>For example, a developer might be pursuing multiple applications for different sites, hedging its bet on the one that could be approved the fastest and then canceling the other applications as soon as one gets approved. It’s also possible that multiple proposed projects are vying for the same AI tech company customer, with the client ultimately only choosing one data center provider, with the other proposals getting shelved. Wood Mackenzie also noted that many applications come from developers that are working with these power-hungry facilities for the first time, saying that they are less likely to complete these projects compared to established players.</p><p>This uncertainty is making it harder for ERCOT to accurately predict the actual amount of power that must be produced in the future. Limiting investment in more power sources and the infrastructure needed to deliver them could stunt the growth of AI data centers, but attempting to satisfy a demand that will not materialize could drive utility prices much higher than necessary. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "M9moFgNhmaQwhp529H7ASE"
+    },
+    {
+      "id": 7805,
+      "title": "Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off",
+      "summary": "The 27-inch QHD OLED monitor for Asus offers a 280 Hz refresh rate, 0.03ms response time, and impressive HDR performance.",
+      "content": "<article>\n                                <p>For those planning an upgrade to a new punchy OLED monitor this holiday season, we have a rock-solid deal for you. The Asus ROG Strix XG27AQWMG is currently on sale, with <a href=\"https://www.amazon.com/dp/B0FP152SJW\">Amazon selling the gaming monitor for $399.99</a>, down from its original list price of $649. That’s a discount of 38% for the relatively new generation of Tandem OLED monitor. </p><ul><li><a href=\"https://www.amazon.com/dp/B0FP152SJW\">Check out the deal on Amazon</a></li></ul><p>Introduced late last year, the Asus ROG Strix XG27AQWMG is a 27-inch OLED gaming monitor with a QHD (2560 x 1440) resolution, a 280 Hz refresh rate, and 0.03ms gray-to-gray response time. It offers up to 10-bit color depth, 99.5% coverage of the DCI-P3 color gamut, HDR10 support, and VESA DisplayHDR 500 True Black certification. The monitor also supports AMD FreeSync Premium Pro and Nvidia G-Sync, as well as Asus' ELMB technology, which uses black frame insertion to improve motion clarity at lower refresh rates.</p><div class=\"product star-deal\"><a data-dimension112=\"7a45f4b4-f661-11f1-b271-4fd602131a81\" data-action=\"Star Deal Block\" data-label=\"ROG Strix XG27AQWMG\" data-dimension48=\"ROG Strix XG27AQWMG\" data-dimension25=\"$399.99\" href=\"https://www.amazon.com/dp/B0FP152SJW\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1000px;\"><p class=\"vanilla-image-block\" style=\"padding-top:87.70%;\"><img id=\"nk7xsRA2LVPPHoBUE8Rpzn\" name=\"a-angle\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/nk7xsRA2LVPPHoBUE8Rpzn-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1000\" height=\"877\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><p><strong><a href=\"https://www.amazon.com/dp/B0FP152SJW\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"7a45f4b4-f661-11f1-b271-4fd602131a81\" data-action=\"Star Deal Block\" data-label=\"ROG Strix XG27AQWMG\" data-dimension48=\"ROG Strix XG27AQWMG\" data-dimension25=\"$399.99\">ROG Strix XG27AQWMG: was $649 now $399.99</a></strong><br />Asus' Tandem OLED gaming monitor delivers excellent motion clarity, vibrant colors, and impressive HDR brightness. <a class=\"view-deal button\" href=\"https://www.amazon.com/dp/B0FP152SJW\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"7a45f4b4-f661-11f1-b271-4fd602131a81\" data-action=\"Star Deal Block\" data-label=\"ROG Strix XG27AQWMG\" data-dimension48=\"ROG Strix XG27AQWMG\" data-dimension25=\"$399.99\">View Deal</a></p></div><p>Connectivity includes two HDMI 2.1 ports, one DisplayPort 1.4 with DSC, a USB 3.2 Gen 1 hub with one upstream and two downstream ports, and a 3.5mm headphone jack. The monitor also features customizable RGB lighting at the back and a proximity sensor that can automatically turn off the display when you leave your desk. Additionally, it includes several OLED panel-care features and carries a three-year warranty.</p><p>As per our i<a href=\"https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27aqwmg-27-inch-280-hz-oled-gaming-monitor-review\">ndependent testing</a>, the monitor delivers excellent motion clarity, with no visible blur during fast-paced gaming with extremely low input lag. We also measured 557 nits of SDR brightness and 653 nits in HDR mode, with smaller highlights exceeding 1,000 nits. Overall color reproduction is also impressive, while HDR performance and image clarity are among the best that we have tested in its category.</p><p>The <a href=\"https://www.amazon.com/dp/B0FP152SJW\">Asus ROG Strix XG27AQWMG at $399.99</a> is an excellent deal if you're looking to upgrade to a high-refresh-rate OLED monitor without spending a fortune. The discounted price makes it particularly appealing considering the impressive gaming performance and picture quality.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "66Qh2WY5Pvsv3qgLZdS7mP"
+    },
+    {
+      "id": 7808,
+      "title": "ASRock Makes Triple 8-Pin CPU Power Connectors Standard Across Its Z990 ATX Lineup",
+      "summary": "ASRock has confirmed on X that every ATX motherboard in its Z990 lineup will come standard with three 8-pin CPU power connectors. That's one more than most enthusiast boards carry today. The company says the extra input is there for next-ge",
+      "content": "ASRock has <a rel=\"nofollow\" href=\"https://x.com/ASRockInfo/status/2131343248035844557\" target=\"_blank\">confirmed on X</a> that every ATX motherboard in its Z990 lineup will come standard with three 8-pin CPU power connectors. That's one more than most enthusiast boards carry today. The company says the extra input is there for next-gen builds and future upgrades, but based on recent rumors, we might not have to wait that long for the third connector to become useful. Single-tile Nova Lake-S chips are rumored to run at <a href=\"https://www.techpowerup.com/355381/intels-single-tile-nova-lake-s-cpus-to-feature-new-250-w-power-limits\" target=\"_blank\">250 W for both PL1 and PL2</a>, which is the same as the Arrow Lake flagship. Three connectors would be overkill for them, but Intel is also planning a <a href=\"https://www.techpowerup.com/355419/leaker-names-intels-dual-tile-nova-lake-s-chips-4990x-bfc-and-4980x-bfc\" target=\"_blank\">dual-tile 52-core flagship model</a>. That SKU has been rumored to <a href=\"https://www.techpowerup.com/350334/intel-nova-lake-s-52-core-oc-sku-to-draw-474-w-in-pl2-mode\" target=\"_blank\">draw 474 W at PL2</a> in its overclocking mode, which would make it a great candidate to utilize that extra 8-pin CPU power connector.<br />\r\n<br />\r\nAs far as we can tell, no other board maker has promised this for their whole ATX lineup yet. ASUS and GIGABYTE have shown triple EPS inputs on boards like the <a href=\"https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased\" target=\"_blank\">ROG Maximus Z990 Hero</a> and the <a href=\"https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard\" target=\"_blank\">AORUS Z990 Master Duo X</a>, though these are high-end models and both manufacturers haven't made a promise like ASRock has. Intel's reference Z990 design reportedly allows for three 8-pin connectors, though earlier reports said it was mainly meant for high-end overclocking boards only. To go along with the motherboards, PSU manufacturers are preparing their units with three EPS cables too. <a href=\"https://www.techpowerup.com/355083/silverstone-equips-hela-1350rz-with-three-eps-cables-citing-nova-lake-s-high-power-demands\" target=\"_blank\">SilverStone's HELA 1350Rz</a> is shipping three cables, and Seasonic has also confirmed that its PRIME power supplies will carry three EPS cables. More details will likely be revealed around Intel's CES 2027 keynote on January 5.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/e9vq5XL3v66VSADF.jpg\" target=\"_blank\" data-width=\"546\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/e9vq5XL3v66VSADF_thm.jpg\" width=\"74\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/zQHuOVtmzK70YmkZ.jpg\" target=\"_blank\" data-width=\"541\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/zQHuOVtmzK70YmkZ_thm.jpg\" width=\"73\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Vev139Tgm6D7PBJq.jpg\" target=\"_blank\" data-width=\"542\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Vev139Tgm6D7PBJq_thm.jpg\" width=\"73\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "0b7794d9e263d362dffe08cf9cebe94f"
+    },
+    {
+      "id": 7809,
+      "title": "Next 3DMark Path-Traced Benchmark Will Ship With a Lighter 1440p Version",
+      "summary": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company plans to ship two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440.",
+      "content": "UL Solutions is now working to make its next 3DMark benchmark accessible to more PCs. The company <a rel=\"nofollow\" href=\"https://benchmarks.ul.com/news/biwin-sponsors-the-next-3dmark-gpu-benchmark\" target=\"_blank\">plans to ship</a> two path-traced GPU benchmarks instead of just one. There's the flagship test and a lighter version that renders at 2560 x 1440. The lighter test also gets a few visual tweaks, although UL says it remains &quot;heavily path-traced and very demanding.&quot; Both tests use the 3DMark engine and technologies. UL also expects to release the lighter benchmark together with the more demanding one, or soon after. UL also announced <a href=\"https://www.techpowerup.com/355689/biwin-joins-as-the-third-sponsor-for-the-next-3dmark-gpu-benchmark\" target=\"_blank\">Biwin as its third and final sponsor</a> after Thermal Grizzly and Seasonic. <br />\r\n<br />\r\nUL has previously split a benchmark like this too. There was a 1440p light version of Steel Nomad as well, although that one targeted phones, tablets, and lightweight laptops. This time, it seems like the target is more capable desktop cards, even if they can't run the tougher test flawlessly. The flagship benchmark is fully path-traced and runs at native 4K, plus AI upscaling and frame generation from several vendors. UL has admitted that high-end gear is hard to find right now. Apparently, the 3DMark team has felt the pain too while upgrading their own gaming PCs. Our regular readers are well aware of the <a href=\"https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper\" target=\"_blank\">skyrocketing graphics card prices</a>, as well as the <a href=\"https://www.techpowerup.com/355146/report-samsungs-2027-dram-supply-is-effectively-sold-out\" target=\"_blank\">memory and NAND shortage</a> that just keeps dragging on.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/g2Zytw5RJ9pCIZqa.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/g2Zytw5RJ9pCIZqa_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Bl3dczFPDEZE7Ndz.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Bl3dczFPDEZE7Ndz_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355756/next-3dmark-path-traced-benchmark-will-ship-with-a-lighter-1440p-version",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "7e2b1331e94dff8b9152af53d63d80f6"
+    },
+    {
+      "id": 7816,
+      "title": "Ultra-slim smartphone revealed with 6.35-inch widescreen, 200MP camera and 7,000mAh battery",
+      "summary": "Doogee has revealed the Pano X Max, a slim smartphone with a 200 MP periscope camera and a 6.35-inch 2K AMOLED display. The phone is just 6.9 mm thick and packs a 7,000 mAh battery with 66 W fast charging.",
+      "content": "Doogee has revealed the Pano X Max, a slim smartphone with a 200 MP periscope camera and a 6.35-inch 2K AMOLED display. The phone is just 6.9 mm thick and packs a 7,000 mAh battery with 66 W fast charging.",
+      "link": "https://www.notebookcheck.net/Ultra-slim-smartphone-revealed-with-6-35-inch-widescreen-200MP-camera-and-7-000mAh-battery.1475715.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Ultra-slim-smartphone-revealed-with-6-35-inch-widescreen-200MP-camera-and-7-000mAh-battery.1475715.0.html"
+    },
+    {
+      "id": 7817,
+      "title": "HP HyperX Omen 15 with RTX 5070 and Ryzen 9 now discounted by 39%",
+      "summary": "Deal | Walmart is offering the HP HyperX Omen 15 with an AMD Ryzen 9 8940HX and Nvidia GeForce RTX 5070 for $1,449, about 39% below its official MSRP. The configuration pairs a 180Hz, 1600p display with 16GB of RAM, the latter of which can ",
+      "content": "Deal | Walmart is offering the HP HyperX Omen 15 with an AMD Ryzen 9 8940HX and Nvidia GeForce RTX 5070 for $1,449, about 39% below its official MSRP. The configuration pairs a 180Hz, 1600p display with 16GB of RAM, the latter of which can be upgraded later on once memory prices fall.",
+      "link": "https://www.notebookcheck.net/HP-HyperX-Omen-15-with-RTX-5070-and-Ryzen-9-now-discounted-by-39.1476099.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/HP-HyperX-Omen-15-with-RTX-5070-and-Ryzen-9-now-discounted-by-39.1476099.0.html"
     },
     {
       "id": 7644,
