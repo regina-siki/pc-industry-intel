@@ -1,7 +1,374 @@
 {
-  "updatedAt": "2026-12-18",
-  "total": 8269,
+  "updatedAt": "2026-12-19",
+  "total": 8301,
   "list": [
+    {
+      "id": 8270,
+      "title": "OpenAI联手Etched AI模型数小时内为陌生芯片写出高效推理软件",
+      "summary": "OpenAI 发布消息称，该公司与芯片企业 Etched 展开合作，验证了自家模型能够大幅加速新型硬件上的推理软件开发。在这次合作中，模型针对一种训练数据中从未出现过的芯片架构，自动开发并优化了推理软件，整个过程只用了数小时到数十小时。 阅读全文",
+      "content": "<p>OpenAI 发布消息称，该公司与芯片企业 Etched 展开合作，验证了自家模型能够大幅加速新型硬件上的推理软件开发。在这次合作中，模型针对一种训练数据中从未出现过的芯片架构，自动开发并优化了推理软件，整个过程只用了数小时到数十小时。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591562.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591562.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591562.htm"
+    },
+    {
+      "id": 8271,
+      "title": "OpenAI用AI为Kimi和DeepSeek提速 解码性能最高提升116%",
+      "summary": "12月19日，OpenAI公布了与AI芯片公司Etched合作开展的一项研究。借助自家AI模型，OpenAI成功为两款国产大模型Kimi和DeepSeek优化底层推理程序，其中仅用28小时便将Kimi-K3的一项推理内核性能优化至理论上限的97%，DeepSeek-V3.1的解码性能最高提升116%。 阅读全文",
+      "content": "<p>12月19日，<strong>OpenAI公布了与AI芯片公司Etched合作开展的一项研究。</strong>借助自家AI模型，OpenAI成功为两款国产大模型Kimi和DeepSeek优化底层推理程序，其中仅用28小时便将Kimi-K3的一项推理内核性能优化至理论上限的97%，DeepSeek-V3.1的解码性能最高提升116%。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591536.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591536.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591536.htm"
+    },
+    {
+      "id": 8272,
+      "title": "Meta开源Muse Glimmer 1.5：30B参数 32GB内存可离线跑百万Token上下文",
+      "summary": "12月19日，Meta宣布开源新一代多模态AI模型Muse Glimmer 1.5，采用拥有300亿个参数的稠密架构，可在配备单张消费级显卡的个人电脑或Mac上本地运行，即使断开互联网连接也能使用。 阅读全文",
+      "content": "<p>12月19日，<strong>Meta宣布开源新一代多模态AI模型Muse Glimmer 1.5，采用拥有300亿个参数的稠密架构，可在配备单张消费级显卡的个人电脑或Mac上本地运行，即使断开互联网连接也能使用。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591532.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591532.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591532.htm"
+    },
+    {
+      "id": 8273,
+      "title": "王自如称使用同城寄送寄出云台相机等仅收到台式机电源线 向平台投诉全程是机器人",
+      "summary": "12月19日下午消息，ZEALER创始人王自如于今日凌晨发微博称，使用同城急送寄出云台相机、麦克风、手机、车钥匙等物品，收到的却是一根台式机电源线。他表示，团队工作人员通过某头部同城小时达急送，寄一批工作设备，包括云台相机、麦克风、手机、车钥匙等物品。交给上门取件的骑手后，收件的工作人员收到的只有一根台式机电脑电源线。 阅读全文",
+      "content": "<p>12月19日下午消息，ZEALER创始人王自如于今日凌晨发微博称，使用同城急送寄出云台相机、麦克风、手机、车钥匙等物品，收到的却是一根台式机电源线。他表示，团队工作人员通过某头部同城小时达急送，寄一批工作设备，包括云台相机、麦克风、手机、车钥匙等物品。交给上门取件的骑手后，收件的工作人员收到的只有一根台式机电脑电源线。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591508.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591508.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591508.htm"
+    },
+    {
+      "id": 8274,
+      "title": "消息称荣耀 X90 Pro Max 采用“微阔屏”设计，暂定 12 月登场",
+      "summary": "IT之家 12 月 19 日消息，据博主 @体验more 今日爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。 12 月 16 日，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X 系列”。 IT之家注意到，爆料显示该机配备 6.96 / 7 英寸 1.5K 超大屏、内置 13500mAh± 超大电池（",
+      "content": "<p data-vmark=\"b1bc\">IT之家 12 月 19 日消息，据博主 @体验more 今日爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。</p><p data-vmark=\"f464\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dae49f56-0c7f-486b-8042-2367ca0ded4d.png\" w=\"638\" h=\"1046\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2Fu%2F3108827753%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fweibo.com%2F3108827753%2FRwF6b9WM4%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d10b4e892f8e2946983cd8bade035e9e63032048d39fe06c7ae896c2b46bc1fe35c6657f4ff2c665ad\" data-vmark=\"0371\"></p><p data-vmark=\"2286\">12 月 16 日，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X 系列”。</p><p data-vmark=\"4604\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89604365-5b69-42e7-a1bf-4b71bec944bd.jpg\" w=\"690\" h=\"1227\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1e8ded9a669211dc636135b994834e7167eeeb7df59b2e2dca6ed9b8b5ed4c040d2a4a3936e1619d9\" data-vmark=\"55d6\"></p><p data-vmark=\"2054\">IT之家注意到，爆料显示该机配备 6.96 / 7 英寸 1.5K 超大屏、内置 13500mAh± 超大电池（支持 90W 快充），搭载常规中低端处理器，支持 N79 5G 频段，配色有幻夜黑 / 月影白 / 年年有鱼，<strong>暂定 12 月登场。</strong></p><p data-vmark=\"e7a0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8df7970d-4600-4958-904a-5e6d1497b84a.png\" w=\"800\" h=\"234\" data-vmark=\"edb2\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F6048569942%2FRtM4ct7We%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"lazy nowebp no-alt-img\" title=\"荣耀官宣 X 系列手机累计用户突破 1.7 亿，全新 X90 Pro Max“年年有鱼”外观同步公开\" data-weibo=\"2\" data-mpos=\"2,2\" ></p><p data-vmark=\"8d78\">作为参考，<a target=\"_blank\" href=\"https://www.ithome.com/0/968/758.htm\">荣耀 X80 Pro Max 手机已于今年 6 月 26 日开售</a>。新机搭载第五代骁龙 6 移动平台、内置 11000mAh 荣耀最大电池，定价 1999 元起。</p>",
+      "link": "https://www.ithome.com/1/044/532.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/532.htm"
+    },
+    {
+      "id": 8275,
+      "title": "布局先进封装：TCL 展出玻璃基封装载板、310mm×310mm 方形硅片",
+      "summary": "IT之家 12 月 19 日消息，2026 TCL 全球技术创新大会昨日（18 日）在广州举办。 TCL 华星展出了高密度巨量玻璃通孔（TGV）样品，单片通孔数量超过 500 万个；510 毫米 × 515 毫米面板级玻璃芯基板实现 12 层再布线层（RDL）堆叠，为高性能计算芯片的高密度集成与互联提供技术支撑。 目前，上述两项技术均处于样品阶段，尚未实现量产。 IT之家获悉，面向 AI 智能体多任务并行的交互需求，TCL 华星正在规划 44 英寸 24:9 AI 超宽屏，通",
+      "content": "<p data-vmark=\"d612\">IT之家 12 月 19 日消息，2026 TCL 全球技术创新大会昨日（18 日）在广州举办。</p><p data-vmark=\"1d4b\">TCL 华星展出了高密度巨量玻璃通孔（TGV）样品，单片通孔数量超过 500 万个；510 毫米 × 515 毫米面板级玻璃芯基板实现 12 层再布线层（RDL）堆叠，为高性能计算芯片的高密度集成与互联提供技术支撑。</p><p data-vmark=\"164d\">目前，<strong>上述两项技术均处于样品阶段</strong>，尚未实现量产。</p><p style=\"text-align: center;\" data-vmark=\"5936\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0794aea7-73ee-4a33-adab-a514d274245b.jpg?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"720\" data-weibo=\"0\" data-vmark=\"f4e9\" class=\"no-alt-img\"></p><p data-vmark=\"6d5d\">IT之家获悉，面向 AI 智能体多任务并行的交互需求，<strong>TCL 华星正在规划 44 英寸 24:9 AI 超宽屏</strong>，通过“一屏三用”，让 AI 对话、内容编辑和结果预览在同一屏幕上并行呈现。</p><p data-vmark=\"5883\">TCL 中环则展出 <strong>310mm×310mm 方形硅片</strong>，面向先进封装需求，有助于提升芯片排布效率和材料利用率。据介绍，目前中环领先方形硅片<strong>已批量稳定供货</strong>。</p><p style=\"text-align: center;\" data-vmark=\"a1d1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d52bed77-0c93-467b-b1ac-fe1f24054009.jpg?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"720\" data-weibo=\"1\" data-vmark=\"3ff1\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/044/528.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/528.htm"
+    },
+    {
+      "id": 8276,
+      "title": "内存价格太高，日本一 PC 厂商推出搭载“认证再生内存”的电脑主机",
+      "summary": "IT之家 12 月 19 日消息，当地时间 12 月 18 日，日本游戏 PC 品牌“LEVEL∞”宣布推出 ZETA DIVISION 联名款电脑主机，采用“认证再生内存”。 据介绍，在半导体价格持续高涨的背景下，为了让更多客户能更轻松地选购高性能 PC，该产品特别选用了经过严格筛选的“认证再生内存”。 官方表示，所采用的内存均经过该公司标准的检测与筛选流程，确保运行稳定可靠。除此之外的 CPU、显卡、存储设备等核心组件均使用全新配件。 该系列支持 BTO（按需定制）模式，",
+      "content": "<p data-vmark=\"613d\">IT之家 12 月 19 日消息，当地时间 12 月 18 日，日本游戏 PC 品牌“LEVEL∞”宣布推出 ZETA DIVISION 联名款电脑主机，采用“认证再生内存”。</p><p style=\"text-align: center;\" data-vmark=\"6ba0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9019b4f4-07f1-476b-936c-f24fc6b9b3c8.jpg?x-bce-process=image/format,f_auto\" w=\"1355\" h=\"1256\" data-mpos=\"2,2\" data-weibo=\"0\"  data-vmark=\"d19b\" class=\"no-alt-img\"></p><p data-vmark=\"f48d\">据介绍，在半导体价格持续高涨的背景下，为了让更多客户能更轻松地选购高性能 PC，该产品特别选用了经过严格筛选的“认证再生内存”。</p><p data-vmark=\"2fbb\">官方表示，所采用的内存均经过该公司标准的检测与筛选流程，确保运行稳定可靠。除此之外的 CPU、显卡、存储设备等核心组件均使用全新配件。</p><p style=\"text-align: center;\" data-vmark=\"943f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/987220f0-b771-4b72-8e70-3359af582f3f.jpg\" w=\"1440\" h=\"483\" data-vmark=\"1b9f\" data-weibo=\"1\" class=\"no-alt-img\"></p><p data-vmark=\"9b0d\">该系列支持 BTO（按需定制）模式，客户可根据自身的使用需求和目的选择具体配置。除了标准的 1 年产品保修外，用户还可选择延长至 3 年或 4 年的保修服务。</p><p data-vmark=\"8b16\">三款机型均采用相同的核心配置，包括 AMD Ryzen 7 5700X 处理器、AMD B550 microATX 主板、16GB 单条 DDR4-3200 “认证再生内存”、500GB NVMe M.2 SSD 以及 550W 80PLUS 铜牌认证 ATX 电源。三者的区别仅在于显卡与售价：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"9bf3\">RTX 3050 6GB GDDR6 版售价为 179,800 日元<span class=\"exch-money-value \">（IT之家注：现汇率约合 7,459 元人民币）</span></p></li><li><p data-vmark=\"5527\">RTX 3060 12GB GDDR6 版售价为 214,800 日元<span class=\"exch-money-value \">（现汇率约合 8,911 元人民币）</span></p></li><li><p data-vmark=\"d6f6\">RTX 5060 8GB GDDR7 版售价为 224,800 日元<span class=\"exch-money-value \">（现汇率约合 9,326 元人民币）</span></p></li></ul><p data-vmark=\"e5da\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"eca7\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/041/672.htm\">CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%</a>》</p></li><li><p data-vmark=\"c08e\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/023/756.htm\">TrendForce：预计 2027 年翻新内存在智能手机市场渗透率达 7-9%</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/044/526.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/526.htm"
+    },
+    {
+      "id": 8277,
+      "title": "奕境回应“注册资本由 1 亿元增至约 55 亿元”：系东风集团对品牌中长期发展规划的部署安排",
+      "summary": "IT之家 12 月 19 日消息，国家企业信用信息公示系统显示，东风乘用车科技（成都）有限公司近日发生工商变更，注册资本由 1 亿元增至约 55 亿元。该公司是奕境品牌的运营主体。 据财联社报道，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整，是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排。 据介绍，奕境汽车是首个汽车央企与华为乾崑深度合作孕育的全新汽车品牌，自 10 月 18 日批量交付起，首款车型奕境 X9 累计交付破 10,000",
+      "content": "<p data-vmark=\"1c89\">IT之家 12 月 19 日消息，国家企业信用信息公示系统显示，东风乘用车科技（成都）有限公司近日发生工商变更，<strong>注册资本由 1 亿元增至约 55 亿元</strong>。该公司是奕境品牌的运营主体。</p><p style=\"text-align: center;\" data-vmark=\"9467\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8efe5803-d4b4-4804-a549-4468593ed4ce.jpg\" w=\"1440\" h=\"439\" data-vmark=\"fcc9\" data-mpos=\"2,2\" data-weibo=\"0\"  class=\"no-alt-img\"></p><p data-vmark=\"9fe8\">据财联社报道，奕境方面今日回应表示，当前奕境品牌正处于快速起步阶段，本次注册资本调整，<strong>是东风集团对奕境品牌在西南的产业布局、中长期发展规划的部署安排</strong>。</p><p data-vmark=\"3c70\">据介绍，奕境汽车是首个汽车央企与华为乾崑深度合作孕育的全新汽车品牌，自 10 月 18 日批量交付起，首款车型<strong>奕境 X9 累计交付破 10,000 台</strong>。</p><p data-vmark=\"7220\">据IT之家此前报道，奕境汽车本月宣布，<a target=\"_blank\" href=\"https://www.ithome.com/1/036/221.htm\">首款换电车型将于 2027 年推出</a>，与华为乾崑、宁德时代共建新一代智能换电生态。</p><p style=\"text-align: center;\" data-vmark=\"e619\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b7f96d0a-009a-4fcd-bf7b-c8c10dd112aa.jpg?x-bce-process=image/format,f_auto\" w=\"1280\" h=\"960\" data-weibo=\"1\" data-vmark=\"6903\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/044/520.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/520.htm"
+    },
+    {
+      "id": 8278,
+      "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+      "summary": "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中，深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述，整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。 用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下： 组件规格数量单项参数节点合计 ",
+      "content": "<p data-vmark=\"a17a\">IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中，<strong>深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。</strong></p><p data-vmark=\"8fe4\">根据论文表述，<strong>整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB</strong>，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。</p><p data-vmark=\"353c\">用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下：</p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">组件</th><th scope=\"col\">规格</th><th scope=\"col\">数量</th><th scope=\"col\">单项参数</th><th scope=\"col\">节点合计</th></tr><tr><td>CPU</td><td>AMD EPYC 9A85</td><td>1 颗</td><td>96 核</td><td>96 核</td></tr><tr><td>DRAM</td><td>DDR5 6400 MHz</td><td>12 条</td><td>每条 96 GB</td><td>1,152 GB (约 1.125 TB)</td></tr><tr><td>SSD</td><td>PCIe 5.0 ×4</td><td>20 块</td><td>每块 30.72 TB</td><td>614.4 TB</td></tr><tr><td>RNIC</td><td>Mellanox ConnectX-7</td><td>2 块</td><td>每块 400 Gbps</td><td>800 Gbps</td></tr></tbody></table><p data-vmark=\"91c2\">在性能指标方面，论文显示相关信息如下：</p><table><tbody><tr class=\"firstRow\"><th>性能指标</th><th>实测数据</th></tr><tr><td>平均聚合读取带宽</td><td>6.3 TiB/s</td></tr><tr><td>峰值聚合读取带宽</td><td>10.8 TiB/s</td></tr><tr><td>平均聚合写入带宽</td><td>530 GiB/s</td></tr><tr><td>峰值聚合写入带宽</td><td>858 GiB/s</td></tr><tr><td>单次请求所需全部 KV Cache 的读取延迟中位数</td><td>14.7 毫秒</td></tr></tbody></table><p data-vmark=\"2c8a\">实测一周生产数据显示：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"7e9d\"><strong>DeepSeek-V4-Flash:</strong> 命中率始终高于 92.0%, 平均 95.0%。</p></li><li><p data-vmark=\"2b47\"><strong>DeepSeek-V4-Pro:</strong> 命中率始终高于 96.3%, 平均 97.6%。</p></li></ul><p data-vmark=\"c183\">IT之家注：KV 缓存命中率是指在大模型推理中，新请求的输入 token 有多大比例能直接复用已缓存的 Key / Value 张量，不必重新做预填充（prefill）计算。命中率越高，重复计算越少，延迟和成本越低。</p><p style=\"text-align: center;\" data-vmark=\"cddd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89d87537-90a9-4cc3-a614-be6bdb8309e9.png?x-bce-process=image/format,f_auto\" w=\"1336\" h=\"1367\" data-weibo=\"0\" data-vmark=\"9d56\" class=\"no-alt-img\"></p><figcaption>图 7 展示了这个集群在一天里的总带宽和 KV Cache 的 I/O 延迟。</figcaption><p data-vmark=\"cdd7\">KV Cache 的读流量很大, 平均每秒 6.3 TiB, 峰值每秒 10.8 TiB。写流量也持续不断, 平均每秒 530 GiB, 峰值每秒 858 GiB。</p><p style=\"text-align: center;\" data-vmark=\"e91f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/62335098-436b-49ee-9a64-23bb1758aabb.png?x-bce-process=image/format,f_auto\" w=\"1340\" h=\"1138\" data-weibo=\"1\" data-vmark=\"71b1\" class=\"no-alt-img\"></p><figcaption>图 8 展示了一周内的 KV Cache 命中率, 以及观测到的 TTL 下限。这个下限的测法是在所有 chunk server 上，统计每个数据块从最后一次被访问到被淘汰的间隔, 取其中最短的一个。</figcaption><p data-vmark=\"e0cb\"><span class=\"referenceTitle \">IT 之家附上参考地址</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"e018\"><a target=\"_blank\" href=\"https://github.com/deepseek-ai/3FS\">点此前往 GitHub 访问 DeepSeek 的 3FS 项目</a></p></li><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"4334\"><a target=\"_blank\" href=\"https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf\">访问最新 15 页的 PDF 文件</a></p></li></ul>",
+      "link": "https://www.ithome.com/1/044/511.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/511.htm"
+    },
+    {
+      "id": 8279,
+      "title": "数据中心成“吞电兽”：美国最大电网运营商警告明年夏天恐出现轮流停电",
+      "summary": "IT之家 12 月 19 日消息，据外媒 The Register 当地时间 17 日报道，美国最大电网运营商 PJM Interconnection（下称 PJM）希望获得对新建数据中心实施限电的权限，并警告称，随着电网压力不断加大，最早到 2027 年夏季就可能需要轮流停电。 PJM 运营高级副总裁迈克 · 布赖森回顾道，“从 2023 年起，PJM 就一直在警告，电力供需形势越来越紧张，恐怕难以维持用户所期待的供电可靠性。当初我们警告大家提防的风险，如今成了电网运行中不",
+      "content": "<p data-vmark=\"28c6\">IT之家 12 月 19 日消息，据外媒 The Register 当地时间 17 日报道，美国最大电网运营商 PJM Interconnection（下称 PJM）希望获得<strong>对新建数据中心实施限电</strong>的权限，并警告称，随着电网压力不断加大，<strong>最早到 2027 年夏季就可能需要轮流停电</strong>。</p><p data-vmark=\"b647\">PJM 运营高级副总裁迈克 · 布赖森回顾道，“从 2023 年起，PJM 就一直在警告，电力供需形势越来越紧张，恐怕难以维持用户所期待的供电可靠性。当初我们警告大家提防的风险，如今成了电网运行中不得不面对的现实。”</p><p style=\"text-align: center;\" data-vmark=\"c8bd\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/8/cf35ae56-e0ea-45a0-8cad-c0ce5397a13d.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11/format,f_auto\" w=\"1440\" h=\"1080\" data-ai=\"2\" data-mpos=\"2,0\" data-weibo=\"0\"  data-vmark=\"220f\" class=\"no-alt-img\"></p><p data-vmark=\"fe3d\">PJM 面临的不仅是发电能力吃紧的问题，输电能力同样捉襟见肘。但在布赖森看来，发电和输电基础设施建设要赶上需求，还得花上几年时间。“新建数据中心和其他用电大户推动电力需求快速增长…… 这些设施全年无休，每周 7 天、每天 24 小时都保持着近乎恒定的用电负荷。”</p><p data-vmark=\"5db7\">报道指出，部分地区新增发电和输电能力的速度<strong>根本赶不上用电需求的增长</strong>。“我们预计，在更多发电和输电设施投入使用之前，这种局面还会持续。”</p><p data-vmark=\"ee3e\">布赖森随后发出警告，“在发电和输电基础设施跟上用电需求之前，我们必须做好准备，必要时可能要有计划地对部分用户临时停电。”</p><p data-vmark=\"0e78\">最早到 2027 年夏季，PJM 辖区内供电最紧张的地方就可能面临停电风险。布赖森特别点名了马里兰州、华盛顿特区和弗吉尼亚州北部的部分地区。</p><p data-vmark=\"5a79\">据IT之家此前报道，国际能源署曾在今年 11 月发布预警：到 2030 年，全球数据中心用电量可能翻倍，电网负担随之加重，部分新建项目或将因此推迟。</p><p data-vmark=\"cb16\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"ddea\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/030/065.htm\">国际能源署预警：到 2030 年，全球数据中心用电量或将翻倍</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/044/507.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/507.htm"
+    },
+    {
+      "id": 8280,
+      "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
+      "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。 REDMI Note 18 系列手机将在 12 月 22 日正式发布，包含 Note 18、Note 18",
+      "content": "<p data-vmark=\"b259\">IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。</p><p data-vmark=\"656f\">据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载<strong>天玑 7550-Ultra </strong>处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。</p><p data-vmark=\"236f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/93a4456f-cd3e-471f-acae-d5f137704908.png\" w=\"750\" h=\"246\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5377842205688558%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1a28498e8e746e1e493a41576e2ebdb14e0198061f9fb7118a1762754c9dbae4320776958cd144660\" data-vmark=\"74b5\"></p><p data-vmark=\"3f38\">REDMI Note 18 系列手机将在 12 月 22 日正式发布，包含 Note 18、Note 18 Pro 和 Note 18 Pro Max 三款机型，官方号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。</p><p data-vmark=\"212c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f01800d3-e2da-46d6-96f4-1f350df2a047.jpg\" w=\"1440\" h=\"1440\"  data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"3e39\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/5038c2bd-ef1d-412e-bbb8-0bb50e295802.jpg\"></p><p data-vmark=\"4442\">据此前官方预热，REDMI Note 18 Pro Max 搭载 10080mAh <strong>迄今最大小米金沙江电池</strong>。支持 67W 有线充电，22.5W 有线反充；采用旗舰级高硅含量，支持 1600 次长循环“五年耐用”。</p><p data-vmark=\"c291\">关于新机的更多消息，IT之家也会持续关注并带来跟进报道。</p><p class=\"j_iframe_show ithome-content-placeholder\" data-vmark=\"e264\" style=\"text-align: center;\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5399\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/044/505.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/505.htm"
+    },
+    {
+      "id": 8281,
+      "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟进处理”。 IT之家注意到，“顺丰同城”官方微",
+      "content": "<p data-vmark=\"9ff7\">IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人<a href=\"https://www.ithome.com/1/044/489.htm\" target=\"_blank\">收到的却是一根台式机电源线</a>，后续报警，相应消息引发网友讨论。</p><p style=\"text-align: center;\" data-vmark=\"fcfa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/493a4565-7545-4a11-bba1-07bf3c15ebe7.jpg\" w=\"766\" h=\"1312\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1baff247dd1f1f1567c16c43754e0e3ec5579ffc4608e47986eb223c74a931908430b2cbc6a630310\" data-vmark=\"fe10\"></p><p data-vmark=\"2e4f\">对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟进处理”。</p><p data-vmark=\"1330\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1ba74582-297d-4fa2-be28-62ee84232a00.jpg\" w=\"992\" h=\"1272\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1e68d7daa93038e22a4530a79231da9425fc4d16c7d5fe1c4a3c69b03c4e48c11efbf689e5b69a6a9\" data-vmark=\"a2de\"></p><p data-vmark=\"d798\">IT之家注意到，“顺丰同城”官方微博在今天 11:49 对此进行回应，称“经核实，当时同一地点有两位用户下单，两位骑手同时取件，导致物品由配送另一个订单的骑手误取并送往了另一个订单的收件地址；目前物品已找到，正安排送往正确的地址”。</p><p style=\"text-align: center;\" data-vmark=\"a05f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/37fbce5f-7806-416c-b7b7-8bfaf923f10b.jpg\" w=\"1306\" h=\"252\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\"  data-vmark=\"0e6a\"></p>",
+      "link": "https://www.ithome.com/1/044/503.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/503.htm"
+    },
+    {
+      "id": 8282,
+      "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+      "summary": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源），并将 GitHub 默认分支迁移至 vnext。 此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。 根据最新披露的系统论文，DeepSeek 日均服务超过 100 万亿 Token。多套 3FS 集",
+      "content": "<p data-vmark=\"71c8\">IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源），<strong>并将 GitHub 默认分支迁移至 vnext。</strong></p><p data-vmark=\"8212\">此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。</p><p style=\"text-align: center;\" data-vmark=\"e216\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e880d79b-639e-46db-aa79-f13295ac1349.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1156\" data-weibo=\"0\" data-vmark=\"90e3\" class=\"no-alt-img\"></p><p data-vmark=\"82e8\">根据最新披露的系统论文，DeepSeek 日均服务超过 100 万亿 Token。多套 3FS 集群合计存储约 1 EiB 数据，约合 115 万 TB，其中约 100 PiB 专用于推理缓存。</p><p data-vmark=\"121e\">在线推理方面，超过 10% 的请求上下文超过 15 万 Token。为此，团队用 300 台固态硬盘服务器搭建缓存池，单日读带宽峰值达 10.8 TiB/s，单请求中位读延迟为 14.7 毫秒。</p><p style=\"text-align: center;\" data-vmark=\"ef61\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/792d34f1-b2f6-4039-9da5-f978b29bb605.png?x-bce-process=image/format,f_auto\" w=\"1336\" h=\"1367\" data-weibo=\"1\" data-vmark=\"5606\" class=\"no-alt-img\"></p><p data-vmark=\"9bf3\">缓存容量增大后，缓存留存时间拉长，API 至少 2.7 天，聊天至少 7.7 天，一周平均命中率为 95.0% 至 97.6%。论文测算，命中率从 95% 提升到 99%，可再为用户节省约 57% 的输入成本。</p><p style=\"text-align: center;\" data-vmark=\"e476\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cd37c155-791f-4edd-8805-a6804b40096e.png?x-bce-process=image/format,f_auto\" w=\"1340\" h=\"1138\" data-weibo=\"2\" data-vmark=\"cbc5\" class=\"no-alt-img\"></p><p data-vmark=\"2329\">新版 vnext 引入纠删码，以数据切片加少量校验块取代多份完整拷贝，节省硬盘开销。它还新增专用推理缓存客户端，绕开目录账本直接读写数据块。不过，为换取高吞吐，3FS 牺牲了单次小读写的低延迟，也不适合高频增删海量小文件。</p><p style=\"text-align: center;\" data-vmark=\"b9ad\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9edfd034-9aea-40fb-b2bc-6c549424768d.png?x-bce-process=image/format,f_auto\" w=\"1345\" h=\"1046\" data-weibo=\"3\" data-vmark=\"fb0e\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"632e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bc5bfd04-842f-461f-ace4-44a67f4ef7ee.png?x-bce-process=image/format,f_auto\" w=\"1340\" h=\"1114\" data-weibo=\"4\" data-vmark=\"28db\" class=\"no-alt-img\"></p><p data-vmark=\"e0cb\"><span class=\"referenceTitle \">IT之家附上参考地址</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"e018\"><a target=\"_blank\" href=\"https://github.com/deepseek-ai/3FS\">点此前往 GitHub 访问 DeepSeek 的 3FS 项目</a></p></li><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"4334\"><a target=\"_blank\" href=\"https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf\">访问最新 15 页的 PDF 文件</a></p></li></ul>",
+      "link": "https://www.ithome.com/1/044/502.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/502.htm"
+    },
+    {
+      "id": 8283,
+      "title": "寄相机手机却收到电源线：王自如称自家团队的同城急送订单竟遭掉包，顺丰致歉",
+      "summary": "【更新】经IT之家读者在评论区补充，“顺丰同城”官方微博在今天 11:49 进行回应，称“经核实，当时同一地点有两位用户下单，两位骑手同时取件，导致物品由配送另一个订单的骑手误取并送往了另一个订单的收件地址；目前物品已找到，正安排送往正确的地址”。 IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线。 ▲ 图源“王自如 AI”微博 王",
+      "content": "<p data-vmark=\"faea\">【更新】经IT之家读者在评论区补充，“顺丰同城”官方微博在今天 11:49 进行回应，称“经核实，当时同一地点有两位用户下单，两位骑手同时取件，导致物品由配送另一个订单的骑手误取并送往了另一个订单的收件地址；目前物品已找到，正安排送往正确的地址”。</p><p data-vmark=\"87ee\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/37fbce5f-7806-416c-b7b7-8bfaf923f10b.jpg\" w=\"1306\" h=\"252\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1a9c6de3ff644c718d3a5f6103098f246e837f8febae5ed73eea45cb0e40c01c3206ea8e57005ba4a\" data-vmark=\"0e6a\"></p><p data-vmark=\"9016\">IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线。</p><p data-vmark=\"9afb\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a023a095-bb7d-44e1-a7a5-d227b1968605.jpg\" w=\"618\" h=\"1708\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d17cb9c8dab3a847eff42b8fce4e23b7e45da911ab84b2598a6332cabaa6441db8f1bb384102b9ebbb\" data-vmark=\"fd46\"></p><p data-vmark=\"e405\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e64421d4-29f0-4efb-ac33-b726358e3f6b.png\" w=\"712\" h=\"1224\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"ed30\"></p><figcaption>▲ 图源“王自如 AI”微博</figcaption><p data-vmark=\"1951\">王自如称，这批物品是第二天赴武汉出差要用的工作设备，发现问题后已第一时间报警，民警到场做了笔录，目前已拿到立案回执，警方次日将过来拷贝完整监控素材。微博中同时附上了报警回执、骑手上传的取件物品照片和订单信息。</p><p data-vmark=\"2e4f\">对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问对方“是机器人客服还是人工客服”，随后顺丰集团回复称“是人工客服，已有反馈同城跟进处理”。</p><p data-vmark=\"1330\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1ba74582-297d-4fa2-be28-62ee84232a00.jpg\" w=\"992\" h=\"1272\" data-weibo=\"3\" class=\"nowebp no-alt-img\"  data-vmark=\"a2de\"></p>",
+      "link": "https://www.ithome.com/1/044/489.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/489.htm"
+    },
+    {
+      "id": 8284,
+      "title": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
+      "summary": "IT之家 12 月 19 日消息，AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元，部分地区国补后低至 999 元。 京东 AOC“宙斯盾 Q27G4Z8”显示器 1110 元直达链接 该机配备一块 2560x1440 分辨率 280Hz Fast IPS 面板，支持“48 分区 AI 动态低蓝光”功能，显示器峰值亮度 450 尼特，MPRT 响应速度 0.3ms，显示器支持 10-Bit 色彩，覆盖 1",
+      "content": "<p data-vmark=\"b420\">IT之家 12 月 19 日消息，AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元，部分地区国补后低至 999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hagU52E\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hGg5VJa\" data-iosurl=\"https://u.jd.com/h6g7f8a\" data-androidurl=\"https://u.jd.com/harCzOE\" data-hosnexturl=\"https://u.jd.com/hGrMgTL\" data-hosurl=\"https://u.jd.com/hgrwD1G\" data-uwpurl=\"https://u.jd.com/hOgxjQ6\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhDghMqA%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hgrwVle\" data-lpwxurl=\"https://u.jd.com/haghvg3\"  data-ncid=\"299304\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/600867/15/11213/321266/6b2249dbF43e0eb7f/0083438438352b39.png\" w=\"1080\" h=\"1080\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> AOC“宙斯盾 Q27G4Z8”显示器</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1110 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p data-vmark=\"e7ae\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/703bb952-5c43-43be-871f-21d7bc6b0f47.png\" w=\"670\" h=\"1164\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"f6e8\"></p><p data-vmark=\"c3c2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/70335ad9-90d4-4121-80e4-002a463df5f4.png\" w=\"666\" h=\"1414\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"7881\"></p><p data-vmark=\"7e34\">该机配备一块 2560x1440 分辨率 280Hz Fast IPS 面板，支持“48 分区 AI 动态低蓝光”功能，显示器峰值亮度 450 尼特，MPRT 响应速度 0.3ms，显示器支持 10-Bit 色彩，覆盖 100% sRGB、93% DCI-P3 色域。</p><p data-vmark=\"0839\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0400d125-826e-4399-953a-ab7b0936f87c.png\" w=\"496\" h=\"1328\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"0768\"></p><p data-vmark=\"6618\">该机支架支持升降 / 倾斜 / 旋转，显示器本体支持 VESA 100x100mm 壁挂，提供 HDMI 2.1、DP 1.4 和 3.5mm 音频接口。</p><p data-vmark=\"8c57\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/10b2159e-6466-41a3-9299-1e6033a733b2.png\" w=\"668\" h=\"1144\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"f4db\"></p><p data-vmark=\"11c0\">IT之家附产品参数：</p><p data-vmark=\"65fb\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aeb52889-29f2-4192-9e32-7a17ddb326f1.png\" w=\"666\" h=\"1370\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"d3b7\"></p>",
+      "link": "https://www.ithome.com/1/044/487.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/487.htm"
+    },
+    {
+      "id": 8285,
+      "title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
+      "summary": "IT之家 12 月 19 日消息，Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。 它采用 Apache 2.0 许可，已上架 dev.meta.ai 和 Hugging Face，同时提供 INT4 与 NVFP4 两种量化",
+      "content": "<p data-vmark=\"5860\">IT之家 12 月 19 日消息，<strong>Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。</strong></p><p data-vmark=\"e807\">IT之家附上相关演示视频如下：</p><p style=\"text-align: center;\" data-vmark=\"6ee2\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1eqUVzNEPJ&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p style=\"text-align: center;\" data-vmark=\"62fa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f184e9a9-7270-4976-a8de-255cf55f5d81.png?x-bce-process=image/format,f_auto\" w=\"1123\" h=\"2306\" data-mpos=\"2,2\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FAIatMeta%2Fstatus%2F2134035004175028414%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"e2f0\" class=\"no-alt-img\"></p><p data-vmark=\"02ee\">Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。</p><p style=\"text-align: center;\" data-vmark=\"af6d\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1eqUVzNEV7&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p data-vmark=\"88c0\">它采用 Apache 2.0 许可，已上架 <span class=\"link-text-start-with-http\">dev.meta.ai</span> 和 Hugging Face，同时提供 INT4 与 NVFP4 两种量化版本。</p><p style=\"text-align: center;\" data-vmark=\"ed5f\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV19qUVzNEkZ&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p data-vmark=\"d13d\">性能方面，智能体测评 AA-Briefcase 得分从 1.0 版的 480 升到 1547。编码测评 DeepSWE v1.1 得分 74.1，1.0 版仅 4.4。</p><p data-vmark=\"3d81\">Muse Glimmer 1.5 在 17 项测评中拿到 15 项最优。ScreenSpot Pro 由 Inkling 2 Mini 领先，AA-Omniscience v1.1 由 Qwen4-35B-A3B 领先。</p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">类别</th><th scope=\"col\">测评项目</th><th scope=\"col\">Muse Glimmer 1.5（xhigh）</th><th scope=\"col\">Muse Glimmer 1.0（high）</th><th scope=\"col\">Inkling 2 Mini（xhigh）</th><th scope=\"col\">Qwen 3.8-27B（xhigh）</th><th scope=\"col\">Qwen4-35B-A3B（xhigh）</th></tr><tr><td>智能体</td><td>AA-Briefcase v1.1（Elo）</td><td><strong>1,547</strong></td><td>480</td><td>1,263</td><td>1,391</td><td>1,485</td></tr><tr><td>智能体</td><td><span class=\"link-text-start-with-http\">GDP.pdf-AA</span></td><td><strong>26.8</strong></td><td>10.0</td><td>16.8</td><td>16.4</td><td>15.6</td></tr><tr><td>智能体</td><td>AutomationBench-AA</td><td><strong>65.0</strong></td><td>6.8</td><td>41.8</td><td>48.2</td><td>57.9</td></tr><tr><td>智能体</td><td>Terminal-Bench-Science 0.1-AA</td><td><strong>18.1</strong></td><td>0.0</td><td>1.4</td><td>0.5</td><td>5.2</td></tr><tr><td>智能体</td><td>Agents' Last Exam（ALE v1.1）</td><td><strong>39.7</strong></td><td>13.2</td><td>20.7</td><td>24.8</td><td>28.9</td></tr><tr><td>编码</td><td>DeepSWE v1.1</td><td><strong>74.1</strong></td><td>4.4</td><td>48.2</td><td>49.1</td><td>63.0</td></tr><tr><td>编码</td><td>FrontierCode-AA 2.0</td><td><strong>26.2</strong></td><td>1.3</td><td>15.1</td><td>14.9</td><td>16.1</td></tr><tr><td>编码</td><td>Terminal-Bench 4.1-AA</td><td><strong>34.9</strong></td><td>0.5</td><td>5.6</td><td>5.6</td><td>21.2</td></tr><tr><td>多模态</td><td>OSWorld v2.1</td><td><strong>32.1</strong></td><td>1.9</td><td>10.0</td><td>22.4</td><td>17.2</td></tr><tr><td>多模态</td><td>ScreenSpot Pro（原始／配合 Python）</td><td>72.6／83.9</td><td>60.4／53.7</td><td><strong>76.5／87.7</strong></td><td>60.2／43.3</td><td>70.0／71.4</td></tr><tr><td>多模态</td><td>Chartography（原始／配合 Python）</td><td><strong>29.8／78.0</strong></td><td>13.0／13.5</td><td>22.1／72.5</td><td>14.5／51.2</td><td>20.5／67.7</td></tr><tr><td>多模态</td><td>VideoMME v2</td><td><strong>66.0</strong></td><td>52.3</td><td>56.6</td><td>61.1</td><td>62.8</td></tr><tr><td>多语言</td><td>Omnilingual GAIA（英文／非英文）</td><td><strong>84.0／73.0</strong></td><td>73.2／62.4</td><td>72.2／59.0</td><td>72.2／61.3</td><td>78.3／63.9</td></tr><tr><td>多语言</td><td>Multiloko 带搜索（平均 EM／差距 EM，越低越好）</td><td><strong>74.9／46.4</strong></td><td>58.9／72.4</td><td>73.1／49.2</td><td>60.7／68.8</td><td>46.3／66.0</td></tr><tr><td>推理</td><td>HLE Diamond-AA</td><td><strong>24.7</strong></td><td>9.1</td><td>15.2</td><td>15.3</td><td>11.1</td></tr><tr><td>推理</td><td>AA-Omniscience v1.1</td><td>-5.9</td><td>-32.0</td><td>-9.0</td><td>-6.0</td><td><strong>2.0</strong></td></tr><tr><td>推理</td><td>MLCR-AA</td><td><strong>23.3</strong></td><td>—</td><td>—</td><td>22.8</td><td>5.6</td></tr></tbody></table><p data-vmark=\"a17b\">在本地部署方面，借助 4 位 KV 缓存量化，32GB 显存即可容纳 100 万词元上下文。Meta 还开源了推理引擎 muse-inference，支持苹果芯片、英伟达和 AMD 显卡。</p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">版本</th><th scope=\"col\">适用硬件</th><th scope=\"col\">内存占用（权重＋100 万上下文）</th><th scope=\"col\">性能下降</th></tr><tr><td>INT4</td><td>苹果芯片、Blackwell 之前的英伟达显卡、AMD 与英特尔显卡、CPU</td><td>约 22.1GiB</td><td>2.0%</td></tr><tr><td>NVFP4</td><td>英伟达 Blackwell 及以上显卡（如 RTX 50 系列）</td><td>约 21.8GiB</td><td>1.3%</td></tr></tbody></table><p data-vmark=\"1216\">4-bit 量化部署支持的设备如下，其中属于消费级或准消费级的是前两档：24GB 的 RTX 4090、RX 7900 XTX，以及 32GB 的 RTX 5090 和 Mac M4/M5。</p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">显存或内存档位</th><th scope=\"col\">原文列出的设备</th></tr><tr><td>24GB</td><td>RTX 4090、RX 7900 XTX、Arc Pro B60</td></tr><tr><td>32GB</td><td>Mac M4/M5、RTX 5090、Radeon AI PRO R9700、Arc Pro B70</td></tr><tr><td>80GB</td><td>H100</td></tr><tr><td>96GB</td><td>RTX PRO 6000</td></tr><tr><td>288GB</td><td>B300</td></tr><tr><td>1.1TB</td><td>8 × H200</td></tr><tr><td>2.3TB</td><td>8 × B300</td></tr></tbody></table>",
+      "link": "https://www.ithome.com/1/044/486.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/486.htm"
+    },
+    {
+      "id": 8286,
+      "title": "铁威马 F4-425 Pro 铝合金 NAS 新增“枪色”版本：搭 8GB RAM，空机无硬盘版本售 3799 元",
+      "summary": "IT之家 12 月 19 日消息，铁威马现已为旗下 F4-425 Pro 铝合金 NAS 新增一款“枪色”版本，其搭载 8GB RAM，仅提供“空机无硬盘”版本可选，定价为 3799 元。 该机提供了 4 个 3.5 英寸 SATA 盘位和 3 个 PCIe 3.0×1 的 M.2 固态硬盘位，最大存储容量达 152TB (4×32TB + 3×8TB)，提供 2 个 5GbE RJ45、3 个 USB-A 10Gbps、1 个 USB-C 10Gbps 和 1 个 HDMI",
+      "content": "<p data-vmark=\"ba21\">IT之家 12 月 19 日消息，铁威马现已为旗下 F4-425 Pro 铝合金 NAS 新增一款“枪色”版本，其搭载 8GB RAM，仅提供“空机无硬盘”版本可选，定价为 3799 元。</p><p style=\"text-align: center;\" data-vmark=\"2a98\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dc98810f-148c-478b-b819-0824f26ee3c0.jpg\" w=\"654\" h=\"1044\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d17286541dc6b3d85579576793a97869b5a5de1a6c92ac424478c6b67fc53a40113bd130cd4d69b613\" data-vmark=\"481c\"></p><p data-vmark=\"a921\">该机提供了 4 个 3.5 英寸 SATA 盘位和 3 个 PCIe 3.0×1 的 M.2 固态硬盘位，最大存储容量达 152TB (4×32TB + 3×8TB)，提供 2 个 5GbE RJ45、3 个 USB-A 10Gbps、1 个 USB-C 10Gbps 和 1 个 HDMI 接口。</p><p style=\"text-align: center;\" data-vmark=\"c84f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d5c5e0ac-607d-4d98-82ec-146fe311fdbf.jpg\" w=\"650\" h=\"1332\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d120d413afbcbc8484942b38533c816228a06d193161a8001e353241b67a3a8824795ba9163b518c11\" data-vmark=\"04a8\"></p><p data-vmark=\"2f41\">这款 NAS 搭载酷睿 i3 处理器，匹配 8GB DDR5 RAM，运行 TOS 7 操作系统，支持硬件解码 4K 视频，支持 Plex、Emby、Jellyfin 等多媒体服务器应用，可与云盘自动单向 / 双向备份，并支持 Docker 容器化与 VirtualBox 虚拟化。</p><p style=\"text-align: center;\" data-vmark=\"d23f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/760b09b6-cea3-4d0a-b605-fdcb45a20e89.jpg\" w=\"890\" h=\"1476\" data-vmark=\"f0de\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1aacd7912cab133686076764b9ef7cefff818d90d9dfed1eaca57eec5c68e08374d01feffcc0ada81\"></p><p data-vmark=\"4118\">IT之家附产品参数：</p><p style=\"text-align: center;\" data-vmark=\"e748\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3259277f-76b7-45e7-82d0-d4a18251c740.jpg\" w=\"740\" h=\"1524\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"77dd\"></p>",
+      "link": "https://www.ithome.com/1/044/485.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/485.htm"
+    },
+    {
+      "id": 8287,
+      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。 Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。 IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打",
+      "content": "<p data-vmark=\"e5ec\">IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，<strong>宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。</strong></p><p data-vmark=\"cd5e\"><a target=\"_blank\" href=\"https://www.ithome.com/0/991/748.htm\">Etched 是一家美国 AI 推理芯片初创公司</a>，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。</p><p data-vmark=\"49ad\">IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打磨细节。这类工作历来依赖专家经验，团队往往要花上数周甚至数月。</p><p data-vmark=\"9b63\">而在最新联合研究成果中，研究人员只需要向模型提供 Etched 编程模型与架构的文档，且不需要没有额外的专门训练。</p><p data-vmark=\"bf4c\">模型据此自动写出数值精确的 Kimi-K3 门控 MLA 内核，<strong>这个内核与参考结果的余弦相似度超过 0.999。</strong></p><p data-vmark=\"cecf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/021b114a-b266-4019-8b77-801bc7cd9b15.png?x-bce-process=image/format,f_auto\" w=\"1016\" h=\"796\" data-weibo=\"0\" data-vmark=\"9da3\" class=\"no-alt-img\"></p><p data-vmark=\"3bf8\">门控 MLA 是 Kimi-K3 模型里的一种注意力计算方式，“门控”指它带有门控机制。注意力计算是大模型推理里最耗时的部分之一，所以这个内核很关键。</p><p data-vmark=\"fd7f\">原文用“余弦相似度”来衡量 AI 编写的内核数值是否精准，是比较两组数字方向有多接近的指标，取值在 −1 到 1 之间，越接近 1 越相似。超过 0.999，说明 AI 写的内核与参考实现的输出几乎没有差别。</p><p data-vmark=\"0dfb\">随后，模型利用实测反馈不断判断哪些改动有效，<strong>在 28 小时内把性能优化到屋顶线（Roofline）的 97%。</strong>屋顶线是在硬件算力与内存带宽限制下，对性能上限的估算。</p><p data-vmark=\"7ae3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/062ed088-1bc6-4743-87ec-297c3452ed50.png?x-bce-process=image/format,f_auto\" w=\"1016\" h=\"760\" data-weibo=\"1\" data-vmark=\"c0be\" class=\"no-alt-img\"></p><p data-vmark=\"837d\">对比来看，过去需要团队花数周甚至数月完成的工作，现在几小时到几天就能做到接近性能上限的水平。OpenAI 表示，这说明模型具备把优化技巧迁移到陌生硬件上的能力。</p><p data-vmark=\"5235\">在已由专家工程师和 AI 智能体优化过的模型上，在 Etched 硬件上运行时 OpenAI 新成果同样可以带来性能提升，覆盖预填充和解码两个阶段。</p><p data-vmark=\"6c4d\">预填充是模型处理输入内容的阶段。现代推理任务的上下文和提示越来越长，所以预填充性能很关键。</p><p data-vmark=\"33e1\">在这个阶段，Kimi-K3 2.8T 的单芯片预填充吞吐量在 30 小时内提高了 14.21%。优化后的版本与原版输出几乎一致，余弦相似度高于 0.999。</p><p data-vmark=\"d9dd\">解码是模型逐步生成并返回结果的阶段。DeepSeek-V3.1 671B 的解码速度在三种并发下都有提升，并发越高，提升越明显。</p><p data-vmark=\"5169\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4e4790cd-921b-4358-8d40-a73baea4ddea.png?x-bce-process=image/format,f_auto\" w=\"1016\" h=\"760\" data-weibo=\"2\" data-vmark=\"3e13\" class=\"no-alt-img\"></p><p data-vmark=\"543d\">三组测试的 KL 散度均不高于 0.015，说明输出分布与原模型接近。此外，Kimi KDA 解码内核在并发数为 8 时，比工程师优化的基线提升了 21.25%。</p><p data-vmark=\"2d2b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7ab5f7cd-60d6-4006-8bd8-8376105037a1.png?x-bce-process=image/format,f_auto\" w=\"1016\" h=\"796\" data-weibo=\"3\" data-vmark=\"f3ec\" class=\"no-alt-img\"></p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">优化对象</th><th scope=\"col\">阶段 / 场景</th><th scope=\"col\">提升幅度</th><th scope=\"col\">耗时</th><th scope=\"col\">精度指标</th></tr><tr><td>Kimi-K3 2.8T</td><td>预填充，单芯片吞吐量</td><td>14.21%</td><td>30 小时</td><td>余弦相似度高于 0.999</td></tr><tr><td>DeepSeek-V3.1 671B</td><td>解码，并发数 1</td><td>27%</td><td>-</td><td>KL 散度不高于 0.015</td></tr><tr><td>DeepSeek-V3.1 671B</td><td>解码，并发数 16</td><td>49%</td><td>-</td><td>KL 散度不高于 0.015</td></tr><tr><td>DeepSeek-V3.1 671B</td><td>解码，并发数 256</td><td>116%</td><td>-<br></td><td>KL 散度不高于 0.015</td></tr><tr><td>Kimi KDA 解码内核</td><td>解码，并发数 8，对比工程师基线</td><td>21.25%</td><td>约 43 小时</td><td>-</td></tr></tbody></table><p data-vmark=\"d7c3\">OpenAI 表示，这说明模型能够借助实测反馈，找出哪些改动真正有效，并把优化技巧迁移到训练数据之外的硬件上。</p>",
+      "link": "https://www.ithome.com/1/044/481.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/481.htm"
+    },
+    {
+      "id": 8288,
+      "title": "跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回",
+      "summary": "IT之家 12 月 19 日消息，据外媒 Ars Technica 当地时间 12 月 18 日报道，美国圣路易斯公共电视台 Nine PBS 已找回一批一度无法访问的节目和历史影像，其中包括该台对 1993 年美国中西部大洪水等事件的报道。 这批资料最早的已有 70 年历史，可追溯至创台之初。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。 Nine PBS 与云存储服务商 Open Source Storage（OSS）于 ",
+      "content": "<p data-vmark=\"b766\">IT之家 12 月 19 日消息，据外媒 Ars Technica 当地时间 12 月 18 日报道，美国圣路易斯公共电视台 Nine PBS 已找回一批一度无法访问的节目和历史影像，其中包括该台对 1993 年美国中西部大洪水等事件的报道。</p><p data-vmark=\"f9f9\">这批资料<strong>最早的已有 70 年历史，可追溯至创台之初</strong>。为取回这约有 50 TB 的档案，这家电视台先后起诉了云存储服务商和存放服务器的数据中心运营商。</p><p data-vmark=\"7d18\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2903ec68-6f75-46df-96e2-569f8b6d4823.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11\" w=\"1440\" h=\"810\" data-ai=\"1\" data-mpos=\"2,0\" data-weibo=\"0\"  alt=\"图片 1\" data-vmark=\"b7fa\" class=\"nowebp\"></p><p data-vmark=\"4ed2\">Nine PBS 与云存储服务商 Open Source Storage（OSS）于 2019 年签订合同，后者为电视台<strong>提供软硬件与云存储，合同每年续签</strong>。Nine PBS 会将数据存储在现场的 Open Source 服务器上，当存储量接近约 100 TB 的容量时，就会自动转移一部分内容到云服务器上。数据一旦转移到云端，就无法再在本地服务器上访问，而此次 Nine PBS 所追回的正是转移到云服务器上的 50TB 数据。</p><p data-vmark=\"bf86\">2026 年 3 月 6 日，OSS 事先没有发出任何通知便切断了电视台的访问权限。台方随后发现，<strong>OSS 的网站已无法打开，服务商也已停止运营</strong>。据 Nine PBS 在诉状中的说法，合同规定，电视台原本应有 30 天时间自行取回数据。</p><p data-vmark=\"b23d\">4 月 16 日，Nine PBS 在圣路易斯起诉了 OSS 及其负责人，随后法院确认这批档案归电视台所有，要求 OSS 归还数据或协助电视台将数据转给新的服务商。但这份判决要求归还数据的对象是 OSS，存放档案的设备则位于数据中心运营商铁山公司（Iron Mountain Data Centers）在丹佛的机房里。</p><p data-vmark=\"ec18\">铁山公司曾解释称，放在机房里的设备里面还可能存有其他客户的资料。没有法院命令，铁山公司若直接让电视台接触这些设备，便会违反与客户签订的合同。因而 Nine PBS 仍需要起诉铁山公司，通过法律强制执行来拿回数据。</p><p data-vmark=\"f5b7\">7 月 28 日，Nine PBS 又在丹佛起诉了铁山公司。8 月，丹佛地区法院要求铁山公司<strong>配合电视台取回档案</strong>。按照法官的要求，Nine PBS 须在 30 天内找到第三方来操作这套存储系统，取回文件后还要核对诉状所附的文件清单，确认其中没有混入其他客户的数据。Nine PBS 还须补齐 OSS 停付后欠铁山公司的存储费用。</p><p data-vmark=\"f0ac\">而在今天，Nine PBS 已<strong>成功取回其档案资料</strong>，其中包括该电视台对“1993 年大洪水”和东圣路易斯历史等内容的报道，以及超过 11,000 个文件。</p><p data-vmark=\"6414\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9e2dc83b-17ab-4076-80c8-ddcb062c8be6.png\" w=\"1440\" h=\"839\" data-weibo=\"1\" alt=\"图片 4\" data-vmark=\"4130\" class=\"nowebp\"></p><p data-vmark=\"cbdb\">IT之家注：Nine PBS（呼号为 KETC）是美国公共广播电视公司（PBS）旗下的地方成员台，总部位于密苏里州圣路易斯市，于 1954 年 9 月正式开播，2021 年 1 月从 Nine Network 更名为现名，<strong>是美国最早一批由当地社区持有广播执照的公共电视台之一</strong>。除转播 PBS 的全国性节目外，该台还长期制作本地新闻、历史纪录片及教育节目。</p>",
+      "link": "https://www.ithome.com/1/044/414.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/414.htm"
+    },
+    {
+      "id": 8289,
+      "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
+      "summary": "IT之家 12 月 19 日消息，英国知名铁路模拟游戏开发商 Dovetail Games 推出圣诞节限时免费“喜加一”活动，原本需要付费购买的《模拟火车经典版（Train Simulator Classic）》DLC《The Holiday Express》现可免费开放领取。 值得注意的是，虽然 Steam 商店页面将其标记为需要拥有游戏本体，但官方特别说明，该 DLC 无需购买游戏本体也能独立游玩。IT之家附游戏商品页（https://store.steampowered",
+      "content": "<p data-vmark=\"478d\">IT之家 12 月 19 日消息，英国知名铁路模拟游戏开发商 Dovetail Games 推出圣诞节限时免费“喜加一”活动，原本需要付费购买的《模拟火车经典版（Train Simulator Classic）》DLC《The Holiday Express》现可免费开放领取。</p><p data-vmark=\"9ca7\">值得注意的是，<strong>虽然 Steam 商店页面将其标记为需要拥有游戏本体，但官方特别说明，该 DLC 无需购买游戏本体也能独立游玩</strong>。IT之家附游戏商品页（<a target=\"_blank\" href=\"https://store.steampowered.com/app/222621/The_Holiday_Express/\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/app/222621/The_Holiday_Express/</span></a>）。</p><p data-vmark=\"fa3d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8d232794-1876-43dc-a790-e42477771524.png\" w=\"1440\" h=\"831\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"c292\"></p><p data-vmark=\"d3cf\">《模拟火车经典版》是一款自 2009 年推出以来运营超过 15 年的铁路模拟游戏，收录了蒸汽机车、现代高速列车以及重型货运列车等多种车型，同时提供遍布全球的铁路线路供玩家体验。目前恰逢 Steam 冬季特卖，《模拟火车经典版》本体也参与促销，限时优惠 80%，活动持续至 2027 年 1 月 5 日，折后价格低至 21.6 元。</p><p data-vmark=\"436e\">此次免费开放的 DLC《The Holiday Express》最初于 2013 年推出，将传统铁路模拟场景从现实世界搬进了温馨的客厅。玩家需要驾驶模型火车，在圣诞节到来之前沿着客厅内铺设的轨道行驶，穿越壁炉架、圣诞树和钢琴等场景，同时躲避老鼠，并寻找被冬季暴风雪吹散在屋内各处的礼物和装饰品。</p><h3 data-vmark=\"43a4\">DLC 图赏：</h3><p data-vmark=\"b9bf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3f9eb285-d652-4f60-ace9-35db2e45d123.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\" data-vmark=\"fd5c\" class=\"no-alt-img\"></p><p data-vmark=\"9715\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/12d6c55f-3c97-4d36-b612-873a7af29622.jpg\" w=\"1440\" h=\"810\" data-weibo=\"2\" data-vmark=\"98b3\" class=\"no-alt-img\"></p><p data-vmark=\"3c1e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d4e78941-0749-48dc-94a2-b0a2cb693bbe.jpg\" w=\"1440\" h=\"810\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"e442\"></p>",
+      "link": "https://www.ithome.com/1/044/413.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/044/413.htm"
+    },
+    {
+      "id": 8292,
+      "title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
+      "summary": "If you're looking to make a certain kind of statement with your Nova Lake-S build, this upcoming GIGABYTE motherboard just might be for you. The company's Japanese AORUS account on X has posted a short teaser of the Z990 AERO Wood motherboa",
+      "content": "If you're looking to make a certain kind of statement with your Nova Lake-S build, this upcoming GIGABYTE motherboard just might be for you. The company's <a rel=\"nofollow\" href=\"https://x.com/AORUS_JP/status/2133698771481428294\" target=\"_blank\">Japanese AORUS account on X</a> has posted a short teaser of the Z990 AERO Wood motherboard. It's easy enough to spot the &quot;Z990 AERO Wood&quot; printed right on the PCB, even though the teaser doesn't name the board. This looks like it's the first AERO Wood board for an Intel platform, following the <a href=\"https://www.techpowerup.com/review/gigabyte-x870e-aero-x3d-wood/\" target=\"_blank\">X870E AERO X3D Wood</a> and its Dark Wood sibling over on AM5. The board sports its trademark wood-grain panels on the rear I/O cover as well as the right edge of the board, and the main M.2 heatsink has a leather pull tab, which goes well with the general aesthetic.<br />\r\n<br />\r\nAs for the hardware, we don't know much except what is visible in the teaser. It is definitely an ATX board with the LGA1954 socket and its dual-lever 2L-ILM design, four DDR5 slots, three full-length PCIe slots, and a large tool-free heatsink on the primary M.2 slot. The top PCIe slot gets a quick release button too. There are also three 8-pin EPS connectors, much like the <a href=\"https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard\" target=\"_blank\">AORUS Z990 Master Duo X</a> that GIGABYTE teased earlier this month. As we reported before, the third connector isn't strictly necessary, but it will provide ample headroom if one was to overclock the rumored <a href=\"https://www.techpowerup.com/350334/intel-nova-lake-s-52-core-oc-sku-to-draw-474-w-in-pl2-mode\" target=\"_blank\">52-core dual-tile Nova Lake-S flagship</a> coming later in 2027. AORUS has kept the VRM count, rear I/O, and price under wraps for now, but the full Z990 lineup will be revealed on January 5 at 4 PM PT, right alongside Intel's CES 2027 keynote.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/drDCy68sFuTSab9m.jpg\" target=\"_blank\" data-width=\"534\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/drDCy68sFuTSab9m_thm.jpg\" width=\"72\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/SHsOKwTiAagLkBf3.jpg\" target=\"_blank\" data-width=\"534\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/SHsOKwTiAagLkBf3_thm.jpg\" width=\"72\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/0Lqq3sMPsYtbkNM2.jpg\" target=\"_blank\" data-width=\"534\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/0Lqq3sMPsYtbkNM2_thm.jpg\" width=\"72\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "474a5528240d317bdbf14b5f714f0fff"
+    },
+    {
+      "id": 8297,
+      "title": "New Raspberry Pi alternative launches with M.2 SSD slot and 2.5 Gbps Ethernet",
+      "summary": "The Odroid-R1 is a new single-board computer and a viable alternative to the Raspberry Pi. It features a fast Ethernet port, supports external sensors and actuators, and allows for the direct installation of an SSD.",
+      "content": "The Odroid-R1 is a new single-board computer and a viable alternative to the Raspberry Pi. It features a fast Ethernet port, supports external sensors and actuators, and allows for the direct installation of an SSD.",
+      "link": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-M-2-SSD-slot-and-2-5-Gbps-Ethernet.1483452.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-M-2-SSD-slot-and-2-5-Gbps-Ethernet.1483452.0.html"
+    },
+    {
+      "id": 8298,
+      "title": "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands",
+      "summary": "Take-Two Interactive hasn’t given up trying to halt progress on unofficial GTA 6 PC builds. DMCA takedowns requested on GitHub have progressed to cease-and-desist letters. Two Project Whiplash developers quit rather than risk lawsuits and c",
+      "content": "Take-Two Interactive hasn’t given up trying to halt progress on unofficial GTA 6 PC builds. DMCA takedowns requested on GitHub have progressed to cease-and-desist letters. Two Project Whiplash developers quit rather than risk lawsuits and court injunctions.",
+      "link": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
+    },
+    {
+      "id": 8299,
+      "title": "Compact fanless mini PC with up to 128 GB RAM and Arc B390 iGPU detailed ahead of launch",
+      "summary": "Kontron has revealed a new 1.55-liter mini PC equipped with powerful Panther Lake CPUs and up to 128 GB of RAM. The fanless mini PC also features a healthy set of ports, including dual 2.5G Ethernet and a bunch of serial ports.",
+      "content": "Kontron has revealed a new 1.55-liter mini PC equipped with powerful Panther Lake CPUs and up to 128 GB of RAM. The fanless mini PC also features a healthy set of ports, including dual 2.5G Ethernet and a bunch of serial ports.",
+      "link": "https://www.notebookcheck.net/Compact-fanless-mini-PC-with-up-to-128-GB-RAM-and-Arc-B390-iGPU-detailed-ahead-of-launch.1482390.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Compact-fanless-mini-PC-with-up-to-128-GB-RAM-and-Arc-B390-iGPU-detailed-ahead-of-launch.1482390.0.html"
+    },
+    {
+      "id": 8300,
+      "title": "MSI's Doctor Doom RTX 5070 hits US retailers at $939.99, with no extra performance in tow",
+      "summary": "MSI's Doctor Doom RTX 5070 is now on sale at Newegg for $939.99. You get green fans, a Doom backplate, and a 12 cm figure, but no extra performance.",
+      "content": "MSI's Doctor Doom RTX 5070 is now on sale at Newegg for $939.99. You get green fans, a Doom backplate, and a 12 cm figure, but no extra performance.",
+      "link": "https://www.notebookcheck.net/MSI-s-Doctor-Doom-RTX-5070-hits-US-retailers-at-939-99-with-no-extra-performance-in-tow.1483252.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/MSI-s-Doctor-Doom-RTX-5070-hits-US-retailers-at-939-99-with-no-extra-performance-in-tow.1483252.0.html"
+    },
     {
       "id": 8087,
       "title": "铠侠收购东芝固态硬盘工厂 提升产能",
@@ -1511,6 +1878,110 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Nextorage-s-Thunderbolt-5-dock-drives-four-displays.1481921.0.html"
+    },
+    {
+      "id": 8290,
+      "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
+      "summary": "Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference The post ASUS UGen ",
+      "content": "<p>Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference</p>\n<p>The post <a href=\"https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/\">ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=106269"
+    },
+    {
+      "id": 8291,
+      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+      "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
+      "content": "<article>\n                                <p>Valve developer Timur Kristóf has once again <a href=\"https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/45647\"><u>updated the AMD GCN 1.0 GPUs</u></a>, which are now 15 years old. The update improves Vulkan support for select Radeon HD 7000 and RX 200 GPUs under the first-generation architecture. The work updates the open-source Mesa RADV drivers and enables Sparse Resources by default on supported GPUs, as well as finally fixes a longstanding cache-synchronization issue causing certain GCN 1.0 GPUs to hang in games.</p><p>Sparse Resources makes more efficient use of VRAM; games are much bigger these days, and the measly 1-3 GB of VRAM available on the consumer gaming GCN 1.0 GPUs is certainly not enough to load all of the textures to VRAM in advance. Sparse Resources helps with this by loading the necessary resources into memory and swapping them out as needed.</p><p>Kristóf also found hanging issues on the <a href=\"https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/47181\"><u>GCN 1.0 compute queues</u></a>, particularly with games on Proton that use the DXVK translation layer on Cape Verde chips, with <em>Tomb Raider 2013 </em>specifically mentioned. He found that executing SURACE_SYNC using Prefetch Parser (PFP) instead of the Micro Engine (ME) fixes the cache-synchronization issues on RADV with the GCN 1.0 GPUs, allowing compute queues to be enabled again. Kristóf states on GitLab that SURFACE_SYNC on ME has been known to be problematic, but he says the hanging issues are inexplicable.</p><p>This isn’t Timur Kristóf’s first rodeo; the same month last year, he was responsible for a 30% performance boost for the GCN 1.0 and 1.1 GPUs by <a href=\"https://www.tomshardware.com/pc-components/gpus/legacy-amd-gpus-receive-30-percent-performance-boost-thanks-to-latest-linux-kernel-update-finally-drops-obsolete-radeon-graphics-driver-for-gcn-1-0-and-gcn-1-1-cards-after-more-than-two-decades\"><u>migrating them to the more advanced AMDGPU Linux kernel driver</u></a>. Unlike the obsolete Radeon kernel driver, AMDGPU supports RADV natively, an important driver that opens up the use of DirectX-to-Vulkan translation layers such as DXVK and VKD3D-Proton. These translation layers are what make Windows games that aren’t natively on Linux playable.</p><p>Kristóf and Valve’s Linux Open-Source Graphics Driver Group are doing this to support the growing SteamOS Linux distro used in the Steam Deck and Steam Machine. However, the update doesn’t only benefit SteamOS and its devices; it’s available to all Linux users who can make use of the drivers, making it a big win for the open-source community.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "PnaZfWuKpXPZkbqkNSKVtW"
+    },
+    {
+      "id": 8293,
+      "title": "Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High",
+      "summary": "Graphics card shipments have been dropping gradually over the past several months due to high prices, and new data from China backs up that trend. According to supply chain source Board Channels, sell-in shipments of graphics cards across a",
+      "content": "Graphics card shipments have been <a href=\"https://www.techpowerup.com/355278/msis-rtx-50-series-supply-in-china-reportedly-shrinks-further\" target=\"_blank\">dropping gradually</a> over the past several months due to high prices, and new data from China backs up that trend. According to supply chain source <a rel=\"nofollow\" href=\"https://mp.weixin.qq.com/s/HSWQbHu53496EVmv2Zzqrw\" target=\"_blank\">Board Channels</a>, sell-in shipments of graphics cards across all brands in mainland China fell about 22% in November compared to October, and roughly 56% compared to November 2025. This data counts &quot;sell-in&quot; cards, which are the cards brands ship to the distribution channel, not what buyers actually take home. The drop is directly relevant, however, since lower consumer demand leads to fewer distributor orders and, in turn, lower sell-in shipments.<br />\r\n<br />\r\nApparently, not even the Double 11 shopping festival could boost sales. Per Board Channels, three things contributed to this slump: high prices, limited RTX 50-series supply, and weak consumer demand. Surprisingly, consumer demand didn't even pick up when some RTX 5080 models reportedly fell back to 16,000 yuan in November, after peaking at 20,000 yuan in October. Almost every brand was affected, and the rankings were shuffled too. Colorful is still on top; GIGABYTE moved past ASUS into second place, and MSI overtook GALAX for fourth. Manli, Gainward, Maxsun, ZOTAC, and Inno3D round out the list.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/7zwO3ZrD0mChOvzB.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/7zwO3ZrD0mChOvzB_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/FDdpjhGLYzSsvqLR.jpg\" target=\"_blank\" data-width=\"718\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/FDdpjhGLYzSsvqLR_thm.jpg\" width=\"97\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "570a484ec889c8b5fead57aebbcc78c4"
+    },
+    {
+      "id": 8294,
+      "title": "Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300",
+      "summary": "We have seen the low-profile Radeon RX 9050 floating around under the PowerColor brand, but it looks like that card will be available in Japan first under a different name. CFD Sales has announced the CXA-RX9050-8G/TF/LP/BK under Crowxis, t",
+      "content": "We have seen the low-profile Radeon RX 9050 floating around under the PowerColor brand, but it looks like that card will be available in Japan first under a different name. CFD Sales has <a rel=\"nofollow\" href=\"https://www.cfd.co.jp/consumer/product/release/cxa-rx9050-8g-tf-lp-bk.html\" target=\"_blank\">announced</a> the CXA-RX9050-8G/TF/LP/BK under Crowxis, the brand it used to call Kuroutoshikou until September. The card goes on sale on December 25 for an expected ¥47,800, including tax. That works out to roughly $300, or about $270 to $280 before Japan's 10% consumption tax. Interestingly, that isn't too far from AMD's $279 suggested price for the standard RX 9050, so there's seemingly no premium being charged for the low-profile design. <br />\r\n<br />\r\nSpeaking of which, our regular readers will recognize the design, since it matches the PowerColor RX 9050 8 GB Low Profile that first <a href=\"https://www.techpowerup.com/353809/powercolor-readies-low-profile-radeon-rx-9050-8-gb-for-small-form-factor-pcs\" target=\"_blank\">leaked in October</a> and got its <a href=\"https://www.techpowerup.com/355538/powercolor-radeon-rx-9050-8-gb-low-profile-specs-confirmed-needs-8-pin-power\" target=\"_blank\">specs confirmed</a> earlier this month. It has the same dual-slot, triple-fan cooler, a single 8-pin power connector, a 400 W PSU requirement, and, for outputs, one HDMI 2.1b and a DisplayPort 2.1a. This particular variant is not from PowerColor, though. Its specs are the same as a <a href=\"https://www.techpowerup.com/351134/amd-launches-radeon-rx-9050-4-8-gb-skus-with-first-design-from-asrock\" target=\"_blank\">standard RX 9050 8 GB</a>, with a 2,600 MHz boost clock and 8 GB of GDDR6 memory. The main catch with this Crowxis variant is still the 8-pin power connector, which makes it slightly less desirable than if it were powered by the PCIe slot alone. This variant is for Japan, and we don't know where and when PowerColor will officially launch theirs, or for what price.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/RmCF1Zz6WEikHpGH.jpg\" target=\"_blank\" data-width=\"960\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/RmCF1Zz6WEikHpGH_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/0eZjZHJyuXMEg7Lp.jpg\" target=\"_blank\" data-width=\"960\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/0eZjZHJyuXMEg7Lp_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "efdeb517c96a2fd41b6f18f6ddd45c34"
+    },
+    {
+      "id": 8295,
+      "title": "Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant",
+      "summary": "Kioxia announced that it has agreed to acquire the SSD manufacturing business of Toshiba Information Equipment (Philippines). The transaction involves transferring the business to a new company, whose shares will then be acquired by Kioxia.",
+      "content": "Kioxia announced that it has agreed to acquire the SSD manufacturing business of Toshiba Information Equipment (Philippines). The transaction involves transferring the business to a new company, whose shares will then be acquired by Kioxia. Toshiba Information Equipment (Philippines) was established in 1995 at Laguna Technopark. The facility manufactures data storage products and printed circuit boards. Until now, Kioxia has outsourced assembly of its data center and enterprise SSDs to this fab. After the acquisition, the process will be under direct control of Kioxia. The company says it will have greater manufacturing flexibility and a more stable SSD supply as demand grows alongside AI infrastructure.<br />\r\n<br />\r\nThe deal is about SSD assembly and not NAND flash fabrication. It does not involve a new memory production facility or additional NAND manufacturing capacity. In the short term, its impact is focused on Kioxia's existing enterprise and data center SSD supply chain rather than consumer SSD production.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/sulybn5LiD15MXs8.jpg\" target=\"_blank\" data-width=\"1466\" data-height=\"720\" ><img src=\"https://tpucdn.com/img/sulybn5LiD15MXs8_thm.jpg\" width=\"265\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "7357ce7311ccee1add1187459b1b3b0d"
+    },
+    {
+      "id": 8296,
+      "title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
+      "summary": "ADATA Technology announces that its Japanese subsidiary, ADATA Japan, will launch the first wave of its collaboration with Chainsaw Man - The Movie: Reze Arc in Japan on December 18, 2026. The lineup includes the \"LEGEND 900 PRO CHAINSAW MA",
+      "content": "ADATA Technology announces that its Japanese subsidiary, ADATA Japan, will launch the first wave of its collaboration with Chainsaw Man - The Movie: Reze Arc in Japan on December 18, 2026. The lineup includes the &quot;LEGEND 900 PRO CHAINSAW MAN EDITION ーREZEー&quot; SSD and the &quot;UC310 2-Pack MUSES EDITION&quot; USB flash drive set.<br />\r\n<br />\r\nThis collaboration incorporates character artwork of Reze and Makima into the packaging and products, combining collectible appeal with everyday storage functionality. The SSD delivers a more enjoyable gaming and creative experience, while the USB flash drives make everyday data storage and portability easier, bringing together character-inspired design and practical functionality.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/MLEUAFO3QvLUmbHQ.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/MLEUAFO3QvLUmbHQ_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/AYLWT9JETTSNI6hF.jpg\" target=\"_blank\" data-width=\"960\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/AYLWT9JETTSNI6hF_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/TGrMfYuT0hsQIAZv.jpg\" target=\"_blank\" data-width=\"970\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/TGrMfYuT0hsQIAZv_thm.jpg\" width=\"210\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "ee8cdecc0d9c2faabbf5a4744fe23d92"
+    },
+    {
+      "id": 8301,
+      "title": "Asus ProArt GR1X vs. Apple Mac mini M5 Pro: Which mini-PC comes out on top?",
+      "summary": "The new ASUS ProArt GR1X combines a compact design with strong performance and goes head-to-head with the Apple Mac mini M5 Pro. Both mini PCs have clear strengths, but they also make noticeable trade-offs.",
+      "content": "The new ASUS ProArt GR1X combines a compact design with strong performance and goes head-to-head with the Apple Mac mini M5 Pro. Both mini PCs have clear strengths, but they also make noticeable trade-offs.",
+      "link": "https://www.notebookcheck.net/Asus-ProArt-GR1X-vs-Apple-Mac-mini-M5-Pro-Which-mini-PC-comes-out-on-top.1483019.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Asus-ProArt-GR1X-vs-Apple-Mac-mini-M5-Pro-Which-mini-PC-comes-out-on-top.1483019.0.html"
     },
     {
       "id": 8102,
