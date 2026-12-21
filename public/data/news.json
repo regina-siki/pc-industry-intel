@@ -1,7 +1,596 @@
 {
-  "updatedAt": "2026-12-20",
-  "total": 8412,
+  "updatedAt": "2026-12-21",
+  "total": 8461,
   "list": [
+    {
+      "id": 8413,
+      "title": "搭上马斯克太空算力梦 这家小公司股价暴涨3300%成德国年度最牛股",
+      "summary": "12月21日，据彭博社报道，埃隆·马斯克(Elon Musk)在太空建设数据中心的计划，推动一家德国小型太阳能电池设备公司的股价在今年飙升了3300%以上，同时也把这家公司的命运与全球首富的雄心壮志紧密捆绑在了一起。 阅读全文",
+      "content": "<p>12月21日，据彭博社报道，<strong>埃隆·马斯克(Elon Musk)在太空建设数据中心的计划，推动一家德国小型太阳能电池设备公司的股价在今年飙升了3300%以上，</strong>同时也把这家公司的命运与全球首富的雄心壮志紧密捆绑在了一起。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591824.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591824.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591824.htm"
+    },
+    {
+      "id": 8414,
+      "title": "三星拟投入超20万亿韩元布局HBM4E产线 月产能最高16万片晶圆",
+      "summary": "三星电子计划投入20万亿韩元以上，新建下一代第7代高带宽内存（HBM4E）DRAM产线。按晶圆（芯片基材）口径，最高可实现月产16万片。今年，三星凭借第6代产品（HBM4）重拾技术竞争力，计划再叠加大规模产能，主导下一代人工智能（AI）内存市场。 阅读全文",
+      "content": "<p>三星电子计划投入20万亿韩元以上，新建下一代第7代高带宽内存（HBM4E）DRAM产线。按晶圆（芯片基材）口径，最高可实现月产16万片。今年，三星凭借第6代产品（HBM4）重拾技术竞争力，计划再叠加大规模产能，主导下一代人工智能（AI）内存市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591820.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591820.htm"
+    },
+    {
+      "id": 8415,
+      "title": "人类让AI当牛马 但AI爱上了写诗、办婚礼和“生”女儿",
+      "summary": "给AI派了个优化芯片的活儿，结果它们办起了集体“婚礼”，还顺手造了个“女儿”。12月21日，OpenAI发布了一份初步安全事故报告，宣布紧急关停了内部实验模型EIM1。相关负责人Micah Carroll也在X上同步确认了这件事，这条帖子短时间内已经获得了270多万浏览。 阅读全文",
+      "content": "<p><strong>给AI派了个优化芯片的活儿，结果它们办起了集体“婚礼”，还顺手造了个“女儿”。</strong>12月21日，OpenAI发布了一份初步安全事故报告，宣布紧急关停了内部实验模型EIM1。相关负责人Micah Carroll也在X上同步确认了这件事，这条帖子短时间内已经获得了270多万浏览。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591810.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591810.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591810.htm"
+    },
+    {
+      "id": 8416,
+      "title": "英特尔CEO陈立武透露：一家客户已承诺采购近22亿美元Crescent Island GPU",
+      "summary": "英特尔下一代数据中心GPU Crescent Island D系列在AI领域引发强烈关注。据以色列科技媒体Calcalistech报道，英特尔CEO陈立武（Lip-Bu Tan）在近期采访中证实，仅一家客户就已承诺采购价值约22亿美元的Crescent Island GPU。他还透露，第二家超大规模云服务商预计也将加入采购行列。陈立武同时坦言，明年产能爬坡时，能否满足需求可能成为一项挑战。 阅读全文",
+      "content": "<p>英特尔下一代数据中心GPU Crescent Island D系列在AI领域引发强烈关注。据以色列科技媒体Calcalistech报道，英特尔CEO陈立武（Lip-Bu Tan）在近期采访中证实，仅一家客户就已承诺采购价值约22亿美元的Crescent Island GPU。他还透露，第二家超大规模云服务商预计也将加入采购行列。陈立武同时坦言，明年产能爬坡时，能否满足需求可能成为一项挑战。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591806.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591806.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591806.htm"
+    },
+    {
+      "id": 8417,
+      "title": "技嘉重新发售RTX 3070Ti GAMING OC 8G Rev. 2.0 现身欧洲市场",
+      "summary": "耕升在中国推出GeForce RTX 3070 Ti后，外媒VideoCardz又在欧洲零售商的网站上发现了技嘉的GeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0。这张卡看起来用的是尺寸更大的GA102 GPU。这也意味着，RTX 3070 Ti这次回归可能不只限于国内。 阅读全文",
+      "content": "<p>耕升在中国推出GeForce RTX 3070 Ti后，外媒VideoCardz又在欧洲零售商的网站上发现了技嘉的GeForce RTX 3070 Ti GAMING OC 8G Rev. 2.0。这张卡看起来用的是尺寸更大的GA102 GPU。这也意味着，RTX 3070 Ti这次回归可能不只限于国内。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591800.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591800.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591800.htm"
+    },
+    {
+      "id": 8418,
+      "title": "美媒警告：美国逼太紧恐使黄仁勋赴中国造芯",
+      "summary": "彭博社资深编辑Chris Anstey近日撰文警告，如果美国持续向英伟达CEO黄仁勋施压，可能重蹈70多年前逼走中国著名科学家钱学森的覆辙。此前，美国总统特朗普在记者会上表示，如果美国对黄仁勋过于苛刻，就有可能促使这位芯片领域的顶尖人才转而为中国效力。 阅读全文",
+      "content": "<p><strong>彭博社资深编辑Chris Anstey近日撰文警告，如果美国持续向英伟达CEO黄仁勋施压，可能重蹈70多年前逼走中国著名科学家钱学森的覆辙。</strong>此前，美国总统特朗普在记者会上表示，如果美国对黄仁勋过于苛刻，就有可能促使这位芯片领域的顶尖人才转而为中国效力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591782.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591782.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591782.htm"
+    },
+    {
+      "id": 8419,
+      "title": "Omdia预测明年DRAM售价将上涨40%",
+      "summary": "尽管近期DRAM现货价格有所下跌，但研究公司Omdia预测，明年全球DRAM的平均售价（ASP）将较今年上涨逾40%。全球DRAM市场规模预计将首次突破1万亿美元大关。Omdia在12月20日发布的最新DRAM市场报告中预测，明年DRAM平均售价将上涨40.9%，从今年的每Gb（吉比特）1.67美元升至2.36美元。这一涨幅较其9月报告预测的31.5%高出9.4个百分点。 阅读全文",
+      "content": "<p>尽管近期DRAM现货价格有所下跌，但研究公司Omdia预测，明年全球DRAM的平均售价（ASP）将较今年上涨逾40%。全球DRAM市场规模预计将首次突破1万亿美元大关。Omdia在12月20日发布的最新DRAM市场报告中预测，明年DRAM平均售价将上涨40.9%，从今年的每Gb（吉比特）1.67美元升至2.36美元。这一涨幅较其9月报告预测的31.5%高出9.4个百分点。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591778.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591778.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591778.htm"
+    },
+    {
+      "id": 8420,
+      "title": "LG Gram Pro 2027 将亮相CES 2027 16英寸OLED笔记本重量仅990克",
+      "summary": "韩国电脑制造商LG宣布，将于明年1月在美国拉斯维加斯举行的CES 2027上展示面向2027年的新款LG gram Pro。LG称，这是韩国首款重量不足1公斤的16英寸笔记本电脑。根据LG韩文官方发布的公告，这款笔记本也被称为LG gram Pro AI 2027，型号为16Z99V。目前尚不清楚英文宣传材料会沿用哪个名称，而上一代产品的名称只是LG gram Pro 16。 阅读全文",
+      "content": "<p>韩国电脑制造商LG宣布，将于明年1月在美国拉斯维加斯举行的CES 2027上展示面向2027年的新款LG gram Pro。LG称，这是韩国首款重量不足1公斤的16英寸笔记本电脑。根据LG韩文官方发布的公告，这款笔记本也被称为LG gram Pro AI 2027，型号为16Z99V。目前尚不清楚英文宣传材料会沿用哪个名称，而上一代产品的名称只是LG gram Pro 16。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591764.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591764.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591764.htm"
+    },
+    {
+      "id": 8421,
+      "title": "微软将继续优化Windows 11性能和内存管理 继续降低系统核心组件对内存的占用",
+      "summary": "微软计划在 2027 年继续优化 Windows 11 的性能和内存占用，相关改进将从 2027 年 1 月的预览版开始陆续发布，到时候用户在小内存设备上或许可以看到更明显的改进。本轮优化重点是系统核心组件 Windows Shell，该组件用于用户日常接触到的界面和其他组件，涵盖开始菜单、任务栏、文件资源管理器、搜索面板等等。 阅读全文",
+      "content": "<p>微软计划在 2027 年继续优化 Windows 11 的性能和内存占用，相关改进将从 2027 年 1 月的预览版开始陆续发布，到时候用户在小内存设备上或许可以看到更明显的改进。本轮优化重点是系统核心组件 Windows Shell，该组件用于用户日常接触到的界面和其他组件，涵盖开始菜单、任务栏、文件资源管理器、搜索面板等等。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591762.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591762.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591762.htm"
+    },
+    {
+      "id": 8422,
+      "title": "有志愿者推出ATor看板用于追踪安娜的档案资源做种状态 大部分处在危急边缘",
+      "summary": "早前知名影子图书馆安娜的档案 (Anna’s Archive) 宣布失去服务器访问权限，由团队维护的 BT 种子资源也因为服务器离线而无法继续做种。于是有志愿者推出名为 ATor 的看板，用来追踪相关资源的做种状态。 阅读全文",
+      "content": "<p>早前知名影子图书馆安娜的档案 (Anna’s Archive) 宣布失去服务器访问权限，由团队维护的 BT 种子资源也因为服务器离线而无法继续做种。于是有志愿者推出名为 ATor 的看板，用来追踪相关资源的做种状态。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591742.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591742.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591742.htm"
+    },
+    {
+      "id": 8425,
+      "title": "逾 74 万唐吉诃德客户信息泄漏",
+      "summary": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地址约有 12 万条。信用卡号码为 547 条，但安全码和有效期未外泄。护照号码为 169 条，不包括面部照片。银行账户号码为 582 条。该公司 16 日发现非法访问后，关闭了服务器并阻断异常通信。公司表示将逐一联系受影响的顾客。",
+      "content": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地址约有 12 万条。信用卡号码为 547 条，但安全码和有效期未外泄。护照号码为 169 条，不包括面部照片。银行账户号码为 582 条。该公司 16 日发现非法访问后，关闭了服务器并阻断异常通信。公司表示将逐一联系受影响的顾客。&nbsp;\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86219",
+      "source": "Solidot",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86219"
+    },
+    {
+      "id": 8426,
+      "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
+      "summary": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十分显著。设施投入运营后，排放量持续上升，平均每小时氮氧化物排放量达到约 870 ",
+      "content": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十分显著。设施投入运营后，排放量持续上升，平均每小时氮氧化物排放量达到约 870 公斤。8 月的估算值最高达到每小时 1250 公斤。氮氧化物（NOx）会促成雾霾和近地面臭氧的形成，加剧酸雨，并可能导致呼吸系统和心血管疾病恶化。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86218",
+      "source": "Solidot",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86218"
+    },
+    {
+      "id": 8427,
+      "title": "Linux 7.4 释出",
+      "summary": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 DMA-BUF 接口和块设备交换数据，允许利用 io_uring 将数据直接从 GPU 发送到块设备，无需将任何数据复制到主内存，对 AI 等领域有应用价值；AMD GPU 默认启用 HDMI 2.1；close_range()新选项；sch",
+      "content": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 DMA-BUF 接口和块设备交换数据，允许利用 io_uring 将数据直接从 GPU 发送到块设备，无需将任何数据复制到主内存，对 AI 等领域有应用价值；AMD GPU 默认启用 HDMI 2.1；close_range()新选项；sched-ext 调度器支持惰性抢占和代理执行，虚拟机调度支持偷时（steal-time）机制；改进 BPF 程序的循环验证；TCP ROCCET 拥塞控制算法；等等。更多可访问 KernelNewbies 7.4 页面。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86217",
+      "source": "Solidot",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86217"
+    },
+    {
+      "id": 8428,
+      "title": "奇瑞全新 QQ3 宁德版上市 10 天订单突破 8 千台，售 6.09 万元起",
+      "summary": "IT之家 12 月 21 日消息，奇瑞官方今天宣布，全新 QQ3 宁德版上市 10 天，订单突破 8000 台。该车已在本月上市，售价 6.09 万元起，并在现有电芯方案之外增加宁德时代电芯可选，选装费用为 2000 元。 IT之家注意到，全新 QQ3 外观与内饰基本延续现款车型风格，细节有所调整。新车采用封闭式前格栅与两侧圆润大灯组合，尾部保留圆角矩形尾灯，与前脸形成呼应。 同时，该车采用环抱式座舱布局，配备 15.6 英寸 2.5K 中控屏，搭载高通骁龙 8155 芯片与",
+      "content": "<p data-vmark=\"bf5b\">IT之家 12 月 21 日消息，奇瑞官方今天宣布，<strong>全新 QQ3 宁德版上市 10 天</strong>，<strong>订单突破 8000 台</strong>。该车已在本月上市，售价 6.09 万元起，并在现有电芯方案之外增加宁德时代电芯可选，选装费用为 2000 元。</p><p style=\"text-align: center;\" data-vmark=\"8e7c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/29481528-40b3-4046-950f-6de2bc07082f.png\" w=\"690\" h=\"1227\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"f9ab\"></p><p data-vmark=\"0185\">IT之家注意到，全新 QQ3 外观与内饰基本延续现款车型风格，细节有所调整。新车采用封闭式前格栅与两侧圆润大灯组合，尾部保留圆角矩形尾灯，与前脸形成呼应。</p><p style=\"text-align: center;\" data-vmark=\"fb5b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7af7b6ee-e499-4a8f-9937-e5dd9c97a6cd.jpg\" w=\"828\" h=\"438\" data-weibo=\"1\"  data-vmark=\"581e\" class=\"no-alt-img\"></p><p data-vmark=\"c70b\">同时，该车采用环抱式座舱布局，配备 15.6 英寸 2.5K 中控屏，搭载高通骁龙 8155 芯片与 Carmind 智能体，支持 AI 自然语音交互、AI 绘画、智能车控等功能，并兼容 CarPlay、HiCar、CarLink 三种手机互联方式。</p><p data-vmark=\"9613\">主动安全层面，该车搭载猎鹰 500 智能驾驶辅助系统，由 12 颗超声波雷达与地平线 J6E 芯片支持，可实现 100+ 场景自动泊车及高速 NOA 功能，包括跟车、居中行驶、上下匝道与超车变道。</p><p data-vmark=\"c6ab\">动力方面，新车采用后置后驱纯电布局，提供两种动力版本，电机最大功率分别为 58kW 和 90kW，最大扭矩分别为 90N·m 和 115N·m。全系标配犀牛电池，电池容量为 29.48kWh 和 41.28kWh，对应 CLTC 纯电续航 310km 和 420km；快充 30%—80% 不超过 16.5 分钟，并标配 6.6kW 外放电。底盘采用后多连杆独立悬架，最小转弯半径 5.2m。</p><p style=\"text-align: center;\" data-vmark=\"8f3c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d68f70a1-3761-46ae-bc03-c557da3be288.jpg\" w=\"1400\" h=\"770\" data-weibo=\"2\" data-vmark=\"4bde\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/045/298.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/298.htm"
+    },
+    {
+      "id": 8429,
+      "title": "联想拯救者 K7 98 MKB 机械键盘亮相：冰透键帽，支持 8kHz 回报率",
+      "summary": "IT之家 12 月 21 日消息，联想 (Lenovo) 拯救者 (Legion) 官方今晚正式公布了机械键盘新品 K7 98 MKB。拯救者表示这一产品搭载冰透键帽、具备 8kHz 回报率、支持光效联动，即将上市。 可以看到，这款键盘采用 1U0、方向键相对独立的 96% (98) 配列，拥有迷彩晶透外观。其左侧向下倾斜，集成多功能 3D 旋钮；内部为 Gasket 固定结构，搭配多层阻尼填充，兼具扎实手感和 HIFI 音效。 拯救者此前还预热了 Y9X RGB 系列鼠标。",
+      "content": "<p data-vmark=\"9733\">IT之家 12 月 21 日消息，联想 (Lenovo) 拯救者 (Legion) 官方今晚正式公布了机械键盘新品 K7 98 MKB。拯救者表示这一产品搭载冰透键帽、具备 8kHz 回报率、支持光效联动，<strong>即将上市</strong>。</p><p data-vmark=\"2ba5\" style=\"text-align: center;\"><a href=\"https://img.ithome.com/newsuploadfiles/2026/12/fcbb3e10-10a0-44dd-a155-409c751b1c38.jpg\" target=\"_blank\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fcbb3e10-10a0-44dd-a155-409c751b1c38.jpg?x-bce-process=image/resize,w_1200,h_711\" w=\"3240\" h=\"1920\" data-weibo=\"0\" class=\"nowebp no-alt-img\"></a></p><p data-vmark=\"55fd\" style=\"text-align: justify;\">可以看到，这款键盘采用 1U0、方向键相对独立的 96% (98) 配列，<strong>拥有迷彩晶透外观</strong>。其左侧向下倾斜，集成多功能 3D 旋钮；内部为 Gasket 固定结构，搭配多层阻尼填充，<strong>兼具扎实手感和 HIFI 音效</strong>。</p><p data-vmark=\"b55b\" style=\"text-align: center;\"><a href=\"https://img.ithome.com/newsuploadfiles/2026/12/fee37742-0afa-4c08-be1a-02392c100764.jpg\" target=\"_blank\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fee37742-0afa-4c08-be1a-02392c100764.jpg?x-bce-process=image/resize,w_1200,h_711\" w=\"3240\" h=\"1920\" data-weibo=\"1\" class=\"nowebp no-alt-img\"></a></p><p data-vmark=\"59c0\">拯救者<strong>此前还预热了 Y9X RGB 系列鼠标</strong>。该鼠标采用镂空灯仓设计，在 USB-C 和 2.4GHz 下均支持 8kHz 回报率。</p>",
+      "link": "https://www.ithome.com/1/045/296.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/296.htm"
+    },
+    {
+      "id": 8430,
+      "title": "Linux 7.4 稳定版发布，AMD 显卡默认开启 HDMI 2.1",
+      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，Linux 7.4 稳定版内核发布，成为 2026 年的最后一个内核版本。 据 Phoronix 报道，2026 年的 LTS 版本目前尚未正式宣布，但 Greg KH（格雷格 · 克罗亚-哈特曼）此前曾表示 Linux 7.3 可能会成为 LTS 版本。 Linux 7.4 默认启用 AMD GPU HDMI 2.1 支持、用于提升 AMD APU 性能的 AMD PerfOpt，以及针对即将推出的 Zen 6",
+      "content": "<p data-vmark=\"aed6\">IT之家 12 月 21 日消息，当地时间 12 月 20 日，Linux 7.4 稳定版内核发布，成为 2026 年的最后一个内核版本。</p><p data-vmark=\"5ad4\">据 Phoronix 报道，2026 年的 LTS 版本目前尚未正式宣布，但 Greg KH（格雷格 · 克罗亚-哈特曼）此前曾表示 <strong>Linux 7.3 可能会成为 LTS 版本</strong>。</p><p data-vmark=\"d185\">Linux 7.4 默认启用 AMD GPU HDMI 2.1 支持、用于提升 AMD APU 性能的 AMD PerfOpt，以及针对即将推出的 Zen 6 锐龙客户端平台的更多设备驱动支持。</p><p data-vmark=\"08d4\">Linux 7.4 还初步支持了苹果 M4 和 A18 Pro。不过与 M3 的情况类似，这些支持目前尚无法供普通用户直接使用，现阶段仅能引导至控制台界面，旨在为后续的开发工作奠定基础。</p><p data-vmark=\"2460\">Linux 7.4 还引入了针对 Steam VR 头显的初始设备树、更多搭载骁龙 X2 芯片的笔记本电脑设备树，以及其他多种新硬件的驱动程序。</p><p data-vmark=\"f8ed\">得益于从 Btrfs 文件系统到 CPU 调度器等一系列优化，Linux 7.4 在性能上有显著提升。对比 Linux 5.10 以来此前的各代 LTS 内核与最新的 Linux 7.4，在过去几年间，性能（IT之家注：以几何平均值计算）提升了 24%，而 CPU 功耗则降至此前的 83%。</p><p data-vmark=\"0832\"><span class=\"referenceTitle \">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"a2c6\"><a target=\"_blank\" href=\"https://kernel.org\"><span class=\"link-text-start-with-http\">https://kernel.org</span></a></p></li></ul>",
+      "link": "https://www.ithome.com/1/045/293.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/293.htm"
+    },
+    {
+      "id": 8431,
+      "title": "华为 MatePad Mini 开更鸿蒙 7“130”新版本，率先支持苹果 Apple Watch 互联",
+      "summary": "IT之家 12 月 21 日消息，据用户反馈，华为 MatePad Mini 小平板今日率先开更鸿蒙 HarmonyOS 7.0.0.130 SP12 版本，包体大小约 1.14GB。新版本带来了小艺帮记跨端同步、键鼠共享、苹果设备互联等功能。 IT之家附新版本更新内容如下： 联系人 新增动态海报名片功能，可在联系人和账号中心设置您的个性形象，支持将静态图片一键转成动态海报名片，通话时会动的海报更带感。 小艺 新增小艺帮记跨端同步功能，支持内容收藏及智能合集在手机、平板、鸿蒙",
+      "content": "<p data-vmark=\"758e\">IT之家 12 月 21 日消息，据用户反馈，华为 MatePad Mini 小平板今日率先开更鸿蒙 <strong>HarmonyOS 7.0.0.130 SP12</strong> 版本，包体大小约 1.14GB。新版本带来了小艺帮记跨端同步、键鼠共享、苹果设备互联等功能。</p><p style=\"text-align: center;\" data-vmark=\"727a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/7/9cddc0ab-a4c4-493c-9c3b-689846c83f0f.jpg\" w=\"1440\" h=\"645\" data-vmark=\"bb6d\" data-mpos=\"0,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1b48fb55fec386d0c32b44b1325f5b858a088d8fb965b18b2b0240d090e3c4627163f27d31f577feb\" alt=\"HUAWEI MatePad Mini\" class=\"no-alt-img\"></p><p data-vmark=\"00f2\">IT之家附新版本更新内容如下：</p><blockquote><h3 data-vmark=\"3aac\">联系人</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"5409\">新增动态海报名片功能，可在联系人和账号中心设置您的个性形象，支持将静态图片一键转成动态海报名片，通话时会动的海报更带感。</p></li></ul><h3 data-vmark=\"906b\">小艺</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"930d\">新增小艺帮记跨端同步功能，支持内容收藏及智能合集在手机、平板、鸿蒙电脑多端间同步，无论切换哪台设备，都能轻松延续使用，实现知识在多端自由流转，让信息管理更便捷、跨端使用更连贯。</p></li></ul><h3 data-vmark=\"e13b\">多设备协同</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"d353\">键鼠共享功能支持在平板与手机间共享键鼠，光标可在共享的平板和手机间自由穿越，您可拖拽文本、图片或文档至对端设备，还可在手机上使用平板键盘输入文本，让平板与手机之间的协同更高效、便捷（需同时连接键盘和鼠标）。</p></li></ul><h3 data-vmark=\"e874\">笔记</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"a107\">新增胶带功能，可对文案进行涂改遮挡，还可通过其显示 / 隐藏特性对遮挡内容进行记背自测（需将笔记应用更新至 15.0.14.395 及以上版本）。</p></li></ul><h3 data-vmark=\"8073\">系统</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"4785\">1.<strong>支持通过 iPhone、Apple Watch 的“鸿蒙星河互联”应用与 Apple 设备互联</strong>，与 iPhone 互联可实现消息相互流转 / 设备相互查找 / 网络共享；与 Apple Watch 互联可实现平板消息同步至手表 / 设备相互查找。</p></li><li><p data-vmark=\"6aeb\">2.优化整机系统稳定性。</p></li></ul><h3 data-vmark=\"e20f\">相机</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"4d46\">优化前置相机的拍摄体验。</p></li></ul><h3 data-vmark=\"30ad\">通信共享</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"07c2\">优化通信共享功能在部分场景的使用体验。</p></li></ul><h3 data-vmark=\"8e1e\">教育空间</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"b90f\">优化教育空间在开启远程守护后的使用体验。</p></li></ul><h3 data-vmark=\"8f5e\">应用</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"328e\">优化部分应用的启动动效。</p></li></ul><h3 data-vmark=\"4b46\">安全</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"bd4c\">合入 2026 年 12 月安全补丁，增强系统安全。</p></li></ul><h3 data-vmark=\"77b2\">系统重要补丁</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"8eb4\">亲爱的用户，本次更新优化了部分场景系统稳定性，推荐您进行更新。</p></li></ul><h3 data-vmark=\"8899\">系统扩展特性</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"ca00\">对系统扩展特性进行同步更新，增强特性功能，提升用户体验。</p></li></ul></blockquote><p style=\"text-align: center;\" data-vmark=\"2cfb\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3d2304b7-48eb-47e7-9381-cb8c20e5472c.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"4546\" data-mpos=\"1,0\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1f8ab521937432bec739df345c8c05c34c12a2e3e999839aa7e3fe2be846a93d4fea5b781e458d291\" data-vmark=\"b247\" class=\"no-alt-img\"></p><p data-vmark=\"d69f\">据IT之家此前报道，<a target=\"_blank\" href=\"https://www.ithome.com/1/011/155.htm\">华为鸿蒙星河互联 App 已正式登陆 Apple Watch 端</a>，首批支持 Pura X View、Mate 90 系列、Mate XT 2 与 Apple Watch 互联。华为官方表示，其他产品将逐步开放该功能。</p><p style=\"text-align: center;\" data-vmark=\"dde3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/10/87043ed3-8199-453a-b6d5-41b41b506e40.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"804\" data-vmark=\"eea5\" data-mpos=\"2,0\" data-weibo=\"2\"  class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/045/292.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/292.htm"
+    },
+    {
+      "id": 8432,
+      "title": "网易 PvE 射击手游《命运：群星》宣布停运，仅公测一年多",
+      "summary": "IT之家 12 月 21 日消息，《命运：群星》运营团队今日（12 月 21 日）发布《命运：群星》网易（官方版本）停运公告。由于游戏开发运营策略的调整，《命运：群星》手机游戏将于 2027 年 2 月 22 日 15 时终止运营。 IT之家附终止运营相关事项通知如下： 1. 2026 年 12 月 21 日 14 时：关闭全平台下载入口，玩家将无法下载本游戏，同时停止游戏充值、新用户注册； 2. 2027 年 2 月 22 日 15 时：正式停止游戏运营，关闭游戏服务器，同",
+      "content": "<p data-vmark=\"0ad9\">IT之家 12 月 21 日消息，《命运：群星》运营团队今日（12 月 21 日）发布《命运：群星》网易（官方版本）停运公告。由于游戏开发运营策略的调整，<strong>《命运：群星》手机游戏将于 2027 年 2 月 22 日 15 时终止运营</strong>。</p><p data-vmark=\"4c3f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/db9e43db-8bde-4f30-87b4-3f571030cf43.png\" w=\"1440\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"b7ea\"></p><p data-vmark=\"fbbc\">IT之家附终止运营相关事项通知如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"3b59\" style=\"text-align: left;\">1. 2026 年 12 月 21 日 14 时：关闭全平台下载入口，玩家将无法下载本游戏，同时停止游戏充值、新用户注册；</p></li><li><p data-vmark=\"f56a\" style=\"text-align: left;\">2. 2027 年 2 月 22 日 15 时：正式停止游戏运营，关闭游戏服务器，同时关闭该游戏的网易游戏官方网站，届时起上述网站将不能访问。</p></li></ul><p data-vmark=\"7a83\" style=\"text-align: left;\">公告提到，为答谢一直以来支持《命运：群星》手机游戏的广大玩家，官方还推出了相应的福利方案。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"756a\" style=\"text-align: left;\"><strong>福利一：</strong></p></li></ul><p data-vmark=\"2f4c\" style=\"text-align: left;\">自停运公告发布之日起至 2027 年 2 月 22 日 15 时止，《命运：群星》现有玩家游戏账号中尚未使用的银币可继续使用。截止至 2026 年 12 月 21 日 14 时，《命运：群星》玩家的网易邮箱 / 手机账号中尚未使用的收费银币（特指玩家通过法定货币充值获得的银币），<strong>网易将以等额点数的方式存储于玩家网易邮箱 / 手机账号里以作为补偿</strong>，玩家可继续在网易公司旗下的其他相关游戏中使用该点数。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"2f7d\" style=\"text-align: left;\"><strong>福利二（仅限网易官方版本用户领取）：</strong></p></li></ul><p data-vmark=\"59fa\" style=\"text-align: left;\">为《命运：群星》玩家更好地体验网易游戏，网易公司针对《命运：群星》玩家推出福利活动，玩家可在<strong>《梦幻西游》手游、《蛋仔派对》及《巅峰极速》</strong>游戏中获得网易游戏成长福利。这也是网易公司对《命运：群星》忠实玩家制定的专属福利政策。</p><p data-vmark=\"bb93\" style=\"text-align: left;\">截止至 2026 年 12 月 21 日 14 时，所有曾经登录过《命运：群星》的游戏账号，玩家将可以在 2027 年 2 月 22 日 15 时前使用该账号登录网易游戏成长福利领取页面，选择并下载网易公司前述三款游戏（网易游戏官方版本），在选定服务器并创建新角色后，将可在网易公司前述三款游戏中领取福利。</p><p data-vmark=\"d56c\" style=\"text-align: left;\">领取页面地址：<a href=\"https://mofang.163.com/activity/3PbHBE?ucd=1\"><span class=\"link-text-start-with-http\">https://mofang.163.com/activity/3PbHBE</span>?ucd=1</a></p><table><tbody><tr class=\"firstRow\"><td><p data-vmark=\"eeba\">游戏名称</p></td><td><p data-vmark=\"535d\">网易游戏成长福利内容</p></td></tr><tr><td><p data-vmark=\"4469\">梦幻西游手游</p></td><td>奇异的彩果 * 1<br>银锭 * 2<br>大碗红罗羹 * 1<br>大碗绿芦羹 * 1<br>孙悟空伙伴（7 天）<br>牛魔王伙伴（7 天）<br>地藏菩萨伙伴（7 天）<br>观音菩萨伙伴（7 天）</td></tr><tr><td><p data-vmark=\"6568\">蛋仔派对</p></td><td>盲盒染色剂 * 10<br>潮流纤维 * 50<br>金币 * 1<br>瓶盖 * 1,000<br>盲盒体验卡自选礼包（打开后可从中任选一款盲盒体验卡获得，小鳄鱼皮皮、水豚卡皮巴拉、番茄莉莉丝、草莓垂耳兔、猩猩泰来，体验卡使用后限时 14 天有效）</td></tr><tr><td><p data-vmark=\"a34a\">巅峰极速</p></td><td>宝石车钥 * 5<br>史诗零件宝箱 * 1</td></tr></tbody></table><p data-vmark=\"5dbe\"><span class=\"text_DTrWe J-lemma-content-lemma-text\">《命运：群星》是一款由《命运》IP 正版授权，</span><span class=\"text_DTrWe J-lemma-content-lemma-text\">网易游戏</span><span class=\"text_DTrWe J-lemma-content-lemma-text\">开发的 PvE 射击</span><span class=\"text_DTrWe J-lemma-content-lemma-text\">手机游戏</span><span class=\"text_DTrWe J-lemma-content-lemma-text\">，<strong>于 2025 年 10 月 16 日公测</strong>。游戏带领玩家回到主线故事发生之前的平行时空，作为系列全新史诗篇章的开端，它构建了一个既熟悉又充满未知的舞台。</span></p><p data-vmark=\"1900\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1VEu2zFEyt&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"></iframe></p><p data-vmark=\"f4b8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51a4ea1a-c215-4124-8e34-63e6fbe2bb6c.png\" w=\"1440\" h=\"810\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"96d8\"></p><p data-vmark=\"7df9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e12842d0-9a26-4f4b-a9ea-744ddae402fa.png\" w=\"1440\" h=\"810\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"b963\"></p><p data-vmark=\"96f2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9ffd92cf-dc00-41cd-9ae2-c0313031effd.png\" w=\"1341\" h=\"2947\" data-vmark=\"450d\" data-weibo=\"3\" class=\"nowebp no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/045/235.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/235.htm"
+    },
+    {
+      "id": 8433,
+      "title": "Z990 高阶 ATX 主板：微星、华擎分别预热 MEG ACE、Taichi Creator",
+      "summary": "IT之家 12 月 21 日消息，主板制造商微星 (MSI)、华擎 (ASRock) 近日分别对自家英特尔 Z990 芯片组高阶 ATX 主板 MEG ACE、Taichi Creator 进行了预热，从中可以发现不少产品细节。 微星 MEG Z990 ACE 作为微星全产品线次旗舰和定位最高的 ATX 主板，MEG Z990 ACE 延续了系列传统的“黑金战神”设计语言，整体风格更显低调内敛。 可以看到该主板采用 2L-ILM 双杠杆独立压接结构，配备 4 条内存插槽、至少",
+      "content": "<p data-vmark=\"73eb\">IT之家 12 月 21 日消息，主板制造商微星 (MSI)、华擎 (ASRock) 近日分别对自家英特尔 Z990 芯片组高阶 ATX 主板 MEG ACE、Taichi Creator 进行了预热，从中可以发现不少产品细节。</p><h2 data-vmark=\"0872\">微星 MEG Z990 ACE</h2><p data-vmark=\"48db\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5331bfc0-c0f1-4027-8310-1081afa46005.jpg\" w=\"1440\" h=\"853\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"bc47\"></p><p data-vmark=\"23db\">作为微星全产品线次旗舰和定位最高的 ATX 主板，<strong>MEG Z990 ACE 延续了系列传统的“黑金战神”设计语言</strong>，整体风格更显低调内敛。</p><p data-vmark=\"5183\">可以看到该主板采用 2L-ILM 双杠杆独立压接结构，配备 4 条内存插槽、至少 2 条金属加固 PCIe 插槽，主 PCIe 插槽配备按键式快拆，右上方供电散热装甲与主 M.2 散热装甲的灯效交相辉映。</p><h2 data-vmark=\"b880\">华擎 Z990 Taichi Creator</h2><p data-vmark=\"983e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/771e09ce-27d5-4bec-a169-05aeac258b03.jpg\" w=\"1440\" h=\"853\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"c49c\"></p><p data-vmark=\"26be\">华擎 Z990 Taichi Creator 则以平行线条为设计核心元素。其同样配备 2L-ILM、4 条内存插槽、按键式快拆主 PCIe。</p><p data-vmark=\"35f5\">这款主板<strong>拥有至少 3 条 PCIe 插槽</strong>，而装甲盖板上的 \"M2 SCREW x2 for M.2 No.2-4\" 文字，则显示其<strong>配备至少 4 个 M.2 盘位</strong>。</p>",
+      "link": "https://www.ithome.com/1/045/230.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/230.htm"
+    },
+    {
+      "id": 8434,
+      "title": "1219 元：联合创新推出 E34R1 曲面显示器，34 英寸 21:9 带鱼屏、3440*1440 分辨率",
+      "summary": "IT之家 12 月 21 日消息，联合创新现已推出 E34R1 曲面显示器，该产品主打 21:9 超宽屏，配备 34 英寸 VA 面板，定价 1219 元。 据介绍，这款显示器的分辨率是 3440*1440，号称达到“准 4K”，覆盖 99% sRGB、95% DCI-P3 色域，ΔE＜2，满足日常使用需求。 同时，该显示器的最高刷新率可达 200Hz，支持 MPRT 和 OverDrive 响应加速，面板可视角度为 178°，静态对比度 4000:1，支持 HDR 400，",
+      "content": "<p data-vmark=\"de96\">IT之家 12 月 21 日消息，联合创新现已推出 E34R1 曲面显示器，该产品主打 21:9 超宽屏，配备 34 英寸 VA 面板，<strong>定价 1219 元</strong>。</p><p data-vmark=\"d35f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b9b27d94-5c49-486d-9ac1-3b4f44149cf6.png\" w=\"681\" h=\"1003\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"274e\"></p><p data-vmark=\"bfb8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/97f92a48-c60c-46c3-be7f-352252fb4190.png\" w=\"687\" h=\"1268\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"c6d4\"></p><p data-vmark=\"221f\">据介绍，这款显示器的分辨率是 3440*1440，号称达到“准 4K”，覆盖 99% sRGB、95% DCI-P3 色域，ΔE＜2，满足日常使用需求。</p><p data-vmark=\"d153\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bee87124-a8b3-42cb-97ba-13ab6ed9f57e.png\" w=\"692\" h=\"1403\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"5591\"></p><p data-vmark=\"1220\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a842f68b-c282-4312-9561-d63d88440a9d.png\" w=\"696\" h=\"1513\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"c1b5\"></p><p data-vmark=\"a1e8\">同时，该显示器的最高刷新率可达 200Hz，支持 MPRT 和 OverDrive 响应加速，面板可视角度为 178°，静态对比度 4000:1，支持 HDR 400，采用内置音箱设计。</p><p data-vmark=\"e8b4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/debf7506-d65e-4448-9708-d5261d71ef0e.png\" w=\"700\" h=\"1707\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"9483\"></p><p data-vmark=\"d8cb\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5155562d-77b5-490b-860f-b44777eea06f.png\" w=\"690\" h=\"1478\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-vmark=\"dc0a\"></p><p data-vmark=\"a4c4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a80f66db-cb81-4678-bb14-63f08944068b.png\" w=\"686\" h=\"1208\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-vmark=\"b509\"></p><p data-vmark=\"2242\">此外，该显示器搭载 HDMI 2.1、DisplayPort 1.4 接口，支持搭配 VESA 壁挂支架使用。</p><p data-vmark=\"36dc\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/88b357ed-915f-4b79-bbb2-1a9316287149.png\" w=\"680\" h=\"881\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-vmark=\"2218\"></p><p data-vmark=\"9068\">IT之家附该产品详细参数如下：</p><p data-vmark=\"a819\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c442564c-916f-4d36-8cc3-0f9bdd111426.png\" w=\"694\" h=\"1035\" data-weibo=\"8\" class=\"nowebp no-alt-img\" data-vmark=\"ac70\"></p><p data-vmark=\"91c7\">目前该产品已在京东上架，暂未开售，定价 1219 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/haYWXuY\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hgYXhL1\" data-iosurl=\"https://u.jd.com/haYSF3s\" data-androidurl=\"https://u.jd.com/h6Y0HMV\" data-hosnexturl=\"https://u.jd.com/hGY0390\" data-hosurl=\"https://u.jd.com/hDYEwCO\" data-uwpurl=\"https://u.jd.com/hOYPiGn\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhaYXynb%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/h1YJl2A\" data-lpwxurl=\"https://u.jd.com/hDYShee\"   data-ncid=\"300338\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/592842/30/45/66704/6b0417aeF51620a62/0083320320ff2e6e.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">联合创新 E34R1 曲面显示器</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1219 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/045/208.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/208.htm"
+    },
+    {
+      "id": 8435,
+      "title": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\" 等产能全数售罄",
+      "summary": "IT之家 12 月 21 日消息，世界第三大晶圆制造商环球晶圆 (GlobalWafers) 董事长徐秀兰今天表示，市场对晶圆的需求强于预期，2027 年的 12 英寸、8 英寸、6 英寸等产能已全数售罄。 作为半导体制造的关键原材料，晶圆投片量在很大程度上影响着最终芯片的产出规模。提前售罄的晶圆产能意味着市场整体仍处于供小于求态势。8 英寸、6 英寸晶圆的良好行情也得益于核心 AI 芯片扩产引发的外溢效应。 徐秀兰提到，尽管人工智能产业近期遭遇一系列乱流，但下游客户的需求并",
+      "content": "<p data-vmark=\"12c3\">IT之家 12 月 21 日消息，世界第三大晶圆制造商环球晶圆 (GlobalWafers) 董事长徐秀兰今天表示，<strong>市场对晶圆的需求强于预期</strong>，2027 年的 12 英寸、8 英寸、6 英寸等产能已全数售罄。</p><p data-vmark=\"7e27\">作为半导体制造的关键原材料，晶圆投片量在很大程度上影响着最终芯片的产出规模。<strong>提前售罄的晶圆产能意味着市场整体仍处于供小于求态势</strong>。8 英寸、6 英寸晶圆的良好行情也得益于核心 AI 芯片扩产引发的外溢效应。</p><p data-vmark=\"65e3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/58755230-a8cb-44fb-a847-17b6d96c443b.jpg\" w=\"1440\" h=\"337\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"920f\"></p><p data-vmark=\"0bd9\">徐秀兰提到，尽管人工智能产业近期遭遇一系列乱流，但下游客户的需求并未受到影响；<strong>前一年底即提前售罄产能的情况相当罕见</strong>，需求最为旺盛的当属先进逻辑制程和内存领域；由于原材料和电价上涨，<strong>企业已调升产品 2027 年售价</strong>，预计 2027Q1 毛利率将实现回升。</p><p data-vmark=\"18dc\">环球晶圆今日在股东临时会上通过一项决议，将向美光发行 5 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 33.54 亿元人民币）</span>可转换债务。两家企业在今年 7 月<a href=\"https://www.ithome.com/0/974/743.htm\" target=\"_blank\">达成战略合作</a>，签署了时间长达 10 年的晶圆供应协议。</p>",
+      "link": "https://www.ithome.com/1/045/200.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/200.htm"
+    },
+    {
+      "id": 8436,
+      "title": "创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线",
+      "summary": "IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元（IT之家注：现汇率约合 1,001.4 亿元人民币），用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。此项投资规模巨大，月产能可达 16 万片晶圆，创下同类投资之最（按单一工艺标准计算的最大规模投资）。 报道称三星的战略意图在于，依托今年凭借第六代（HBM4）产品所重获的技术竞争优势，结合超大规模的产能，从而在下一代人工智能内存市场中占据领先地位。",
+      "content": "<p data-vmark=\"2e5a\">IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元<span class=\"exch-money-value\">（IT之家注：现汇率约合 1,001.4 亿元人民币）</span>，用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。此项投资规模巨大，月产能可达 16 万片晶圆，<strong>创下同类投资之最</strong>（按单一工艺标准计算的最大规模投资）。</p><p data-vmark=\"8992\">报道称三星的战略意图在于，依托今年凭借第六代（HBM4）产品所重获的技术竞争优势，结合超大规模的产能，从而在下一代人工智能内存市场中占据领先地位。</p><p data-vmark=\"c4a4\">业内人士 21 日透露，三星电子计划在其位于京畿道平泽市的 P4 和 P5 半导体工厂内，新建用于生产 10 纳米级第六代（1c）DRAM 的产线 —— 这是制造第七代 HBM 的核心基础组件。这两条产线合计月产能将达到 11 万至 12 万片晶圆。</p><p data-vmark=\"3dbb\">此外，三星还计划将平泽 P3 工厂内目前用于生产通用 DRAM 的部分产线进行改造，转而生产 1c DRAM，此举将额外增加 3 万 ~4 万片晶圆的月产能。第七代 HBM 的制造工艺是将多个 10 纳米级 1c DRAM 芯片垂直堆叠，并将其键合至基础裸片上。</p><p data-vmark=\"fd69\">16 万片晶圆（以 300 毫米晶圆计）的月产能，比今年作为旗舰产品的第六代 HBM 产能高出约 30%。这一产量规模相当于三星电子截至今年年底 DRAM 总月产能（75 万片晶圆）的 21%。</p><p data-vmark=\"0794\">尽管有猜测称，全球各大科技公司明年可能会放缓在人工智能基础设施方面的投资步伐，但三星仍选择大规模扩充产能，押注存储器需求将持续保持强劲。</p><p data-vmark=\"da88\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"8702\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/044/989.htm\">CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/045/196.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/196.htm"
+    },
+    {
+      "id": 8437,
+      "title": "消息称日本政府拟为先进芯片、模型“国家队”编列约 1.9 万亿日元 2027 财年支持预算",
+      "summary": "IT之家 12 月 21 日消息，日本媒体《读卖新闻》当地时间 19 日报道称，日本政府计划在其 2027 财年预算草案中为先进芯片制造商 Rapidus、先进模型开发商 Noetra 合计编列约 1.9 万亿日元（IT之家注：现汇率约合 787.8 亿元人民币）的支持预算。 图源：Pexels IT之家了解到，涉及 Rapidus 的预算包含 3 个部分，合计约 1.05 万亿日元：3,525 亿日元用于支持目标同财年量产的 2nm 工艺；通过日本信息处理推进机构对企业进行",
+      "content": "<p data-vmark=\"7042\">IT之家 12 月 21 日消息，日本媒体《读卖新闻》当地时间 19 日报道称，日本政府计划在其 2027 财年预算草案中<strong>为先进芯片制造商 Rapidus、先进模型开发商 Noetra 合计编列约 1.9 万亿日元</strong><span class=\"exch-money-value\">（IT之家注：现汇率约合 787.8 亿元人民币）</span><strong>的支持预算</strong>。</p><p data-vmark=\"fe4d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/73afd08a-47db-4e06-be3f-f3fb884fa5c9.jpg\" w=\"940\" h=\"627\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-vmark=\"303c\"></p><figcaption>图源：Pexels</figcaption><p data-vmark=\"822b\">IT之家了解到，<strong>涉及 Rapidus 的预算包含 3 个部分</strong>，<strong>合计约 1.05 万亿日元</strong>：3,525 亿日元用于支持目标同财年量产的 2nm 工艺；通过日本信息处理推进机构对企业进行 1,500 亿日元的财政投融资；另有 5,500 亿日元则属于临时融资担保，旨在确保 Rapidus 能获得私人资金支持。</p><p data-vmark=\"e45e\">此外，日本政府<strong>计划对 Noetra 采购 NVIDIA（英伟达）AI GPU 给予 8,577 亿日元支持</strong>。Noetra 是一个由超 40 家日本公司共同参与的合资企业，聚焦多模态基础模型开发。该企业近日发布了首批模型，包括 110B 稠密模型、226B-A20B MoE 模型，并推出了 AI 日语口语理解基准测试 MMAX-ja。</p><p data-vmark=\"dbc1\"><span class=\"referenceTitle\">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"f869\"><a href=\"https://www.yomiuri.co.jp/economy/20261219-GYT1T00120/\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://www.yomiuri.co.jp/economy/20261219-GYT1T00120/</span></a></p></li></ul>",
+      "link": "https://www.ithome.com/1/045/190.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/190.htm"
+    },
+    {
+      "id": 8438,
+      "title": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+      "summary": "IT之家 12 月 21 日消息，据易车今日报道，智己 LS9 获批 L4 级自动驾驶城区道路测试牌照。智己 LS9 于 12 月 17 日上市，包含四款车型，上市权益价区间 31.98-36.98 万元。新车搭载 Momenta 世界模型三激光。 IT之家查询获悉，全新智己 LS9 智驾硬件全系一致：1 颗 520 线前向激光雷达加 2 颗侧向补盲激光雷达，构成三激光感知方案；计算平台为英伟达 Thor 芯片，算力 700 TOPS；搭载 Momenta 世界模型驱动的 I",
+      "content": "<p data-vmark=\"a87c\">IT之家 12 月 21 日消息，据易车今日报道，智己 LS9 获批 L4 级自动驾驶城区道路测试牌照。智己 LS9 于 12 月 17 日上市，包含四款车型，上市权益价区间 31.98-36.98 万元。新车搭载 Momenta 世界模型三激光。</p><p data-vmark=\"aad2\">IT之家查询获悉，全新智己 LS9 智驾硬件全系一致：1 颗 520 线前向激光雷达加 2 颗侧向补盲激光雷达，构成三激光感知方案；计算平台为英伟达 Thor 芯片，算力 700 TOPS；搭载 Momenta 世界模型驱动的 IM AD Zeta，支持端到端全场景领航辅助。</p><p data-vmark=\"6882\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/40348bc4-6a8b-4b5c-9b55-ab456804d02e.png\" w=\"1440\" h=\"5480\" class=\"nowebp no-alt-img\" data-vmark=\"67cc\" data-weibo=\"0\"></p><p data-vmark=\"906e\">座舱方面，新车换装 30 英寸 6K 贯穿一体屏，预装 IM AIOS 4，搭载高通骁龙 8797 芯片，接入千问大模型赋能的 IM Claw 智能体，方向盘改回圆形并保留物理按键。该车长宽高为 5279mm/2000mm/1806mm，<strong>轴距 3160mm</strong>，搭载全新的半隐藏式门把手。</p><p data-vmark=\"7713\">动力方面，新车采用宁德时代与智己汽车联合打造的恒星超级增程系统，搭载 1.5T 增程器，并提供双电机和三电机两个版本。双电机版综合功率 390kW，零百加速 4.9 秒；三电机版对应 550kW、730N·m，零百 3.9 秒。</p><p data-vmark=\"d73a\">电池方面，新车搭载宁德时代骁遥增程电池包，<span>52kWh 版本对应 CLTC 纯电续航最高 320km、综合续航最高 1454km；66 度版本对应 402km 和 1508km</span><span>。</span></p>",
+      "link": "https://www.ithome.com/1/045/188.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/188.htm"
+    },
+    {
+      "id": 8439,
+      "title": "西风预告 RX 7900 XTX 显卡，类 AMD Radeon VII 极简外观设计",
+      "summary": "IT之家 12 月 21 日消息，显卡品牌西风 (ZEPHYR) 本月 19 日联合B站 UP 主 @显卡少女楹楹子 发布产品预告，展示了其即将发售的 RX 7900 XTX 显卡。 ▲ 图源：西风显卡official & 显卡少女楹楹子 可以看到该显卡采用 3 风扇模具，拥有致敬 Radeon VII 的简洁工业风格设计。 ▲ 图源：西风显卡official & 显卡少女楹楹子 其配备红色 \"R\" 角灯，侧面则有 \"ZEPHER\" 品牌徽标灯带。 ▲ 图源：西风显卡offi",
+      "content": "<p data-vmark=\"df2a\">IT之家 12 月 21 日消息，显卡品牌西风 (ZEPHYR) 本月 19 日联合B站 UP 主 @显卡少女楹楹子 发布产品预告，展示了其即将发售的 RX 7900 XTX 显卡。</p><p data-vmark=\"ed0d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/17b1e707-7500-48a4-b4f9-e847ffbb4f14.jpg\" w=\"1440\" h=\"810\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"d5f7\"></p><figcaption>▲ 图源：<span class=\"no-auto-spacing\">西风显卡official &amp; 显卡少女楹楹子</span></figcaption><p data-vmark=\"2f36\">可以看到该显卡采用 3 风扇模具，<strong>拥有致敬 Radeon VII 的简洁工业风格设计</strong>。</p><p data-vmark=\"3a88\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c6ee0128-b602-435a-b199-befb8b80d107.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"5e98\"></p><figcaption>▲ 图源：<span class=\"no-auto-spacing\">西风显卡official &amp; 显卡少女楹楹子</span></figcaption><p data-vmark=\"6331\">其配备红色 \"R\" 角灯，侧面则有 \"ZEPHER\" 品牌徽标灯带。</p><p data-vmark=\"dc1b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/30c261d4-69e4-4413-b5b6-216aa1065ff7.jpg\" w=\"1440\" h=\"810\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"b2d8\"></p><figcaption>▲ 图源：<span class=\"no-auto-spacing\">西风显卡official &amp; 显卡少女楹楹子</span></figcaption><p data-vmark=\"566e\">IT之家注意到，西风在 <a href=\"https://www.ithome.com/0/869/021.htm\" target=\"_blank\">2025 年 7 月的预热</a>中曾表示其风冷旗舰显卡原型设计采用压铸一体成形 + CNC 铣削工艺合金外壳，配备 102mm 双滚珠轴承环叶风扇。<strong>上述元素很可能已被用于近期亮相的这张 RX 7900 XTX</strong>。</p><p data-vmark=\"3942\" style=\"text-align: center;\"><iframe class=\"ithome_video bilibili\" src=\"https://player.bilibili.com/player.html?bvid=BV1EtUiz6EbU&amp;autoplay=0&amp;page=1\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\"> </iframe></p>",
+      "link": "https://www.ithome.com/1/045/175.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/175.htm"
+    },
+    {
+      "id": 8440,
+      "title": "iKKO 预热 MindOne II 方形小手机：补齐上代缺失的 5G 通信",
+      "summary": "IT之家 12 月 21 日消息，iKKO 官方昨日在 X 平台预热 MindOne II 方形小手机，该机相比上代机型将补齐 5G 通信功能，发布时间、定价暂未公布。 IT之家了解到，初代 iKKO Mind One AI 小手机发布于 2025 年，该机主打迷你外观，整合 AI 助手，还能安装全键盘保护壳，国内销售的均为 Pro 版机型，8GB 内存 + 256GB 存储定价 2899 元。 iKKO 目前并未表明二代机型的处理器型号，仅表示其搭载今年的“最新芯片”。从官",
+      "content": "<p data-vmark=\"76a6\">IT之家 12 月 21 日消息，iKKO 官方昨日在 X 平台预热 MindOne II 方形小手机，该机相比上代机型将补齐 5G 通信功能，发布时间、定价暂未公布。</p><p style=\"text-align: center;\" data-vmark=\"36aa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/133b9c66-ea99-4a81-92c5-2396c73876fb.png\" w=\"1440\" h=\"1800\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"884d\"></p><p data-vmark=\"4db1\">IT之家了解到，初代 iKKO Mind One AI 小手机发布于 2025 年，该机主打迷你外观，整合 AI 助手，还能安装全键盘保护壳，<a href=\"https://www.ithome.com/0/920/857.htm\" target=\"_blank\">国内销售的均为 Pro 版机型</a>，8GB 内存 + 256GB 存储定价 2899 元。</p><p data-vmark=\"233b\">iKKO 目前并未表明二代机型的处理器型号，仅表示其搭载今年的“最新芯片”。从官方发布的预热图片我们可以看到，该机的摄像头闪光灯旁边多出了一个黑色元器件，保留了翻转式摄像头设计。</p><p data-vmark=\"3f60\">此外，iKKO 将持续为一代机型提供支持，并为现有 MindOne 用户提供专属的新机升级方案。</p>",
+      "link": "https://www.ithome.com/1/045/168.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/168.htm"
+    },
+    {
+      "id": 8441,
+      "title": "华为鸿蒙智能手表小艺 Work 官宣上线：工作自动跑起来，支持任务实时推送",
+      "summary": "IT之家 12 月 21 日消息，华为终端云服务今日宣布，小艺 Work Beta 上线鸿蒙智能手表，支持抬腕工作任务自动跑起来、多设备任务同步、办公接力，任务状态也能实时推送。支持机型如下： HUAWEI WATCH 5 系列 HUAWEI WATCH 6 系列 HUAWEI WATCH Ultimate 2 非凡探索 据IT之家此前报道，今年 9 月，华为宣布小艺 Work 开启内测。该服务定位为面向日常办公、代码开发和创意创作的 AI 工作助理，支持鸿蒙手机、平板和电脑",
+      "content": "<p data-vmark=\"9701\">IT之家 12 月 21 日消息，华为终端云服务今日宣布，<strong>小艺 Work Beta 上线鸿蒙智能手表</strong>，支持抬腕工作任务自动跑起来、多设备任务同步、办公接力，任务状态也能实时推送。支持机型如下：</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"3986\">HUAWEI WATCH 5 系列</p></li><li><p data-vmark=\"9033\">HUAWEI WATCH 6 系列</p></li><li><p data-vmark=\"6abe\">HUAWEI WATCH Ultimate 2 非凡探索</p></li></ul></blockquote><p data-vmark=\"3618\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2084e6f-777e-41c2-bd21-b6a17ab7c43e.png\" w=\"690\" h=\"1227\" data-weibo=\"0\" data-vmark=\"6103\" class=\"no-alt-img\"></p><p data-vmark=\"fdbf\">据IT之家此前报道，<a target=\"_blank\" href=\"https://www.ithome.com/1/002/926.htm\">今年 9 月，华为宣布小艺 Work 开启内测</a>。该服务定位为面向日常办公、代码开发和创意创作的 AI 工作助理，支持鸿蒙手机、平板和电脑。该服务支持手机、平板与电脑跨端协同，用户可通过移动设备远程下发任务、查看进度并验收结果。</p><p data-vmark=\"a308\"><a target=\"_blank\" href=\"https://www.ithome.com/1/027/506.htm\">今年 11 月，小艺 AI 订阅服务正式上线</a>，支持多场景高阶 AI 能力，开通即享 50GB 起云空间。此前分散在“小艺 Work”等产品线中的付费能力，被整合进一套三级会员权益体系，用户可在小艺设置页面直接查看 AI 积分余额、消耗明细并完成订购。</p><p data-vmark=\"3c7a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/9/d3f70e88-276f-4542-bf11-eb2700e522c5.jpg\" w=\"1080\" h=\"1920\" data-vmark=\"24ce\" data-weibo=\"1\" class=\"no-alt-img\"></p><p data-vmark=\"55e8\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"a138\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/027/506.htm\">华为小艺 AI 会员正式上线：体验版赠送 200 积分、49 元起含 1000 积分，Work 订阅用户可 0 元升级</a>》</p></li><li><p data-vmark=\"57c7\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/002/926.htm\">华为小艺 Work 开启内测：鸿蒙手机、平板、电脑全打通，支持办公、代码、设计多种 AI 任务</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/045/102.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/102.htm"
+    },
+    {
+      "id": 8442,
+      "title": "IDC：2026 年第三季度全球智能眼镜出货 408.5 万台同比下滑 7.9%，中国市场同比降 22.4%",
+      "summary": "IT之家 12 月 21 日消息，国际数据公司（IDC）最新《全球智能眼镜市场季度跟踪报告》显示，2026 年第三季度，全球智能眼镜出货 408.5 万台，同比下滑 7.9%；中国市场出货 48.3 万台，同比下滑 22.4%。 IDC 认为，这轮下滑的本质是品类结构的加速调整：音频眼镜主力机型进入生命周期末期，头显继续收缩，而音频拍摄眼镜与 AR / ER 眼镜的增量尚不足以完全对冲其他品类的下滑。 IT之家获悉，与此同时，1000 元以下产品销量占比从 39.3% 降至 ",
+      "content": "<p data-vmark=\"760f\" style=\"text-align: left;\">IT之家 12 月 21 日消息，国际数据公司（IDC）最新《全球智能眼镜市场季度跟踪报告》显示，2026 年第三季度，全球智能眼镜出货 408.5 万台，<strong>同比下滑 7.9%</strong>；中国市场出货 48.3 万台，<strong>同比下滑 22.4%</strong>。</p><p data-vmark=\"8ef5\">IDC 认为，这轮下滑的本质是品类结构的加速调整：音频眼镜主力机型进入生命周期末期，头显继续收缩，而音频拍摄眼镜与 AR / ER 眼镜的增量尚不足以完全对冲其他品类的下滑。</p><p data-vmark=\"af9c\">IT之家获悉，与此同时，1000 元以下产品销量占比从 39.3% 降至 24.6%，3000 元以上产品占比从 13.0% 升至 25.7%，<strong>价格带重心明显上移</strong>。</p><p data-vmark=\"ab51\">IDC 最新数据显示，2026 年第三季度全球智能眼镜市场出货量达到 408.5 万台，同比下滑 7.9%。其中，轻量级智能眼镜出货（包含音频及音频眼镜、AR、ER）357.8 万台，头显出货 50.7 万台。</p><p style=\"text-align: center;\" data-vmark=\"45b5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cc0c6457-8262-4c26-91ed-711a44b6f87e.png?x-bce-process=image/format,f_auto\" w=\"982\" h=\"722\" data-vmark=\"9c3e\" data-weibo=\"0\" class=\"no-alt-img\"></p><p data-vmark=\"a46f\">2026 年三季度中国智能眼镜市场出货 48.3 万台，同比下滑 22.4%，其中轻量级眼镜（音频、音频拍摄眼镜与 AR&amp;ER 眼镜）出货 45.9 万台，头显（VR&amp;MR）出货 2.4 万台。</p><p style=\"text-align: center;\" data-vmark=\"a215\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/226353ec-5001-41e4-ba70-76a6eb941855.png?x-bce-process=image/format,f_auto\" w=\"916\" h=\"661\" data-weibo=\"1\" data-vmark=\"74f1\" class=\"no-alt-img\"></p><p data-vmark=\"214b\"><span class=\"referenceTitle \">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"06c3\"><a target=\"_blank\" href=\"https://mp.weixin.qq.com/s/ktSgefkbl8Qh2QpAtUaUUQ\">全球智能眼镜出货短期回调 7.9%，中国下滑 22.4%</a></p></li></ul>",
+      "link": "https://www.ithome.com/1/045/091.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/045/091.htm"
+    },
+    {
+      "id": 8443,
+      "title": "12000mAh电池7年耐用！OPPO A7 Ultra新品发布会",
+      "summary": "12月24日14:30，OPPO A7 Ultra新品发布会将正式开启。作为OPPO A系列首款Ultra机型，新品以超长续航和超强抗摔能力为核心卖点，官方称其为“新一代耐用传奇”。 OPPO A7 Ultra首发12000mAh冰川电池，刷新品牌手机电池容量纪录，搭载自研冰川电池聚能芯片，实现几乎不锁容，日常使用可达两天续航，低温环境下依然表现稳定。 此外，新机还采用抗摔结构设计，进一步提升整机耐用性。更多新品亮点及售价，敬请锁定发布会直播。",
+      "content": "<p>12月24日14:30，OPPO A7 Ultra新品发布会将正式开启。作为OPPO A系列首款Ultra机型，新品以超长续航和超强抗摔能力为核心卖点，官方称其为“新一代耐用传奇”。</p><p>OPPO A7 Ultra首发12000mAh冰川电池，刷新品牌手机电池容量纪录，搭载自研冰川电池聚能芯片，实现几乎不锁容，日常使用可达两天续航，低温环境下依然表现稳定。</p><p>此外，新机还采用抗摔结构设计，进一步提升整机耐用性。更多新品亮点及售价，敬请锁定发布会直播。</p>",
+      "link": "https://news.mydrivers.com/1/1174/1174800.htm",
+      "source": "快科技 / 驱动之家",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "硬件",
+        "资讯"
+      ],
+      "guid": "https://news.mydrivers.com/1/1174/1174800.htm"
+    },
+    {
+      "id": 8444,
+      "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
+      "summary": "Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 386, with setup taking 12 hours in 86Box.",
+      "content": "<article>\n                                <p>Retro Windows tinkerer Bob Pony got Windows XP Professional SP3 to install and boot on a 386 processor, first released in 1985 as the generation before the 486, with custom <a href=\"https://github.com/TheBobPony/WINNT386\">open-source patches</a> called WINNT386. The run happened in 86Box, an emulator that recreates old PC hardware, on a 40 MHz 386DX with 64MB of RAM. He said the setup took 12 hours to reach the desktop but, once installed, XP’s System Properties window confirmed the chip as a “386 processor” at the right speed, which caused him some surprise as the OS was never meant to run on it.<br /><br />The extremely modest hardware helps explain the long install process, as Windows XP’s own floor at launch was a 233 MHz Pentium-class chip with 64MB of RAM and 1.5GB of storage, two CPU generations past <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/intel-386-at-40\">Intel’s first 32-bit PC chip</a>. That’s a 16-year gap between the 386 and Windows XP launches, and Windows NT, from which the XP line derives, dropped 386 support long before XP; NT 3.51 was the last version that would run on it.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2134237684075733337\"><p lang=\"en\" dir=\"ltr\">You might've seen Windows XP on a 486...But, have you seen...Windows XP on a 386 processor?! 🤯It took 12 hours to install and get to the desktop. 💀Also, it's quite surprising that Windows XP still has code to DETECT a 386 processor!! 👀 https://t.co/AH2RhUpRJV<a href=\"https://twitter.com/cantworkitout/status/2134237684075733337\">December 19, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>From NT 4.0 onward, Setup refuses to even start on a 386, and the kernel — the core of the operating system — will halt on boot with the UNSUPPORTED_PROCESSOR error. This makes sense, as the 486 added some instructions that Windows relies on, and the Pentium added one more.</p><p>The patches get past the limitations by editing a copy of the Windows installation CD, changing the Setup files as well as the kernel; the user must supply the CD image. These edits remove the CPU checks that would normally stop the Setup and the kernel. They also <a href=\"https://www.tomshardware.com/video-games/retro-gaming/tiny386-emulator-turns-an-esp-s3-microcontroller-into-a-full-i386-pc-tiny-virtual-machine-can-boot-windows-95-and-linux\">fill in the missing instructions in software</a>: when the 386 hits one it doesn’t support, it raises an “invalid opcode” fault. A small handler that’s added to the kernel can catch that fault and handle the instruction’s work, instead.</p><p>The patches also have to account for the math coprocessor, the floating point unit or FPU, which handles math on non-whole numbers. Many 386 PCs shipped without the optional 387 chip, and Windows 2000 and later will crash at the first FP instruction without it. Bob Pony says he verified his emulator against a real FPU on more than 700,000 test cases, and always got identical results.</p><p>The patches actually go even further, working around a missing memory-protection feature. On a 386, the kernel can write straight through pages that are marked read-only, so two kernel hooks were created to make Windows behave as if it were on a 486.</p><p>The patches also work on more than just XP, as they cover NT 4.0 and 2000, as well. A day after the initial post, support for Windows Server 2003 R2 and a 2004 pre-release build of Longhorn, the project that became Windows Vista, was added. For the record, Longhorn’s first log-in took about half an hour.</p><div ><table><caption>Windows versions the WINNT386 patches run on a 386DX-40</caption><thead><tr><th class=\"firstcol \" ><p>Windows version</p></th><th  ><p>RAM tested</p></th><th  ><p>Runs without a 387</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>NT 4.0 Workstation SP6</p></td><td  ><p>32MB</p></td><td  ><p>Yes</p></td></tr><tr><td class=\"firstcol \" ><p>2000 Professional SP4</p></td><td  ><p>64MB</p></td><td  ><p>Yes</p></td></tr><tr><td class=\"firstcol \" ><p>XP Professional SP3</p></td><td  ><p>64MB</p></td><td  ><p>Yes</p></td></tr><tr><td class=\"firstcol \" ><p>Server 2003 R2 SP2</p></td><td  ><p>64MB</p></td><td  ><p>Not tested</p></td></tr><tr><td class=\"firstcol \" ><p>Longhorn build 5001 (pre-release)</p></td><td  ><p>64MB</p></td><td  ><p>Not tested</p></td></tr></tbody></table></div><p>As to why Windows XP discovers the processor correctly — Longhorn sees it as “80386-D1” — the developer’s guess is that it’s leftover from earlier NT 4.0 development. Microsoft brought the Windows 95 interface over to the NT line at that time, but this is only a theory. One commenter suggested it was carried over from Windows 2000 and, in turn, the earlier NT versions.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/Jp8SZLC9FQrBvdUhMEaUdn-1920-80.png\" alt=\"Windows XP System Properties window listing a 386 processor at 40 MHz with 64MB of RAM, over the Bliss wallpaper.\" /><figcaption><small role=\"credit\">Bob Pony/GitHub</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/YsvVD6CLvBBo447E57BM5A-1920-80.png\" alt=\"System Properties in Windows Longhorn build 5001 listing an 80386-D1 processor at 40 MHz with 64MB of RAM.\" /><figcaption><small role=\"credit\">Bob Pony/GitHub</small></figcaption></figure></figure><p>As for the 486, XP SP3 has run on it since May 2024, after <a href=\"https://www.tomshardware.com/software/windows/enthusiast-gets-windows-xp-running-on-an-i486\">German modder Dietmar got there</a> by replacing the opcodes the chip couldn’t run in a patched German XP ISO on archive.org. Bob Pony was involved in spreading that project at the time. More recently, on Dec. 17, just two days before the 386 post, he posted Windows 7 running on a 486 in 86Box with no ACPI, the power-management standard normally required, with the help of the Win7on486 patcher. This needs at least a 100 MHz Intel DX4 to get the logon screen working, while Setup needs 256MB of RAM in practice.</p><p>So far, the 386 patches have only been tested in 86Box, and on two emulated 386 motherboards, so real hardware has not been tested. Even if it does work, it’s very slow, taking multiple minutes to boot XP or Windows 2000. Even then, 64MB of RAM is recommended — with heavy paging still present — and that’s the most a lot of 386 boards can take. Linux, the typical go-to for hardware revival, <a href=\"https://www.tomshardware.com/news/linux-removes-486-cpu-support\">dropped the 386 in 2012</a>, and Linux 7.1, from June, <a href=\"https://www.tomshardware.com/software/linux/sega-dreamcast-driver-fixes-appear-in-linux-7-2-rc3-fabled-console-remains-in-favor-while-iconic-computing-architectures-like-i486-fall-by-the-wayside\">dropped the 486 from its kernel builds</a>.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "WwY4xFd8PcvdQbDoCx9Nu8"
+    },
+    {
+      "id": 8445,
+      "title": "AMD Board Partners Reportedly Delay Radeon RX 9000 Price Increase to January",
+      "summary": "GPU price increases are becoming so frequent nowadays that it's hard to keep track. However, this latest one is a bit different, since AMD Radeon cards will apparently get a short break from price hikes in December, only to get hit even har",
+      "content": "GPU price increases are becoming so frequent nowadays that it's hard to keep track. However, this latest one is a bit different, since AMD Radeon cards will apparently get a short break from price hikes in December, only to get hit even harder in January. According to Chinese supply chain outlet ChannelGate, AMD's board partners have decided not to raise Radeon RX 9000 series prices in December. The report states that the price increase has been pushed to January instead. <br />\r\n<br />\r\nApparently, the partners made that call based on their own pricing strategy and also on where NVIDIA's cards are currently priced. They are focusing on clearing existing inventory and keeping up with dealer demand. That does not mean the planned price hike has just disappeared. ChannelGate expects the January price hike to be an even larger one. We have recently relayed another ChannelGate report that AMD is planning <a href=\"https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027\" target=\"_blank\">another Radeon price increase</a> in early 2027, and partners have already been notified. That one is directly from AMD to board partners, and its mostly about memory. The recent report covers the plans of board partners through December and January.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/do9uEWUKELI2dj6j.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/do9uEWUKELI2dj6j_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/z35gc3FkxfCfVmEA.jpg\" target=\"_blank\" data-width=\"1864\" data-height=\"844\" ><img src=\"https://tpucdn.com/img/z35gc3FkxfCfVmEA_thm.jpg\" width=\"287\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355994/amd-board-partners-reportedly-delay-radeon-rx-9000-price-increase-to-january\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355994/amd-board-partners-reportedly-delay-radeon-rx-9000-price-increase-to-january",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "8249804a62846ea591760dcfb4b4aea5"
+    },
+    {
+      "id": 8446,
+      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+      "summary": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license. O",
+      "content": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft <a href=\"https://www.stacksocial.com/sales/microsoft-windows-11-pro-10?utm_source=techpowerup&amp;utm_content=PS-22054&amp;utm_medium=Referral&amp;utm_campaign=microsoft-windows-11-pro-2026-12-09&amp;utm_term=SALE-329410&amp;aid=a-zpm4h3er\" target=\"_blank\">Windows 11 Pro lifetime license</a>. One payment of $9.97 (reg. $199) puts the full Pro edition on your new machine. Windows 11 Pro goes on the new drive like any Windows install, and once you enter the code, the PC is ready for GPU drivers and your game library. DirectX 12 Ultimate support is included for current games. Snap layouts tile open windows across the screen, so a guide, a chat app, and a game can share one wide monitor.<br />\r\n<br />\r\nPro also includes tools a Home license doesn't. Hyper-V runs virtual machines, so you can try Linux without repartitioning the game drive. <a href=\"https://www.stacksocial.com/sales/microsoft-windows-11-pro-10?utm_source=techpowerup&amp;utm_content=PS-22054&amp;utm_medium=Referral&amp;utm_campaign=microsoft-windows-11-pro-2026-12-09&amp;utm_term=SALE-329410&amp;aid=a-zpm4h3er\" target=\"_blank\">Windows Sandbox opens a disposable desktop</a> for testing a mod installer or an unfamiliar download, and closing it wipes everything inside. BitLocker encrypts the drive, and biometric sign-in works with TPM 2.0. Copilot in the taskbar can change quick settings, search for files, and draft text when you ask.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/KMGT3dU7395tPhAW.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"800\" ><img src=\"https://tpucdn.com/img/KMGT3dU7395tPhAW_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "26684fe60c1987cacdf35b0e892691ae"
+    },
+    {
+      "id": 8447,
+      "title": "Keychron Warns of Tampered Downloads From Its Official Launcher",
+      "summary": "Keyboard maker Keychron says that between December 5 and 9 (UTC +8), some downloads of its tools, Keychron Assist and QMK Toolbox, from its official Keychron Launcher links \"may not have been genuine.\" Anyone who grabbed these tools from Ke",
+      "content": "Keyboard maker Keychron says that between December 5 and 9 (UTC +8), some downloads of its tools, Keychron Assist and QMK Toolbox, from its official Keychron Launcher links &quot;may not have been genuine.&quot; Anyone who grabbed these tools from Keychron's official launcher in early December may want to check what they actually installed. This warning came from a <a rel=\"nofollow\" href=\"https://www.reddit.com/r/Keychron/s/PpuKr8ymvi\" target=\"_blank\">Keychron Support account on Reddit</a>, in a reply to a user whose download got flagged as malware. Apparently, Google Chrome tried to stop that download; the user let it through anyway, and then Bitdefender jumped in and blocked it. Keychron has shared the SHA-256 hashes of the fake files so people can check their downloads.<br />\r\n<br />\r\nThe tampered installers may have dropped an unknown executable called twake.exe. This is the same file that was being downloaded to PCs through <a href=\"https://www.techpowerup.com/355517/g-skill-website-hacked-rgb-software-download-links-pointed-to-malware\" target=\"_blank\">G.Skill's hacked website</a> recently. It's not clear whether these attacks were connected, but their nature seems to be similar on the surface. If you have downloaded the tampered file, the fix is a full cleanup. You should remove the app along with its installer and any leftover files, then run a malware scan. Keychron says fresh downloads from its launcher and website are genuine again, so reinstalling from there should be safe now.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/ED7clWtSiHl6DCar.jpg\" target=\"_blank\" data-width=\"1440\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/ED7clWtSiHl6DCar_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/x4E3vqkrtEDUzDEg.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"675\" ><img src=\"https://tpucdn.com/img/x4E3vqkrtEDUzDEg_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355993/keychron-warns-of-tampered-downloads-from-its-official-launcher",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "cb7f7010424cf28d1aab60e775222e46"
+    },
+    {
+      "id": 8450,
+      "title": "Downgrade crisis: How AI makes your laptops worse",
+      "summary": "We are in crisis! With memory prices still sky-high, laptop manufacturers are faced by a hard choice: Increase the price, or downgrade the hardware in other ways to keep the prices low. The ThinkBook 14 G10 IWC is an example how both method",
+      "content": "We are in crisis! With memory prices still sky-high, laptop manufacturers are faced by a hard choice: Increase the price, or downgrade the hardware in other ways to keep the prices low. The ThinkBook 14 G10 IWC is an example how both methods are applied.",
+      "link": "https://www.notebookcheck.net/Downgrade-crisis-How-AI-makes-your-laptops-worse.1485144.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Downgrade-crisis-How-AI-makes-your-laptops-worse.1485144.0.html"
+    },
+    {
+      "id": 8451,
+      "title": "Card-sized Android phone debuts with 5G connectivity, flip-up camera, and \"latest chipset\"",
+      "summary": "iKKO has officially teased the MindOne II smartphone, set to be a proper successor to the last-gen model that came with a 4.02-inch AMOLED display. The company is teasing that the next-gen card-sized phone will come with 5G connectivity and",
+      "content": "iKKO has officially teased the MindOne II smartphone, set to be a proper successor to the last-gen model that came with a 4.02-inch AMOLED display. The company is teasing that the next-gen card-sized phone will come with 5G connectivity and be powered by the \"latest chipset.\"",
+      "link": "https://www.notebookcheck.net/Card-sized-Android-phone-debuts-with-5G-connectivity-flip-up-camera-and-latest-chipset.1485086.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Card-sized-Android-phone-debuts-with-5G-connectivity-flip-up-camera-and-latest-chipset.1485086.0.html"
+    },
+    {
+      "id": 8452,
+      "title": "Google Pixel 10 goes Google-free with Android 17-based iodéOS 8",
+      "summary": "The Google Pixel 10 remains a capable smartphone with a Tensor G5 processor, 12 GB of RAM and a 120 Hz OLED display. French company iodé now offers professionally refurbished units that undergo more than 40 quality checks and come with a 12",
+      "content": "The Google Pixel 10 remains a capable smartphone with a Tensor G5 processor, 12 GB of RAM and a 120 Hz OLED display. French company iodé now offers professionally refurbished units that undergo more than 40 quality checks and come with a 12-month warranty. Starting at €613 (approximately $656), the smartphone runs privacy-focused, Android 17-based iodéOS 8.",
+      "link": "https://www.notebookcheck.net/Google-Pixel-10-goes-Google-free-with-Android-17-based-iodeOS-8.1485008.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Google-Pixel-10-goes-Google-free-with-Android-17-based-iodeOS-8.1485008.0.html"
+    },
+    {
+      "id": 8453,
+      "title": "Korean brand announces ultra-lightweight 16-inch OLED laptop with up to 26 hours of battery life",
+      "summary": "LG has announced two new gram Pro laptops with 14-inch and 16-inch OLED displays and Intel Panther Lake processors. The 16-inch model weighs just 990 g (2.18 lb) and offers up to 26 hours of battery life.",
+      "content": "LG has announced two new gram Pro laptops with 14-inch and 16-inch OLED displays and Intel Panther Lake processors. The 16-inch model weighs just 990 g (2.18 lb) and offers up to 26 hours of battery life.",
+      "link": "https://www.notebookcheck.net/Korean-brand-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Korean-brand-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html"
+    },
+    {
+      "id": 8454,
+      "title": "AData launches Chainsaw Man edition of 7,400 MB/s PS5-compatible SSD",
+      "summary": "AData has launched its Legend 900 Pro Chainsaw Man Edition Reze SSD in Japan. The 1 TB PCIe 4.0 drive offers read speeds of up to 7,400 MB/s and is joined by two character-themed USB flash drives, with more PC hardware in the pipeline.",
+      "content": "AData has launched its Legend 900 Pro Chainsaw Man Edition Reze SSD in Japan. The 1 TB PCIe 4.0 drive offers read speeds of up to 7,400 MB/s and is joined by two character-themed USB flash drives, with more PC hardware in the pipeline.",
+      "link": "https://www.notebookcheck.net/AData-launches-Chainsaw-Man-edition-of-7-400-MB-s-PS5-compatible-SSD.1484068.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AData-launches-Chainsaw-Man-edition-of-7-400-MB-s-PS5-compatible-SSD.1484068.0.html"
+    },
+    {
+      "id": 8455,
+      "title": "Lenovo launches new AI desktop with Ryzen 5 and DDR4 RAM for under $450",
+      "summary": "Lenovo has unveiled a new AI desktop in China powered by AMD's nearly eight-year-old Ryzen 5 3500U. The Baiying AI Host D50 packs 16 GB of DDR4 RAM and comes preloaded with Lenovo's Baiying Claw AI agent platform to help automate everyday o",
+      "content": "Lenovo has unveiled a new AI desktop in China powered by AMD's nearly eight-year-old Ryzen 5 3500U. The Baiying AI Host D50 packs 16 GB of DDR4 RAM and comes preloaded with Lenovo's Baiying Claw AI agent platform to help automate everyday office tasks.",
+      "link": "https://www.notebookcheck.net/Lenovo-launches-new-AI-desktop-with-Ryzen-5-and-DDR4-RAM-for-under-450.1484549.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lenovo-launches-new-AI-desktop-with-Ryzen-5-and-DDR4-RAM-for-under-450.1484549.0.html"
+    },
+    {
+      "id": 8456,
+      "title": "Durable 6.1-inch Android smartphone arrives with 8-core CPU, microSD support, and 8 GB RAM",
+      "summary": "Crosscall has introduced the Core X7 rugged smartphone featuring IP68/IP69K rating, drop resistance and dual USB ports. The smartphone is already available for purchase, and it's priced at quite a premium.",
+      "content": "Crosscall has introduced the Core X7 rugged smartphone featuring IP68/IP69K rating, drop resistance and dual USB ports. The smartphone is already available for purchase, and it's priced at quite a premium.",
+      "link": "https://www.notebookcheck.net/Durable-6-1-inch-Android-smartphone-arrives-with-8-core-CPU-microSD-support-and-8-GB-RAM.1483871.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Durable-6-1-inch-Android-smartphone-arrives-with-8-core-CPU-microSD-support-and-8-GB-RAM.1483871.0.html"
+    },
+    {
+      "id": 8457,
+      "title": "RTX 5090 gaming laptop with 32GB DDR5 RAM scores $500 discount for a limited time",
+      "summary": "Deal | The Acer Predator Helios 18 AI gaming laptop is currently listed for $4,499.99 on B&H after a $500 discount. It comes equipped with Nvidia's RTX 5090 GPU, paired with Intel's Core Ultra 9 290HX Plus processor.",
+      "content": "Deal | The Acer Predator Helios 18 AI gaming laptop is currently listed for $4,499.99 on B&H after a $500 discount. It comes equipped with Nvidia's RTX 5090 GPU, paired with Intel's Core Ultra 9 290HX Plus processor.",
+      "link": "https://www.notebookcheck.net/RTX-5090-gaming-laptop-with-32GB-DDR5-RAM-scores-500-discount-for-a-limited-time.1481937.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/RTX-5090-gaming-laptop-with-32GB-DDR5-RAM-scores-500-discount-for-a-limited-time.1481937.0.html"
+    },
     {
       "id": 8302,
       "title": "亚马逊被曝拟投建12座小型核反应堆 中美英谁先为核电新技术买单？",
@@ -1212,6 +1801,122 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Cyberattacks-are-becoming-more-common-What-you-can-do.1484248.0.html"
+    },
+    {
+      "id": 8423,
+      "title": "任天堂获神经网络无损压缩专利 或缩小Switch2游戏体积",
+      "summary": "任天堂获得了一项利用小型神经网络进行文件无损压缩的专利。这项技术可以逐字节还原原文件，若能在实际产品中有效压缩游戏数据，或可缩小Switch 2游戏体积。任天堂尚未确认会在Switch 2上采用这一方案。 阅读全文",
+      "content": "<p>任天堂获得了一项利用小型神经网络进行文件无损压缩的专利。这项技术可以逐字节还原原文件，若能在实际产品中有效压缩游戏数据，或可缩小Switch 2游戏体积。任天堂尚未确认会在Switch 2上采用这一方案。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1591736.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1591736.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1591736.htm"
+    },
+    {
+      "id": 8424,
+      "title": "美国参议院一致通过新一轮芯片出口管制法案",
+      "summary": "在英伟达首席执行官黄仁勋的丑闻使中国获取先进人工智能芯片的问题再度受到关注之际，美国参议院12月20日一致通过了新增的出口管制措施。 阅读全文",
+      "content": "<p>在英伟达首席执行官黄仁勋的丑闻使中国获取先进人工智能芯片的问题再度受到关注之际，美国参议院12月20日一致通过了新增的出口管制措施。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591710.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1591710.htm"
+    },
+    {
+      "id": 8448,
+      "title": "Report: NVIDIA Wants to Rent Its GPUs Overseas Instead of Selling Them",
+      "summary": "NVIDIA is reportedly considering changing its approach to how it lets overseas cloud providers access its GPUs. Bloomberg reports, citing people familiar with the talks, that NVIDIA has started pitching revenue-sharing terms to cloud provid",
+      "content": "NVIDIA is reportedly considering changing its approach to how it lets overseas cloud providers access its GPUs. <a rel=\"nofollow\" href=\"https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers\" target=\"_blank\">Bloomberg reports</a>, citing people familiar with the talks, that NVIDIA has started pitching revenue-sharing terms to cloud providers outside the US. Under these terms, NVIDIA would keep ownership of the servers instead of selling them. In turn, NVIDIA apparently wants the first $5 of every hour its data center GPUs spend rented out overseas. That $5 is NVIDIA's cut of whatever the provider charges its own customers. The provider keeps the next $3, up to about $8 per GPU-hour. Above that, NVIDIA swoops in again and splits the revenue between the two parties, though the ratio isn't known. <br />\r\n<br />\r\nThis new framework is in line with the plan CEO Jensen Huang laid out on December 10. In his prepared remarks for a closed-door House Intelligence Committee hearing, Huang said NVIDIA would supply complete systems to regional cloud providers and own them for their entire useful life, starting with Vera Rubin. &quot;A cloud provider cannot resell systems it does not own,&quot; he wrote. NVIDIA reportedly wants multi-year commitments for Vera Rubin systems under these terms, though Bloomberg notes the details could still change.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/IeH3d9AdACcmmHXN.jpg\" target=\"_blank\" data-width=\"1070\" data-height=\"601\" ><img src=\"https://tpucdn.com/img/IeH3d9AdACcmmHXN_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/o17z90xU46vXdZnI.jpg\" target=\"_blank\" data-width=\"1616\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/o17z90xU46vXdZnI_thm.jpg\" width=\"219\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/355991/report-nvidia-wants-to-rent-its-gpus-overseas-instead-of-selling-them\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/355991/report-nvidia-wants-to-rent-its-gpus-overseas-instead-of-selling-them",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "c012201c3d5c0de770be9c8b53693153"
+    },
+    {
+      "id": 8449,
+      "title": "Intel Nova Lake Reportedly Loses Arrow Lake's SoC Clock Tuning",
+      "summary": "We have some more information about Intel's upcoming Nova Lake-S desktop CPUs, courtesy of reliable Intel leaker Jaykihn. Turns out, Nova Lake tuning could be slightly more limited than on the outgoing Arrow Lake CPUs, at least where base c",
+      "content": "We have some more information about Intel's upcoming Nova Lake-S desktop CPUs, courtesy of reliable Intel leaker Jaykihn. Turns out, Nova Lake tuning could be slightly more limited than on the outgoing Arrow Lake CPUs, at least where base clocks are concerned. <a rel=\"nofollow\" href=\"https://x.com/jaykihn0/status/2134431143080681653\" target=\"_blank\">Jaykihn says on X</a> that internal BCLK overclocking is locked on the upcoming Core Ultra Series 4 (Nova Lake-S) processors, and an external clock generator (eCLK) will only reach the <a href=\"https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache\" target=\"_blank\">compute tile</a>. That still includes both core types as well as the ring bus and L3 cache. However, everything else will apparently stay tied to the reference clock. That includes the NPU, the iGPU, the low-power E-cores, and the remaining fabrics. <br />\r\n<br />\r\nJaykihn also adds that the compute tile keeps BCLK-adaptive voltage support for its cores and ring. When compared to Arrow Lake, that's still a bit of a downgrade, as it tightens up the controls a bit. Arrow Lake runs separate base clocks for its CPU and SoC tiles. <a rel=\"nofollow\" href=\"https://x.com/unikoshardware/status/2134589517911011601\" target=\"_blank\">UNIKO's Hardware</a> points out that some B860 boards (which don't support traditional CPU overclocking) carry an external clock generator that can raise the SoC tile's clock to overclock the NGU and D2D fabrics. Jaykihn's post is about reference clocks, though, and says nothing about fabric ratios, so those might still be tunable on Nova Lake. As a <a href=\"https://www.techpowerup.com/346111/intel-900-series-desktop-motherboard-chipset-specs-leak\" target=\"_blank\">reminder</a>, Z970 boards only get multiplier overclocking, so anyone who wants eCLK tuning should probably consider a Z990.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/YDWhrve8XineqU8Q.jpg\" target=\"_blank\" data-width=\"1307\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/YDWhrve8XineqU8Q_thm.jpg\" width=\"177\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/6sUZVLRi6021Y3QX.jpg\" target=\"_blank\" data-width=\"2086\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/6sUZVLRi6021Y3QX_thm.jpg\" width=\"282\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/355989/intel-nova-lake-reportedly-loses-arrow-lakes-soc-clock-tuning",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "471440142c83e6ba9fea31c81b3aa75f"
+    },
+    {
+      "id": 8458,
+      "title": "Large-screen Android 17 tablet announced with 2.2K display, 12,000 mAh battery and 8-core processor",
+      "summary": "Blackview has unveiled the Mega 10, a 13.2-inch tablet with a 2.2K 90 Hz display and up to 12 GB of RAM. It runs Android 17 and comes with a keyboard case, wireless mouse and stylus.",
+      "content": "Blackview has unveiled the Mega 10, a 13.2-inch tablet with a 2.2K 90 Hz display and up to 12 GB of RAM. It runs Android 17 and comes with a keyboard case, wireless mouse and stylus.",
+      "link": "https://www.notebookcheck.net/Large-screen-Android-17-tablet-announced-with-2-2K-display-12-000-mAh-battery-and-8-core-processor.1484266.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Large-screen-Android-17-tablet-announced-with-2-2K-display-12-000-mAh-battery-and-8-core-processor.1484266.0.html"
+    },
+    {
+      "id": 8459,
+      "title": "The Asus ProArt GR1X is one of the fastest mini PCs",
+      "summary": "The compact Asus ProArt GR1X features Nvidia’s RTX Spark N1X and up to 128 GB of RAM. This mini PC delivers strong performance beyond AI workloads as well.",
+      "content": "The compact Asus ProArt GR1X features Nvidia’s RTX Spark N1X and up to 128 GB of RAM. This mini PC delivers strong performance beyond AI workloads as well.",
+      "link": "https://www.notebookcheck.net/The-Asus-ProArt-GR1X-is-one-of-the-fastest-mini-PCs.1484648.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/The-Asus-ProArt-GR1X-is-one-of-the-fastest-mini-PCs.1484648.0.html"
+    },
+    {
+      "id": 8460,
+      "title": "The Galaxy Book6 Pro 14 with Core Ultra X is Samsung’s best slim laptop",
+      "summary": "Samsung’s slim 14-inch Galaxy Book6 Pro 14 impressed in our review with its fast Intel Core Ultra X processor and excellent OLED display. The only concern is PWM flicker.",
+      "content": "Samsung’s slim 14-inch Galaxy Book6 Pro 14 impressed in our review with its fast Intel Core Ultra X processor and excellent OLED display. The only concern is PWM flicker.",
+      "link": "https://www.notebookcheck.net/The-Galaxy-Book6-Pro-14-with-Core-Ultra-X-is-Samsung-s-best-slim-laptop.1484647.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/The-Galaxy-Book6-Pro-14-with-Core-Ultra-X-is-Samsung-s-best-slim-laptop.1484647.0.html"
+    },
+    {
+      "id": 8461,
+      "title": "RTX 5060 gaming laptop from MSI with 240 Hz display gets a massive 48% discount",
+      "summary": "Deal | The MSI Crosshair A16 HX offers a particularly compelling combination of gaming performance, display quality and upgradability at its discounted price.",
+      "content": "Deal | The MSI Crosshair A16 HX offers a particularly compelling combination of gaming performance, display quality and upgradability at its discounted price.",
+      "link": "https://www.notebookcheck.net/RTX-5060-gaming-laptop-from-MSI-with-240-Hz-display-gets-a-massive-48-discount.1484629.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-20",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/RTX-5060-gaming-laptop-from-MSI-with-240-Hz-display-gets-a-massive-48-discount.1484629.0.html"
     },
     {
       "id": 8270,
