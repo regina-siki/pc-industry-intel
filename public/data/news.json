@@ -1,7 +1,629 @@
 {
-  "updatedAt": "2026-12-24",
-  "total": 8830,
+  "updatedAt": "2026-12-25",
+  "total": 8881,
   "list": [
+    {
+      "id": 8831,
+      "title": "日本首例：东京昭岛居民起诉GLP 要求停建数据中心与物流综合体",
+      "summary": "据路透社报道，日本东京昭岛郊区的居民在周五起诉了开发商GLP，要求停止建设一个数据中心和物流综合体，原因是该项目将威胁他们的福祉。原告律师表示，这是日本首起直接针对数据中心开发商提起的诉讼。 阅读全文",
+      "content": "<p>据路透社报道，<strong>日本东京昭岛郊区的居民在周五起诉了开发商GLP，要求停止建设一个数据中心和物流综合体，原因是该项目将威胁他们的福祉</strong>。原告律师表示，这是日本首起直接针对数据中心开发商提起的诉讼。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592648.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592648.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592648.htm"
+    },
+    {
+      "id": 8832,
+      "title": "AI需求“挤爆”台积电 整体产能利用率飙至97%",
+      "summary": "据外媒报道，AI数据中心的激进扩张正在将全球代工龙头台积电（TSMC）推向产能极限。最新行业估算显示，台积电整体产能利用率已攀升至97%，先进制程产线几乎没有任何“喘息空间”，2nm、3nm和5nm持续处于供不应求的状态，晚下单基本没有排产的希望。 阅读全文",
+      "content": "<p>据外媒报道，AI数据中心的激进扩张正在将全球代工龙头台积电（TSMC）推向产能极限。最新行业估算显示，台积电整体产能利用率已攀升至97%，先进制程产线几乎没有任何“喘息空间”，2nm、3nm和5nm持续处于供不应求的状态，晚下单基本没有排产的希望。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592638.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592638.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592638.htm"
+    },
+    {
+      "id": 8833,
+      "title": "电脑还在涨 厂商仓库却越堆越满 三大PC品牌库存超6400亿",
+      "summary": "今年内存及其他关键零部件持续涨价，为避免后续采购成本进一步上涨，同时确保生产所需的零部件供应，PC品牌厂商纷纷提前备货。然而，零部件涨价也推高了电脑售价，抑制了消费者的换机需求，厂商一边增加备货，一边面临销售压力，库存周转速度随之放缓。 阅读全文",
+      "content": "<p>今年内存及其他关键零部件持续涨价，为避免后续采购成本进一步上涨，同时确保生产所需的零部件供应，PC品牌厂商纷纷提前备货。然而，零部件涨价也推高了电脑售价，抑制了消费者的换机需求，厂商一边增加备货，一边面临销售压力，库存周转速度随之放缓。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592636.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592636.htm"
+    },
+    {
+      "id": 8834,
+      "title": "网传华为22岁女员工遭职场霸凌，跳楼坠亡",
+      "summary": "12月25日，“华为财经”话题登上微博热搜，引发广泛关注。引发讨论的是一则华为财经女员工坠亡、并疑与试用期职场遭遇霸凌的信息。 阅读全文",
+      "content": "<p><strong>12月25日</strong>，“华为财经”话题登上微博热搜，引发广泛关注。引发讨论的是一则华为财经女员工坠亡、并疑与试用期职场遭遇霸凌的信息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592634.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592634.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592634.htm"
+    },
+    {
+      "id": 8835,
+      "title": "大空头伯里买入博通 称英伟达主导地位正在消退",
+      "summary": "12月23日，电影《大空头》原型、投资者迈克尔·伯里（Michael Burry）在其Substack专栏“Cassandra Unchained”发文披露，已买入芯片制造商博通（NASDAQ： AVGO）的普通股及长期看涨期权（LEAPS）。伯里表示，目前仓位“规模可观，但尚未满仓”，但未透露具体持股数量、投资金额或期权行权价。 阅读全文",
+      "content": "<p>12月23日，电影《大空头》原型、投资者迈克尔·伯里（Michael Burry）在其Substack专栏“Cassandra Unchained”发文披露，已买入芯片制造商博通（NASDAQ： AVGO）的普通股及长期看涨期权（LEAPS）。伯里表示，目前仓位“规模可观，但尚未满仓”，但未透露具体持股数量、投资金额或期权行权价。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592608.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592608.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592608.htm"
+    },
+    {
+      "id": 8836,
+      "title": "机构：三大DRAM厂商HBM产能持续扩张 三星有望营收登顶",
+      "summary": "集邦咨询（TrendForce）最新存储行业研究显示，三大DRAM厂商持续扩产高带宽内存（HBM）产能，并加速向下一代产品切换。不过，客户结构与合约定价策略的差异，预计将在2027年重塑按营收统计的HBM市场份额。在出货量与售价双双抬升的支撑下，三星有望超越SK海力士，重新登顶，成为按营收计全球第一大HBM供应商。 阅读全文",
+      "content": "<p>集邦咨询（TrendForce）最新存储行业研究显示，三大DRAM厂商持续扩产高带宽内存（HBM）产能，并加速向下一代产品切换。不过，客户结构与合约定价策略的差异，预计将在2027年重塑按营收统计的HBM市场份额。在出货量与售价双双抬升的支撑下，三星有望超越SK海力士，重新登顶，成为按营收计全球第一大HBM供应商。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592604.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592604.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592604.htm"
+    },
+    {
+      "id": 8837,
+      "title": "SpaceX百万颗AI卫星获批后遭环保组织申诉阻击",
+      "summary": "今年1月，SpaceX（NASDAQ： SPCX）向美国联邦通信委员会（FCC）提交了一项史无前例的计划：在近地轨道部署最多100万颗名为“Starmind”的太阳能人工智能（AI）卫星，打造靠持续日照供电的太空数据中心网络。11月25日，FCC太空局正式有条件批准了这一申请。 阅读全文",
+      "content": "<p>今年1月，SpaceX（NASDAQ： SPCX）向美国联邦通信委员会（FCC）提交了一项史无前例的计划：在近地轨道部署最多100万颗名为“Starmind”的太阳能人工智能（AI）卫星，打造靠持续日照供电的太空数据中心网络。11月25日，FCC太空局正式有条件批准了这一申请。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592600.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592600.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592600.htm"
+    },
+    {
+      "id": 8838,
+      "title": "开源项目xllama让Xbox Series X|S运行本地AI模型",
+      "summary": "开源项目xllama已能让Xbox Series X|S在开发者模式下运行本地语言模型，支持聊天和图像生成。用户还可以从局域网内的其他设备向Xbox发起请求，由主机完成推理。不过，开发者模式下的应用只能使用5GB内存，xllama目前只能运行较小的模型。 阅读全文",
+      "content": "<p>开源项目xllama已能让Xbox Series X|S在开发者模式下运行本地语言模型，支持聊天和图像生成。用户还可以从局域网内的其他设备向Xbox发起请求，由主机完成推理。不过，开发者模式下的应用只能使用5GB内存，xllama目前只能运行较小的模型。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1592594.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1592594.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1592594.htm"
+    },
+    {
+      "id": 8839,
+      "title": "被破解的PS5变成Windows PC 支持DualSense手柄",
+      "summary": "索尼的PlayStation主机一直很吸引黑客，因为它采用的AMD GPU与许多游戏电脑用的GPU关系很近。此前，PS5就已经能运行Linux了。如今，一名开发者又往前迈了一步，推出了一款能让PS5原生运行Windows 11的工具，既不用串流，也不用虚拟机。 阅读全文",
+      "content": "<p>索尼的PlayStation主机一直很吸引黑客，因为它采用的AMD GPU与许多游戏电脑用的GPU关系很近。此前，PS5就已经能运行Linux了。如今，一名开发者又往前迈了一步，推出了一款能让PS5原生运行Windows 11的工具，既不用串流，也不用虚拟机。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592590.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592590.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592590.htm"
+    },
+    {
+      "id": 8840,
+      "title": "英伟达GPU开始积压：部分订单被迫取消",
+      "summary": "据英国《卫报》报道，随着美国进一步收紧AI芯片出口管制，部分原定交付的英伟达高端AI GPU订单被迫取消，导致一些芯片转售商面临库存积压，并开始寻求新的买家。 阅读全文",
+      "content": "<p>据英国《卫报》报道，随着美国进一步收紧AI芯片出口管制，部分原定交付的英伟达高端AI GPU订单被迫取消，导致一些芯片转售商面临库存积压，并开始寻求新的买家。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592568.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592568.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592568.htm"
+    },
+    {
+      "id": 8841,
+      "title": "绿联推出充电宝以旧换新计划：老用户最高补贴500元 其他品牌也可领20元券",
+      "summary": "12月25日，绿联宣布启动“2026绿联充电宝以旧换新”活动，即日起持续至2027年1月24日。持有线上购买的非2026新国标绿联充电宝用户，凭有效购买凭证即可参与；其他品牌充电宝用户同样可参与，每位用户限参与一次。 阅读全文",
+      "content": "<p>12月25日，绿联宣布启动“2026绿联充电宝以旧换新”活动，即日起持续至2027年1月24日。持有线上购买的非2026新国标绿联充电宝用户，凭有效购买凭证即可参与；其他品牌充电宝用户同样可参与，每位用户限参与一次。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592566.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592566.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592566.htm"
+    },
+    {
+      "id": 8842,
+      "title": "黄仁勋光环消退、关键IPO搁置 孙正义5000亿美元AI豪赌还推得下去吗？",
+      "summary": "12月25日，彭博社发文称，软银集团旗下AI基础设施公司SB Energy的上市计划遭到搁置，再加上AI热潮重要推动者黄仁勋(Jensen Huang)的光环效应因婚外情风波消退，这让软银创始人孙正义(Masayoshi Son)的数据中心豪赌面临考验。 阅读全文",
+      "content": "<p>12月25日，彭博社发文称，软银集团旗下AI基础设施公司SB Energy的上市计划遭到搁置，再加上AI热潮重要推动者黄仁勋(Jensen Huang)的光环效应因婚外情风波消退，这让软银创始人孙正义(Masayoshi Son)的数据中心豪赌面临考验。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592564.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592564.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592564.htm"
+    },
+    {
+      "id": 8843,
+      "title": "集邦咨询预测消费级内存价格有望在2027年底下降 固态硬盘价格下降或许会更快",
+      "summary": "市场研究机构集邦咨询 (TrendForce) 在最新发布的报告中下调 2027 年 DRAM 和 NAND 闪存芯片的需求预测。该机构预计，随着上游供应商继续扩产，NAND 闪存市场明年可能转为轻度供过于求，而 DRAM 供应紧张状况也将缓解。 阅读全文",
+      "content": "<p>市场研究机构集邦咨询 (TrendForce) 在最新发布的报告中下调 2027 年 DRAM 和 NAND 闪存芯片的需求预测。该机构预计，随着上游供应商继续扩产，NAND 闪存市场明年可能转为轻度供过于求，而 DRAM 供应紧张状况也将缓解。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592550.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592550.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592550.htm"
+    },
+    {
+      "id": 8844,
+      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
+      "summary": "Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code 输入乱码内容。 阅读全文",
+      "content": "<p>Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code 输入乱码内容。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592548.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592548.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592548.htm"
+    },
+    {
+      "id": 8845,
+      "title": "连树莓派都可以安装黑苹果macOS 且已支持大多数硬件功能",
+      "summary": "有开发者推出开源项目 Pectin，让树莓派 5 系列单板计算机可以直接安装并运行 macOS 系统。系统从独立存储设备启动，目前已经支持图形加速、WiFi、蓝牙、连接 NVMe 固态硬盘以及输出画面最高 120 帧。 阅读全文",
+      "content": "<p>有开发者推出开源项目 Pectin，让树莓派 5 系列单板计算机可以直接安装并运行 macOS 系统。系统从独立存储设备启动，目前已经支持图形加速、WiFi、蓝牙、连接 NVMe 固态硬盘以及输出画面最高 120 帧。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592544.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592544.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592544.htm"
+    },
+    {
+      "id": 8846,
+      "title": "走私NVIDIA AI服务器的新办法：宣称设备已经损坏",
+      "summary": "据《The Information》报道，走私者可能找到了向中国输送英伟达AI服务器的新办法：直接宣称设备已经损坏。报道称，服务器先被安装在中国以外的其他国家，运行数月后，再被登记为受损设备，并出具报废证明。 阅读全文",
+      "content": "<p>据《The Information》报道，走私者可能找到了向中国输送英伟达AI服务器的新办法：直接宣称设备已经损坏。报道称，服务器先被安装在中国以外的其他国家，运行数月后，再被登记为受损设备，并出具报废证明。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592536.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592536.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592536.htm"
+    },
+    {
+      "id": 8847,
+      "title": "华硕新一代Vivobook S14或取消散热风扇 CES 2027前发布预告片",
+      "summary": "华硕近日发布了一段时长18秒的CES 2027预告片，暗示下一代Vivobook S14笔记本电脑可能取消散热风扇，转向无风扇设计。在预告片中，一枚散热风扇碎裂成小块，随后一块轻薄的金色板片出现并取而代之。 阅读全文",
+      "content": "<p>华硕近日发布了一段时长18秒的CES 2027预告片，暗示下一代Vivobook S14笔记本电脑可能取消散热风扇，转向无风扇设计。在预告片中，一枚散热风扇碎裂成小块，随后一块轻薄的金色板片出现并取而代之。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592532.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592532.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592532.htm"
+    },
+    {
+      "id": 8848,
+      "title": "Google或正在研发Googlebook的台式机/迷你电脑变体“Lime”",
+      "summary": "Google目前备受争议的Googlebook产品线仅限于笔记本电脑，但这一局面或将改变。科技媒体Chrome Unboxed日前在Chromium代码中发现了一款代号为“Lime”的设备。开发人员在代码中将其称为“台式机/迷你电脑变体”。 阅读全文",
+      "content": "<p>Google目前备受争议的Googlebook产品线仅限于笔记本电脑，但这一局面或将改变。科技媒体Chrome Unboxed日前在Chromium代码中发现了一款代号为“Lime”的设备。开发人员在代码中将其称为“台式机/迷你电脑变体”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592530.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592530.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592530.htm"
+    },
+    {
+      "id": 8849,
+      "title": "玩家让Radeon RX 6000及更新型号显卡跑起6倍FSR帧生成",
+      "summary": "近来，模组开发者在扩展新技术的硬件兼容性方面屡有建树，此前已有人把DLSS 5和多帧生成(MFG)功能带到旧款显卡上。如今，相关改造进一步升级:一块已问世六年的Radeon RX 6800，也能运行6倍帧生成。 阅读全文",
+      "content": "<p>近来，模组开发者在扩展新技术的硬件兼容性方面屡有建树，此前已有人把DLSS 5和多帧生成(MFG)功能带到旧款显卡上。如今，相关改造进一步升级:一块已问世六年的Radeon RX 6800，也能运行6倍帧生成。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592528.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592528.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1592528.htm"
+    },
+    {
+      "id": 8850,
+      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+      "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多",
+      "content": "<p data-vmark=\"db8d\">IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。</p><p data-vmark=\"a8c4\">由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。</p><p data-vmark=\"fcf0\">印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。</p><p data-vmark=\"6b1b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3c824817-4a4b-4395-a6f5-d9320a404d9d.jpg\" w=\"970\" h=\"546\" data-weibo=\"0\" data-vmark=\"42c2\" class=\"no-alt-img\"></p><p data-vmark=\"0016\">此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。</p><p data-vmark=\"c4f6\">这是 Colt 在印西市建设的第五个数据中心，规划功率为 32MW，项目选址位于 AEON Mall Chiba New Town 原停车场，距离千叶新城中央站步行约 5 分钟。</p><p data-vmark=\"fb2d\">当地居民对项目选址和建筑规模表示担忧。54 岁的上班族谷川宗和（Munekazu Tanikawa）住在项目对面的一栋公寓楼内。他表示，数据中心建成后将高耸于自家阳台前方，并担心设施运行可能产生黑烟和废热。</p><p data-vmark=\"d940\">此外，他还提到，俄乌冲突期间数据中心曾成为交战双方关注的目标。如果事先知道附近将建设数据中心，他根本不会选择搬到这里住。</p><p data-vmark=\"bb8e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c35a1e41-7ac0-4b47-a3f0-11046af032d0.png\" w=\"1119\" h=\"915\" data-weibo=\"1\" data-vmark=\"e009\" class=\"no-alt-img\"></p><p data-vmark=\"c1c6\">目前，居民已就项目审批问题提起诉讼，要求将数据中心认定为工厂，而不是普通办公建筑。诉讼对象包括项目审批机构 Japan ERI 以及印西市政府。</p><p data-vmark=\"0571\">日本国土交通省一名官员向 Japan Wire 回应表示，政府无法为每一种建筑类型单独制定分类，希望开发商及相关人员根据设施的实际性质自行判断。这也意味着，数据中心究竟应当归入办公建筑还是工厂等类别，在一定程度上取决于开发商和审批机构的判断。</p><p data-vmark=\"bfe9\">印西市市长藤代健吾此前也曾在社交媒体上公开反对该项目。他表示，建设在该地块上的设施应当与周边社区环境相协调，而数据中心并不符合这一要求，并称市政府将与开发商进行沟通，探讨将项目迁往其他地点的可能性。不过，印西市最终还是接受了该项目。</p><p data-vmark=\"cb3a\">据路透社报道，日本数据中心建设热潮正在引发越来越多争议。随着 AI 计算需求增长，数据中心运营所需的电力、备用发电设施、冷却系统以及设备运行产生的热量和噪声，正成为居民关注的问题。日本约 60% 的数据中心集中在东京人口稠密地区，相关项目与住宅区之间的距离也因此受到更多关注。</p><p data-vmark=\"6d22\">类似争议并非日本独有。IT之家此前报道，美国和欧洲多个地区的数据中心建设项目也面临当地居民反对。与此同时，随着 AI 算力需求持续增长，一些开发商开始探索在市中心摩天大楼以及铁路高架桥下方等空间建设数据中心的可能性。</p><p data-vmark=\"e0da\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"b988\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/034/396.htm\">AI 数据中心建到家门口，欧洲多地民众抗议</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/047/762.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/762.htm"
+    },
+    {
+      "id": 8851,
+      "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+      "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其定价为 3999 元，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电；配备独立时钟发生器芯片，支持 10600+MT/s DDR5 内存超频；拥有优化后的显示-控制模块，配备新一代按钮式显",
+      "content": "<p data-vmark=\"7ab1\">IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其<strong>定价为 3999 元</strong>，持平同配置的“白火神” iGame X870E VULCAN W OC V14。</p><p data-vmark=\"6944\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bf082a61-eb98-4e6a-8aa1-eeb178b5cdc9.jpg\" w=\"1440\" h=\"2563\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"bd5a\"></p><p data-vmark=\"653b\">该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电；<strong>配备独立时钟发生器芯片</strong>，<strong>支持 10600+MT/s DDR5 内存超频</strong>；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。</p><p data-vmark=\"494e\">其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4；<strong>五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4</strong>、3 个支持 Gen4 ×4；另有 2 个 SATA III。</p><p data-vmark=\"ce57\">其有线网卡为瑞昱 RTL8126-CG，支持 5GbE；无线网卡为联发科技 MT7927，支持 Wi-Fi 7；音频端为瑞昱 ALC1220 CODEC + <strong>ESS ES9219Q DAC</strong>；提供 2 个后置 USB-C 40Gbps、1 个前置 USB-C 20Gbps。</p><dir><a href=\"https://u.jd.com/h1fotYp\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h1f4zHr\" data-iosurl=\"https://u.jd.com/hgforAi\" data-androidurl=\"https://u.jd.com/hafUYgK\" data-hosnexturl=\"https://u.jd.com/hrHwb4h\" data-hosurl=\"https://u.jd.com/hrHifyE\" data-uwpurl=\"https://u.jd.com/hgfXy4J\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhDf9yE7%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hrf9uol\" data-lpwxurl=\"https://u.jd.com/hgHC4yt\"   data-ncid=\"304569\" contenteditable=\"false\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img10.360buyimg.com/pcpubliccms/jfs/t1/600350/21/10723/108651/6b21fe6fFa70b74fc/0083320320dd77de.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">七彩虹 iGame X870E VULCAN X OC V14 主板</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 3999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/047/761.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/761.htm"
+    },
+    {
+      "id": 8852,
+      "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
+      "summary": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池；独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比，iQOO 16 手机于今年 9 月发布，零售价 5999 元起，首批搭载第六代骁龙 8 超级至尊",
+      "content": "<p data-vmark=\"4e33\">IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。</p><p data-vmark=\"82b0\">据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池；<strong>独家定制天玑 9600M 竞速版</strong> + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。</p><p data-vmark=\"3534\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6f7028b1-3598-480d-a7c9-fea3f9f25a77.png\" w=\"750\" h=\"363\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5380148801309455%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"0,0\"  data-vmark=\"b0e8\"></p><p data-vmark=\"4cb5\">作为对比，<span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/30/25fefbf0-6085-4e28-af0e-f7b3ff6611bd.png?x-bce-process=image/format,f_auto\" data-topic-id=\"68330\">iQOO 16</span> 手机于今年 9 月发布，零售价 5999 元起，<strong>首批搭载第六代骁龙 8 超级至尊版</strong>、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。</p><p data-vmark=\"5bc7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/9/4dc4581b-82f9-404b-b80d-1482f6b36a82.jpg\" w=\"1440\" h=\"1081\" data-vmark=\"b304\" data-mpos=\"2,0\" class=\"lazy nowebp no-alt-img\" title=\"（更新）消息称 vivo S70 系列、iQOO 16R 手机春节前发布，主打 64Mp 旗舰级长焦、中屏轻旗舰\" data-weibo=\"1\"></p><figcaption>▲ iQOO 16</figcaption><p data-vmark=\"a80b\">关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。</p>",
+      "link": "https://www.ithome.com/1/047/757.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/757.htm"
+    },
+    {
+      "id": 8853,
+      "title": "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒",
+      "summary": "IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开，礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘1TB2TB4TB8TB 9100 PRO1499 元2999 元5999 元14999 元 ",
+      "content": "<p data-vmark=\"0bf4\">IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出<strong>《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</strong>。</p><p data-vmark=\"6631\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bb4441f7-d0d9-444d-b73c-861dbc99978f.png?x-bce-process=image/format,f_auto\" w=\"880\" h=\"1020\" data-vmark=\"f40d\" data-weibo=\"0\" class=\"no-alt-img\"></p><p data-vmark=\"9568\">本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开，<strong>礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌</strong>。</p><p data-vmark=\"18ac\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c64fdfa1-af92-4cf7-9497-d6a44fdabf30.jpg\" w=\"1440\" h=\"570\" data-weibo=\"1\" class=\"nowebp no-alt-img\"  data-vmark=\"cbfc\"></p><p data-vmark=\"8b9f\">联名版存储设备定价与非联名版保持一致，具体如下：</p><table align=\"center\"><tbody><tr class=\"firstRow\"><td valign=\"top\">固态硬盘</td><td valign=\"top\">1TB</td><td valign=\"top\">2TB</td><td valign=\"top\">4TB</td><td valign=\"top\">8TB</td></tr><tr><td valign=\"top\">9100 PRO</td><td valign=\"top\">1499 元</td><td valign=\"top\">2999 元</td><td valign=\"top\">5999 元</td><td valign=\"top\">14999 元</td></tr></tbody></table><table align=\"center\"><tbody><tr class=\"firstRow\"><td valign=\"middle\" align=\"center\">存储卡</td><td valign=\"middle\" align=\"center\">128GB</td><td valign=\"middle\" align=\"center\">256GB</td><td valign=\"middle\" align=\"center\">512GB</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1TB</td></tr><tr><td valign=\"middle\" align=\"center\">T7 microSD</td><td valign=\"middle\" align=\"center\">299 元</td><td valign=\"middle\" align=\"center\">439 元</td><td valign=\"middle\" align=\"center\">849 元</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1699 元</td></tr><tr><td valign=\"middle\" align=\"center\">T9 microSD</td><td valign=\"middle\" align=\"center\">329 元</td><td valign=\"middle\" align=\"center\">539 元</td><td valign=\"middle\" align=\"center\">1049 元</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">\\</td></tr><tr><td valign=\"middle\" align=\"center\">P9 microSD Express</td><td valign=\"middle\" align=\"center\">\\</td><td valign=\"middle\" align=\"center\">\\</td><td valign=\"middle\" align=\"center\">1079 元</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">\\</td></tr></tbody></table>",
+      "link": "https://www.ithome.com/1/047/755.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/755.htm"
+    },
+    {
+      "id": 8854,
+      "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
+      "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级",
+      "content": "<p data-vmark=\"8603\">IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。</p><p style=\"text-align: center;\" data-vmark=\"0ffd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/40f7d609-45cc-459c-a25f-0c85147fcbbc.png?x-bce-process=image/format,f_auto\" w=\"638\" h=\"494\" data-mpos=\"2,0\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2Fu%2F7714083748%22%2C%22qualityMode%22%3A%22auto%22%2C%22link%22%3A%22https%3A%2F%2Fweibo.com%2F7714083748%2FRxCeW2GAz%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"fd03\" class=\"no-alt-img\"></p><p data-vmark=\"b872\">IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。</p><p style=\"text-align: center;\" data-vmark=\"77b9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e2daa6a-d203-4a34-8a0b-b7cdfb8b37b1.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-vmark=\"8b7b\" data-weibo=\"1\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/16d5ea91-dee6-461d-9178-4672fce1629b.png\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"e779\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/28c7f843-bbec-4334-922c-5d0709ee83bc.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-vmark=\"d37e\" data-weibo=\"2\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/cc9a8c56-1c01-490a-9817-37697cf92c3f.png\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"d18b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e7124cb5-7c6f-47a1-847a-f251983d1639.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-vmark=\"bae8\" data-weibo=\"3\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/06d05047-dbeb-4e10-af8c-e3bbe31b84de.png\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"f3a3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/690e50e9-3db5-488e-83fb-ea60861f0ecb.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-vmark=\"91fe\" data-weibo=\"4\" data-thumbimage=\"https://img.ithome.com/newsuploadfiles/2026/12/1b7945a2-2a37-43ea-9fcb-d4580e1466d5.png\" class=\"no-alt-img\"></p><p data-vmark=\"b605\">新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。</p><p data-vmark=\"8075\">新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计，<strong>配备三联屏</strong>，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让驾驶者可以用更好的视角看清信息。</p><p style=\"text-align: center;\" data-vmark=\"07e5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/10/8a54b161-3347-4d36-89d1-725421e1ab3d.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1\" w=\"1440\" h=\"810\" data-vmark=\"9eba\" data-mpos=\"2,0\" data-weibo=\"5\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"b8ad\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/10/0a3f1b80-8efc-445b-a5a2-c98dd339b246.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1\" w=\"1440\" h=\"959\" data-vmark=\"eb19\" data-mpos=\"2,0\" data-weibo=\"6\" class=\"no-alt-img\"></p><p data-vmark=\"e6db\" style=\"text-align: left;\">新车将提供<strong>华为乾崑 ADS 5</strong>、全新太行智控技术、华为乾崑 XMC 数字底盘等多项技术。其中，华为乾崑 ADS 5 依托于新一代四激光硬件架构；全新太行智控技术配备分布式电驱、闭式双腔空悬，支持后轮转向、蟹行模式等，可实现最小转弯半径达 4 米级；华为乾崑 XMC 数字底盘技术则与全新太行智控技术全域深度融合，采用独有创新算法，可实现领先同级的多模态车路感知融合、时空 AI 悬架控制。</p><p data-vmark=\"e4ba\">新车首搭全新智能超级混动技术，由 2.0T 混动发动机 + 三电机分布式电驱组成，带来超千匹马力。电池方面，新车配备 71.24kWh 宁德时代骁遥超级增 · 混电池，CLTC 纯电续航最高超 400km。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"88ee\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5451\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/047/743.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/743.htm"
+    },
+    {
+      "id": 8855,
+      "title": "微信鸿蒙版 App 获 8.0.25.33 邀测升级",
+      "summary": "IT之家 12 月 25 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/25-2027/1/24。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人",
+      "content": "<p data-vmark=\"c104\">IT之家 12 月 25 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 <strong>8.0.25.33 (8395041)</strong> 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/25-2027/1/24。</p><p style=\"text-align: center;\" data-vmark=\"d60d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa38d81f-faaf-4fa3-a173-6ed911d4ad60.jpg?x-bce-process=image/format,f_auto\" w=\"1224\" h=\"1615\" data-mpos=\"2,0\" data-weibo=\"0\"  data-vmark=\"6ace\" class=\"no-alt-img\"></p><p data-vmark=\"0375\">和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性：</p><blockquote><p data-vmark=\"6015\">1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友；</p><p data-vmark=\"af14\">2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）；</p><p data-vmark=\"1dc7\">3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情；</p><p data-vmark=\"65d8\">4.微信电话界面图标优化，对齐其他端；</p><p data-vmark=\"3b55\">5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作」；</p><p data-vmark=\"3e27\">6.聊天设置＞查找聊天内容页面优化，新增「已收藏」分类，交易分类右上角新增「我在群内的交易统计」；</p><p data-vmark=\"fcf2\">7.公众号 / 服务号主页＞全部分类下贴图展示样式更新，浏览文章更顺畅；</p><p data-vmark=\"6a31\">8.视频号内容点击分享新增「帮上热门」，本人发表的视频号内容点击分享新增「关闭帮上热门」；</p><p data-vmark=\"2457\">9.视频号主页置顶视频新增「置顶」角标；</p><p data-vmark=\"9338\">10.他人微信号私信视频号，点击对方头像新增展示对方与我的视频号的互动记录以及对方的关联视频号；</p><p data-vmark=\"97d5\">11.发现＞直播长按直播预览卡片新增「投诉」，观看直播时点击分享同步新增「投诉」；</p><p data-vmark=\"070f\">12.观看直播时支持长按评论，长按评论新增「点赞」「复制」「投诉」；</p><p data-vmark=\"2610\">13.横屏直播画面右下角新增「旋转」按钮，支持跟随系统旋转；</p><p data-vmark=\"a7fb\">14.发现＞听一听＞个人歌单＞「时光电台」入口样式更改；</p><p data-vmark=\"8e5f\">15.发现＞听一听＞朋友新增音乐广播（疑似逐步开放）；</p><p data-vmark=\"6fff\">16.我＞收藏多选收藏内容新增转发；</p><p data-vmark=\"022f\">17.我＞视频号中已发表的图片内容点击分享新增「视频数据」；</p><p data-vmark=\"e11e\">18.视频号上传视频时新增支持换封面，支持从相册选择封面（逐步开放，支持 8.0.24 及以上版本）；</p><p data-vmark=\"24a6\">19.顶部搜索页面输入框右侧新增语音输入图标，支持持续收音语音转文字；</p><p data-vmark=\"5c5a\">20.表情搜索支持继承输入框文字；</p><p data-vmark=\"b167\">21.服务号＞个人中心新增「浏览身份」，支持切换浏览公众号、贴图号和服务号时的身份（逐步开放）；</p><p data-vmark=\"3317\">22.扫描已加入群聊的二维码支持跳转对应群聊（8.0.24 及以上版本已支持）；</p><p data-vmark=\"5ffe\">23.服务通知及服务号通知长按新增「复制」；</p><p data-vmark=\"d3b9\">24.已发表视频号内容的评论长按新增「置顶」；</p><p data-vmark=\"9448\">25.第三方分享到微信的网页内容支持显示来源；</p><p data-vmark=\"5949\">26.发现＞听一听中推荐的音乐人、专辑、歌单统一为「大家都在听」（逐步开放）；</p><p data-vmark=\"bb74\">27.使用直板机观看竖屏比例的视频号视频时支持状态栏沉浸，阔直板设备额外支持底部沉浸显示（逐步开放）；</p><p data-vmark=\"b2d7\">28.设置＞设备新增「其他设备平台」，支持通过小微连接并使用已连接平台的设备，当前支持鸿蒙智家的灯和小米的车（疑似逐步开放，设备入口需绑定相关设备方可出现）；</p><p data-vmark=\"c0c0\">29.我＞视频号变更为「作品」，支持管理我的贴图号、视频号和公众号；微信＞公众号＞个人中心同步新增「浏览身份」和「我的公众号」，支持切换浏览身份以及管理公众号互动、私信、已发表内容和发贴图、文章等，我的公众号已发表内容点击分享新增管理内容相关功能，支持查看该条内容点赞和❤的用户；微信＞服务号＞个人中心新增「我的贴图号」，支持创建或管理我的贴图号；文章或贴图内容支持长按点赞或❤切换互动身份（逐步热更新）；</p><p data-vmark=\"9c8b\">30.我＞作品＞视频号页面直接点击展示的前三条最新视频号作品进入播放页，点击分享新增「置顶」「停用弹幕」「视频数据」；</p><p data-vmark=\"c581\">31.聊天列表左滑聊天点击「删除-删除并清空记录」后新增弹窗，支持点击弹窗右侧「撤销」按钮撤销删除聊天动作（逐步开放）；</p><p data-vmark=\"cfb1\">32.视频号支持点击评论区头像查看评论用户信息，支持点击推荐该视频的朋友头像信息查看朋友资料；</p><p data-vmark=\"63c2\">33.修复了一些已知问题。</p></blockquote><p data-vmark=\"fa2a\" style=\"text-align: justify;\">大家在<a href=\"weixin://dl/business/?appid=wx8869812e2ddf7133&amp;path=pages/webview/webview&amp;query=url%3Ditmp\" target=\"_blank\" title=\"IT之家微信号\" data-androidurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp\" data-iosurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp\" data-wxmpurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp%26openchat%3Dtrue\" data-wapurl=\"weixin://dl/business/?appid=wx8869812e2ddf7133&amp;path=pages/webview/webview&amp;query=url%3Ditmp\">IT之家微信号</a>回复“<span class=\"font-color-red\">微信</span>”两字，即可获取当前最新官方内部版微信下载。</p><p data-vmark=\"1f40\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2021/3/20210316222136_9513.jpg?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"770\" alt=\"\" data-vmark=\"951c\"></p><p data-vmark=\"57c2\" style=\"text-align: center;\"><a href=\"weixin://dl/business/?appid=wx8869812e2ddf7133&amp;path=pages/webview/webview&amp;query=url%3Ditmp\" target=\"_blank\" title=\"weixin://dl/business/?appid=wx8869812e2ddf7133&amp;path=pages/webview/webview&amp;query=url%3Ditmp\" data-androidurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp\" data-iosurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp\" data-wxmpurl=\"ithome://openmp?appid=ithome&amp;path=pages%2Fwebview%2Fwebview%3Furl%3Ditmp\" data-wapurl=\"weixin://dl/business/?appid=wx8869812e2ddf7133&amp;path=pages/webview/webview&amp;query=url%3Ditmp\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/2/d715ba69-5ed2-4b1d-a704-bd156713c1a0.gif\" w=\"1179\" h=\"654\" data-source-type=\"1\" data-weibo=\"2\"></a></p>",
+      "link": "https://www.ithome.com/1/047/742.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/742.htm"
+    },
+    {
+      "id": 8856,
+      "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
+      "summary": "IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示，国产算力已经跨过“可用”关口，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。 国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。 孙国梁判断，2027 年半导体供应链将“非常紧张”，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应",
+      "content": "<p data-vmark=\"274d\">IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示，<strong>国产算力已经跨过“可用”关口</strong>，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。</p><p data-vmark=\"8860\">国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。</p><p data-vmark=\"317d\">孙国梁判断，<strong>2027 年半导体供应链将“非常紧张”</strong>，一体机除 GPU 外，CPU、网卡、交换芯片、硬盘乃至散热部件缺一不可，考验的是整体供应链能力，沐曦已做好应对准备，并有较强的国产供应链储备。</p><p data-vmark=\"52f4\">IT之家注：沐曦集成电路（上海）股份有限公司成立于 2020 年 9 月，于 2025 年 12 月登陆科创板。沐曦总部位于上海，已推出曦思 N 系列、曦云 C 系列、曦彩 G 系列、曦索 X 系列 GPU 产品，覆盖人工智能推理、训练、图形渲染、科学智能等领域。</p><p data-vmark=\"3e04\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"deed\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/041/745.htm\">海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景</a>》</p></li><li><p data-vmark=\"adea\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/314.htm\">国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性</a>》</p></li><li><p data-vmark=\"014a\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/029/676.htm\">阿里巴巴 CEO 吴泳铭：千问已在平头哥芯片训练下一代模型，百炼基于国产芯片提供模型推理服务</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/047/741.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/741.htm"
+    },
+    {
+      "id": 8857,
+      "title": "新款 LG Gram Pro 17 笔记本发布：1.54kg 重，搭载英特尔 Ultra X9 378H",
+      "summary": "IT之家 12 月 25 日消息，LG 发布了全新的 Gram Pro 笔记本电脑，配备 17 英寸 IPS 显示屏及英特尔 Core Ultra X9 处理器，该 17 英寸机型重 1.54 千克，续航时间最长可达 26.5 小时。 这款全新的 Gram Pro 17 笔记本电脑（17Z90UB-H.AU89U3）搭载 16 核、16 线程 Ultra X9 378H 处理器，32GB LPDDR5X 内存以及 1TB NVMe 存储空间，海外官网标价 2,699.99 美",
+      "content": "<p data-vmark=\"0447\">IT之家 12 月 25 日消息，LG 发布了全新的 Gram Pro 笔记本电脑，配备 17 英寸 IPS 显示屏及英特尔 Core Ultra X9 处理器，该 17 英寸机型重 1.54 千克，续航时间最长可达 26.5 小时。</p><p style=\"text-align: center;\" data-vmark=\"7549\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/08614ac4-7360-4f76-9871-d330d2f19e7b.png?x-bce-process=image/format,f_auto\" w=\"900\" h=\"600\" data-weibo=\"0\" data-vmark=\"0326\" class=\"no-alt-img\"></p><p data-vmark=\"0d5c\">这款全新的 Gram Pro 17 笔记本电脑（<span class=\"link-text-start-with-http\">17Z90UB-H.AU89U3</span>）搭载 16 核、16 线程 <strong>Ultra X9 378H</strong> 处理器，32GB LPDDR5X 内存以及 1TB NVMe 存储空间，海外官网标价 2,699.99 美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 18,059 元人民币）</span>。</p><p style=\"text-align: center;\" data-vmark=\"352f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/72fa82cb-0f5d-4e5f-ac3b-b69a048dfd83.png?x-bce-process=image/format,f_auto\" w=\"900\" h=\"600\" data-weibo=\"1\" data-vmark=\"9793\" class=\"no-alt-img\"></p><p data-vmark=\"27fe\">该笔记本电脑配备 17 英寸 144Hz WQXGA (2560×1600) IPS 触摸屏，色域覆盖 99% DCI-P3；内置四个支持杜比全景声（Dolby Atmos）的扬声器，电池容量 77 Wh，拥有 2 个 USB-A 3.2 Gen1、2 个 USB 4 Gen3x2 Type C（兼容雷电 4）、1 个 HDMI 接口。</p><p style=\"text-align: center;\" data-vmark=\"0b93\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4af527f4-0ad5-4aba-a892-f16e0bc4f8fb.png?x-bce-process=image/format,f_auto\" w=\"900\" h=\"600\" data-weibo=\"2\" data-vmark=\"720b\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/047/661.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/661.htm"
+    },
+    {
+      "id": 8858,
+      "title": "七彩虹推出战斧 B850M-PLUS S WIFI7 V15 主板：强化供电，升级 M.2，提供快拆",
+      "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 今日宣布推出 BATTLE-AX 战斧 B850M-PLUS S WIFI7 V15 主板。这是对此前的 V14“超级黑刃”的小幅改款，整体 PCB 设计大致相同。 相较之前型号，BATTLE-AX B850M-PLUS S WIFI7 V15 供电 DrMOS 从 55A 升级至 60A；两个 M.2 盘位升级为双 PCIe Gen5；新增显卡易拆卡扣、M.2 装甲快拆；还支持一键清除 CMOS；不过第二 PC",
+      "content": "<p data-vmark=\"1d16\">IT之家 12 月 25 日消息，七彩虹 (Colorful) 今日宣布推出 BATTLE-AX 战斧 B850M-PLUS S WIFI7 V15 主板。这是对此前的 <a href=\"https://www.ithome.com/0/886/107.htm\" target=\"_blank\">V14“超级黑刃”</a>的小幅改款，整体 PCB 设计大致相同。</p><p style=\"text-align: center;\" data-vmark=\"b365\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/94989427-2f42-4b8b-b77c-f2a7dc21d8fd.jpg\" w=\"560\" h=\"560\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1e706c195fce45a11acd14b793305acc21e21475118e38338d4c0fe0a6ab2d4af090a81a7bf01049e\" data-vmark=\"93fd\"></p><p data-vmark=\"9bfd\">相较之前型号，BATTLE-AX B850M-PLUS S WIFI7 V15 供电 DrMOS 从 55A <strong>升级至 60A</strong>；两个 M.2 盘位<strong>升级为</strong><strong>双 PCIe Gen5</strong>；新增<strong>显卡易拆卡扣</strong>、<strong>M.2 装甲快拆</strong>；还<strong>支持一键清除 CMOS</strong>；不过<strong>第二 PCIe 插槽不再合金加固</strong>。</p><p style=\"text-align: center;\" data-vmark=\"3fa9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/44161aab-71de-4e52-a3d7-570700a49471.jpg\" w=\"960\" h=\"960\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d11a077f6cfb03a9c94ae4b7b74e9480d8f4c37f7cbabd55367f5c4e9549cbfa577f11bfa0dadc011d\" data-vmark=\"b777\"></p><p data-vmark=\"8d09\">该主板提供 4 条 DDR5 UDIMM 内存插槽，支持 8000 MT/s 超频；提供 PCIe Gen5 ×16 和 Gen4 ×4 插槽；具备 4 个 SATA III 接口；支持 5GbE 和 Wi-Fi 7；提供前后置 USB-C 5Gbps。</p><p style=\"text-align: center;\" data-vmark=\"dec1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e7738184-d931-430b-a640-a0b5768a1480.jpg\" w=\"1280\" h=\"512\" data-weibo=\"2\" class=\"nowebp no-alt-img\"  data-vmark=\"122c\"></p>",
+      "link": "https://www.ithome.com/1/047/660.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/660.htm"
+    },
+    {
+      "id": 8859,
+      "title": "国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联",
+      "summary": "IT之家 12 月 25 日消息，据央视新闻报道，今天，国家算力互联互通科研行业节点在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联，助力人工智能赋能科学研究。 国家算力互联互通科研行业节点将通过统一的标准接口、资源管理和协同调度机制，将算力资源、科研数据和特色应用场景接入全国算力“一张网”，推动算力、数据、模型与科研场景深度融合，让科研人员既能便捷地使用全国优质的算力资源，也能将本地的特色科研资源和创新成果进行共享。 IT",
+      "content": "<p data-vmark=\"4b12\">IT之家 12 月 25 日消息，据央视新闻报道，今天，国家算力互联互通科研行业节点在四川成都启动建设，将打造高性能、自主可控的算力枢纽，<strong>实现科研算力资源跨区域、跨机构、跨架构高效互联</strong>，助力人工智能赋能科学研究。</p><p style=\"text-align: center;\" data-vmark=\"88c4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f4f526bd-02b9-4d54-b8ce-67fb9594d090.png\" w=\"1440\" h=\"1275\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"ac0f\"></p><p data-vmark=\"1c78\">国家算力互联互通科研行业节点将通过统一的标准接口、资源管理和协同调度机制，<strong>将算力资源、科研数据和特色应用场景接入全国算力“一张网”</strong>，推动算力、数据、模型与科研场景深度融合，让科研人员既能便捷地使用全国优质的算力资源，也能将本地的特色科研资源和创新成果进行共享。</p><p data-vmark=\"3eea\">IT之家获悉，国家算力互联互通科研行业节点由中国科学院计算机网络信息中心牵头，联合 17 家科研单位共同建设，围绕生态科学、防灾减灾、医药健康等领域，构建适配科学大模型训练、高通量仿真计算、多学科数据处理的 AI 算力底座，逐步实现算力资源互联互通、跨区域协同调度和科研应用融合创新。</p>",
+      "link": "https://www.ithome.com/1/047/612.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/612.htm"
+    },
+    {
+      "id": 8860,
+      "title": "高通骁龙 7 Gen 6 芯片曝光：8 核方案、3.0GHz 主频",
+      "summary": "IT之家 12 月 25 日消息，科技媒体 Notebookcheck 今天（12 月 25 日）发布博文，称在一台高通参考手机上发现了新款中端骁龙 7 Gen 6 芯片的踪迹，预估接棒骁龙 7 Gen 4 芯片（2025 年发布，Gen 5 未发布）。 一款搭载骁龙 7 Gen 6 处理器的高通参考手机 IT之家援引博文介绍，参考手机即高通参考设计（QRD），是高通在研发出新芯片后自行制造的整机样机，用于在其它厂商推出商用机型之前测试新平台。 报道称骁龙 7 Gen 6 芯",
+      "content": "<p data-vmark=\"4979\">IT之家 12 月 25 日消息，科技媒体 Notebookcheck 今天（12 月 25 日）发布博文，<strong>称在一台高通参考手机上发现了新款中端骁龙 7 Gen 6 芯片的踪迹</strong>，预估接棒骁龙 7 Gen 4 芯片（2025 年发布，Gen 5 未发布）。</p><p style=\"text-align: center;\" data-vmark=\"2a9f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/12fd2b15-4e2a-4b1a-b811-046db84df038.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"900\" data-weibo=\"0\" data-vmark=\"efe3\" class=\"no-alt-img\"></p><figcaption>一款搭载骁龙 7 Gen 6 处理器的高通参考手机</figcaption><p data-vmark=\"53ba\">IT之家援引博文介绍，参考手机即高通参考设计（QRD），是高通在研发出新芯片后自行制造的整机样机，用于在其它厂商推出商用机型之前测试新平台。</p><p data-vmark=\"a526\">报道称骁龙 7 Gen 6 芯片内部开发代号为 Coast，型号为 SM7950，配备 5 颗 Cortex-A720 核心和 3 颗 Cortex-A520 核心，其中 1 颗 A720 核心的运行频率高于其余 4 颗。</p><p style=\"text-align: center;\" data-vmark=\"1555\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/125dd871-6933-4dd8-9f0d-a88120b26ab6.jpg?x-bce-process=image/format,f_auto\" w=\"423\" h=\"319\" data-weibo=\"1\" data-vmark=\"dc12\" class=\"no-alt-img\"></p><figcaption>SM7950 QRD 报告称其包含三个 Cortex-A520 内核和五个 Cortex-A720 内核</figcaption><p data-vmark=\"409a\">时钟频率方面，骁龙 7 Gen 6 芯片最高性能核心频率约为 3GHz，而骁龙 7 Gen 4 则为 2.8GHz，提升幅度有限。</p><p data-vmark=\"df07\">GPU 方面，新芯片搭载 Adreno 723，比骁龙 7 Gen 4 的 Adreno 722 高一个型号，但目前尚不清楚性能表现增幅。</p><p data-vmark=\"bb0f\">发布日期方面，消息源预估高通将在 2027 年第一季度发布骁龙 7 Gen 6。</p>",
+      "link": "https://www.ithome.com/1/047/606.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/606.htm"
+    },
+    {
+      "id": 8861,
+      "title": "华硕发布 ROG 20 周年旗舰游戏主机：R9 9950X3D2 配 RTX 5090，全息风扇可显示自定义动画",
+      "summary": "IT之家 12 月 25 日消息，华硕日本公司今日发布了 ROG 品牌成立 20 周年纪念旗舰游戏主机 ROG G1000 Edition 20（GM1000），将于 2027 年 1 月 7 日在日本限量发售，售价为 220 万日元（IT之家注：现汇率约合 90,860 元人民币），每台机器均配有独立序列号。 该机搭载 AMD 锐龙 9 9950X3D2 处理器、英伟达 GeForce RTX 5090 显卡，配备全息动态风扇系统 AniMe Holo，支持显示自定义动画。",
+      "content": "<p data-vmark=\"fea6\">IT之家 12 月 25 日消息，华硕日本公司今日发布了 ROG 品牌成立 20 周年纪念旗舰游戏主机 ROG G1000 Edition 20（GM1000），将于 2027 年 1 月 7 日在日本限量发售，售价为 220 万日元<span class=\"exch-money-value \">（IT之家注：现汇率约合 90,860 元人民币）</span>，每台机器均配有独立序列号。</p><p data-vmark=\"b655\">该机搭载 AMD 锐龙 9 9950X3D2 处理器、英伟达 GeForce RTX 5090 显卡，配备全息动态风扇系统 AniMe Holo，支持显示自定义动画。</p><p data-vmark=\"024b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79be8430-307f-4bfc-b13e-e3653172287d.png\" w=\"1440\" h=\"1440\" data-weibo=\"0\" data-vmark=\"c9c3\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"c057\">这款主机采用约 104L 全塔机箱，整体以黑色为主，并加入 Glory Gold 金色装饰元素。机箱侧面配备 1 个、前面板配备 2 个 AniMe Holo 全息风扇，可利用风扇旋转显示动画、图案和角色形象。</p><p data-vmark=\"afab\">用户可以通过华硕 Armoury Crate 软件导入 MP4、GIF、JPEG 和 PNG 文件。其中，前面板风扇支持独立显示、同步显示以及连续画面融合等模式。华硕称，这是全球首款在品牌预装游戏台式机中搭载全息风扇系统的产品。</p><p data-vmark=\"b6cf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dd7cbcba-a460-41f3-98b0-d9a5c0e3c853.jpg\" w=\"1440\" h=\"900\" data-weibo=\"1\" data-vmark=\"10a9\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"3fab\">硬件方面，该机搭载 AMD 锐龙 9 9950X3D2 处理器，采用 16 核心 32 线程设计，最高加速频率 5.6GHz；配备 ROG 夜神 RTX 5090 显卡，拥有 32GB GDDR7 显存。</p><p data-vmark=\"bd3b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/63ad8ca5-84ee-4c11-9f41-56d76dc5fea5.jpg\" w=\"1440\" h=\"900\" data-weibo=\"2\" data-vmark=\"d8f2\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"440d\">整机标配 64GB DDR5-5600 内存，最高支持扩展至 128GB；配备 4TB SSD，由两块 2TB PCIe 4.0 NVMe SSD 组成。</p><p data-vmark=\"5808\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/64201789-eaa7-4f12-8f44-2e898d29f809.jpg\" w=\"1400\" h=\"1000\" data-weibo=\"3\" data-vmark=\"9d61\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"2690\">其主板采用 AMD X870 芯片组，配备了 1000W 电源 80 PLUS 金牌电源（峰值 2000W），预装 Windows 11 专业版 64 位操作系统。</p><p data-vmark=\"b8b3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c0083a79-4581-49af-9186-cb131ab55746.jpg\" w=\"1400\" h=\"1000\" data-weibo=\"4\" data-vmark=\"91dc\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"a1e5\">散热方面，华硕首次在预装台式机中采用三分区（Tri-Zone）风道设计，将机箱内部划分为 CPU、显卡与主板、电源三个区域，分别管理气流，减少不同区域之间的热量干扰。</p><p data-vmark=\"5262\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c1013105-498c-4dda-840b-5c6bd957443a.png\" w=\"1440\" h=\"662\" data-weibo=\"5\" data-vmark=\"5b96\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"a62d\">其 CPU 配备 420mm 一体式水冷散热器，并搭配独立进气舱 ROG Thermal Atrium，通过专用三风扇结构直接引入外部冷空气。华硕称，相比 ROG G700 游戏主机，该机进风温度最高可降低 16℃，风量约为此前的两倍。</p><p data-vmark=\"db5a\">机箱尺寸为 290 × 582.7 × 614.8 毫米，体积约 104 升，整机重量约 40 千克；支持 Wi-Fi 7 及蓝牙 5.4，面板扩展接口包括：</p><p data-vmark=\"daf9\">前置 I/O 端口：</p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"991f\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x 麦克风</span></p></li><li><p data-vmark=\"11fc\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x 耳机</span></p></li><li><p data-vmark=\"0636\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">2x USB 3.2 Gen 1 Type-A (5 Gbps)</span></p></li><li><p data-vmark=\"5fde\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x USB 3.2 Gen 2 Type-C (10 Gbps)</span></p></li></ul><p data-vmark=\"0409\">后部 I/O 端口：</p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"155e\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x RJ45 网口（2.5GbE）</span></p></li><li><p data-vmark=\"54a7\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x HDMI 2.1b</span></p></li><li><p data-vmark=\"5857\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">3 x 音频接口</span></p></li><li><p data-vmark=\"e89a\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">4x USB 2.0 Type-A (480 Mbps)</span></p></li><li><p data-vmark=\"1718\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">3x USB 3.2 Gen 1 Type-A (5 Gbps)</span></p></li><li><p data-vmark=\"5da8\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">1x USB 3.2 Gen 2 Type-A (10 Gbps)</span></p></li><li><p data-vmark=\"65c4\"><span class=\"ProductSpecSingle__descriptionItemValue__IVzBl\">2x USB 4 Gen 3x2 Type-C (40 Gbps)</span></p></li></ul>",
+      "link": "https://www.ithome.com/1/047/587.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/047/587.htm"
+    },
+    {
+      "id": 8862,
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
+      "content": "<article>\n                                <p>The city of Inzai, which has been dubbed “DC Ginza” because of its concentration of data centers and is the country’s equivalent of <a href=\"https://www.tomshardware.com/tech-industry/data-centers/virginia-county-with-250-data-centers-begins-to-rein-in-building-loudouns-more-than-250-data-centers-made-it-one-of-the-richest-counties-in-the-us-but-residents-are-pushing-back\">Northern Virginia</a>, is seeing another data center project. Inzai is located around 20 miles northeast of Tokyo, making it ideally close to the capital, and it also delivers the power and fiber networks that data centers need. However, <a href=\"https://english.kyodonews.net/articles/-/95450\">Japan Wire</a> reports that residents are questioning the construction of an approximately 170-foot (52-meter) facility right in the heart of the city. Colt Tokyo Inzai 5 Data Centre, a 32-megawatt hyperscale site, is Colt’s fifth project in the city. It is being built on the former parking lot of AEON Mall Chiba New Town, about a five-minute walk from Chiba New Town Chuo Station.</p><p>“Data centers are an important part of our infrastructure, but it’s a different matter when one is being built right outside your home,” 54-year-old office worker Munekazu Tanikawa told the publication. Tanikawa lives in an apartment building across the street and is facing the fact that the data center will tower over his balcony once the project is completed. He also raised concerns that the site could emit black smoke and waste heat, and noted that data centers have been targeted by <a href=\"https://www.tomshardware.com/tech-industry/data-centers/russia-bombs-ukrainian-data-centers-in-latest-escalation-100-000-households-lose-connectivity-as-firms-migrate-data-abroad-zelensky-says-ordinary-life-is-simply-a-target\">both</a> <a href=\"https://www.tomshardware.com/tech-industry/data-centers/second-russian-data-center-targeted-by-ukrainian-drones-in-just-two-days-as-yandex-reels-from-another-service-outage-russian-state-media-admits-that-multiple-modules-completely-taken-out\">sides</a> in the Russo-Ukrainian war. “If I’d known [about the data center], I would never have moved here,” he added.</p><p>Residents have now filed a lawsuit against Japan ERI, the private company that approved the data center project, arguing that these sites should be classified as factories and should not be built in residential areas. An official from the Japanese Ministry of Land, Infrastructure, Transport and Tourism told Japan Wire, “We can’t provide a category for every type of building. We want developers and others to make that judgment based on the actual nature of the facilities.” This could leave building-use classification to the discretion of the builders and the approving authorities, leading to a hodgepodge of laws across the country.</p><p>Inzai Mayor Kengo Fujishiro opposed the project on social media when it was revealed publicly. “What gets built there should be in keeping with the neighborhood, and a data center is not,” the official wrote. He also said that the city would talk to the developer, raising the possibility of moving the project to an alternative site. The city eventually accepted the development, though. Furthermore, it has been revealed that municipal authorities knew about it as far back as 2022, although it remains unclear whether the mayor was informed.</p><p>The rush to build AI data centers is pitting developers against residents across the world. In fact, people across the U.S. <a href=\"https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-comprehensively-defeated-at-us-midterm-elections-45-measures-put-on-the-ballot-as-americans-overwhelmingly-vote-against-developments\">voted overwhelmingly against data centers</a> during the midterm elections, while European projects are also <a href=\"https://www.tomshardware.com/tech-industry/data-centers/protesters-storm-microsoft-ai-data-center-construction-site-amsterdam-reportedly-first-of-85-targeted-actions-across-europe\">facing opposition</a>. Nevertheless, the rising demand for AI compute has gotten some developers thinking outside the box, with ideas like placing them in <a href=\"https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain\">downtown skyscrapers</a> or even <a href=\"https://www.tomshardware.com/tech-industry/tokyu-group-to-test-modular-data-centers-under-tokyo-railway-overpasses\">under railway overpasses</a>.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "Pc5V9VmCMu7W2ABDmgE47S"
+    },
+    {
+      "id": 8863,
+      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
+      "content": "<article>\n                                <p>A Cerebras investor has <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.cand.487718/gov.uscourts.cand.487718.1.0.pdf\">sued the company</a>, alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears out much faster than it told people buying into its May IPO. The proposed class action was filed in federal court, in Northern California, saying that the chips’ real working life does not match up with the three to five years over which the company spreads the cost of its data center equipment, inflating reported profit margins. The suit names <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/cerebras-launches-900000-core-125-petaflops-wafer-scale-processor-for-ai-theoretically-equivalent-to-about-62-nvidia-h100-gpus\">Cerebras’ CS-3</a> system, which a Harvard and Meta study independently says draws 80% of its rated power while idle, against a more typical 20% with Nvidia GPUs.</p><p>The reason the chip is so big is that, while in most cases multiple chips are cut from a single silicon wafer, Cerebras keeps the whole thing as one processor, which is now up to <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/cerebras-launches-900000-core-125-petaflops-wafer-scale-processor-for-ai-theoretically-equivalent-to-about-62-nvidia-h100-gpus\">900,000 cores</a>. The silicon and the circuit board underneath will expand by different amounts as things heat up and, on a chip this size, this mismatch can bend or even crack the chip as the two pull against each other. Additionally, if one distinct part of the chip is busy and the opposite cold, the difference in expansion can strain the silicon itself.</p><p>The suit claims Cerebras never fully solved these issues and that the chips run continuous “dummy operations,” or busywork, to prevent them from cooling down and cracking. That would keep power consumption near its peak even when things are idle, which the complaint says accelerates wear. This accusation leans heavily on an October report by Culper Research, a short-seller investment firm, which could profit if Cerebras’ stock price falls.</p><p>One Cerebras solutions architect explained a related mechanism at a developer meetup in Berlin in June. If only one corner of the chip is working, he said, the chip will curve, which “can break your chip.” The fix is “to run some dummy computations on the rest of the chip,” in order to keep things expanding evenly.</p><div class=\"youtube-video\" data-nosnippet ><div class=\"video-aspect-box\"><iframe data-lazy-priority=\"low\" data-lazy-src=\"https://www.youtube-nocookie.com/embed/Pl24Rkw_yho?start=2146\" allowfullscreen=\"\"></iframe></div></div><p>Chief architect and co-founder Michael James gives a second reason in a video interview from November 2025. Here, he says that if the cores switch off too quickly, the chip runs “some dummy operations” to ease power down more gently. Neither says that this is engaged constantly or that it runs when the system is idle. Cerebras says dummy operations are one tool that can help smooth power as systems spin up or down, and keeping the wafer at a steady temperature — which does not equate to hot — is deliberate. </p><p>The researchers at Harvard and Meta, who reported their idle power measurements back in April, showed that the CS-3 idles at 80% of its rated power, the highest of all systems compared. Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole system. However, the study does not clarify what is actually using that power, and it draws no conclusions about wear.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"3iuLGs9QCCixcCXDEwQHMM\" name=\"cerebras-idle-power-chart-v2\" alt=\"Bar chart of idle power as a share of rated power: Cerebras CS-3 80%, SambaNova SN-30 40%, Intel Gaudi 1 30%, Nvidia A100 and H100 20%, AMD MI300 20%\" src=\"https://cdn.mos.cms.futurecdn.net/3iuLGs9QCCixcCXDEwQHMM-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom’s Hardware)</span></figcaption></figure><p>Aside from how the chips run, supplying the right interface between the silicon and circuit board is important, as the connector needs to flex as the two expand. Cerebras, in its <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/cerebras-files-for-ipo-company-remains-unprofitable-despite-20x-revenue-growth\">IPO filing</a>, said that it developed “unique materials” to handle that. The suit claims the material is actually off the shelf and bought from another company. It isn’t named there, but Culper’s research says it is PariPoser, a thin silicone sheet with metal columns running through it, sold by Paricon Technologies.</p><p>A 2019 Paricon document does, in fact, say its PariPoser wafer connector “is used by Cerebras for their mammoth ICs” and “in their delivered product.” Cerebras, however, denies this. CEO Andrew Feldman wrote last month that the company has “never shipped a single system that uses it.” The document dates from the company’s first-generation chip, and therefore says nothing about what is used in <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/hot-chips-2026-cerebras-lays-out-the-future-of-wafer-scale-ai-nexus-system-architecture-triples-rack-scale-performance-cs-6-wafer-to-incorporate-stacked-dram\">today’s systems</a>.</p><p>Culper’s report also put the real lifespan of the hardware at just 1.5 to 2.5 years, estimated from its own modeling and unnamed customers. While this is short of Cerebras’ own IPO paperwork’s 3 to 5, an earlier draft filing gave its computer equipment only 1.5 to 3 years. A longer life expectation spreads the cost over more years, which the suit says overstated the company’s financial performance. Cerebras has since put the change down to adding production systems for its <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/cerebras-shares-plunge-nearly-20-percent-after-missing-earnings-expectations-hardware-sales-drop-but-ai-cloud-revenue-climbs-281-percent\">cloud business</a>.</p><p>The company says Culper’s estimate is wrong and that fewer than 0.5% of its CS-3 chips have been taken out of service since launching in 2024, although it hasn’t specified how many are running and at what ages. Investors have until Feb. 22, 2027, to ask to lead the case, and no class has been certified yet. As of now, no comment from the company on the case is on record.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "Cj6fGzeWBSiBzRWP6uW379"
+    },
+    {
+      "id": 8864,
+      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+      "content": "<article>\n                                <p>A Reddit user claims to have bought a used<a href=\"https://www.tomshardware.com/reviews/amd-radeon-vii-vega-20-7nm,5977-8.html\"> Radeon VII </a>on eBay that was listed as “having issues.” After taking it apart, they found protective plastic printed with “REMOVE” still on the thermal pads. </p><p>“I opened the card up and to my surprise all of the thermal pads had this blue plastic on it,” the buyer wrote. An AMD “warranty void if removed” sticker was still in place over one of the cooler’s screws, so the film was probably left on when the graphics card was built more than seven years ago.</p><p>Thermal pads generally come with a thin plastic film to protect the sticky surface until assembly. In this case, it was a blue liner strip, made by Laird, that has “REMOVE” printed all over it. If not removed, the film puts a layer of plastic between the hot part and the heatsink and degrades the cooling performance. Although the thread mentions memory pads, that is an error — the Radeon VII uses HBM2 that is stacked right beside the die as opposed to separate memory chips around the silicon. The die and HMB2 shares the same graphite pad, and no film was over it.</p><p>The thermal pads cover the power components, specifically the voltage regulator modules (VRMs) that convert the power supply’s 12 volts into a lower voltage that is usable for the graphics card. This area gets very hot under load, and the protective film was slowing the cooling.</p><p>The Redditor hasn't provided any further updates as of this writing. There is no confirmation whether the film was causing the graphics card’s “issues,” or if peeling it away fixed anything.</p><figure><blockquote class=\"reddit-card\"  ><a href=\"https://www.reddit.com/r/radeon/comments/1yoire6/please_remove_plastic_still_on_memory_thermal\">Please remove plastic still on memory thermal</a><figcaption><cite> from <a href=\"https://www.reddit.com/r/radeon\">r/radeon</a></cite></figcaption></blockquote></figure><p>There have been a few instances over the years of users finding protective films on graphics cards from different brands. One Redditor recounts having found a similar protective film on their two XFX Radeon graphics cards. The <a href=\"https://www.tomshardware.com/reviews/radeon-rx-vega-56,5202.html\">Radeon RX Vega 56</a> reportedly died from memory corruption where they found “toasty looking plastic,“ whereas the <a href=\"https://www.tomshardware.com/reviews/amd-radeon-rx-vega-64,5173.html\">Radeon RX Vega 64</a> ran cooler when the replier removed the protective film. </p><p>A couple of years back, a PowerColor RX 6700 XT buyer also found blue protective film on a new graphics card’s thermal pads. It also happens on Nvidia graphics cards. One <a href=\"https://www.tomshardware.com/pc-components/gpus/gigabyte-rtx-3070-owner-discovers-protective-film-on-vrm-thermal-pads-after-nearly-five-years-claims-removal-and-repasting-dropped-gpu-hotspot-temperatures-by-30-c\">GeForce RTX 3070 had protective film</a> on the VRM thermal pads for nearly five years. The graphics card, which suffered from random black screens,  had been hitting 80 degrees Celsius on the GPU and 105 degrees Celsius on the hotspot. The owner reported temperature drops of 15 degrees Celsius and 30 degrees Celsius, respectively, after removing the film. However, they also repasted the graphics card, so the film cannot take all the credit.</p><p>The original post doesn't specify what company made the graphics card. Brand matters little here since, at launch, every Radeon VII featured AMD’s reference design. Vendors only put their branding on the packaging.</p><p>The Radeon VII was a short-lived AMD graphics card. It launched in February 2019 at $699, and by August, it had reportedly reached <a href=\"https://www.tomshardware.com/news/amd-radeon-vii-end-of-life-status,39861.html\">end-of-life status</a>, despite no public confirmation from AMD.</p><p>For anyone <a href=\"https://www.tomshardware.com/opinion/should-you-buy-a-used-graphics-card\">buying either a used graphics card</a> or a new one, an intact warranty sticker only suggests that a graphics card has not been tampered with. It does not necessarily show the graphics card was built correctly. Manual testing is the only surefire way to rule out any abnormalities.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "iGa2qWX3SpZ9gcKuHLn3XK"
+    },
+    {
+      "id": 8865,
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "content": "<article>\n                                <p>Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster. Meta engineer Kiryl Shutsemau’s patch dubbed <a href=\"https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=909bdfd52e61aecc9cbceee0b95087524003e368\" target=\"_blank\">x86/mm: Remove the zapped-entry checks</a> works its memory magic on <a href=\"https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027\" target=\"_blank\">AMD processors</a> based on Zen 1, 2, 3, and 4 architectures. Curiously nothing is added in the patch it simply removes 67 lines of code containing redundant checks that incur additional overhead when <a href=\"https://www.tomshardware.com/news/amds-inception-fix-causes-up-to-54-performance-drop\" target=\"_blank\">AMD's SafeRET</a> mitigation is enabled.</p><p>Removing the code sped up some memory management operations because the code was wastefully performing checks when removing memory mappings. “The warning is a VM_WARN_ON_ONCE(), so without CONFIG_DEBUG_VM the functions are empty, but the calls remain. With the SRSO \"Safe RET\" mitigation the return of every such call mispredicts” says Shutsemau. In other words, in non-debug configurations these checks would be empty, so the overhead was entirely unnecessary for user systems.</p><p>Shutsemau tested the patch in a KVM guest on a <a href=\"https://www.tomshardware.com/news/amd-ryzen-5-7600-cpu-review\" target=\"_blank\">Zen 4</a> system with SafeRET enabled, and observed the following: 8% faster MADV_DONTNEED on shared memory, 6% faster operations on anonymous memory, 5% faster munmap(), but no improvement was seen on transparent huge pages (THP). To be clear these will not be representative of CPU or RAM performance improvements, and real-world impacts remain to be seen, as <a href=\"https://www.phoronix.com/news/Linux-7.5-x86-mm\" target=\"_blank\">Phoronix’s report</a> notes. </p><p>AMD’s Inception vulnerability caused a stir, but its official mitigation patch for Linux even more so, with enthusiasts measuring up to a <a href=\"https://www.tomshardware.com/news/amds-inception-fix-causes-up-to-54-performance-drop\" target=\"_blank\">54% performance penalty</a> in the worst-case benchmarking scenario (MariaDB) with the fix applied. The new patch from Shutsemau doesn’t remove this security mitigation, it just eliminates branch mispredictions that quickly become expensive when processing large amounts of memory. Thus systems already running with mitigations off won't see these improvements. The patch has been merged into the Linux 7.5 development tree.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "tDpvKcgpdhoz3uvjni2zwC"
+    },
+    {
+      "id": 8868,
+      "title": "Modder Gets 6x FSR Frame Generation Running on Radeon RX 6000 and Newer GPUs",
+      "summary": "Modders have been doing some great work lately by expanding the compatibility of features such as DLSS 5 and MFG. Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called N",
+      "content": "Modders have been doing some great work lately by expanding the compatibility of features such as <a href=\"https://www.techpowerup.com/352181/leaked-dlss-5-is-being-tested-on-rtx-20-series-turing-gpus-now-runs-on-emulators-and-old-directx-titles\" target=\"_blank\">DLSS 5</a> and <a href=\"https://www.techpowerup.com/352508/modders-unlock-dlss-multi-frame-generation-for-rtx-30-series-ampere-gpus\" target=\"_blank\">MFG</a>. Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called <a rel=\"nofollow\" href=\"https://github.com/versodv/noexcuse-fg\" target=\"_blank\">NoExcuse-FG</a>, and it comes from a student developer going by umutcancill on Reddit. The mod takes AMD's machine learning-based FSR Frame Generation 4.0.2 and brings it to Radeon RX 6000, RX 7000, and RX 9000 cards. It has modes ranging from 2x all the way up to 6x. There's also an Auto mode that picks the multiplier based on the monitor's refresh rate.<br />\r\n<br />\r\nOfficially, AMD <a href=\"https://www.techpowerup.com/348402/amd-prepares-fsr-update-with-multi-frame-generation\" target=\"_blank\">still tops out at 2x</a>, and that too is exclusive to the latest Radeon RX 9000 series. AMD has recently been <a href=\"https://www.techpowerup.com/353919/amd-announces-fsr-4-1-for-radeon-rx-6000-series-apus-and-xbox\" target=\"_blank\">expanding its FSR upscaler</a> to previous generations, but that doesn't include frame generation. As for how it performs, the developer's Cyberpunk 2077 screenshots show an RX 7800 XT at 1440p with Psycho ray tracing, going from 48 to 190 FPS at 4x. Bump that up to 6x, and it goes from 43 to a staggering 259 FPS. The 6x shot uses a lighter 50% mode and a different scene. Of course, we know that frame generation isn't just free performance, and pushing it too far can sometimes look quite bad and add input latency. The testing is still pretty limited for now, so it might not work perfectly in your game of choice.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/6cLJoyfz635VlBrh.jpg\" target=\"_blank\" data-width=\"960\" data-height=\"540\" ><img src=\"https://tpucdn.com/img/6cLJoyfz635VlBrh_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/y73pMxKhBjmEiQ1G.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/y73pMxKhBjmEiQ1G_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "c806238519d7b8ffdf05c81bb921c9c2"
+    },
+    {
+      "id": 8872,
+      "title": "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
+      "summary": "Take-Two could follow up on its FiveM acquisition with a role-playing sequel. Trademarks appeared in the US and UK for user-managed SixM servers. Before the rumored GTA 6 Online launch, multiplayer projects relying on unauthorized PC ports ",
+      "content": "Take-Two could follow up on its FiveM acquisition with a role-playing sequel. Trademarks appeared in the US and UK for user-managed SixM servers. Before the rumored GTA 6 Online launch, multiplayer projects relying on unauthorized PC ports surfaced under the same title.",
+      "link": "https://www.notebookcheck.net/Take-Two-files-SixM-trademark-as-GTA-6-Online-PC-mod-with-same-name-releases.1488529.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Take-Two-files-SixM-trademark-as-GTA-6-Online-PC-mod-with-same-name-releases.1488529.0.html"
+    },
+    {
+      "id": 8873,
+      "title": "Our top-rated tablet of 2026 is a small sensation, quite literally",
+      "summary": "Our top-rated tablet of 2026 is quite literally a small sensation. Neither the Samsung Galaxy Tab S12 Ultra nor Apple’s iPads score higher than the Oppo Pad Mini. With its compact 8.8-inch OLED display and spectacular battery life, this 5.4",
+      "content": "Our top-rated tablet of 2026 is quite literally a small sensation. Neither the Samsung Galaxy Tab S12 Ultra nor Apple’s iPads score higher than the Oppo Pad Mini. With its compact 8.8-inch OLED display and spectacular battery life, this 5.4 mm-thin lightweight leaves little to be desired. Except when it comes to availability …",
+      "link": "https://www.notebookcheck.net/Our-top-rated-tablet-of-2026-is-a-small-sensation-quite-literally.1488386.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Our-top-rated-tablet-of-2026-is-a-small-sensation-quite-literally.1488386.0.html"
+    },
+    {
+      "id": 8874,
+      "title": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
+      "summary": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme. The specs are set to remain the same, including",
+      "content": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme. The specs are set to remain the same, including the powerful Panther Lake gaming handheld processor and an 8.8-inch OLED display.",
+      "link": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html"
+    },
+    {
+      "id": 8875,
+      "title": "LG unveils lightweight 17-inch laptop with up to 26.5 hours of battery life and Intel Core Ultra X9 processor",
+      "summary": "LG has announced a new Gram Pro laptop with a 17-inch IPS display and Intel Core Ultra X9 processor. The 17-inch model weighs just 1.54 kg (3.39 lb) and offers up to 26.5 hours of battery life.",
+      "content": "LG has announced a new Gram Pro laptop with a 17-inch IPS display and Intel Core Ultra X9 processor. The 17-inch model weighs just 1.54 kg (3.39 lb) and offers up to 26.5 hours of battery life.",
+      "link": "https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html"
+    },
+    {
+      "id": 8876,
+      "title": "GMKtec set to update Evo mini PC lineup with next-generation AMD APUs at CES 2027",
+      "summary": "Alongside the upcoming Neo X3 and X6, GMKtec is also preparing to update a few members of its existing high-end mini PC lineup with next-generation AMD APUs. However, details remain scarce for now.",
+      "content": "Alongside the upcoming Neo X3 and X6, GMKtec is also preparing to update a few members of its existing high-end mini PC lineup with next-generation AMD APUs. However, details remain scarce for now.",
+      "link": "https://www.notebookcheck.net/GMKtec-set-to-update-Evo-mini-PC-lineup-with-next-generation-AMD-APUs-at-CES-2027.1487635.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/GMKtec-set-to-update-Evo-mini-PC-lineup-with-next-generation-AMD-APUs-at-CES-2027.1487635.0.html"
+    },
+    {
+      "id": 8877,
+      "title": "Exclusive: Qualcomm’s next mid-range Snapdragon looks a lot like the last one",
+      "summary": "The unannounced Snapdragon 7 Gen 6 is already running in a Qualcomm test phone, and its CPU appears to be very similar to that of its predecessor.",
+      "content": "The unannounced Snapdragon 7 Gen 6 is already running in a Qualcomm test phone, and its CPU appears to be very similar to that of its predecessor.",
+      "link": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-mid-range-Snapdragon-looks-a-lot-like-the-last-one.1488210.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-mid-range-Snapdragon-looks-a-lot-like-the-last-one.1488210.0.html"
+    },
+    {
+      "id": 8878,
+      "title": "Crowxis packs Intel Arc A380 with 6 GB VRAM into 18 mm single-slot GPU",
+      "summary": "Crowxis has unveiled a slim Intel Arc A380 graphics card with 6 GB of GDDR6 memory, AV1 hardware encoding and no external power connector. At just 18 mm thick, it could appeal to compact PC owners, although there's an important compatibilit",
+      "content": "Crowxis has unveiled a slim Intel Arc A380 graphics card with 6 GB of GDDR6 memory, AV1 hardware encoding and no external power connector. At just 18 mm thick, it could appeal to compact PC owners, although there's an important compatibility catch.",
+      "link": "https://www.notebookcheck.net/Crowxis-packs-Intel-Arc-A380-with-6-GB-VRAM-into-18-mm-single-slot-GPU.1487984.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Crowxis-packs-Intel-Arc-A380-with-6-GB-VRAM-into-18-mm-single-slot-GPU.1487984.0.html"
+    },
+    {
+      "id": 8879,
+      "title": "Gaming mini PC with up to 128 GB RAM and powerful iGPU teased ahead of launch",
+      "summary": "GMKtec has teased two new upcoming mini PCs, the Neo X6 and the Neo X3. Both systems are expected to arrive at CES 2027, featuring high-end specs including powerful iGPUs.",
+      "content": "GMKtec has teased two new upcoming mini PCs, the Neo X6 and the Neo X3. Both systems are expected to arrive at CES 2027, featuring high-end specs including powerful iGPUs.",
+      "link": "https://www.notebookcheck.net/Gaming-mini-PC-with-up-to-128-GB-RAM-and-powerful-iGPU-teased-ahead-of-launch.1488075.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-25",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Gaming-mini-PC-with-up-to-128-GB-RAM-and-powerful-iGPU-teased-ahead-of-launch.1488075.0.html"
+    },
     {
       "id": 8686,
       "title": "特朗普反对芯片出口限制法案 称除去顶级型号外应对华开放",
@@ -1393,6 +2015,111 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Motorola-phone-with-144Hz-AMOLED-display-and-6-500mAh-battery-leaked.1487672.0.html"
+    },
+    {
+      "id": 8866,
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "content": "<article>\n                                <p>Nvidia CEO Jensen Huang's affair with an alleged Chinese spy has spawned a fresh wave of restrictions in place to limit Chinese firms' access to the company's chips. These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China. These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally. </p><p>The weekend before Christmas, the <a href=\"https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking\">US Senate passed</a> five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools. Earlier this week, <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power\">Congress passed that three-bill package</a> unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US.  Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases. </p><p>Even leading AI chip reseller marketplaces like Los Angeles-based GPU Mart are witnessing sellers sitting on \"ready to ship\" servers crammed with Nvidia chips or space to put GPUs in \"air-cooled\" datacenters. In conversation with <a href=\"https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other\">the <em>Guardian</em></a>, GPU Mart founder Jack Duhamel said, \"What we're seeing is there's a supply shock.\" He also reiterated that the market is dynamic and rapidly evolving. Though Duhamel reportedly vets sellers before they list their chips, there's a thriving market of unverified sellers on more open platforms like X. These range from people pretending to have chips they don't to buyers looking for anything other than spot pricing. </p><p>That's pertinent because several institutional investors and pension funds now hold large debt totaling billions of dollars issued against these GPUs as collateral. Understandably, the used market volatility for said collateral is a risky proposition with far-reaching consequences.</p><p>Analysts are reportedly confident that the consequences won't boil over because pricing for used hardware rivals that of new silicon, and estimates peg the current resale market at just about $1 billion traded each year. In the grand scheme of things, where titans hold between $25 and $30 billion worth of GPU compute, a $1 billion market facing a glut is a mere blip, not a disruption. There's no telling if and how AI hardware export restrictions will intensify. </p><p>If they do, it would be nice to see additional checks to weed out illegitimate sellers and buyers polluting the market. The US government is already pushing for trackable chips, but escrow verification, export compliance audits, and hardware attestation should become the norm in this used market before the next year is up. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "uzMbZKbfM7CqDserjUAR3W"
+    },
+    {
+      "id": 8867,
+      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
+      "summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.",
+      "content": "<article>\n                                <p>Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers. According to <a href=\"https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html\"><em>Digitimes</em></a>, multiple companies have asked Samsung and SK hynix for extensions with annual renewals, with some even looking for 10-year contracts. <br /><br />Despite news that <a href=\"https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans\">DRAM supply could improve next year</a>, it seems that tech firms want to secure a stable memory supply and avoid delays to data center projects brought on by the lack of memory chips. Automotive firms and mobile phone manufacturers are also pushing for long-term agreements after the <a href=\"https://www.tomshardware.com/pc-components/ram/ai-memory-shortage-is-now-increasing-the-price-of-cars-gm-warns-of-vast-cost-increases-byd-hikes-driver-assistance-prices-20-percent\">memory shortage has impacted carmakers</a> and forced a few smartphone OEMs to <a href=\"https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments\">consider switching to used RAM modules</a> on some models.</p><p>Both Samsung and SK hynix have reported signed long-term agreements (LTA), with the former saying it has already signed with 10 major customers and is negotiating with another 10, while the latter says that it has already secured agreements with 14 clients covering more than half of its production capacity for 2027 and 2028. Micron, which said it <a href=\"https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue\">does not have any strategic customer agreements (SCAs) with China-based customers</a>, also announced 29 SCAs at the end of the first quarter of FY27, with financial commitments and other sales agreements reaching $41 billion.</p><p>Micron’s SCAs come with price floors and ceilings, which help it maintain profitability in case of downturns but won’t allow the company to maximize profits when demand skyrockets. SK hynix, on the other hand, adjusts its price within an agreed range that follows market conditions.</p><p>Aside from helping companies ensure that they will have a consistent level of memory chip supply, these long-term agreements and strategic customer agreements give memory chip manufacturers some certainty over future sales, especially as they invest billions of dollars in new fabs and factories to catch up with the massive demand brought on by the AI boom. </p><p>The risk is instead borne by their customers, who must honor their purchase agreements regardless of the market situation. One example is Broadcom, which mentioned during its 2026 annual report it signed a memory chip purchase agreement with a chip supplier because of supply constraints. It said that this agreement could leave it with a massive excess inventory if demand falls and customers delay or cancel orders, and it isn't able to find new buyers for its chips.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "y7e6uGJ2xebBoXKmJksbKL"
+    },
+    {
+      "id": 8869,
+      "title": "GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027",
+      "summary": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its ful",
+      "content": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a <a rel=\"nofollow\" href=\"https://x.com/AorusOfficial/status/2136099594295726347\" target=\"_blank\">short teaser on X</a> of a white Z990 motherboard with its connectors on the back, and its full name is printed next to the memory slots. This board is, of course, a part of GIGABYTE's upcoming Z990 lineup for Intel Nova Lake-S CPUs, which are expected fairly soon. The front of the board is quite sharp, made mostly of heatsinks and covers, leaving just the LGA1954 socket, two DDR5 slots, and two full-length PCIe slots exposed. <br />\r\n<br />\r\nAs for the back, we can spot the 24-pin ATX connector, an 8-pin connector right below it, a 20 Gbps USB-C header, and a pair of ARGB headers. It probably also has <a href=\"https://www.techpowerup.com/355760/asrock-makes-triple-8-pin-cpu-power-connectors-standard-across-its-z990-atx-lineup\" target=\"_blank\">three 8-pin EPS connectors</a>, but the teaser doesn't show them directly. Interestingly, there's also a small CQDIMM logo near the memory slots. Those are quad-rank modules that go up to 128 GB per stick, which is how the two-slot <a href=\"https://www.techpowerup.com/347739/gigabyte-z890-aorus-elite-duo-x-now-available-featuring-cqdimm\" target=\"_blank\">Z890 AORUS Elite Duo X</a> supports 256 GB. GIGABYTE hasn't shared any memory specs for the Z990 Stealth yet, though the logo is a pretty good hint.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/wqWv1Q8WC5ZQCd9q.jpg\" target=\"_blank\" data-width=\"867\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/wqWv1Q8WC5ZQCd9q_thm.jpg\" width=\"117\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/C1BHFjIlE2k4wdQS.jpg\" target=\"_blank\" data-width=\"495\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/C1BHFjIlE2k4wdQS_thm.jpg\" width=\"67\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/4faeMsTUXDKNyU0v.jpg\" target=\"_blank\" data-width=\"707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/4faeMsTUXDKNyU0v_thm.jpg\" width=\"96\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "b7a26520bbb7245a8b2293c45704bfc2"
+    },
+    {
+      "id": 8870,
+      "title": "Google Could Be Working on Its First Desktop Googlebook",
+      "summary": "Google's polarizing \"Googlebook\" lineup is currently limited to laptops, but it looks like Google may be working to change that. Chrome Unboxed has spotted a device codenamed \"Lime\" in the Chromium code, where developers call it a \"desktop/",
+      "content": "Google's polarizing &quot;Googlebook&quot; lineup is currently limited to laptops, but it looks like Google may be working to change that. <a rel=\"nofollow\" href=\"https://chromeunboxed.com/we-just-uncovered-evidence-of-a-googlebook-os-desktop-mini-pc-in-development/\" target=\"_blank\">Chrome Unboxed</a> has spotted a device codenamed &quot;Lime&quot; in the Chromium code, where developers call it a &quot;desktop/Mini PC variant.&quot; It's based on Fatcat, the same baseboard behind the <a href=\"https://www.techpowerup.com/352911/googlebook-launches-with-intel-core-ultra-series-3-processors\" target=\"_blank\">Panther Lake Googlebooks</a> from Acer, ASUS, and Lenovo, so it should also use an Intel Core Ultra Series 3 chip. The code also omits support for laptop-only components such as a built-in display, touchscreen, touchpad, camera, and fingerprint sensor. Lime also seems to have no battery and no barrel jack, which means it would run on USB-C power alone. <br />\r\n<br />\r\nThis is still something that's in very early development. Engineers are apparently testing it on borrowed laptop boards, as <a rel=\"nofollow\" href=\"https://chromeunboxed.com/more-clues-on-googlebook-mini-pc-lime-as-testing-splits-across-two-tracks/\" target=\"_blank\">Chrome Unboxed found</a> no dedicated Lime motherboard so far. We also don't know who's making the hardware of the Mini-PC, but one of the borrowed boards is from the <a href=\"https://www.techpowerup.com/352908/asus-announces-the-new-asus-googlebook-14\" target=\"_blank\">ASUS Googlebook 14</a>, so it may as well be them. A <a rel=\"nofollow\" href=\"https://chromium-review.googlesource.com/c/chromiumos/third_party/coreboot/+/8952016\" target=\"_blank\">commit from Huaqin</a>, a contract manufacturer, says Lime's firmware has already booted to the Android system UI on the ASUS board. The current code lists power limits of 15 W sustained and 55 W burst, but those seem to be placeholders only. Google hasn't officially announced or acknowledged a desktop/mini-PC in the Googlebook line, but we have had <a href=\"https://www.techpowerup.com/316356/lenovo-introduces-new-chromebox-micro-for-digital-and-interactive-display-solutions\" target=\"_blank\">Chromeboxes</a> for years, so it's not exactly an unprecedented move. Thanks to Chrome Unboxed for these images.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/ky70n0smFYRKmRiT.jpg\" target=\"_blank\" data-width=\"750\" data-height=\"420\" ><img src=\"https://tpucdn.com/img/ky70n0smFYRKmRiT_thm.jpg\" width=\"232\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/agIzpPSVILnV60rE.jpg\" target=\"_blank\" data-width=\"1154\" data-height=\"586\" ><img src=\"https://tpucdn.com/img/agIzpPSVILnV60rE_thm.jpg\" width=\"256\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/3z6YzMCNLIHzg0rE.jpg\" target=\"_blank\" data-width=\"1210\" data-height=\"616\" ><img src=\"https://tpucdn.com/img/3z6YzMCNLIHzg0rE_thm.jpg\" width=\"255\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "0bbd6c4cdd9ca663181590ad5bf75009"
+    },
+    {
+      "id": 8871,
+      "title": "Intel's Arc A380 Resurfaces as a Single-Slot Card for Compact PCs",
+      "summary": "If your compact PC build has just one slot to spare, there's now an Intel card for you to consider. Crowxis has announced an Arc A380 6 GB model that is just 18 mm thick, 146 mm long, and weighs 192 g. The most important feature of this car",
+      "content": "If your compact PC build has just one slot to spare, there's now an Intel card for you to consider. Crowxis has <a rel=\"nofollow\" href=\"https://www.cfd.co.jp/consumer/product/release/cxi-a380-6g-sf-lp-bk.html\" target=\"_blank\">announced</a> an Arc A380 6 GB model that is just 18 mm thick, 146 mm long, and weighs 192 g. The most important feature of this card is that it draws all of its power from the PCIe slot itself, which makes it a great fit for small-form-factor PCs. It has a single fan and also comes with a low-profile bracket in the box. You get one HDMI and one DisplayPort, which should be plenty for what it's for. The card goes on sale in Japan on December 26, and we don't know if its actually going to make its way to other markets.<br />\r\n<br />\r\nThe weird bit is the GPU underneath, which is Intel's Arc A380 from 2022. The price is also a bit strange. Crowxis expects to sell it for around ¥47,800 with tax, which works out to just under $300. That's the exact same price as the <a href=\"https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300\" target=\"_blank\">low-profile Radeon RX 9050 8 GB</a> from the same company we covered last week. That card is more than twice as fast as the Intel one, going by <a href=\"https://www.techpowerup.com/gpu-specs/radeon-rx-9050.c4424\" target=\"_blank\">our GPU database</a>. The distinct advantage of the Arc A380 variant is that it is a single-slot card and doesn't need external power, unlike the Radeon. To put the price into context, the Arc A380 launched at $149 back in 2022. A neat feature is that it does support AV1 hardware encoding, so it probably makes more sense as a media PC than a gaming one. Be sure to check Resizable BAR support first, as we found the A380 <a href=\"https://www.techpowerup.com/review/intel-arc-a380/41.html\" target=\"_blank\">unusable without it</a> in our original review.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/eBdqXotL53bularB.jpg\" target=\"_blank\" data-width=\"956\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/eBdqXotL53bularB_thm.jpg\" width=\"129\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/s59S19BZ2zelEDKo.jpg\" target=\"_blank\" data-width=\"956\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/s59S19BZ2zelEDKo_thm.jpg\" width=\"129\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/56cKopoCEAJXDXXi.jpg\" target=\"_blank\" data-width=\"956\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/56cKopoCEAJXDXXi_thm.jpg\" width=\"129\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "f8da253f0e7613a1d0a5b56e8de6400d"
+    },
+    {
+      "id": 8880,
+      "title": "AMD Strix Halo mini PCs launch with Radeon 8060S graphics, up to 96 GB VRAM and dual 10GbE ports",
+      "summary": "Galax has announced two new Strix Halo mini PCs powered by AMD's Ryzen AI Max+ 395. The XTR Station 395 and 395 PLUS come with up to 128 GB of unified memory, 2 TB of storage, a built-in AI assistant, and plenty of ports. Both appear to be ",
+      "content": "Galax has announced two new Strix Halo mini PCs powered by AMD's Ryzen AI Max+ 395. The XTR Station 395 and 395 PLUS come with up to 128 GB of unified memory, 2 TB of storage, a built-in AI assistant, and plenty of ports. Both appear to be made by Palit.",
+      "link": "https://www.notebookcheck.net/AMD-Strix-Halo-mini-PCs-launch-with-Radeon-8060S-graphics-up-to-96-GB-VRAM-and-dual-10GbE-ports.1487752.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AMD-Strix-Halo-mini-PCs-launch-with-Radeon-8060S-graphics-up-to-96-GB-VRAM-and-dual-10GbE-ports.1487752.0.html"
+    },
+    {
+      "id": 8881,
+      "title": "Motorola phone with 144Hz AMOLED display, 6,500mAh battery and Android 17 leaked",
+      "summary": "A new leak has revealed the design and detailed specifications of the Motorola Moto G88. The upcoming mid-range smartphone is tipped to feature the Snapdragon 6 Gen 5 chipset, a 6,500mAh battery, and a 144Hz AMOLED display.",
+      "content": "A new leak has revealed the design and detailed specifications of the Motorola Moto G88. The upcoming mid-range smartphone is tipped to feature the Snapdragon 6 Gen 5 chipset, a 6,500mAh battery, and a 144Hz AMOLED display.",
+      "link": "https://www.notebookcheck.net/Motorola-phone-with-144Hz-AMOLED-display-6-500mAh-battery-and-Android-17-leaked.1487672.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Motorola-phone-with-144Hz-AMOLED-display-6-500mAh-battery-and-Android-17-leaked.1487672.0.html"
     },
     {
       "id": 8629,
