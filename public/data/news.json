@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-29",
-  "total": 9133,
+  "total": 9185,
   "list": [
     {
       "id": 9078,
@@ -46,6 +46,755 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Affordable-Android-smartphone-with-8-core-CPU-120-Hz-display-and-microSD-support-arrives-on-shelves.1489549.0.html"
+    },
+    {
+      "id": 9134,
+      "title": "中国AI企业抱团华为半导体：DeepSeek训练用昇腾 中芯国际开工率97%",
+      "summary": "12月29日，据日经中文网报道，DeepSeek等中国AI企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以对抗美国管制。 阅读全文",
+      "content": "<p>12月29日，据日经中文网报道，DeepSeek等中国AI企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以对抗美国管制。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593100.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593100.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593100.htm"
+    },
+    {
+      "id": 9135,
+      "title": "Google工程师用Rust重写Chrome标签页、地址栏与工具栏",
+      "summary": "据 Windows Latest 报道，Google正稳步推进用 Rust 语言重写 Chrome 部分界面的工作。目前 Chrome 主要由 C++ 编写，但 Rust 已越来越多地用于内存安全相关组件。 阅读全文",
+      "content": "<p>据 Windows Latest 报道，Google正稳步推进用 Rust 语言重写 Chrome 部分界面的工作。目前 Chrome 主要由 C++ 编写，但 Rust 已越来越多地用于内存安全相关组件。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593082.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593082.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593082.htm"
+    },
+    {
+      "id": 9136,
+      "title": "东京零售商称2026年AMD锐龙处理器销量大幅攀升 约占七成",
+      "summary": "多年来，AMD锐龙处理器一直是游戏玩家和生产力用户的热门之选。据日本媒体ITMedia报道，2026年，东京的零售商见证了锐龙产品普及率明显上升。随着这些商家陆续为全年经营收尾，部分硬件商家表示，AMD在CPU市场上已呈“压倒性优势”。 阅读全文",
+      "content": "<p>多年来，AMD锐龙处理器一直是游戏玩家和生产力用户的热门之选。据日本媒体ITMedia报道，2026年，东京的零售商见证了锐龙产品普及率明显上升。随着这些商家陆续为全年经营收尾，部分硬件商家表示，AMD在CPU市场上已呈“压倒性优势”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593078.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593078.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593078.htm"
+    },
+    {
+      "id": 9137,
+      "title": "英特尔Xe4“Druid”显卡或十年内难登消费级产品 两代独显接连缺席",
+      "summary": "知名英特尔爆料人Jaykihn近日带来了一则令玩家失望的消息：英特尔下一代Xe4“Druid”架构的显卡，恐怕不会面向消费者推出。当有网友在X平台上询问Xe4“Druid”消费级显卡是否终将问世时，他回应称，就他所知，答案是否定的。 阅读全文",
+      "content": "<p>知名英特尔爆料人Jaykihn近日带来了一则令玩家失望的消息：英特尔下一代Xe4“Druid”架构的显卡，恐怕不会面向消费者推出。当有网友在X平台上询问Xe4“Druid”消费级显卡是否终将问世时，他回应称，就他所知，答案是否定的。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593076.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593076.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593076.htm"
+    },
+    {
+      "id": 9138,
+      "title": "摩尔线程发布旗舰级GPU S6000 全国产化“庐山”工程亮相",
+      "summary": "12月29日，摩尔线程在MDC2026（MUSA开发者大会）上发布新一代旗舰级GPU MTT S6000以及基于其打造的服务器MTT SGX6000H、超节点MTT C256。公司同步发布夸娥（KUAE）十万卡级智算集群方案，全面冲刺十万亿参数大模型训练。 阅读全文",
+      "content": "<p>12月29日，摩尔线程在MDC2026（MUSA开发者大会）上发布新一代旗舰级GPU MTT S6000以及基于其打造的服务器MTT SGX6000H、超节点MTT C256。公司同步发布夸娥（KUAE）十万卡级智算集群方案，全面冲刺十万亿参数大模型训练。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593066.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593066.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593066.htm"
+    },
+    {
+      "id": 9139,
+      "title": "华擎将在CES 2027展示SteamOS迷你主机 搭载RX 9060XT",
+      "summary": "Steam Machine的点子很棒，但全球内存危机把价格推高了一些，对大多数PC玩家来说有点贵了。不过，这个想法依然有生命力，华擎也打算沿着这个思路试一试。 阅读全文",
+      "content": "<p>Steam Machine的点子很棒，但全球内存危机把价格推高了一些，对大多数PC玩家来说有点贵了。不过，这个想法依然有生命力，华擎也打算沿着这个思路试一试。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593056.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1593056.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1593056.htm"
+    },
+    {
+      "id": 9140,
+      "title": "特斯拉自动驾驶安全兜底专利曝光 HW3需要两颗芯片共同运行FSD",
+      "summary": "据Electrek报道，特斯拉近日公开了两项与自动驾驶安全冗余有关的专利申请，旨在解决自动驾驶计算单元发生故障后，车辆如何接管控制权并安全停车的问题。报道指出，随着FSD不断迭代，特斯拉当初为安全冗余预留的算力空间正在被不断压缩。 阅读全文",
+      "content": "<p>据Electrek报道，<strong>特斯拉近日公开了两项与自动驾驶安全冗余有关的专利申请，旨在解决自动驾驶计算单元发生故障后，车辆如何接管控制权并安全停车的问题。</strong>报道指出，随着FSD不断迭代，特斯拉当初为安全冗余预留的算力空间正在被不断压缩。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593048.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593048.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593048.htm"
+    },
+    {
+      "id": 9141,
+      "title": "华为应对美国限制新专利曝光：5GHz麒麟不是说说 不靠EUV也能造1.4nm芯片",
+      "summary": "据Tom's Hardware等外媒报道，半导体分析师Frederick Chen对华为专利 CN119301758A 进行了解读。该专利于2022年6月8日提交、2025年1月10日公开，涉及芯片金属互连制造方法，提出在深紫外光刻（DUV）条件下形成更密布线的可能。 阅读全文",
+      "content": "<p>据Tom&#39;s Hardware等外媒报道，半导体分析师Frederick Chen对华为专利 CN119301758A 进行了解读。该专利于2022年6月8日提交、2025年1月10日公开，涉及芯片金属互连制造方法，提出在深紫外光刻（DUV）条件下形成更密布线的可能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593046.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593046.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593046.htm"
+    },
+    {
+      "id": 9142,
+      "title": "七成零部件自供 比亚迪欧洲扩张面临考验：中国成功模式如何复制到海外？",
+      "summary": "12月29日，据彭博社报道，比亚迪能够以低于1万美元的价格销售电动汽车，靠的是一项将芯片、方向盘等几乎所有零部件都内部生产的战略。如今，该公司在欧洲拓展制造业，将检验其能在多大程度上把这套模式复制到海外。 阅读全文",
+      "content": "<p>12月29日，据彭博社报道，比亚迪能够以低于1万美元的价格销售电动汽车，靠的是一项将芯片、方向盘等几乎所有零部件都内部生产的战略。如今，该公司在欧洲拓展制造业，将检验其能在多大程度上把这套模式复制到海外。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593044.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593044.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593044.htm"
+    },
+    {
+      "id": 9143,
+      "title": "苹果曝离奇Bug：AirPods Pro 3竟能吃掉iPhone十几GB空间",
+      "summary": "苹果AirPods Pro 3近日被曝存在固件更新Bug，导致部分iPhone反复下载、解压耳机固件，大量重复文件堆积在手机中，造成存储空间异常减少。有Reddit用户发现，自己的iPhone在短短4周内，系统数据占用容量竟然飙升至120GB至137GB。 阅读全文",
+      "content": "<p>苹果AirPods Pro 3近日被曝存在固件更新Bug，导致部分iPhone反复下载、解压耳机固件，大量重复文件堆积在手机中，造成存储空间异常减少。<strong>有Reddit用户发现，自己的iPhone在短短4周内，系统数据占用容量竟然飙升至120GB至137GB。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593042.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593042.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593042.htm"
+    },
+    {
+      "id": 9144,
+      "title": "AI重塑美国就业：部分企业初级程序员招聘量骤降四成 建筑工人吃香",
+      "summary": "据《华尔街日报》报道，随着越来越多的企业采用AI技术，人工智能对美国就业市场的影响正逐渐显现。一边是初级程序员遭遇“隐性停招”，另一边则是数据中心建设热潮带动建筑工人需求大增。 阅读全文",
+      "content": "<p>据《华尔街日报》报道，随着越来越多的企业采用AI技术，人工智能对美国就业市场的影响正逐渐显现。一边是初级程序员遭遇“隐性停招”，另一边则是数据中心建设热潮带动建筑工人需求大增。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593040.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593040.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593040.htm"
+    },
+    {
+      "id": 9145,
+      "title": "华为提前实现Wi-Fi无缝双频漫游：切换不丢包，数据不卡顿",
+      "summary": "为什么在家中走动时，明明Wi-Fi信号满格，视频通话、游戏却会出现卡顿？日前，华为终端BG CTO李小龙通过视频解答了这一问题，并介绍了华为双频无缝漫游技术。 阅读全文",
+      "content": "<p>为什么在家中走动时，明明Wi-Fi信号满格，视频通话、游戏却会出现卡顿？日前，华为终端BG CTO李小龙通过视频解答了这一问题，并介绍了华为双频无缝漫游技术。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593038.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593038.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593038.htm"
+    },
+    {
+      "id": 9146,
+      "title": "英伟达重组AI芯片测试部门 Liang Xue升任总监并扩大职责",
+      "summary": "据美国媒体Business Insider（商业内幕）报道，随着人工智能芯片设计日益复杂，英伟达正在重组负责芯片测试的工程团队。此次调整涉及其系统级测试部门（System Level Test，简称SLT），相关负责人Liang Xue的职责范围将扩大。 阅读全文",
+      "content": "<p>据美国媒体Business Insider（商业内幕）报道，<strong>随着人工智能芯片设计日益复杂，英伟达正在重组负责芯片测试的工程团队。</strong>此次调整涉及其系统级测试部门（System Level Test，简称SLT），相关负责人Liang Xue的职责范围将扩大。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593032.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593032.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593032.htm"
+    },
+    {
+      "id": 9147,
+      "title": "OpenAI计划明年出售自研芯片：广告收入目标覆盖免费用户成本",
+      "summary": "OpenAI正在加速从烧钱扩张转向商业变现。据英国《金融时报》报道，OpenAI计划在2027年扩大广告业务，并向第三方销售自主研发的AI芯片，同时通过定制模型开拓网络安全、量化交易和生命科学等市场。 阅读全文",
+      "content": "<p>OpenAI正在加速从烧钱扩张转向商业变现。据英国《金融时报》报道，<strong>OpenAI计划在2027年扩大广告业务，并向第三方销售自主研发的AI芯片，同时通过定制模型开拓网络安全、量化交易和生命科学等市场。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593026.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593026.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593026.htm"
+    },
+    {
+      "id": 9148,
+      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 ",
+      "content": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86281",
+      "source": "Solidot",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86281"
+    },
+    {
+      "id": 9149,
+      "title": "机械革命官宣 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品",
+      "summary": "IT之家 12 月 29 日消息，机械革命 (Mechrevo) 今日宣布将在 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品。 此前有消息传出，维信诺向机械革命交付了合肥 V3 (Gen6) 生产线制造的 16\" 2.8K 240Hz 笔电 ViP OLED 面板。维信诺还将向机械革命供应来自合肥 V5 (Gen8.6) 生产线制造的 ViP OLED 产品。 ViP OLED 属于无精细金属掩膜（FMM-less）家族中的光刻图案化技术路线，开口率可达",
+      "content": "<p data-vmark=\"f893\">IT之家 12 月 29 日消息，机械革命 (Mechrevo) 今日宣布将在 CES 2027 展出采用维信诺 ViP OLED 显示面板的产品。</p><p data-vmark=\"22bf\">此前有消息传出，维信诺向机械革命交付了合肥 V3 (Gen6) 生产线制造的 <strong>16\" 2.8K 240Hz 笔电 ViP OLED 面板</strong>。维信诺还将向机械革命供应来自合肥 V5 (Gen8.6) 生产线制造的 ViP OLED 产品。</p><p data-vmark=\"bd6f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1a6677e8-8fa6-4298-8749-6fe61afdd191.png\" w=\"1254\" h=\"1881\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"c3c7\"></p><p data-vmark=\"14cf\">ViP OLED 属于无精细金属掩膜（FMM-less）家族中的光刻图案化技术路线，<strong>开口率可达 69%</strong>，功耗降低至多 38%，理论上结合叠层技术后亮度可提升 4 倍、寿命可提升 6 倍，还能提供更低的视角色偏、更广的色域覆盖。</p>",
+      "link": "https://www.ithome.com/1/049/357.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/357.htm"
+    },
+    {
+      "id": 9150,
+      "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+      "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。 该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027 联想全球创新科技大会上展出。不过，由于距离正",
+      "content": "<p data-vmark=\"c40f\">IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。</p><p data-vmark=\"0baa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/af544094-4bcd-49ef-840e-ec1b9e2faf4c.jpg\" w=\"696\" h=\"392\" data-weibo=\"0\" data-vmark=\"08ca\" class=\"no-alt-img\"></p><p data-vmark=\"1d06\">该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027 联想全球创新科技大会上展出。不过，由于距离正式亮相尚有一段时间，其规格、设计乃至产品名称都有可能发生变化。</p><h3 data-vmark=\"7d6f\">键盘下方藏着第二块屏幕，比华硕灵耀双屏更轻薄</h3><p data-vmark=\"3f5c\">根据曝光的宣传资料，<strong>这款概念笔记本机身厚度为 13.9 毫米，重量仅为 1.3 千克。</strong> 当键盘覆盖下方屏幕时，看起来与普通笔记本并无区别，取下键盘后才会露出第二块屏幕。</p><p data-vmark=\"9e08\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/921c2606-26ea-4062-a235-c77b69f5315d.png\" w=\"1440\" h=\"810\" data-weibo=\"1\" data-vmark=\"c29c\" class=\"no-alt-img\"></p><p data-vmark=\"ca36\">IT之家注意到，宣传资料并未说明上述厚度和重量是否包含键盘。不过，即便不包含键盘，该机仍比同样拆下键盘的华硕 Zenbook Duo（灵耀双屏）更轻、更薄。</p><table><tbody><tr class=\"firstRow\"><th>双屏笔记本</th><th align=\"right\">厚度</th><th align=\"right\">重量</th></tr><tr><td>联想 ThinkBook 六合一概念机</td><td align=\"right\">13.9 毫米（宣称）</td><td align=\"right\">1.3 千克（宣称）</td></tr><tr><td>华硕 Zenbook Duo（2026）</td><td align=\"right\">14.5 毫米（不含键盘）</td><td align=\"right\">1.35 千克（不含键盘）</td></tr><tr><td>联想 Yoga Book 9i（2023）</td><td align=\"right\">16 毫米起</td><td align=\"right\">1.34 千克起</td></tr></tbody></table><p data-vmark=\"6feb\">从曝光的四张图片来看，该机右侧配备两个 USB-C 接口，上方屏幕顶部的凸起区域集成了摄像头。可拆卸键盘则配备触控板、独立的 USB-C 接口以及 Copilot 专用按键。</p><p data-vmark=\"34c4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/308e0453-0793-404d-940b-767a7a438d86.png\" w=\"1440\" h=\"810\" data-weibo=\"2\" data-vmark=\"ed13\" class=\"no-alt-img\"></p><p data-vmark=\"bc32\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/48667abf-bc07-476e-8824-99e29584a7cf.png\" w=\"1440\" h=\"810\" data-weibo=\"3\" data-vmark=\"abdf\" class=\"no-alt-img\"></p><h3 data-vmark=\"d899\">独特双铰链设计，两块屏幕既能上下堆叠，也能左右并排</h3><p data-vmark=\"cdac\">目前市面上已有不少采用 360 度铰链的笔记本，也有可折叠的双屏笔记本，但双铰链设计仍十分罕见。</p><p data-vmark=\"b825\">联想在宣传资料中提到了“六种不同的使用模式”和“独特的双铰链架构”，不过文案仅明确介绍了其中四种，其余则以“其他形态”一笔带过。</p><p data-vmark=\"dafb\">结合曝光的图片和文案，目前可以确认以下四种形态：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"9e27\"><strong>传统笔记本模式</strong>：键盘覆盖下方屏幕。</p></li><li><p data-vmark=\"4fc7\"><strong>双屏笔记本模式</strong>：取下键盘并将其放在机身前方，上下两块屏幕同时使用。</p></li><li><p data-vmark=\"3fb0\"><strong>上下堆叠模式</strong>：两块屏幕上下排列，通过支架立在桌面上。</p></li><li><p data-vmark=\"1805\"><strong>左右并排模式</strong>：两块屏幕横向并排摆放，如同桌面上的两台显示器。</p></li></ul><p data-vmark=\"883c\">Windows Latest 推测，第五种可能是此类笔记本常见的内容共享模式，但曝光图片并未展示这一形态。至于第六种模式，目前尚不清楚。</p><p data-vmark=\"4997\">上下堆叠模式采用了双屏笔记本常见的设计，下方屏幕背面设有可折叠支架。不过，包括戴尔、惠普在内的更多 PC 厂商目前仍未广泛采用此类设计。</p><p data-vmark=\"784c\">真正令人意外的是左右并排模式。仔细观察图片可以发现，<strong>左侧屏幕的摄像头位于底部，较为粗大的铰链横杆则位于顶部。</strong> 这意味着联想将笔记本的上盖上下翻转后，放到了另一块屏幕旁边。</p><p data-vmark=\"c4a4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d2169ed9-8c77-4ed4-a36b-3dfe8d86eb6e.jpg\" w=\"1440\" h=\"810\" data-weibo=\"4\" data-vmark=\"e270\" class=\"no-alt-img\"></p><p data-vmark=\"910b\">在这种形态下，两块屏幕相接的位置看不到明显的铰链，宣传资料也没有解释两者究竟通过何种结构固定在一起。</p><p data-vmark=\"5e03\">联想称，这一设计可以帮助用户根据不断变化的任务和工作方式灵活调整工作空间。Windows Latest 认为，随着 AI 和智能体的普及，双屏办公的需求日益增长，便携且支持多种摆放方式的设计因此更具吸引力。</p><h3 data-vmark=\"fd85\">联想此前已展示双铰链 ThinkBook 概念机</h3><p data-vmark=\"a572\">联想曾于 2025 年展示代号为“Flip”的 ThinkBook 概念笔记本，支持传统笔记本、纵向展开、共享、平板和阅读五种模式，采用一块可向外折叠的 18.1 英寸 OLED 屏幕。</p><p data-vmark=\"b35f\">相比之下，此次曝光的新机采用两块独立屏幕，无需担心折痕问题，理论上也更有利于提升屏幕耐用性。</p><p data-vmark=\"f0de\">今年，联想还展示了 ThinkBook Modular AI PC 模块化概念笔记本，其第二块屏幕可以从机身上盖拆下，并与键盘互换位置。今年 8 月，Windows Latest 还曝光了代号为 Project Swan 的 ThinkBook 卷轴屏笔记本。</p><h3 data-vmark=\"4827\">搭载英特尔第三代酷睿 Ultra 7，内存涨价或影响上市</h3><p data-vmark=\"4f1c\">曝光的宣传资料提到了英特尔第三代酷睿 Ultra 系列处理器，图片中还出现了酷睿 Ultra 7 标识。考虑到这是一款概念产品，联想可能仅准备了这一种处理器配置。</p><p data-vmark=\"b62a\">该处理器具有较高的能效，搭载性能更强的同系列处理器的华硕 Zenbook Duo，官方标称双屏本地视频播放续航最长可达 18 小时。尽管驱动两块屏幕需要消耗更多电量，Windows Latest 认为续航可能不会成为这款概念机的主要问题。</p><p data-vmark=\"76ad\">目前，该机的屏幕尺寸、分辨率、内存、存储容量、电池规格及售价均未曝光，有望在明年 1 月 6 日揭晓。</p><p data-vmark=\"fde2\">值得一提的是，<strong>尽管产品名称中包含“AI PC”，此次曝光的宣传文案却没有介绍任何具体的 AI 功能。</strong> 相比之下，双铰链结构显然才是这款产品最大的看点。</p><p data-vmark=\"5e75\">联想此前已有将概念产品推向市场的先例，例如 ThinkBook Auto Twist 最初也是一款概念机，配备旋转屏幕的 ThinkBook VertiFlex 则有望成为下一款量产产品。因此，这款六合一概念笔记本未来也有可能进入消费市场。</p><p data-vmark=\"420e\">不过，持续高企的内存价格可能成为其上市的阻碍。今年第三季度，全球 PC 出货量同比下滑约 20%，部分分析师预计内存价格要到 2028 年才会回落。</p>",
+      "link": "https://www.ithome.com/1/049/356.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/356.htm"
+    },
+    {
+      "id": 9151,
+      "title": "游戏《愤怒的小鸟：经典归来》确认将登陆华为鸿蒙端，12 月 30 日开服",
+      "summary": "IT之家 12 月 29 日消息，华为应用市场 App Gallery 显示，游戏《愤怒的小鸟：经典归来》已上架，目前也已开放下载。 根据规划，本作将于 12 月 30 日 10:00 正式开服。IT之家实测，游戏可以通过华为账号进行登录。 IT之家附游戏简介如下： 《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇，即将重回中国市场！ 游戏由 Rovio 官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到 2.0 时代，它继承了",
+      "content": "<p data-vmark=\"1501\">IT之家 12 月 29 日消息，华为应用市场 App Gallery 显示，游戏《愤怒的小鸟：经典归来》已上架，<strong>目前也已开放下载</strong>。</p><p style=\"text-align: center;\" data-vmark=\"b119\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/752bc4a2-5b30-4515-a601-8ff25c2f2838.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"944\" data-mpos=\"1,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1b6cc85d17a6321f4aeee1b439b8a8d2d31df56e20f4fccc4b6d9e0272ec8d94b8a306b1a949b4f2d\" data-vmark=\"2c93\" class=\"no-alt-img\"></p><p data-vmark=\"fc71\">根据规划，<strong>本作将于 12 月 30 日 10:00 正式开服</strong>。IT之家实测，游戏可以通过华为账号进行登录。</p><p style=\"text-align: center;\" data-vmark=\"4771\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/08343fcf-d965-4783-bcb8-16623cdf3d19.jpg\" w=\"1440\" h=\"1018\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d177197c9db5a9ba47a443c5e3f9e2b47d147d5692dca7ec4631ee40517a88ff6d8561d9843fb1a5a1\" data-vmark=\"9bf8\"></p><p data-vmark=\"c324\">IT之家附游戏简介如下：</p><blockquote><p data-vmark=\"cfa1\">《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇，即将重回中国市场！</p><p data-vmark=\"b52b\">游戏由 Rovio 官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到 2.0 时代，它继承了简单有趣的触屏操作方式，但通过 3D 引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。</p><p data-vmark=\"f288\">战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。</p><p data-vmark=\"400e\">充分发挥 3D 引擎优势，打造出融合动态场景、树摇花摆、风云雷电、特殊光影的超清世界，猪猪岛上从未有过如此惊艳的场面。</p><p data-vmark=\"a450\">超多关卡趣味无限，游戏中包含超过 3000 个截然不同的随机关卡，充满了未知的机关与陷阱。</p><p data-vmark=\"4349\">猪猪 BOSS 挑战升级，猪猪们也不再是任你欺负的小罗喽，强大的 BOSS 级猪猪如国王猪、厨师猪等将带来巨大挑战。</p><p data-vmark=\"16e4\">轻松上手，趣味无限！《愤怒的小鸟：经典归来》适合所有年龄段的玩家，快加入这场全球性的弹弓游戏风暴吧！</p></blockquote><p data-vmark=\"a41e\">据IT之家此前报道，《愤怒的小鸟》官方今年 1 月发文<a target=\"_blank\" href=\"https://www.ithome.com/0/915/030.htm\">宣布回归中国大陆市场</a>。金山软件股份有限公司旗下子公司金山世游与 Rovio 娱乐有限公司今日宣布建立战略合作伙伴关系，为风靡全球的《愤怒的小鸟》系列游戏全面回归中国大陆铺平道路。该系列游戏将由金山世游独家发行并运营。</p><p data-vmark=\"adfe\">根据规划，双方将推出两款核心《愤怒的小鸟》IP 作品，其中旗舰游戏《愤怒的小鸟：经典归来》在标志性弹弓玩法基础上，通过 3D 引擎、动态关卡设计及全新魔法系统实现全面升级。另据成都高新区数字经济局官方介绍，《愤怒的小鸟》<a target=\"_blank\" href=\"https://www.ithome.com/0/986/305.htm\">确定于 2026 年底重返中国大陆市场</a>。</p><p style=\"text-align: center;\" data-vmark=\"08a2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c3bbd245-5f53-4343-949d-8e9eb8685997.jpg\" w=\"1080\" h=\"608\" data-vmark=\"6ebb\" alt=\"图片\" data-mpos=\"0,0\"  class=\"nowebp\"></p>",
+      "link": "https://www.ithome.com/1/049/354.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/354.htm"
+    },
+    {
+      "id": 9152,
+      "title": "华擎 SteamOS 新机 CES 2027 首秀：搭载 AMD 锐龙处理器 + RX 9060 XT PRO 16GB 显卡",
+      "summary": "IT之家 12 月 29 日消息，华擎宣布将在 CES 2027 上展示一台类似 Steam Machine 的客厅 PC（演示机）。 这款新机将运行 SteamOS，内部搭载 Radeon RX 9060 XT PRO 16GB 显卡，外部采用的是 8L 的 DeskMeet X600 机箱。 华擎表示，Steam Machine 的构想本身出色，但全球内存危机将其价格推高到多数 PC 玩家难以接受的程度。华擎此次以相近思路打造 SteamOS 客厅 PC，演示机是其 CE",
+      "content": "<p data-vmark=\"1c28\">IT之家 12 月 29 日消息，华擎宣布将在 CES 2027 上展示一台类似 Steam Machine 的客厅 PC（演示机）。</p><p data-vmark=\"0d4f\">这款新机将运行 SteamOS，内部搭载 Radeon RX 9060 XT PRO 16GB 显卡，外部采用的是 8L 的 DeskMeet X600 机箱。</p><p data-vmark=\"1b99\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a02c8796-754c-490d-8b01-f3f88f1ca6ef.jpg\" w=\"1200\" h=\"600\" data-weibo=\"0\" data-vmark=\"3ed9\" class=\"no-alt-img\"></p><p data-vmark=\"7739\">华擎表示，Steam Machine 的构想本身出色，但全球内存危机将其价格推高到多数 PC 玩家难以接受的程度。华擎此次以相近思路打造 SteamOS 客厅 PC，演示机是其 CES 2027 展品阵容的一部分。</p><p data-vmark=\"08e3\">该演示机的一个看点是显存翻倍：RX 9060 XT PRO 配备 16GB 显存，是 Steam Machine 所配 8GB 的两倍。同时，由于整机基于标准 AM5 平台，配置具备更高灵活性。</p><p data-vmark=\"09c0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b050fb86-5d91-428d-ab70-201749807e29.jpg\" w=\"1440\" h=\"525\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"a7d9\"></p><p data-vmark=\"c4bd\">IT之家注：DeskMeet X600 准系统并非新品，该平台自 2024 年起就已上市，配备 500W 电源，提供四条 DDR5 内存插槽，可容纳 TDP 最高 65W 的锐龙处理器。</p><p data-vmark=\"6ec9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/52ff9ad8-a4ab-4abd-bc65-7affb7a7dde4.jpg\" w=\"1440\" h=\"720\" data-weibo=\"2\" data-vmark=\"5086\" class=\"no-alt-img\"></p><p data-vmark=\"0d2e\">华擎只透露新机基于 AM5 平台，目前尚不清楚演示机具体搭载哪款处理器，也不确定华擎是否有零售计划。</p><p data-vmark=\"3a35\">在 Newegg 上，DeskMeet X600 准系统目前售价 209.99 美元<span class=\"exch-money-value \">（现汇率约合 1,405 元人民币）</span>，用户理论上可以自行组装一台配置相近的机器。</p><p data-vmark=\"1804\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"15f4\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/711.htm\">华擎公布英特尔 Z990 主板首发阵容，超十款产品 CES 2027 亮相</a>》</p></li><li><p data-vmark=\"0a80\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/043/200.htm\">AMD 预热 CES 2027：更多设备、更多游戏，还有惊喜</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/353.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/353.htm"
+    },
+    {
+      "id": 9153,
+      "title": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM",
+      "summary": "IT之家 12 月 29 日消息，据 Wccftech 今日报道，SK 海力士正在美国圣何塞为下一代 3D 堆叠 DRAM 技术 sHBM 招募研发人员，其中明确提及要与台积电、英特尔等晶圆代工合作伙伴开展协作。 据《Economy Tribune》，SK 海力士上个月发布的另一份逻辑验证工程师招聘信息，直接将台积电和英特尔列为重要客户。岗位职责包括建立技术合作关系，以满足 3D 堆叠 DRAM 和晶圆代工相关需求，与主要客户共同开发下一代内存解决方案，并与 EDA（电子设计",
+      "content": "<p data-vmark=\"1242\">IT之家 12 月 29 日消息，据 Wccftech 今日报道，SK 海力士正在美国圣何塞为下一代 3D 堆叠 DRAM 技术 sHBM 招募研发人员，其中明确提及要与台积电、英特尔等晶圆代工合作伙伴开展协作。</p><p data-vmark=\"d42a\">据《Economy Tribune》，SK 海力士上个月发布的另一份逻辑验证工程师招聘信息，直接将台积电和英特尔列为重要客户。岗位职责包括建立技术合作关系，以满足 3D 堆叠 DRAM 和晶圆代工相关需求，与主要客户共同开发下一代内存解决方案，并与 EDA（电子设计自动化）厂商搭建验证环境。</p><p data-vmark=\"fcd0\">这一动向引发外界对双方未来合作的关注：英特尔后续服务器处理器 Coral Rapids、Iron Rapids 不排除采用将 DRAM 直接堆叠在逻辑芯片上方的设计。</p><p data-vmark=\"5957\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ce4c5211-cb35-411e-af33-c8668fd8ded6.jpg\" w=\"1440\" h=\"730\" data-weibo=\"0\" data-vmark=\"f046\" class=\"no-alt-img\"></p><p data-vmark=\"dc65\">这与 SK 海力士正在推进的 sHBM 技术方向相吻合。与传统 HBM 通过硅中介层将多层内存堆叠放置在处理器旁边不同，sHBM 计划将 DRAM 直接堆叠在逻辑芯片上方，通过垂直整合缩短数据传输距离，并增加 I/O 通道，从而提高内存带宽和能效。</p><p data-vmark=\"2b44\">从技术原理来看，传统 HBM 将内存堆叠体放置在 GPU 或 CPU 旁边，通过硅中介层与计算芯片连接；sHBM 则尝试进一步缩短两者之间的物理距离，将 DRAM 直接放置在计算芯片上方。这种设计有望减少数据传输路径，提升 I/O 密度，并降低数据传输过程中的能耗。</p><p data-vmark=\"e62c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/412f7231-dd92-4e72-980e-d1d34fb0b918.jpg\" w=\"970\" h=\"546\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"bb80\"></p><p data-vmark=\"352f\">英特尔此前也在探索类似的技术。2025 年 5 月，英特尔提交了一项名为“DRAM Chiplet 3D Heterogeneous Integration”（DRAM 芯粒 3D 异构集成）的美国专利，描述了将 DRAM 芯片与高性能处理器通过混合键合技术垂直堆叠的设计思路，并将内存外围电路放置在底层基片中。</p><p data-vmark=\"09b8\">SK 海力士在 2026 年 12 月 15 日公布的 IEDM 2026 技术演讲中，也介绍了基于晶圆键合的内存外围电路技术。IT之家注意到，该方案将存储单元与外围电路分别制造，再通过晶圆键合进行整合，使两部分能够采用不同工艺进行优化。SK 海力士称，相关技术可使最大内存 I/O 速度提升 15%。</p><p data-vmark=\"54a4\">英特尔服务器处理器路线图也为这种合作留下了想象空间。英特尔首席财务官戴夫・津斯纳（Dave Zinsner）在 12 月初举行的 UBS 全球科技与 AI 大会上透露，Coral Rapids 之后的 Iron Rapids 将有部分外部团队参与架构设计。</p><p data-vmark=\"2d95\">不过，3D 堆叠 DRAM 仍面临散热、芯片键合、良率和封装成本等技术挑战。由于 DRAM 直接堆叠在计算芯片上方，如何处理计算芯片产生的热量，以及如何保证复杂堆叠结构的制造良率，都会影响最终产品的落地进度。</p>",
+      "link": "https://www.ithome.com/1/049/348.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/348.htm"
+    },
+    {
+      "id": 9154,
+      "title": "卢放履新东风本田：消息称规划了三款新车，智能座舱、辅助驾驶引入华为和 Momenta 方案",
+      "summary": "IT之家 12 月 29 日消息，本月早些时候，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。据未来汽车 Daily 消息，东风本田在卢放的牵头下，内部正在筹划关于产品、流程以及决策权的多项变革。 ▲ 卢放 IT之家注意到，东风本田针对 2027-2029 年的新能源转型，规划了三款全新车型，分别为 MPV、SUV 和轿车车型，三款车型均挂本田的“H 标识”，并搭载 800V 高压平台和 5C 超充，并且在智能座舱和智能驾驶上，同步引入华为和 M",
+      "content": "<p data-vmark=\"9732\">IT之家 12 月 29 日消息，本月早些时候，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。据未来汽车 Daily 消息，<strong>东风本田在卢放的牵头下，内部正在筹划关于产品、流程以及决策权的多项变革</strong>。</p><p data-vmark=\"5599\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/05174380-9b20-4f09-9464-d08c78faa85c.png\" w=\"1440\" h=\"960\" data-vmark=\"33b6\" data-weibo=\"0\" class=\"no-alt-img\"></p><figcaption>▲ 卢放</figcaption><p data-vmark=\"5994\">IT之家注意到，东风本田针对 2027-2029 年的新能源转型，规划了三款全新车型，分别为 MPV、SUV 和轿车车型，三款车型均挂本田的“H 标识”，并搭载 800V 高压平台和 5C 超充，并且在智能座舱和智能驾驶上，<strong>同步引入华为和 Momenta 方案</strong>。</p><p data-vmark=\"7033\">“SUV 在 2027 年年底亮相，轿车最后发布。”知情人士透露，轿车要在 2028 年以及更晚一些才会发布，并且还在探讨三厢之外的猎装形态。</p><p data-vmark=\"bd44\">另外，借助岚图平台技术的复用以及对 IPD 流程的调整，<strong>东风本田计划把产品的新品开发计划压缩到 24 个月以内</strong>。卢放还在内部推动成立用户共创委员会，以及采购端让本土供应商与在华外资同台竞价的降本策略。</p><p data-vmark=\"3fc7\">报道提到，在日系合资普遍增速放缓、新能源转型滞后的大环境下，东风本田正处在进退两难的节点。卢放此番调整，本质不是推翻本田体系，而是在合资框架内争取更大的本土话语权。如果这套机制顺畅跑通，中方将掌握更大的产品定义主动权，东本可以更快把本土供应链、智驾方案落地上车，摆脱日系合资在智能化上的滞后通病。</p>",
+      "link": "https://www.ithome.com/1/049/347.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/347.htm"
+    },
+    {
+      "id": 9155,
+      "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+      "summary": "IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。 2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气",
+      "content": "<p data-vmark=\"4c66\">IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。</p><p data-vmark=\"6c1a\">2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。</p><p data-vmark=\"5df7\">《通知》同时要求各地一视同仁对待线上、线下经营主体以及不同所有制、不同注册地、不同规模的经营主体，依法查处骗补套补、“先涨后补”等行为，涉嫌犯罪的移送司法机关。</p><p data-vmark=\"6681\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6f85c5b3-7bfb-4d46-a6e7-7280c5f1f249.jpg\" w=\"1217\" h=\"1431\" data-vmark=\"5cab\" data-mpos=\"2,2\" data-weibo=\"0\"  class=\"nowebp no-alt-img\"></p><p data-vmark=\"4080\">在设备更新方面，2027 年政策将重点围绕民生改善、绿色低碳、产业升级和安全韧性优化支持内容。其中，民生领域支持住宅电梯更新、老旧小区加装电梯、住宅二次供水设施更新改造，以及教育、文体、医疗和养老设备更新。</p><p data-vmark=\"d934\">绿色低碳转型方面，政策支持老旧营运货车更新为新能源货车，新能源城市公交车及动力电池更新，以及环卫作业等城市管理运维车辆更新为新能源车辆。同时，支持老旧内河、沿海营运船舶报废更新，重点支持更新为新能源和清洁能源船舶。</p><p data-vmark=\"4597\">产业升级方面，政策支持工业、电子信息领域升级改造，以及设施农业、粮油加工设备更新改造和老旧农机更新。此外，基础设施和线下消费商业设施设备更新也被纳入支持范围。安全保障方面，则涉及安全生产、消防救援设备，以及食品药品和粮油质量检验检测、海关查验、生态环境监测设备更新。</p><p data-vmark=\"b3c0\">消费品以旧换新方面，2027 年政策明确支持三个类别，IT之家汇总如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"b13a\">第一类是新能源乘用车和新能源皮卡车。政策支持个人消费者报废或置换个人名下乘用车、皮卡车，并购买新能源乘用车或新能源皮卡车，同时支持个人消费者直接新购新能源乘用车、新能源皮卡车。</p></li><li><p data-vmark=\"d09b\">第二类是家庭安全节能及适老化改造和家庭清洁机器人购置。具体包括居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及购买家庭清洁机器人。</p></li><li><p data-vmark=\"3757\">第三类是北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。政策还明确，将加大对最低生活保障对象和特困人员所在家庭的补助力度。</p></li></ul><p data-vmark=\"6500\">在政策实施方式上，通知要求进一步突出精准化和精细化，综合考虑各地区相关商品消费和换新潜力、政策及资金执行情况、审计发现问题等因素，系统评估地方工作成效，合理确定各地区资金分配规模。</p><p data-vmark=\"3e22\">资金安排方面，2027 年消费品以旧换新资金将直接安排至地方，整体按照 9:1 的原则实行中央和地方共担。具体来看，东部地区中央承担比例为 85%，中部地区为 90%，西部地区为 95%。各省级财政根据中央资金分配情况按比例安排配套资金，省以下经费分担办法由省级财政确定。</p><p data-vmark=\"86af\">通知还明确，地方用完中央下达和地方配套的消费品以旧换新资金额度后，超出部分由地方自行承担，中央不再负担。截至 2027 年 12 月 31 日仍未使用完毕的中央下达消费品以旧换新资金额度，将收回中央。各地区还需及时完成 2026 年相关资金清算，做好跨年度政策衔接。</p><p data-vmark=\"c1d4\">与此同时，国家将持续完善废旧产品设备回收体系，健全再生资源回收站点、中转站、分拣中心三级回收网络，加强报废机动车和废旧动力电池回收管理，并严格实施“车电一体报废”。</p><p data-vmark=\"1ad7\">通知还提出，加快完善能耗、碳排放、用水定额、污染物排放、能效水效等标准体系，推动电动汽车、电子产品等消费品标准迭代升级，并加强重点消费品质量监督抽查。</p><p data-vmark=\"feea\">在组织实施方面，国家发展改革委将发挥“两新”部际联席会议制度牵头部门作用，会同财政部安排超长期特别国债资金。国家发展改革委、商务部、住房城乡建设部、交通运输部、民政部等部门将按照职责分工制定分领域实施细则，指导地方落实相关政策。</p><p data-vmark=\"1293\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"9bb4\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/167.htm\">专家分析明年“两新”政策将有进有退，建议合理确定家电、手机补贴退坡节奏</a>》</p></li><li><p data-vmark=\"af13\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/046/999.htm\">商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费</a>》</p></li><li><p data-vmark=\"67c3\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/046/916.htm\">今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/343.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/343.htm"
+    },
+    {
+      "id": 9156,
+      "title": "行业最高 3313 万可视色立体色域：TCL 推出 SQD-Mini LED 技术及 X11M、Q10N / Pro 系列电视，6299-99999 元",
+      "summary": "IT之家 12 月 29 日消息，在今天的 TCL SQD-Mini LED 电视冬季新品发布会中，TCL 推出了 SQD-Mini LED 技术及 115 吋 X11M、Q10N Pro、Q10N 三款新品。 据 TCL 介绍，SQD-Mini LED 技术应用了超级量子点 II 材料，结合高温热注入技术使光谱纯净度提升 24%。同时应用华星高阶 HVA 屏技术，配合 5nm 钴绚染料分子的晶粹高色阻，实现了 100% BT.2020 全局高色域与行业最高的 3313 万可",
+      "content": "<p data-vmark=\"0a02\">IT之家 12 月 29 日消息，在今天的 TCL SQD-Mini LED 电视冬季新品发布会中，TCL 推出了 SQD-Mini LED 技术及 115 吋 X11M、Q10N Pro、Q10N 三款新品。</p><p data-vmark=\"782f\">据 TCL 介绍，SQD-Mini LED 技术应用了超级量子点 II 材料，结合高温热注入技术使光谱纯净度提升 24%。同时应用华星高阶 HVA 屏技术，配合 5nm 钴绚染料分子的晶粹高色阻，实现了 100% BT.2020 全局高色域与行业最高的 3313 万可视色立体色域。</p><p style=\"text-align: center;\" data-vmark=\"93a0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b1200571-4a36-4b8b-a695-8e64e8648349.jpg\" w=\"1028\" h=\"572\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d1d1975cf85f00c9fbaeafb42a2fce3b7c8740c96064138944637f0cf61ca4bba376a0e36d23febed5\" data-vmark=\"e32f\"></p><p style=\"text-align: center;\" data-vmark=\"3b8e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b9b7b3dd-35ea-44cc-b5b1-e0035fe735c1.jpg\" w=\"1030\" h=\"570\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d16fd48e31ab8cd750fd962b699c8ea79f7b7288c4c923f40b442e17a7d2eca6b9d150db8df52f8fed\" data-vmark=\"8897\"></p><p style=\"text-align: center;\" data-vmark=\"6962\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1b89a34a-7703-43d3-9018-cdc4f2b2fc56.jpg\" w=\"1032\" h=\"564\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d14ec34a6dcfca9205a263676377225a20d59a40bd245b72aad6e41351c827848c80428d1afba856a7\" data-vmark=\"79c3\"></p><p data-vmark=\"a6bc\">产品方面，其中 X11M 为 115 英寸，定价为 99999 元，其采用超薄纯平一体化机身造型，整机厚度为 32mm，支持座装或壁挂安装方式。搭载了 20736 个万象分区，控光效果等效于 62208 个 RGB 控色分区，并支持 38bit 动态调光技术。背光底层配置具备立体发光结构的聚曜光芯、新一代超聚光微透镜以及定制复合增亮膜光循环系统，提升了光线利用率并减少光晕溢出，同时具备绚彩 XDR 10000nits 的峰值亮度规格与动态光域重构算法。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hDo3lbV\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h1o62qC\" data-iosurl=\"https://u.jd.com/hGoD9Dm\" data-androidurl=\"https://u.jd.com/hDorrmh\" data-hosnexturl=\"https://u.jd.com/hDo1oM4\" data-hosurl=\"https://u.jd.com/h1o6pH6\" data-uwpurl=\"https://u.jd.com/hDogIM5\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhGortpl%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hDoDqfy\" data-lpwxurl=\"https://u.jd.com/hOo2Ngd\"   data-ncid=\"306831\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/611412/20/4530/392206/6b332029F9d5f8c72/00835dc5dc66a1c5.jpg\" w=\"1500\" h=\"1500\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> TCL 电视 115X11M 电视</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 99999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"248f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ba2395a6-a681-4b34-b954-cc99ea366362.jpg\" w=\"708\" h=\"1272\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d15531474ac6e6249fb7c044b0f3a23d367d849673d52bd812253ff0dc572007b8916bff1fcdd67359\" data-vmark=\"743d\"></p><p style=\"text-align: center;\" data-vmark=\"13f9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cd7daf7b-963f-4d93-8822-b8888f18338c.jpg\" w=\"508\" h=\"1368\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d109efa31be6d1a8edab000b6b62592d29b6b7951c27b5e0e8170fea19aba965cb269dacabbcd8ce2c\" data-vmark=\"5dfa\"></p><p data-vmark=\"c232\">在硬件芯片与交互音频部分，机身搭载新一代 TSR AI 光色同控芯片，支持云端与终端双重画质增强及低清片源轮廓纹理补偿。系统方面运行灵控系统 4.0，音频部分则配备由 TCL 自研声学腔体与 Bang &amp; Olufsen 丹麦声学实验室联合调校的全链路定制音响系统。</p><p data-vmark=\"9257\">而 Q10N / Pro 系列电视上市价为 7999-31499 元（到手价 6299-29499 元），提供 55-98 英寸不同规格可选，系列电视配备了极景无黑边全面屏，至高搭载了 8556 个万象分区，单个灯珠组成一个独立有效背光分区，控光效果等效于 25668 个 RGB 控色分区。背光底层采用聚曜光芯并结合立体发光结构与微米级复合高光晶底，搭配新一代超聚光微透镜，使控光能力提升 40% 以减少光晕溢出，并实现绚彩 XDR 10000nits 的峰值亮度规格。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hrozTVY\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h6oPzDK\" data-iosurl=\"https://u.jd.com/hgoDxs8\" data-androidurl=\"https://u.jd.com/h1oSgQf\" data-hosnexturl=\"https://u.jd.com/haobJi7\" data-hosurl=\"https://u.jd.com/haozBOd\" data-uwpurl=\"https://u.jd.com/h6oaBMs\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhDoSeFU%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hro1Nhe\" data-lpwxurl=\"https://u.jd.com/hDo1nug\"   data-ncid=\"306831\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/384223/40/7376/75502/695aa0e3F38957cdc/68e52fedf9413f19.png\" w=\"480\" h=\"480\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> TCL Q10N / Pro 系列电视</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">到手价 6299 元起</span><span class=\"card-btn-deep\">领 500 元券</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"54fa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eefd1ac3-fd42-4941-8a00-a18737f8e5ac.jpg\" w=\"1026\" h=\"1152\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\"  data-vmark=\"e197\"></p>",
+      "link": "https://www.ithome.com/1/049/341.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/341.htm"
+    },
+    {
+      "id": 9157,
+      "title": "AOC“AG277QZDP”26.5 英寸显示器发售：2K 280Hz WOLED，3188 元",
+      "summary": "IT之家 12 月 29 日消息，AOC 旗下“AG277QZDP”26.5 英寸显示器现已在京东发售，该机主打 2K 280Hz，定价为 3188 元，部分地区国补后低至 2869.2 元。 京东 AOC“AG277QZDP”显示器上 3188 元直达链接 该机基于 LG Display 的 26.5\" QHD 280Hz 规格 Primary RGB Tandem 2.0 WOLED 显示面板。获得 VESA DisplayHDR True Black 500 认证，SD",
+      "content": "<p data-vmark=\"d162\">IT之家 12 月 29 日消息，AOC 旗下“AG277QZDP”26.5 英寸显示器现已在京东发售，该机主打 2K 280Hz，<strong>定价为 3188 元</strong>，部分地区国补后低至 2869.2 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hGo2Uge\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h6oilC5\" data-iosurl=\"https://u.jd.com/haoqNZZ\" data-androidurl=\"https://u.jd.com/hOoGsxC\" data-hosnexturl=\"https://u.jd.com/hOoDLF8\" data-hosurl=\"https://u.jd.com/hrouGz6\" data-uwpurl=\"https://u.jd.com/hDo8BjF\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fhrou6D9%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/hDorwI9\" data-lpwxurl=\"https://u.jd.com/hOowD75\"   data-ncid=\"306825\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/610806/21/4529/1339017/6b2f5956F5756d1fb/08ee4e64e6d472c4.png\" w=\"1254\" h=\"1254\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> AOC“AG277QZDP”显示器上</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 3188 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"0a87\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e243d5dc-d858-42e9-b8a9-1ad311f513a6.jpg\" w=\"1440\" h=\"1080\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"dbf6\"></p><p data-vmark=\"09db\">该机基于 LG Display 的 26.5\" QHD 280Hz 规格 Primary RGB Tandem 2.0 WOLED 显示面板。获得 VESA DisplayHDR True Black 500 认证，SDR 亮度 335nits、HDR 峰值亮度 1500nits；色域 99.5% DCI-P3，sRGB 下色偏（平均值）ΔE＜1。</p><p style=\"text-align: center;\" data-vmark=\"1b3a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e56e97b1-1656-4464-bf24-8458507ccff4.png\" w=\"1440\" h=\"1440\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"4be2\"></p><p data-vmark=\"b5d1\">该机配备 2 个 HDMI 2.1 (FRL6)、1 个 DisplayPort &nbsp;1.4、3.5mm 音频输出插孔；通过 USB Hub 拓展 3 个 5Gbps 接口；配备 Light FX 音乐律动炫彩氛围灯、伸缩式耳机挂钩；自带四向调节支架，兼容 100×100 (mm) VESA 壁挂规范。IT之家附产品参数：</p><p style=\"text-align: center;\" data-vmark=\"0be7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2c509463-10e4-43d1-9978-0c85a39c51ba.png\" w=\"498\" h=\"1472\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"0b1d\"></p>",
+      "link": "https://www.ithome.com/1/049/336.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/336.htm"
+    },
+    {
+      "id": 9158,
+      "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
+      "summary": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。 京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位。 “京东不希望任何一名员工在新时代中掉队，为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训",
+      "content": "<p data-vmark=\"900f\">IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。</p><p data-vmark=\"f13d\">京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”，<strong>根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位</strong>。</p><p data-vmark=\"cb43\">“京东不希望任何一名员工在新时代中掉队，<strong>为此京东已在全国签约超过 120 所学校，计划分批对员工开展新技能培训</strong>，计划在全国建立 80 个机器人产业基地、10 个培训认证中心，帮助一线员工学习机器人维修等新的技能。”许冉进一步表示。</p><p data-vmark=\"c581\">IT之家注意到，根据规划，京东未来五年还将以 JoyAI、具身智能、六大中心作为物理 AI 的“三驾马车”，完成超百亿次真实世界任务；采集超千万小时具身智能数据，布局 80 余个机器人产业基地，采购 300 万台机器人、100 万台无人车及 10 万架无人机，打造全球最大的物理世界运营中心。</p><p data-vmark=\"bd92\">另外，京东设立的六大全球中心已带动超 10 万人就业，累计培训超百万人次。直接创造了包括智能体训练师、机器人遥操工程师、无人机飞手等在内的近 20 个 AI 相关新岗位，未来五年还将培养数十万新职业从业者，带动创造百万个就业机会。</p>",
+      "link": "https://www.ithome.com/1/049/324.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/324.htm"
+    },
+    {
+      "id": 9159,
+      "title": "消息称 Googlebook 平台神秘迷你主机 Lime 产品涉及两条独立开发路线，谷歌与华勤同步推进",
+      "summary": "IT之家 12 月 29 日消息，外媒 Chrome Unboxed 近日发现 Chromium Gerrit 开发代码库中出现了一款代号为 Lime 的新设备，其相关固件改动显示这可能是一款搭载英特尔 Core Ultra Series 3（Panther Lake）处理器的迷你 PC，暗示谷歌正在准备将 Googlebook 平台从笔记本领域拓展至桌面级设备。 从代码库信息来看，Lime 被明确标记为 Fatcat 参考平台的“桌面版本”，而 Fatcat 平台目前已经被",
+      "content": "<p data-vmark=\"2d2f\">IT之家 12 月 29 日消息，外媒 Chrome Unboxed 近日<a href=\"https://www.ithome.com/1/045/955.htm\" target=\"_blank\">发现 Chromium Gerrit 开发代码库中出现了一款代号为 Lime 的新设备</a>，其相关固件改动显示这可能是一款搭载英特尔 Core Ultra Series 3（Panther Lake）处理器的迷你 PC，暗示谷歌正在准备将 Googlebook 平台从笔记本领域拓展至桌面级设备。</p><p data-vmark=\"8e6f\">从代码库信息来看，Lime 被明确标记为 Fatcat 参考平台的“桌面版本”，而 Fatcat 平台目前已经被宏碁、华硕和联想等厂商用于开发多款商用 Googlebook 笔记本电脑。值得注意的是，Lime 似乎既没有内置电池，也没有采用传统圆形 DC 电源接口，<strong>而是完全依靠 USB-C 接口供电，整体较为轻量化</strong>。</p><p data-vmark=\"848e\">之后另一家外媒 GbookHub 调查发现，<strong>目前 Lime 设备开发工作涉及谷歌与代工厂华勤（Huaqin）两条独立路线</strong>。其中，谷歌工程师正在测试一块代号为 Kinmen 的贝壳式笔记本主板，相关工作主要集中在关闭内置显示屏，以及实现无电池状态下通过 USB-C 启动设备、输出外接显示画面等功能。</p><p style=\"text-align: center;\" data-vmark=\"d002\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3479a5f3-5b8d-4fd3-ba89-47dfd41393eb.png\" w=\"750\" h=\"420\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"3ad1\"></p><p data-vmark=\"f16c\">与此同时，华勤则在尝试将华硕 Googlebook 14 使用的 Lapis 主板改造为桌面平台。目前开发人员已经成功让固件直接启动至 Android 用户界面。相应配置文件显示测试机拥有 15W 的处理器长期功耗限制（PL1）和 55W 的短期功耗限制（PL2），拥有两个 USB4 接口，不过这些参数无法代表最终产品规格。</p><p data-vmark=\"b4b0\">作为参考，谷歌于今年 10 月推出首批 Googlebook 产品，起售价为 899 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,016 元人民币）</span>，预计迷你主机定价将更低，面向教育和轻量化办公市场。</p>",
+      "link": "https://www.ithome.com/1/049/285.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/285.htm"
+    },
+    {
+      "id": 9160,
+      "title": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据",
+      "summary": "IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。 Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。 Anthropic 表示",
+      "content": "<p data-vmark=\"5116\">IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。</p><p data-vmark=\"cfe3\">Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。</p><p data-vmark=\"92a7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/dfe508c0-4a7b-4827-968a-8c958481abc9.jpg\" w=\"1026\" h=\"1308\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d115e18a7956fa9c0a833ac2ddbeb25cc3a9e97748d25859ec5291f43840ac915043d5a1326f7862b8\" data-vmark=\"73b3\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"6334\">Anthropic 表示，此次测试旨在识别批量创建虚假账号、转售账号等滥用行为，以加强账号安全。不过，公司承认，测试中加入应用程序的代码访问范围超出了实际测试所需，可能允许访问比实际收集范围更广的数据。</p><p data-vmark=\"0360\">根据 Anthropic 公布的信息，测试收集的数据包括设备标识符、硬件信息、操作系统版本、磁盘加密状态、杀毒软件状态，以及网络连接类型（包括是否使用代理软件）。</p><p data-vmark=\"d31b\">此外，其收集的数据还涉及设备所在地区、时区、语言、电脑是否由远程访问，以及是否由企业或学校管理等信息。部分设备标识符经过哈希处理后才发送。</p><p data-vmark=\"b3f6\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89334578-b561-4b2f-b9b5-1f023d8a14df.jpg\" w=\"1085\" h=\"1128\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\"  data-vmark=\"5b53\"></p><p data-vmark=\"764d\">Anthropic 强调，此次检测没有读取用户的聊天记录、文档内容，也没有收集用户的键盘输入。相关检测也无法控制用户设备。</p><p data-vmark=\"0059\">此次测试不涉及 Claude API 账号、终端版 Claude Code、Team 和 Enterprise 账号，也未覆盖第三方 Claude 安装版本及 Claude for Government。IT之家注意到，即使用户在工作设备上使用个人 Claude 账号，也可能被纳入测试范围。</p><p data-vmark=\"9a8f\">Anthropic 还确认，iOS、安卓版 Claude 应用此前也包含类似测试代码，目前相关检测均已关闭，不再收集数据。公司正在删除桌面端和移动端测试期间收集的信息，后续移动端更新将移除相关代码。</p><p data-vmark=\"f78a\">桌面端方面，Anthropic 已通过 Claude Desktop 稳定版 20.3155.2 移除相关代码；使用最新（latest）更新渠道的用户需要升级至 20.9373.0 或更高版本，而分批（staggered）渠道则需要升级至 19.39161.8 或更高版本。</p><p data-vmark=\"aa52\">Anthropic 表示，用户无需主动申请删除测试数据，公司将自行处理，但法律要求保留的少量数据除外。</p><p data-vmark=\"126f\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"f5bc\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/978.htm\">不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据</a>》</p></li><li><p data-vmark=\"c768\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/431.htm\">Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭</a>》</p></li><li><p data-vmark=\"a3e0\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/004/310.htm\">智谱 ZCode 被质疑“偷传代码”：官方回应称问题已修复，将开源代码库、引入第三方审查</a>》</p></li><li><p data-vmark=\"6fb0\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/007/727.htm\">智谱 ZCode 宣布已删除涉事云端数据，赠送用户多张重置卡和 1 亿 Token</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/283.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/283.htm"
+    },
+    {
+      "id": 9161,
+      "title": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露",
+      "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，客服（呼叫中心）解决方案运营商 Matrix Cloud 服务器遭黑客入侵的余波，正从韩国食品行业向美妆与更广泛的零售流通领域蔓延。 Matrix Cloud 在官网发布的致歉声明中披露，12 月 25 日黑客利用 Web 程序漏洞（SQL 注入）发起外部入侵，导致旗下使用语音回拨服务的 10 家客户企业约 2.4 万条电话号码泄露。据悉，泄露内容为语音回拨录音文件列表中所记录的电话号码及通话日",
+      "content": "<p data-vmark=\"c131\">IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，客服（呼叫中心）解决方案运营商 Matrix Cloud 服务器遭黑客入侵的余波，正从韩国食品行业向美妆与更广泛的零售流通领域蔓延。</p><p style=\"text-align: center;\" data-vmark=\"46d8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/2/e3cb3f47-21d9-4f54-bc41-56148d68aceb.jpg?x-bce-process=image/format,f_auto\" w=\"1024\" h=\"683\" data-weibo=\"0\" data-vmark=\"06e1\" class=\"no-alt-img\"></p><p data-vmark=\"d391\">Matrix Cloud 在官网发布的致歉声明中披露，12 月 25 日黑客利用 Web 程序漏洞（SQL 注入）发起外部入侵，<strong>导致旗下使用语音回拨服务的 10 家客户企业约 2.4 万条电话号码泄露</strong>。据悉，泄露内容为语音回拨录音文件列表中所记录的电话号码及通话日期。</p><p data-vmark=\"6f1b\">Matrix Cloud 是一家云端解决方案企业，主营将电话、录音、短信及 Kakao 咨询聊天等渠道与客户关系管理（CRM）平台打通，并同步提供实时语音识别、咨询摘要等 AI 客服功能。其官网主要客户介绍页涵盖不倒翁、八道、三养社、每日乳业等食品企业，以及 MyRealTrip、Yeogi Eottae、新罗免税店、新世界免税店、欧莱雅、BHC、Weverse、Laundrygo 等一批知名零售、美妆、旅游与平台企业。</p><p data-vmark=\"822b\">IT之家注意到，结合已公开确认受波及的食品企业数据来看 —— 东远 F&amp;B 于前一日披露泄露 5168 个客户电话号码，不倒翁也在 29 日公布旗下不倒翁（1023 条）及不倒翁拉面（598 条）共泄露 1621 条客户信息 —— <strong>目前仍有超过 1.7 万条受影响记录尚未公开浮出水面。</strong></p><p data-vmark=\"5260\">与此同时，旗下拥有 Medicube、Aprilskin、Forment、NDY 等 4 个品牌的韩国美妆企业 APR 也已发出个人信息可能泄露的告知书，可能波及姓名、电话、邮箱、出生日期、住址与咨询内容等 11 类信息。上述 4 个品牌的隐私政策显示，Matrix Cloud 正是其计算机电话集成（CTI）服务受托方。APR 于 29 日在 4 个品牌官方商城发布提示称，因外部客服联动认证信息泄露，系统在 12 月 24 日发现了异常访问记录；不过 APR 同时强调，“确实与 Matrix Cloud 黑客事件存在关联，但实际是否发生客户信息泄露仍在核查中”。</p><p data-vmark=\"5801\">Matrix Cloud 表示已于 12 月 26 日向韩国互联网振兴院（KISA）上报事故，次日在数据库核查中确认泄露并于 28 日通知客户，目前已完成入侵路径封堵与认证信息更换。</p>",
+      "link": "https://www.ithome.com/1/049/280.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/280.htm"
+    },
+    {
+      "id": 9162,
+      "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
+      "summary": "IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目，支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统。 据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。 IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平台的设",
+      "content": "<p data-vmark=\"3ffb\">IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目，<strong>支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统</strong>。</p><p data-vmark=\"f7c6\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4564d25a-07a4-4a5e-870a-59279cbaf077.png\" w=\"898\" h=\"3501\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d17fa4242332e3643a5028a77402d52fa2906d50bb67e2a2091351b61405360e49f5d83f8060e16d08\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FOpenHarmony810%2Fstatus%2F2137538506973155793%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"e4c6\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"1b57\">据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。</p><p data-vmark=\"0700\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c67ec7b9-0b0d-496b-9c37-168131825748.jpg\" w=\"1440\" h=\"928\" data-weibo=\"1\" class=\"nowebp no-alt-img\"  data-vmark=\"a329\"></p><p data-vmark=\"3aa5\">IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平台的设备，可以“变身”Pura 70 Pro+ 和 MateBook Pro 运行 HarmonyOS 7 系统。</p><p data-vmark=\"44cd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/56347e78-4161-46b3-ad10-8191757b070b.png\" w=\"1280\" h=\"360\" alt=\"Droidmony\" data-vmark=\"df3c\" data-weibo=\"2\" class=\"nowebp\"></p><p data-vmark=\"bb87\">IT之家附项目地址如下：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"5de0\"><a href=\"https://github.com/NarYuki/Droidmony\" target=\"_blank\" title=\"https://github.com/NarYuki/Droidmony\"><span class=\"link-text-start-with-http\">https://github.com/NarYuki/Droidmony</span></a></p></li></ul>",
+      "link": "https://www.ithome.com/1/049/253.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/253.htm"
+    },
+    {
+      "id": 9163,
+      "title": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20%",
+      "summary": "IT之家 12 月 29 日消息，台媒《经济日报》今日报道称，成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成。 从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。 机构 TrendForce（集邦）也指出，全球十大晶圆代工企业的 8 英寸产",
+      "content": "<p data-vmark=\"99f6\">IT之家 12 月 29 日消息，台媒《经济日报》今日报道称，<strong>成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成</strong>。</p><p data-vmark=\"b175\">从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。</p><p data-vmark=\"7238\">机构 TrendForce（集邦）也指出，<strong>全球十大晶圆代工企业的 8 英寸产线利用率在 2026 年出现 10% 回升</strong>，已接近九成，预计明年这部分产能供给仍将相当吃紧，涨价在所难免。</p><blockquote class=\"ai-point\" data-ai-task=\"70092fc7-b7b6-480d-8311-fc2f06a22d46\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZneHQuc2hhYW54aS5nb3YuY24lMkZjeWZ6JTJGZHp4eCUyRjIwMjExMSUyRnQyMDIxMTEwNF8zMzIwMzUzLmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRm0ubGFveWFvYmEuY29tJTJGbiUyRjExMjIwODYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRnd3dy5sYW95YW9iYS5jb20lMkZodG1sJTJGc2hhcmUlMkZuZXdzJTJGMTA3OTU1MCUzRm5ld3NfaWQlM0QxMDc5NTUwJTIyJTVE\"><h3 data-vmark=\"17a6\">延伸阅读</h3><p data-vmark=\"d576\"><span data-ref-ids=\"\" data-ref-urls=\"0\">所谓成熟制程通常指 28nm 及以上工艺。8 英寸晶圆主要生产电源管理 IC、驱动 IC、CIS 图像传感器、MOSFET、功率器件等特征尺寸大于 90nm 的产品；12 英寸晶圆则多用于 CPU、GPU、手机 AP 等需要高效能、高速运算的芯片。</span></p><p data-vmark=\"9bc2\"><span data-ref-ids=\"\" data-ref-urls=\"1\">据 TrendForce 报道，台积电 6 英寸 Fab2 与 8 英寸 Fab5 预计 2027 年停产，三星则计划 2026 年下半年关停韩国器兴（Giheung）的 8 英寸 S7 厂，月产能减少约 5 万片。</span></p><p data-vmark=\"0c0b\"><span data-ref-ids=\"\" data-ref-urls=\"1\">AI 服务器功耗攀升是需求激增主因。中芯国际赵海军曾表示，一个装有 72 颗 GPU 的算力机柜，仅电源供应与电源管理器件用量就可达 1.6 万余个。</span></p><p data-vmark=\"ccdc\"><span data-ref-ids=\"\" data-ref-urls=\"2\">此前世界先进、联电、力积电均已表态 2027 年继续涨价。力积电自 2026 年 7 月起将 8 英寸与 12 英寸逻辑代工价上调 10% 至 15%。</span></p></blockquote>",
+      "link": "https://www.ithome.com/1/049/247.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/247.htm"
+    },
+    {
+      "id": 9164,
+      "title": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半",
+      "summary": "IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。 这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入。自 2023 年以来，全美数据中心许可",
+      "content": "<p data-vmark=\"822e\">IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 <span class=\"link-text-start-with-http\">MLQ.ai</span> 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。</p><p style=\"text-align: center;\" data-vmark=\"8761\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f509477f-95ef-43b2-9a4c-bd549a6e939f.jpg?x-bce-process=image/format,f_auto\" w=\"970\" h=\"546\" data-weibo=\"0\" data-vmark=\"eb79\" class=\"no-alt-img\"></p><p data-vmark=\"709a\"><strong>这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入</strong>。自 2023 年以来，全美数据中心许可数量呈阶梯式攀升，从 2023 年的 164 份升至 2024 年的 491 份，此后几乎以每年翻倍的速度增长。不过 2026 年各月分布并不均衡，5 月曾高达 309 份，7 月则回落至 88 份，11 月又回升至 184 份。</p><p style=\"text-align: center;\" data-vmark=\"a900\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/18aa0d71-6655-4aba-9cb0-b70803ea9ff9.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"675\" data-weibo=\"1\" data-vmark=\"fa3b\" class=\"no-alt-img\"></p><p data-vmark=\"c555\"><strong>仅弗吉尼亚州劳登县一地今年就录得 674 份许可，约占全美总量的三分之一</strong>，这片紧邻华盛顿特区的区域素有“数据中心巷（Data Center Alley）”之称。弗吉尼亚州稳居榜首并不意外 —— 哈佛大学主导的一项近期研究显示，全美 403 座超大规模数据中心中有 142 座位于该州。按企业统计，亚马逊云科技（AWS）以 281 份许可高居全美单一企业之首，其次是数据中心托管服务商 Equinix（128 份）与微软（102 份）。此外，有超过四分之一的许可未具名运营商，意味着相关科技巨头的实际申报数量可能更高。</p><p data-vmark=\"164f\">以下为 2026 年（截至 12 月 24 日）美国数据中心许可数量排名前五的州：</p><table><tbody><tr class=\"firstRow\"><td><strong>州</strong></td><td><strong>许可数量</strong></td><td><strong>占全美比例</strong></td><td><strong>许可最多的辖区</strong></td></tr><tr><td>弗吉尼亚州</td><td>1024</td><td>49.2%</td><td>劳登县（674）</td></tr><tr><td>得克萨斯州</td><td>374</td><td>18.0%</td><td>达拉斯（208）</td></tr><tr><td>亚利桑那州</td><td>309</td><td>14.9%</td><td>古德伊尔（154）</td></tr><tr><td>内华达州</td><td>123</td><td>5.9%</td><td>拉斯维加斯（92）</td></tr><tr><td>艾奥瓦州</td><td>82</td><td>3.9%</td><td>锡达拉皮兹（73）</td></tr></tbody></table><p data-vmark=\"3f3e\">IT之家注意到，也要留意这一数据的统计局限：该统计口径同时涵盖新建整栋大楼与单个电梯等小型工程，<strong>因此许可数量并不能直接等同于实际新建成的数据中心数量</strong>。例如，达拉斯一座在建的四层数据中心自 8 月以来就产生了至少 19 份许可，涉及不同楼层的布线、管道与制冷；CyrusOne 在弗吉尼亚州某站点的两部电梯也分别算作两条记录。对比来看，<strong>ConstructConnect 统计显示 2026 年 1 月至 10 月全美实际破土动工的数据中心项目为 201 个</strong>；另一方面，<span class=\"link-text-start-with-http\">MLQ.ai</span> 仍在补录历史数据与新增辖区，仅自 11 月中旬以来其历史总库就增加了约三分之一。不过政府宏观数据也印证了扩建热潮：美国人口普查局数据显示，10 月数据中心建筑支出折合年率达 1,052 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 7,039.56 亿元人民币）</span>，同比增长 94%（仅统计建筑本身，不含内部服务器）。</p><p data-vmark=\"8cf0\">与此同时，扩建热潮也遭遇了地方监管阻力。劳登县监事会已于上月投票决定，在重写数据中心与变电站审批规则期间，暂停最长 12 个月的新项目表决，可能影响目前在审的 33 个项目。不过，这一“暂停”并非全面禁令：企业仍可递交申请并进入审查流程，无需监事会表决的项目也可继续推进。目前劳登县已有 114 栋已获批但尚未拿到建筑许可的数据中心大楼，相关新规预计将在 2027 年夏季完成修订。半导体研究机构 SemiAnalysis 也在今年 10 月指出，全美 300 多项地方禁令预计仅会拖延 3 个项目，显示这类暂缓举措的实际冲击可能远小于表面声势。</p>",
+      "link": "https://www.ithome.com/1/049/231.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/231.htm"
+    },
+    {
+      "id": 9165,
+      "title": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元",
+      "summary": "IT之家 12 月 29 日消息，惠科 (HKC) 今日宣布，其位于四川南充的全色系 M-LED 新型显示芯片项目一期正式点亮。该项目是企业首个 M-LED 芯片制造基地，规划占地 475 亩，其中一期计划投资 31 亿元。 IT之家了解到，南充惠科芯晶显示科技有限公司聚焦色系 M-LED 新型显示芯片的研发与制造，覆盖外延生长、芯片制造与封装等关键工艺。其一期主要建设 4 英寸全色系 M-LED 新型显示芯片生产线，设计月产能为 15 万片。 M-LED 微型发光器件可为更",
+      "content": "<p data-vmark=\"c21c\">IT之家 12 月 29 日消息，惠科 (HKC) 今日宣布，其位于四川南充的<strong>全色系 M-LED 新型显示芯片项目一期正式点亮</strong>。该项目是企业首个 M-LED 芯片制造基地，规划占地 475 亩，其中一期计划投资 31 亿元。</p><p data-vmark=\"3991\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb722ae2-178c-4138-b650-150ebab7cd35.png\" w=\"1080\" h=\"651\" data-weibo=\"0\" data-vmark=\"cc3c\" class=\"no-alt-img\"></p><p data-vmark=\"f577\">IT之家了解到，南充惠科芯晶显示科技有限公司聚焦色系 M-LED 新型显示芯片的研发与制造，覆盖外延生长、芯片制造与封装等关键工艺。<strong>其</strong><strong>一期主要建设 4 英寸全色系 M-LED 新型显示芯片生产线</strong>，设计月产能为 15 万片。</p><p data-vmark=\"a5fa\">M-LED 微型发光器件可为更小点间距、更高分辨率的直显产品及精细化分区控光的背光产品提供技术支撑，满足多元化应用需求。本项目将进一步拓展惠科光电显示技术版图，<strong>加强发光芯片与显示背板、封装、模组及终端产品之间的技术协同</strong>，推动上下游研发创新与制造工艺的深度融合。</p>",
+      "link": "https://www.ithome.com/1/049/230.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/230.htm"
+    },
+    {
+      "id": 9166,
+      "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+      "summary": "IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三，而美国与中国的 AI 算力是 7:1，这个差距必须通过芯片去填补。 据IT之家今日早些时候报道，在今天的摩尔线程 MUSA 开发者大会上，摩尔线程多款新品发布： 摩尔线程“庐山”工程第一片晶圆首秀，全国产打造； 摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 1",
+      "content": "<p data-vmark=\"3216\">IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三，<strong>而美国与中国的 AI 算力是 7:1，这个差距必须通过芯片去填补</strong>。</p><p style=\"text-align: center;\" data-vmark=\"19a3\"><a href=\"https://weibo.com/1651428902/Ryc724a5i?refer_flag=1001030103_\" class=\"ithome_super_player\" target=\"_blank\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/350e2af7-13c5-4d39-87a2-140ee267d88c-w&quot;}]\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c34e8610-10c5-443a-8b22-723a8361e986.jpg\"></a></p><p data-vmark=\"63c6\">据IT之家今日早些时候报道，在今天的摩尔线程 MUSA 开发者大会上，摩尔线程多款新品发布：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"2ebe\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/887.htm\">摩尔线程“庐山”工程第一片晶圆首秀</a>，全国产打造；</p></li><li><p data-vmark=\"009f\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/893.htm\">摩尔线程夸娥 3.0 十万卡超级智算集群发布</a>，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB；</p></li><li><p data-vmark=\"922a\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/902.htm\">摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布</a>，基于摩尔线程新一代旗舰级 GPU S6000 打造，单台性能号称强于某“国际旗舰 BXXX”；</p></li><li><p data-vmark=\"63ce\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/908.htm\">摩尔线程驱动 AI 基础设施核心算力的旗舰级 GPU —— MTT S6000 发布</a>，具备全精度、高算力、大带宽、超互联的特性，原生支持 FP4 至 FP64 全精度计算，AI 算力达到了前代产品 S5000 的 3 倍；</p></li><li><p data-vmark=\"e718\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/915.htm\">摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布</a>，支持原生 FP4 精度，搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用；</p></li><li><p data-vmark=\"02d2\"><a target=\"_blank\" href=\"https://www.ithome.com/1/048/933.htm\">摩尔线程 MTT C256 超节点发布</a>，由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。</p></li></ul><p style=\"text-align: center;\" data-vmark=\"942e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4ae1f095-4fea-4da8-bfea-15fe3dc95c18.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1080\" data-mpos=\"0,2\" data-weibo=\"0\"  data-vmark=\"91af\" class=\"no-alt-img\"></p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"72a3\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5172\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/049/227.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/227.htm"
+    },
+    {
+      "id": 9167,
+      "title": "EPOMAKER 推出 TH108 V2 PRO MAX 全配列三模机械键盘，集成 2.0\" 屏幕",
+      "summary": "IT之家 12 月 29 日消息，外设品牌 EPOMAKER 当地时间 28 日宣布推出 TH108 V2 PRO MAX 机械键盘。这一型号采用全配列设计，方向键上方集成 2.0\" 320×240 屏幕，支持三模连接。 TH108 V2 PRO MAX 外壳为 ABS 塑料材质，提供 6° 倾角；内部为 Gasket 固定结构，搭配 1.2mm PCB、横向开槽 PC 定位板、5 层阻尼填充，集成下灯位背光，支持轴体热插拔；配备 10000mAh 电池。 其在 USB-C ",
+      "content": "<p data-vmark=\"6a39\">IT之家 12 月 29 日消息，外设品牌 EPOMAKER 当地时间 28 日宣布推出 TH108 V2 PRO MAX 机械键盘。这一型号采用全配列设计，方向键上方集成 2.0\" 320×240 屏幕，支持三模连接。</p><p data-vmark=\"e6b8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/210bdbf7-e31d-41d5-82d8-f381645bd9e3.png\" w=\"1440\" h=\"960\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"e4fd\"></p><p data-vmark=\"3350\">TH108 V2 PRO MAX 外壳为 ABS 塑料材质，提供 6° 倾角；内部为 Gasket 固定结构，搭配 1.2mm PCB、横向开槽 PC 定位板、5 层阻尼填充，集成下灯位背光，支持轴体热插拔；<strong>配备 10000mAh 电池</strong>。</p><p style=\"text-align: center;\" data-vmark=\"fe42\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b4082cfb-0e57-439c-b990-573af5b31e1b.png\" w=\"1440\" h=\"564\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"bac6\"></p><p data-vmark=\"99ea\">其在 USB-C 模式下回报率可达 1kHz，延迟 3ms；2.4GHz 模式回报率 1kHz，延迟 5ms；蓝牙模式回报率 125Hz，延迟 15ms。</p><p style=\"text-align: center;\" data-vmark=\"ce7c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e5ab8134-8090-4169-b941-dcd3e6d9751b.png\" w=\"1440\" h=\"459\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"97b2\"></p><p data-vmark=\"5825\">该键盘可选云玉轴或海盐静音轴；<strong>原装键帽遵循原厂 (CHERRY) 高度配置</strong>，主色调位置为 ABS + PBT 外层搭配 PC 内层，拼色位置为透明 ABS 外层与纯色 PC 内层。</p>",
+      "link": "https://www.ithome.com/1/049/222.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/222.htm"
+    },
+    {
+      "id": 9168,
+      "title": "客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露",
+      "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matrix Cloud 的服务器遭到外部入侵，共有 1621 条客户个人信息泄露。 这起安全事故发生于韩国标准时间 12 月 25 日 11 时 36 分（北京时间 12 月 25 日 10 时 36 分）。截至目前掌握的情况，泄露规模包括不倒翁 1023 条、不倒翁拉面（Ottogi Ramyun）59",
+      "content": "<p data-vmark=\"daaa\">IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，<strong>韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matrix Cloud 的服务器遭到外部入侵，共有 1621 条客户个人信息泄露。</strong></p><p style=\"text-align: center;\" data-vmark=\"ea28\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/973c7bf7-a87f-4715-bd97-1916ffc5c2d8.jpg?x-bce-process=image/format,f_auto\" w=\"517\" h=\"386\" data-weibo=\"0\" data-vmark=\"99fe\" class=\"no-alt-img\"></p><p data-vmark=\"e5fa\">这起安全事故发生于韩国标准时间 12 月 25 日 11 时 36 分（北京时间 12 月 25 日 10 时 36 分）。截至目前掌握的情况，泄露规模包括不倒翁 1023 条、不倒翁拉面（Ottogi Ramyun）598 条。<strong>泄露的信息涵盖电话号码、通话识别码及通话日期共 3 项，不倒翁表示客户姓名、住址、咨询内容及通话录音并未泄露。</strong></p><p data-vmark=\"1267\">事件发生后，Matrix Cloud 已切断入侵路径、修补相关安全漏洞，并更改了内部数据库访问密码。不倒翁、不倒翁拉面及 Matrix Cloud 三方均已向韩国互联网振兴院（KISA）上报了此次事故。</p><p data-vmark=\"1882\">IT之家查询韩联社及当地媒体跟进报道了解到，<strong>此次 Matrix Cloud 服务器遭入侵引发了连锁波及</strong>，同为韩国食品企业的东远 F&amp;B（5168 条电话号码泄露）及八道（Paldo）同样受到影响，目前三家企业公开的受影响规模合计已达 7000 余条。<strong>由于 Matrix Cloud 为多家企业提供客服系统解决方案，后续不排除进一步扩大影响范围的可能。</strong></p><p data-vmark=\"2c54\">目前，不倒翁正通过短信向受影响客户逐一发送泄露通知，并核查是否存在追加泄露情况。公司同时提醒消费者警惕利用泄露信息实施的钓鱼短信和冒充客服来电等二次侵害风险，相关咨询与受损登记可通过不倒翁官方网站等渠道办理。不倒翁致歉称，将尽全力将客户损失降至最低，并全面检视个人信息管理与保护体系，防止类似事故再次发生。</p>",
+      "link": "https://www.ithome.com/1/049/195.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/195.htm"
+    },
+    {
+      "id": 9169,
+      "title": "平均海拔超 5100 米：西藏最大风电基地一期全容量并网，年发电量 3.94 亿千瓦时",
+      "summary": "IT之家 12 月 29 日消息，据央视报道，西藏装机规模最大的风电基地 —— 华电琼结风电基地一期 150 兆瓦风电项目今日实现全容量并网发电。随着最后一台风电机组顺利接入电网，项目正式完成一期建设投产。 该项目位于西藏自治区山南市琼结县，地处喜马拉雅山区风能资源富集区域，基地规划总装机容量 500 兆瓦。一期项目总装机容量 150 兆瓦，共布置 24 台单机容量 6.25 兆瓦的风力发电机组，配套建设集电线路及构网型储能系统，并同步扩建 220 千伏升压站。 项目风机机位",
+      "content": "<p data-vmark=\"f73c\">IT之家 12 月 29 日消息，据央视报道，西藏装机规模最大的风电基地 —— 华电琼结风电基地一期 150 兆瓦风电项目今日实现全容量并网发电。随着最后一台风电机组顺利接入电网，项目正式完成一期建设投产。</p><p data-vmark=\"3247\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0bb42f63-94fc-44f0-bd5f-20906e9c120a.jpg\" w=\"840\" h=\"1047\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-vmark=\"d4ca\"></p><p data-vmark=\"cee3\">该项目位于西藏自治区山南市琼结县，地处喜马拉雅山区风能资源富集区域，基地规划总装机容量 500 兆瓦。一期项目总装机容量 150 兆瓦，共布置 24 台单机容量 6.25 兆瓦的风力发电机组，配套建设集电线路及构网型储能系统，并同步扩建 220 千伏升压站。</p><p data-vmark=\"598c\">项目风机机位分布在海拔 4800 米至 5350 米之间，平均海拔超过 5100 米。此前，项目首批机组已于 2026 年 11 月 24 日并网发电。据中国华电集团此前披露，项目所在区域平均风速超过 8 米 / 秒，属于高海拔风能资源富集地区。</p><p data-vmark=\"fd8c\">为保障高原电网平稳运行，项目风电机组搭载智能风功率预测设备，融合雷达测风、山地地形及机组运行等多源数据，对风功率进行预测和校正，以应对高原地区“一山一天气、局部乱风”带来的预测偏差。</p><p data-vmark=\"bb78\">项目投产后，预计年发电量可达 3.94 亿千瓦时，能够满足约 17.5 万户家庭一年的用电需求，将在西藏冬季水电枯水期以及光伏夜间出力空白时段发挥补充作用，助力缓解当地电网“丰余枯缺”的供电矛盾。</p><p data-vmark=\"e5e6\">IT之家注意到，华电琼结风电基地是西藏在建装机规模最大的风电基地，也是西藏唯一入选国家能源局新型电力系统建设能力提升试点的风电项目。</p><p data-vmark=\"2b74\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"fae1\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/038/549.htm\">最高机位海拔 3700 米，我国西北地区海拔最高风电项目全容量并网</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/167.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/167.htm"
+    },
+    {
+      "id": 9170,
+      "title": "LG 预告 2027 款 gram Pro 系列笔记本：17 英寸 RTX 5060 独显机型仅重 1570 克",
+      "summary": "IT之家 12 月 29 日消息，LG 电子于当地时间 12 月 29 日宣布将于 CES 2027 发布 2027 款 LG gram Pro 系列笔记本电脑，主打全球最轻的 17 英寸 Aerominum 材质 RTX 5060 独显机型，机身仅重 1570 克，较前代减重 169 克。 此次 2027 款 LG gram Pro 涵盖 17 英寸（两款）、16 英寸 OLED 和 14 英寸 OLED 共四种规格，全系采用轻量化且高强度的 Aerominum 材质打造，",
+      "content": "<p data-vmark=\"d100\">IT之家 12 月 29 日消息，LG 电子于当地时间 12 月 29 日宣布将于 CES 2027 发布 2027 款 LG gram Pro 系列笔记本电脑，主打全球最轻的 17 英寸 Aerominum 材质 RTX 5060 独显机型，机身仅重 1570 克，较前代减重 169 克。</p><p data-vmark=\"33c9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2be46b61-0520-45d8-8806-68f766c0dc76.jpg\" w=\"1440\" h=\"1018\" data-weibo=\"0\" data-vmark=\"a74d\" class=\"no-alt-img\"></p><p data-vmark=\"7940\">此次 2027 款 LG gram Pro 涵盖 17 英寸（两款）、16 英寸 OLED 和 14 英寸 OLED 共四种规格，全系采用轻量化且高强度的 Aerominum 材质打造，并提供黑、白、银、古铜四种配色（不同机型可选配色有所不同）。</p><p data-vmark=\"12ba\">IT之家附各机型核心配置如下：</p><table><tbody><tr class=\"firstRow\"><td><strong>机型</strong></td><td><strong>屏幕</strong></td><td><strong>处理器 / 显卡</strong></td><td><strong>电池 / 散热</strong></td><td><strong>重量 / 厚度</strong></td></tr><tr><td>LG gram Pro 17（17Z90VR）</td><td>17 英寸 WQXGA+（2880×1800）IPS 触控防眩光屏，VRR、99% DCI-P3</td><td>NVIDIA GeForce RTX 5060 笔记本电脑 GPU</td><td>90Wh 电池，双风扇散热</td><td>1570 克</td></tr><tr><td>LG gram Pro 17（17Z90V）</td><td>17 英寸 WQXGA+ IPS 触控防眩光屏，VRR、99% DCI-P3</td><td>英特尔酷睿 Ultra 处理器</td><td>—</td><td>—</td></tr><tr><td>LG gram Pro 16（16Z90V / 16Z95V）</td><td>16 英寸 OLED 屏，500 尼特峰值亮度、100% DCI-P3、30–120Hz VRR</td><td>可选英特尔或 AMD 处理器</td><td>77Wh 电池</td><td>约 1199 克，厚 12.9 毫米</td></tr><tr><td>LG gram Pro 14（14Z95V）</td><td>14 英寸 OLED（可选 WQXGA+ VRR 或 WUXGA 1920×1200 60Hz）</td><td>—</td><td>71Wh 电池，双风扇散热</td><td>950 克</td></tr></tbody></table><p data-vmark=\"cade\">Aerominum 材质灵感源自航空航天级材料，其屈服强度较普通 5052 铝合金提升 56%，表面硬度达 4H，抗刮擦性能较此前 gram 机型所用的镁合金提升约 135%。裸露的金属切边与拉丝工艺则进一步凸显了其纤薄机身质感。凭借这一新材料，17 英寸 RTX 5060 版从前代的 1739 克降至 1570 克；<strong>全新 14 英寸 LG gram Pro 是 LG 同尺寸产品中首款配备双风扇散热的机型，在搭载 WQXGA+ OLED 屏幕与 71Wh 电池的同时将重量控制在 950 克</strong>，较上一代 LG gram 14（1120 克）轻了约 170 克。</p><p data-vmark=\"89bd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/11877c95-14e2-42a4-b34c-30ff420f2ea6.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\" data-vmark=\"9f7f\" class=\"no-alt-img\"></p><p data-vmark=\"3093\">AI 体验方面，新机同时带来端侧优先的 AI 智能体 LG gram Claw，可根据任务自动在本地端侧 AI 与云端 AI 之间切换，并在数据离开设备前过滤部分敏感信息。例如在筹备会议简报时，gram Claw 会优先调用本地 AI 检索笔记本内的邮件、日程与文档，再按需借助云端 AI 收集相关新闻，汇总整理出要点、预期问题与待办事项。</p><p data-vmark=\"c736\">围绕 gram Claw，LG 还配套了四项工具：其中 <strong>AI gram chat On-Device</strong> 与 <strong>gram Note</strong> 可完全离线在本地运行，前者支持用自然语言调整电脑设置、按关键词搜索本地文件并生成摘要，后者支持会议录音、区分发言人并生成可检索编辑的 AI 纪要（目前仅支持英语和韩语）；<strong>LG gram Link</strong> 新增从 Windows 共享菜单直接发文件，以及在笔记本端浏览 iOS 设备“照片”应用并传输选中图片；<strong>My gram</strong> 则提供 AI 散热模式、麦克风与扬声器优化及续航延长等个性化设置。</p><p data-vmark=\"d8f5\">安全与隐私防护方面，2027 款 LG gram Pro 支持 AI 任务中的敏感信息过滤、外部攻击防御及敏感操作用户审批。开启 <strong>Monitoring Mode（监控模式）</strong> 后，若电源线被拔出、笔记本合盖或机身被移动，系统会通过 LG gram Link 向手机发送提醒；一旦设备遗失，用户可通过 <strong>Secure Lock（安全锁定）</strong> 在手机端远程锁机甚至擦除数据。此外，合盖瞬间摄像头物理遮挡会自动关闭，重新开启须先解锁电脑。</p><p data-vmark=\"cf24\">LG 媒体娱乐解决方案事业部总裁李相宇（Lee Sangwoo）表示：“现代用户希望笔记本兼具大屏、强劲图形性能与真正便利日常携带的便携性。通过将超轻 Aerominum 机身结构与优先在本地快速、安全处理的智能 AI 相结合，2027 款 LG gram Pro 系列让日常办公更加高效流畅。”</p><p data-vmark=\"6a7a\">受邀嘉宾可于 2027 年 1 月 4 日至 8 日在拉斯维加斯枫丹白露酒店举办的“The Preview”活动上率先体验该系列新品。</p>",
+      "link": "https://www.ithome.com/1/049/166.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/166.htm"
+    },
+    {
+      "id": 9171,
+      "title": "159 元：雅浚推出 U600 BLACK 风冷散热器，单塔 6 热管、顶部配备数显屏",
+      "summary": "IT之家 12 月 29 日消息，雅浚现已推出 U600 BLACK 风冷散热器，售价 159 元。该产品采用单塔设计，顶部带有数显屏。 据介绍，这款散热器采用热管直触、穿 Fin 工艺，更好适配 CPU 表面，提升散热效率。配备 6 根逆重力热管，搭配 ARGB 风扇，风压为 2.56mm/H2O，风量可达 76.4CFM，满载状态下转速可达 2150RPM。 同时，这款散热器的扣具支持英特尔 LGA 1851/1700 和 AMD AM4/AM5 平台，散热器正面配备数显",
+      "content": "<p data-vmark=\"f920\">IT之家 12 月 29 日消息，雅浚现已推出 U600 BLACK 风冷散热器，<strong>售价 159 元</strong>。该产品采用单塔设计，顶部带有数显屏。</p><p style=\"text-align: center;\" data-vmark=\"52f7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/202a9f2e-bad5-4c71-8df4-42c0b339de82.png\" w=\"1022\" h=\"1736\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"25c0\"></p><p data-vmark=\"1f20\">据介绍，这款散热器采用热管直触、穿 Fin 工艺，更好适配 CPU 表面，提升散热效率。配备 6 根逆重力热管，搭配 ARGB 风扇，风压为 2.56mm/H2O，风量可达 76.4CFM，满载状态下转速可达 2150RPM。</p><p style=\"text-align: center;\" data-vmark=\"a9ac\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c7e7bd85-5aa6-4176-a477-feed74890be3.png\" w=\"1028\" h=\"1547\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"72e6\"></p><p style=\"text-align: center;\" data-vmark=\"435b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/56a947ff-b19e-478e-8d81-e3df7ee5c9dd.png\" w=\"1024\" h=\"1550\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"8758\"></p><p style=\"text-align: center;\" data-vmark=\"6e0d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/96a37a38-0e68-4fbd-96d1-a55e62d2245f.png\" w=\"1004\" h=\"1558\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-vmark=\"78c8\"></p><p data-vmark=\"520e\">同时，这款散热器的扣具支持英特尔 LGA 1851/1700 和 AMD AM4/AM5 平台，散热器正面配备数显屏幕，可显示硬件实时温度。</p><p style=\"text-align: center;\" data-vmark=\"1c07\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fda1fb62-4e71-4a38-8262-1d70e2f65e26.png\" w=\"1018\" h=\"1538\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-vmark=\"aa62\"></p><p style=\"text-align: center;\" data-vmark=\"ef1e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ffed9630-8ec1-43cf-8aec-702ec57cfb40.png\" w=\"1021\" h=\"1506\" data-weibo=\"5\" class=\"nowebp no-alt-img\" data-vmark=\"3ab8\"></p><p style=\"text-align: center;\" data-vmark=\"a10e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/379c4b36-93f4-4d3a-ade6-60567591af48.png\" w=\"1023\" h=\"1536\" data-weibo=\"6\" class=\"nowebp no-alt-img\" data-vmark=\"0c66\"></p><p data-vmark=\"5af8\">此外，这款散热器拥有内存避让设计，多数 ATX 主板可兼容 4 根内存，高度 159mm，兼容更多机箱。</p><p style=\"text-align: center;\" data-vmark=\"6a74\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/86282618-d73a-4553-908f-8099eb0f9148.png\" w=\"1019\" h=\"1716\" data-weibo=\"7\" class=\"nowebp no-alt-img\" data-vmark=\"b693\"></p><p data-vmark=\"4d22\">IT之家附该产品详细参数如下：</p><p style=\"text-align: center;\" data-vmark=\"81bc\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/354aef77-3490-4307-9100-549c690f377a.png\" w=\"687\" h=\"1279\" data-weibo=\"8\" class=\"nowebp no-alt-img\" data-vmark=\"26cc\"></p><p data-vmark=\"3e63\">目前该产品已在京东上架，截至发稿显示为无货，定价 159 元。</p>",
+      "link": "https://www.ithome.com/1/049/160.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/160.htm"
+    },
+    {
+      "id": 9172,
+      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+      "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome.",
+      "content": "<p>SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks</p>\n<p>The post <a href=\"https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/\">SK hynix Starts Mass Production of 8-High HBM4E</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=108496"
+    },
+    {
+      "id": 9173,
+      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+      "summary": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
+      "content": "<article>\n                                <p>Although developers and techies have historically run Linux on their Macs, completely trouble-free hardware support has become elusive — a situation made harder still by the quick release cycle of M-series Macs that routinely pack new hardware. Aurora Silicon is an open-source project that aims to make Linux life easier on M-series Macs, and it's recently announced a bevy of impressive <a href=\"https://axxzywastaken.github.io/aurora-feed/\">battery life improvements</a> ranging from 32% to 64% (over extant code), and even doubling the screen-idle time compared to macOS itself.</p><p>Compared to the existing Aurora Silicon based off of Linux 7.4, light desktop usage time almost doubled from 18.1 to 32.7h, video playback time nearly tripled from 11.3 to 31.6h, and intensive scrolling with a page moving constantly at 120 FPS also yielded nearly a triple jump, from 6.4 to 17.5h. The bulk of the improvements came from judicious adjustments that keep GPU usage at a bare minimum under many scenarios, though background task scheduling and hardware sleep states also got substantial work.</p><p>This kind of improvement almost always comes with some performance catch, but the author at least tested 3D performance using glmark2 and recorded the same score of 4962 pre- and post-optimization. One measurement is not an extensive test, but it's good news nonetheless. The code changes mainly touch upon a significant number of hardware drivers, but interestingly, there are even fixes for the Mesa backend and Hyprland compositor.</p><p>The tests were performed on an M4 Max 16-inch MacBook Pro, but there's a fair chance that at least some of the patches could improve battery life on other M-series Macs as well. There's yet no word on if and when these patches will make it into mainline branches of the Linux kernel and associated software.</p><p><a href=\"https://aurorasilicon.org/\">Aurora Silicon</a> isn't a distro <em>per se — </em>it's a nascent installer/patcher/customizer that adapts existing distro images like Omarchy, Arch, and Fedora to better work on contemporary Macs by easing the initial setup and configuration process, along with installing a patched kernel and drivers. The project's <a href=\"https://aurorasilicon.org/devices/?device=j614s\">hardware support page</a> displays extensive support, though it's worth noting that <a href=\"https://github.com/aurora-silicon/hardware-validation\">the data</a> doesn't cover every possible variant of every chip/model.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "KG9QATpBtK8o4pDiSKYqyb"
+    },
+    {
+      "id": 9174,
+      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
+      "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+      "content": "<article>\n                                <p>Even though today's CPUs no longer make you wait for hours to compile code, <a href=\"https://www.tomshardware.com/software/linux/linux-enthusiasts-see-10-second-kernel-compilation-times-on-the-horizon-ai-assisted-patches-cut-build-times-by-nearly-a-third-without-a-ramdisk\">even minutes spent waiting</a> add up to frustration. Developer Kristian Klemon must have been fed up with waiting, too, as <a href=\"https://github.com/kklemon/gpucc/tree/master\" target=\"_blank\">he developed gpucc</a>. This CUDA-based C compiler runs entirely on the GPU, with pretty insane preliminary speedups ranging from 35x to 61x.</p><p>He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 cores allocated to the test. When compiling the SMP version of the Linux 6.12.6 kernel — a total of 1.46 million lines of code — the graphics card tore through it in only 0.56 seconds, compared to 27.6s for the CPU. Other compilation tests like SQLite yielded even more impressive results, up to 61x.</p><p>Besides the compilation proper, gpucc also handles pre- and post-flight tasks like preprocessing, lexing, parsing, and the creation of ELF64 object files ready for linking. The author says that apart from handling inline assembly code, the host CPU doesn't do much beyond copying the source code to VRAM, launching the CUDA work, and copying the generated object files back.</p><p>There are, however, a handful of catches, as you'd expect for both a nascent project and for figures that sound too good to be true. First, the gpucc can only currently compile standard C code with no optimizations, with resulting binaries slower even than gcc with optimization level 0 — the standard is level 2, and most techies push that switch further when gunning for maximum speed. That means that for the time being, the executables created by gpucc run somewhere between 2.5x and 7.2x slower than expected.</p><p>Second, the specific benchmark in question here is strictly the <em>compilation</em> time, minus linking and other work. The casual usage of the \"compiling\" verb actually means \"preprocess, compile, assemble, and link.\" For now, gpucc only speeds up the first three of those steps, although it does generate the resulting object (.o) files in VRAM and saves them to disk.</p><p>That means that for some software projects, particularly those with lots of small files or that pull in large multipart libraries, the linking work can actually be the longest portion. Therefore, while gpucc can definitely help, it won't necessarily be a silver bullet for those scenarios. The most common development scenario is to produce a bug fix across one or two files and re-link the binary, meaning that the time spent waiting may well be mostly post-compile, too.</p><p>The full benchmarks are nonetheless <a href=\"https://github.com/kklemon/gpucc/blob/master/docs/benchmarks.md\" target=\"_blank\">impressive as-is</a> right now — keep in mind the above distinction about timings when reading through them. The gpucc executable comes in two forms: standalone and daemon. In daemon mode, the compiler stays ready to roll in the GPU's VRAM, thereby avoiding the long CUDA initialization delay.</p><p>The project is definitely interesting, but it's an open question if a full-featured GPU compiler with optimization steps can still perform this fast. The baseline massive speedups come by way of GPU parallelization, but broadly speaking, CUDA cores are only fast when they execute highly uniform code.</p><p>When a compiler executes optimizations, though, it tends to require a lot of back-and-forth shuffling and generated branching that won't necessarily lend itself well to a GPU's highly parallelized structure. Slowdowns may occur when specific cores are going through particularly messy paths and end up leaving parts of the GPU idle.</p><p>Having said all that, it's the age of AI-assisted code, and both human and clanker expertise in CUDA are at an all-time high, so the aforementioned issue may well be solvable with enough clever engineering. The GPUcc roadmap includes optimization levels and GPU-native linking among its targets, so heavy-duty C programmers would do well to keep an eye on the project.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "pDorMb2dfsSEz87F2qL6Mg"
+    },
+    {
+      "id": 9175,
+      "title": "Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory",
+      "summary": "China's Moore Threads announced a gaming GPU that seeks to provide high-end gaming performance, although you can be sure it will be lapped up by AI inferencing users. The new MTT S180 features a dual-tile silicon with a combined FP32 perfor",
+      "content": "China's Moore Threads announced a gaming GPU that seeks to provide high-end gaming performance, although you can be sure it will be lapped up by AI inferencing users. The new MTT S180 features a dual-tile silicon with a combined FP32 performance of 57.6 TFLOPS, and up to 920 TFLOPS in dense AI compute performance. The GPU meets DirectX 12 Ultimate requirements, including DXR 1.1; along with Vulkan 1.4, OpenGL 4.6, and OpenGL ES 3.2. <br />\r\n<br />\r\nPerhaps its biggest calling card is its memory subsystem, which features 96 GB of video memory across a 768-bit wide memory bus. This is likely LPDDR-based and not GDDR, because the memory speed advertised is 9.6 Gbps, and the combined memory bandwidth is 920 GB/s. It's also worth noting that the memory bus is split between the two GPU tiles. Display outputs include three DisplayPorts, an HDMI; and the card implements a modern 12V-2x6 power input. Its triple-slot air cooling solution features a vapor chamber plate, an array of aluminium fin-stacks, and a triple-fan setup. Moore Threads has not put out any performance figures for this card besides theoretical math throughput numbers.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/ihW9FYHfcUFpD2t0.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/ihW9FYHfcUFpD2t0_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/TUz9bE4w2wFFUyll.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/TUz9bE4w2wFFUyll_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/2In7hhFLaHhcZVBk.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/2In7hhFLaHhcZVBk_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/GcjvSDT4SwKRExCu.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"1200\" ><img src=\"https://tpucdn.com/img/GcjvSDT4SwKRExCu_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Cc7830S1SO9HoCpz.jpg\" target=\"_blank\" data-width=\"1739\" data-height=\"904\" ><img src=\"https://tpucdn.com/img/Cc7830S1SO9HoCpz_thm.jpg\" width=\"250\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "5a007981dd088b6236d399d10a46da7c"
+    },
+    {
+      "id": 9176,
+      "title": "(PR) LG Electronics to Unveil LG Gram Pro Lineup Led by 17-Inch AeroMinum Laptop at CES 2027",
+      "summary": "LG Electronics (LG) will unveil the 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 17-inch Aerominum laptop with RTX graphics, a new model with an NVIDIA GeForce RTX 5060 Laptop GPU. Combining expansive displays and except",
+      "content": "LG Electronics (LG) will unveil the 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 17-inch Aerominum laptop with RTX graphics, a new model with an NVIDIA GeForce RTX 5060 Laptop GPU. Combining expansive displays and exceptional portability, the lineup delivers AI-powered productivity alongside built-in privacy and security features. Across the 17-, 16- and 14-inch sizes, the new laptops use lightweight, durable Aerominum construction, delivering a sleek design engineered for efficient work on the go and in everyday use.<br />\r\n<br />\r\nThe new LG gram Pro range offers two 17-inch options for users who prefer a larger workspace, along with a 16-inch OLED model and a 14-inch OLED model - the first LG laptop in its size class to be equipped with dual-fan cooling. The 2027 lineup comes in four colors - Black, White, Silver and Bronze, with availability varying by model - giving customers greater freedom to match their personal style.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/SQUgYXD0jz71baKq.jpg\" target=\"_blank\" data-width=\"1405\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/SQUgYXD0jz71baKq_thm.jpg\" width=\"190\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/ANbBDDD5s6t1vze0.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/ANbBDDD5s6t1vze0_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356216/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-17-inch-aerominum-laptop-at-ces-2027\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356216/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-17-inch-aerominum-laptop-at-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "f376be1cef1d826efbb3e216751db55b"
+    },
+    {
+      "id": 9177,
+      "title": "AirPods Pro 3 bug can fill iPhone storage with hundreds of copies of the same 18 MB update",
+      "summary": "A wrong version number on Apple's server makes some iPhones unpack the same AirPods Pro 3 firmware again and again. One developer reports more than 120 GB of System Data after four weeks. Here is how to check your iPhone and stop the bug fo",
+      "content": "A wrong version number on Apple's server makes some iPhones unpack the same AirPods Pro 3 firmware again and again. One developer reports more than 120 GB of System Data after four weeks. Here is how to check your iPhone and stop the bug for now.",
+      "link": "https://www.notebookcheck.net/AirPods-Pro-3-bug-can-fill-iPhone-storage-with-hundreds-of-copies-of-the-same-18-MB-update.1490888.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AirPods-Pro-3-bug-can-fill-iPhone-storage-with-hundreds-of-copies-of-the-same-18-MB-update.1490888.0.html"
+    },
+    {
+      "id": 9178,
+      "title": "New gaming tablet with a great display – but HDR falls short",
+      "summary": "In our tests, the Vivo iQOO Pad Ultra delivered high brightness, a 165 Hz refresh rate, and accurate colors, making its AMOLED display a great fit for gaming. But the tablet fell short of its advertised HDR brightness, and we measured PWM f",
+      "content": "In our tests, the Vivo iQOO Pad Ultra delivered high brightness, a 165 Hz refresh rate, and accurate colors, making its AMOLED display a great fit for gaming. But the tablet fell short of its advertised HDR brightness, and we measured PWM flicker. Here’s who might still find it worth a look.",
+      "link": "https://www.notebookcheck.net/New-gaming-tablet-with-a-great-display-but-HDR-falls-short.1490323.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-gaming-tablet-with-a-great-display-but-HDR-falls-short.1490323.0.html"
+    },
+    {
+      "id": 9179,
+      "title": "Lenovo Yoga 7i convertible with Lunar Lake processor still discounted below $650",
+      "summary": "Deal | The Yoga 7i features a 16-inch IPS touch panel, Intel's Core Ultra 5 226V, 16 GB of RAM, and 512 GB of storage. Completing the package is support for Wi-Fi 7, a couple of Thunderbolt 4 ports, and even a microSD card reader.",
+      "content": "Deal | The Yoga 7i features a 16-inch IPS touch panel, Intel's Core Ultra 5 226V, 16 GB of RAM, and 512 GB of storage. Completing the package is support for Wi-Fi 7, a couple of Thunderbolt 4 ports, and even a microSD card reader.",
+      "link": "https://www.notebookcheck.net/Lenovo-Yoga-7i-convertible-with-Lunar-Lake-processor-still-discounted-below-650.1490908.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lenovo-Yoga-7i-convertible-with-Lunar-Lake-processor-still-discounted-below-650.1490908.0.html"
+    },
+    {
+      "id": 9180,
+      "title": "Sleek DIY wall display: Smart home panel with ESP32-S31, PoE, and sensors launches at a low price",
+      "summary": "Affordable and easy to customize, this compact new display could serve as a smart home panel. The WT32S31-86S features built-in sensors and supports wireless connectivity.",
+      "content": "Affordable and easy to customize, this compact new display could serve as a smart home panel. The WT32S31-86S features built-in sensors and supports wireless connectivity.",
+      "link": "https://www.notebookcheck.net/Sleek-DIY-wall-display-Smart-home-panel-with-ESP32-S31-PoE-and-sensors-launches-at-a-low-price.1490911.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Sleek-DIY-wall-display-Smart-home-panel-with-ESP32-S31-PoE-and-sensors-launches-at-a-low-price.1490911.0.html"
+    },
+    {
+      "id": 9181,
+      "title": "AOC takes on Philips with its own 710Hz triple-mode gaming monitor",
+      "summary": "AOC’s newest 27-inch gaming monitor can trade resolution for speed, going from 360Hz at 1440p all the way to 710Hz. It has just been listed in China, where it will have to compete with a very similar Philips Evnia model.",
+      "content": "AOC’s newest 27-inch gaming monitor can trade resolution for speed, going from 360Hz at 1440p all the way to 710Hz. It has just been listed in China, where it will have to compete with a very similar Philips Evnia model.",
+      "link": "https://www.notebookcheck.net/AOC-takes-on-Philips-with-its-own-710Hz-triple-mode-gaming-monitor.1490891.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/AOC-takes-on-Philips-with-its-own-710Hz-triple-mode-gaming-monitor.1490891.0.html"
+    },
+    {
+      "id": 9182,
+      "title": "Not just desktop: Claude’s iPhone and Android apps carried similar device check code",
+      "summary": "Days after a hidden device check in Claude Desktop drew accusations of spyware, Anthropic has disclosed that its iPhone and Android apps carried code for a similar test. The company says collection has stopped, but its statement leaves seve",
+      "content": "Days after a hidden device check in Claude Desktop drew accusations of spyware, Anthropic has disclosed that its iPhone and Android apps carried code for a similar test. The company says collection has stopped, but its statement leaves several questions about the mobile side unanswered.",
+      "link": "https://www.notebookcheck.net/Not-just-desktop-Claude-s-iPhone-and-Android-apps-carried-similar-device-check-code.1490877.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Not-just-desktop-Claude-s-iPhone-and-Android-apps-carried-similar-device-check-code.1490877.0.html"
+    },
+    {
+      "id": 9183,
+      "title": "Xiaomi launches new Wi-Fi 6 smart plug with display and 2500W max load",
+      "summary": "Xiaomi is now crowdfunding the Smart Socket 4 Pro. Compared to the standard model, the new smart plug adds a built-in display for monitoring power usage, timers, and safety alerts. It also supports Wi-Fi 6, HyperOS smart home, and the Mi Ho",
+      "content": "Xiaomi is now crowdfunding the Smart Socket 4 Pro. Compared to the standard model, the new smart plug adds a built-in display for monitoring power usage, timers, and safety alerts. It also supports Wi-Fi 6, HyperOS smart home, and the Mi Home app.",
+      "link": "https://www.notebookcheck.net/Xiaomi-s-new-smart-plug-with-Wi-Fi-6-and-built-in-display-begins-crowdfunding.1489660.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Xiaomi-s-new-smart-plug-with-Wi-Fi-6-and-built-in-display-begins-crowdfunding.1489660.0.html"
+    },
+    {
+      "id": 9184,
+      "title": "Actor sues Rockstar Games for using GTA 6 character likeness without permission",
+      "summary": "In a lawsuit, George Anthony Richardson says Rockstar based the GTA 6 character Boobie Ike on his look. The studio reportedly paid the actor for motion and voice-capture work but breached the contract. The credits that roll after the story ",
+      "content": "In a lawsuit, George Anthony Richardson says Rockstar based the GTA 6 character Boobie Ike on his look. The studio reportedly paid the actor for motion and voice-capture work but breached the contract. The credits that roll after the story ends list Mike Forbs as Boobie's voice actor.",
+      "link": "https://www.notebookcheck.net/Actor-sues-Rockstar-Games-for-using-GTA-6-character-likeness-without-permission.1490413.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Actor-sues-Rockstar-Games-for-using-GTA-6-character-likeness-without-permission.1490413.0.html"
+    },
+    {
+      "id": 9185,
+      "title": "Refreshed Intel-powered 144TB NAS launches globally with 96GB DDR5 RAM support",
+      "summary": "The Ugreen DXP4800 Pro 4-bay has been launched in White in the global market. It was previously exclusive to China, but it has now been listed on Amazon and AliExpress. This 144TB NAS is powered by an Intel CPU, and it supports up to 96GB o",
+      "content": "The Ugreen DXP4800 Pro 4-bay has been launched in White in the global market. It was previously exclusive to China, but it has now been listed on Amazon and AliExpress. This 144TB NAS is powered by an Intel CPU, and it supports up to 96GB of DDR5 RAM.",
+      "link": "https://www.notebookcheck.net/Refreshed-Intel-powered-144TB-NAS-launches-globally-with-96GB-DDR5-RAM-support.1490053.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Refreshed-Intel-powered-144TB-NAS-launches-globally-with-96GB-DDR5-RAM-support.1490053.0.html"
     },
     {
       "id": 8981,
