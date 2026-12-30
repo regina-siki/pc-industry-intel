@@ -1,7 +1,875 @@
 {
-  "updatedAt": "2026-12-29",
-  "total": 9249,
+  "updatedAt": "2026-12-30",
+  "total": 9316,
   "list": [
+    {
+      "id": 9250,
+      "title": "中国国台办指责台湾迎合美国芯片出口管制法案“背弃自身利益”",
+      "summary": "中国国台办发言人朱凤莲12月30日(周三)表示，美国出台旨在限制中国大陆获取先进人工智能芯片的出口管制法案，将“不可避免”地对台湾半导体供应链造成影响。她指责台湾方面为迎合该法案背弃自身利益。 阅读全文",
+      "content": "<p>中国国台办发言人朱凤莲12月30日(周三)表示，美国出台旨在限制中国大陆获取先进人工智能芯片的出口管制法案，将“不可避免”地对台湾半导体供应链造成影响。她指责台湾方面为迎合该法案背弃自身利益。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593326.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593326.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593326.htm"
+    },
+    {
+      "id": 9251,
+      "title": "英伟达AI芯片市场主导地位松动 黄仁勋政治麻烦缠身",
+      "summary": "在黄仁勋突然离职又重新出任英伟达首席执行官一个月后，这家芯片制造商正面临来自部分最大客户的日益激烈的竞争，而这位长期掌舵人则在华盛顿深陷不断加剧的政治困境。 阅读全文",
+      "content": "<p>在黄仁勋突然离职又重新出任英伟达首席执行官一个月后，这家芯片制造商正面临来自部分最大客户的日益激烈的竞争，而这位长期掌舵人则在华盛顿深陷不断加剧的政治困境。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593324.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593324.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593324.htm"
+    },
+    {
+      "id": 9252,
+      "title": "AI前景疑虑加深 三星电子股价创26年来最大季度跌幅",
+      "summary": "随着市场对人工智能（AI）的投资情绪恶化，存储芯片利润前景蒙上阴影，三星电子股价创下2000年以来最差季度表现。周三是首尔股市今年最后一个交易日，三星电子股价下跌2.8%，使其本季度累计跌幅达到34%。竞争对手SK海力士当日下跌2.9%，季度累计跌幅创下2008年以来最大。 阅读全文",
+      "content": "<p>随着市场对人工智能（AI）的投资情绪恶化，存储芯片利润前景蒙上阴影，三星电子股价创下2000年以来最差季度表现。周三是首尔股市今年最后一个交易日，三星电子股价下跌2.8%，使其本季度累计跌幅达到34%。竞争对手SK海力士当日下跌2.9%，季度累计跌幅创下2008年以来最大。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593320.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593320.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593320.htm"
+    },
+    {
+      "id": 9253,
+      "title": "《给他爱6》卡尔扮演者曾出演一拳打穿显示器的经典搞笑视频",
+      "summary": "在《给他爱6》中饰演主角杰森的好友卡尔·汉普顿的，正是当年那段迷宫游戏视频里吓得一拳打穿显示器的喜剧演员鲍比·莫伊尼汉。12月29日，海外游戏资讯账号Play4Index发帖介绍这次选角，配上了当年的视频，让这段往事再度成为话题。 阅读全文",
+      "content": "<p>在《给他爱6》中饰演主角杰森的好友卡尔·汉普顿的，正是当年那段迷宫游戏视频里吓得一拳打穿显示器的喜剧演员鲍比·莫伊尼汉。12月29日，海外游戏资讯账号Play4Index发帖介绍这次选角，配上了当年的视频，让这段往事再度成为话题。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593316.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1593316.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1593316.htm"
+    },
+    {
+      "id": 9254,
+      "title": "美国AI数据中心“抢水”争议：近四分之三位于水资源紧张地区",
+      "summary": "12月30日，据英国《金融时报》报道，随着AI产业快速扩张，除了日益增长的电力需求，科技巨头旗下数据中心消耗的大量水资源也正引发越来越多争议。 阅读全文",
+      "content": "<p>12月30日，据英国《金融时报》报道，<strong>随着AI产业快速扩张，除了日益增长的电力需求，科技巨头旗下数据中心消耗的大量水资源也正引发越来越多争议。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593300.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593300.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593300.htm"
+    },
+    {
+      "id": 9255,
+      "title": "普通内存换个方向 性能竟有望追平HBM4E",
+      "summary": "目前AI芯片大量使用昂贵的HBM，日本东京大学的研究人员在最新公布的研究中却换了一种思路，把普通DRAM芯片旋转90度，直接堆在GPU上方。 阅读全文",
+      "content": "<p>目前AI芯片大量使用昂贵的HBM，日本东京大学的研究人员在最新公布的研究中却换了一种思路，把普通DRAM芯片旋转90度，直接堆在GPU上方。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1593298.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/science/1593298.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/science/1593298.htm"
+    },
+    {
+      "id": 9256,
+      "title": "字节跳动发内部通知：禁止员工从事任何形式经营性求职辅导",
+      "summary": "12月30日，长安街知事12月29日获悉，字节跳动企业纪律与职业道德委员会再发内部通知，明确员工不得出借内部工作账号，不得从事经营性求职辅导活动，不得在社交媒体披露公司内部信息或发表不实言论。 阅读全文",
+      "content": "<p>12月30日，长安街知事12月29日获悉，字节跳动企业纪律与职业道德委员会再发内部通知，明确员工不得出借内部工作账号，不得从事经营性求职辅导活动，不得在社交媒体披露公司内部信息或发表不实言论。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593282.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593282.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593282.htm"
+    },
+    {
+      "id": 9257,
+      "title": "京东方墨西哥工厂发生火灾 无人员伤亡 初步评估直接损失不超6500万美元",
+      "summary": "12月30日，半导体显示产品龙头企业京东方于12月29日晚间发布公告，其下属全资子公司京东方视讯科技墨西哥有限公司位于墨西哥下加利福尼亚州罗萨里托阿蒂萨工业区的二期整机工厂于当地时间12月28日发生火灾。目前现场火情已扑灭，无人员伤亡。 阅读全文",
+      "content": "<p>12月30日，半导体显示产品龙头企业京东方于12月29日晚间发布公告，其下属全资子公司<strong>京东方视讯科技墨西哥有限公司位于墨西哥下加利福尼亚州罗萨里托阿蒂萨工业区的二期整机工厂于当地时间12月28日发生火灾。</strong>目前现场火情已扑灭，无人员伤亡。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593276.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593276.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593276.htm"
+    },
+    {
+      "id": 9258,
+      "title": "谷歌预计2027年AI芯片产量追平英伟达 Meta敲定TPU算力订单",
+      "summary": "据路透社报道，两位知情人士透露，谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。与此同时，另一位知情人士透露，英伟达的大客户Meta近期已同意租用谷歌与黑石集团共同投资的合资企业Crux AI在2027年持有的大部分谷歌张量处理器（TPU）算力。 阅读全文",
+      "content": "<p>据路透社报道，两位知情人士透露，<strong>谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。</strong>与此同时，另一位知情人士透露，<strong>英伟达的大客户Meta近期已同意租用谷歌与黑石集团共同投资的合资企业Crux AI在2027年持有的大部分谷歌张量处理器（TPU）算力。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593272.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593272.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593272.htm"
+    },
+    {
+      "id": 9259,
+      "title": "华为徐直军：2026年销售收入预计超1万亿元 创历史新高",
+      "summary": "12月30日，华为轮值董事长徐直军发表2027年新年致辞。致辞称，经过全体员工八年艰苦努力，2026年销售收入预计超过1万亿元人民币，创历史新高。 阅读全文",
+      "content": "<p>12月30日，华为轮值董事长徐直军发表2027年新年致辞。致辞称，经过全体员工八年艰苦努力，<strong>2026年销售收入预计超过1万亿元人民币，创历史新高。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593268.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593268.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593268.htm"
+    },
+    {
+      "id": 9260,
+      "title": "Google AI模型代码被盗引发监管担忧 美股科技股与芯片股集体回调",
+      "summary": "12月30日，据彭博社报道，谷歌AI模型代码被盗引发市场对网络安全及人工智能监管的担忧，加之美国国债收益率上升，美股三大指数周二集体收跌。谷歌母公司Alphabet领跌大型科技股，芯片股也普遍承压。 阅读全文",
+      "content": "<p>12月30日，据彭博社报道，谷歌AI模型代码被盗引发市场对网络安全及人工智能监管的担忧，加之美国国债收益率上升，美股三大指数周二集体收跌。谷歌母公司Alphabet领跌大型科技股，芯片股也普遍承压。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593266.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593266.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593266.htm"
+    },
+    {
+      "id": 9261,
+      "title": "AI热潮降温拖累存储芯片股 三星股价单季度跌34%或创26年最差表现",
+      "summary": "12月30日，据彭博社报道，随着市场对AI的看法恶化，给存储芯片的利润前景蒙上阴影，三星电子股价正面临自2000年以来最糟糕的季度表现。 阅读全文",
+      "content": "<p>12月30日，据彭博社报道，随着市场对AI的看法恶化，给存储芯片的利润前景蒙上阴影，<strong>三星电子股价正面临自2000年以来最糟糕的季度表现。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593248.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593248.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593248.htm"
+    },
+    {
+      "id": 9262,
+      "title": "甲骨文拟借款高达160亿美元 用于采购OpenAI的“Jalapeño”芯片",
+      "summary": "据两位知情人士透露，甲骨文（Oracle）已达成一项近160亿美元的融资安排，用于采购人工智能开发商OpenAI自主设计的数据中心芯片。这是OpenAI首次达成此类融资协议。 阅读全文",
+      "content": "<p>据两位知情人士透露，甲骨文（Oracle）已达成一项近160亿美元的融资安排，用于采购人工智能开发商OpenAI自主设计的数据中心芯片。这是OpenAI首次达成此类融资协议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593234.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593234.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593234.htm"
+    },
+    {
+      "id": 9263,
+      "title": "微信iOS版灰度测试聊天记录云端备份",
+      "summary": "多名网友、博主爆料，微信 iOS 版正在灰度测试聊天记录云端备份功能。据曝光信息，该功能支持聊天记录加密存入云端，仅限当前账号查看，支持自动备份；用户还可以选择备份范围，同时附带存储优化选项，手机空间紧张时，图片、视频等文件会替换为压缩版本，原始文件保留在云端，随时恢复。启用时需要保管独立备份密码。 阅读全文",
+      "content": "<p>多名网友、博主爆料，微信 iOS 版正在灰度测试聊天记录云端备份功能。据曝光信息，该功能支持聊天记录加密存入云端，仅限当前账号查看，支持自动备份；用户还可以选择备份范围，同时附带存储优化选项，手机空间紧张时，图片、视频等文件会替换为压缩版本，原始文件保留在云端，随时恢复。启用时需要保管独立备份密码。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593226.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593226.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593226.htm"
+    },
+    {
+      "id": 9264,
+      "title": "科技巨头高薪招募“社区关系经理” 力图缓解数据中心周边居民不满",
+      "summary": "美国多家大型科技和人工智能企业近日纷纷开出六位数年薪，招聘专职的社区关系岗位人员，试图在全美针对数据中心的抗议不断升级之际，赢得当地居民的好感。发布此类招聘信息的公司包括Google、Meta、亚马逊、微软、OpenAI和Anthropic。 阅读全文",
+      "content": "<p><strong>美国多家大型科技和人工智能企业近日纷纷开出六位数年薪，招聘专职的社区关系岗位人员，试图在全美针对数据中心的抗议不断升级之际，赢得当地居民的好感。</strong>发布此类招聘信息的公司包括Google、Meta、亚马逊、微软、OpenAI和Anthropic。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593212.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593212.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593212.htm"
+    },
+    {
+      "id": 9265,
+      "title": "东京秋叶原店家称2026年CPU销量约七成为AMD锐龙",
+      "summary": "2026年第三季度，英特尔在全球桌面CPU出货量中重新夺回约70%的份额。但在东京著名的电子产品街区秋叶原情形恰好相反：当地零售商表示，他们2026年售出的处理器中，约70%是AMD锐龙，英特尔仅占约30%。 阅读全文",
+      "content": "<p>2026年第三季度，英特尔在全球桌面CPU出货量中重新夺回约70%的份额。但在东京著名的电子产品街区秋叶原情形恰好相反：当地零售商表示，他们2026年售出的处理器中，约70%是AMD锐龙，英特尔仅占约30%。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593210.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593210.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593210.htm"
+    },
+    {
+      "id": 9266,
+      "title": "Linux开发者称在MacBook Pro上实现超越macOS的续航表现",
+      "summary": "苹果官方称，16 英寸 M4 Max 版 MacBook Pro 播放视频最长可续航 21 小时。但在这台笔记本上安装 Linux 后，据一名开发者估算，浏览器播放视频的续航一度不足 12 小时。如今，这位开发者整理出一批优化补丁，有望把这一数字提升至 28 小时。 阅读全文",
+      "content": "<p>苹果官方称，16 英寸 M4 Max 版 MacBook Pro 播放视频最长可续航 21 小时。但在这台笔记本上安装 Linux 后，据一名开发者估算，浏览器播放视频的续航一度不足 12 小时。如今，这位开发者整理出一批优化补丁，有望把这一数字提升至 28 小时。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593208.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593208.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593208.htm"
+    },
+    {
+      "id": 9267,
+      "title": "华硕建议用户停用239款旧笔记本 触摸板驱动存在无法修复的安全漏洞",
+      "summary": "华硕近日建议用户停止使用旗下 239 款较早期的笔记本电脑型号，原因是一款已被弃用的触摸板驱动存在安全漏洞。华硕于 12 月 9 日发布相关通知，其支持页面又在 12 月 28 日更新，明确建议受影响机型的用户不要再继续使用这些设备。 阅读全文",
+      "content": "<p>华硕近日建议用户停止使用旗下 239 款较早期的笔记本电脑型号，原因是一款已被弃用的触摸板驱动存在安全漏洞。华硕于 12 月 9 日发布相关通知，其支持页面又在 12 月 28 日更新，明确建议受影响机型的用户不要再继续使用这些设备。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593206.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593206.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593206.htm"
+    },
+    {
+      "id": 9268,
+      "title": "怀俄明州因12月网络攻击潮宣布进入紧急状态",
+      "summary": "怀俄明州周一宣布进入紧急状态。12月以来，该州政府基础设施接连遭到网络攻击。州长马克·戈登在新闻发布会上证实，12月25日，攻击者利用网络服务器和应用程序的漏洞发动攻击，窃取了政府雇员和州内居民的个人信息。五天前，即12月20日，州政府已发现过一起类似事件。 阅读全文",
+      "content": "<p>怀俄明州周一宣布进入紧急状态。12月以来，该州政府基础设施接连遭到网络攻击。州长马克·戈登在新闻发布会上证实，12月25日，攻击者利用网络服务器和应用程序的漏洞发动攻击，窃取了政府雇员和州内居民的个人信息。五天前，即12月20日，州政府已发现过一起类似事件。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593196.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593196.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593196.htm"
+    },
+    {
+      "id": 9269,
+      "title": "字节宣布锤子/坚果手机云相册功能停止服务 用户必须在2027年6月27日前导出数据",
+      "summary": "12 月 29 日字节跳动发布公告宣布欢喜云云相册停止服务，字节称因业务调整，欢喜云中的云相册功能将在 2027 年 3 月 29 日停止服务，届时云端照片将无法继续上传、同步、查看和下载。 阅读全文",
+      "content": "<p>12 月 29 日字节跳动发布公告宣布欢喜云云相册停止服务，字节称因业务调整，欢喜云中的云相册功能将在 2027 年 3 月 29 日停止服务，届时云端照片将无法继续上传、同步、查看和下载。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593194.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593194.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593194.htm"
+    },
+    {
+      "id": 9270,
+      "title": "网友呼吁就Claude Desktop违规收集设备数据行为向欧盟监管机构发起GDPR投诉",
+      "summary": "就 Claude Desktop 内置加密检查模块用于收集设备敏感信息的问题，有网友呼吁用户向欧盟监管机构发起 GDPR 投诉。有开源仓库已经罗列如何向监管机构投诉，可供投诉的包括爱尔兰数据保护委员会、美国加州隐私保护委员会和韩国个人信息保护委员会等。 阅读全文",
+      "content": "<p>就 Claude Desktop 内置加密检查模块用于收集设备敏感信息的问题，有网友呼吁用户向欧盟监管机构发起 GDPR 投诉。有开源仓库已经罗列如何向监管机构投诉，可供投诉的包括爱尔兰数据保护委员会、美国加州隐私保护委员会和韩国个人信息保护委员会等。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593192.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593192.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593192.htm"
+    },
+    {
+      "id": 9271,
+      "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，",
+      "content": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelligence Labs。他在会上反复强调，AI 作为一种技术将取代人类劳动者，可能会对社会造成伤害。“我们将意识到，AI 在赚钱上显然比我们更强。我们简直是蠢货。人类太蠢了。在做生意上 AI 绝对会比人类更胜一筹。”王他表示加入 Meta 是因为该公司属于少数几家将掌控全球经济的 AI 实验室之一。他称自己有“不祥的预感”：少数科技巨头将变成一个虹吸管，一点点掏空整个人类社会与经济，就像在吸食骨髓。与其在事后变成一具枯骨，不如加入参与这一人类历史事件。他认为，AI 所创造的巨大财富将促使各国政府转型为福利国家。而在由 AI 主导的社会中，全球民众需要寻找新的方式去确立自身在社会中的价值与地位。在《纽约时报》的报道发表之后，汪滔在社交媒体上为其言论致歉，表示自己是在一个小型私密场合受邀探讨关于 AI 未来的激进设想，《纽约时报》所引用的内容是断章取义。作为 Meta 的首席 AI 官他非常重视 AI 所带来的风险。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86297",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86297"
+    },
+    {
+      "id": 9272,
+      "title": "手机平板冰箱电视等 2027 年不再有补贴",
+      "summary": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数",
+      "content": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市场已经面临下行压力。中国信息通信研究院数据显示，2026 年 11 月，中国国内市场手机出货量同比下降 30.7%；今年前 11个 月累计出货量同比下降 15.2%。过去两年国补在一定程度上降低消费者购机成本，尤其对中端手机和价格敏感型消费群体形成支撑。补贴退出后，在成本上涨、市场竞争加剧的情况下，手机厂商将面临平衡产品定价、出货规模和利润的压力。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86293",
+      "source": "Solidot",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86293"
+    },
+    {
+      "id": 9273,
+      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”，包括“大杯”和“大大杯”（分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED，电路设计升级为 1-120Hz LTPO；大大杯工程机是 6.39\" 120Hz LTPO BOE OLED，疑似有双层 OLED 技术，都是真阔比例。 从评论区讨论及过往爆料内容来看，博主此次曝光的是华为 ",
+      "content": "<p data-vmark=\"066c\">IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”，<strong>包括“大杯”和“大大杯”</strong>（分别对应 Pro 和 Pro Max）。</p><blockquote><p data-vmark=\"d4c2\">某厂的影像阔直板，大杯工程机是 6.39\" TM OLED，<strong>电路设计升级为 1-120Hz LTPO</strong>；大大杯工程机是 6.39\" 120Hz LTPO BOE OLED，<strong>疑似有双层 OLED 技术</strong>，<strong>都是真阔比例</strong>。</p></blockquote><p data-vmark=\"c7b3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/32083807-6411-4357-9ed7-fa5703b1df8f.png\" w=\"961\" h=\"1152\" data-weibo=\"0\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F6048569942%2FRyiItFFmm%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\"  data-vmark=\"92fb\"></p><p data-vmark=\"4490\">从评论区讨论及过往爆料内容来看，博主此次曝光的是华为 Pura 100 系列手机，对应的机型预计是 Pura 100 Pro 和 Pura 100 Pro Max。不过是否会沿用该数字命名，需待华为官方最终公布。</p><p data-vmark=\"b7c5\">有网友询问其他家何时推出阔直板手机，博主回复称：“<strong>暂定 3-4 月吧</strong>，OHh 三家差不多都是这个档期。”还有网友询问维信诺和华星何时推出阔比例屏幕，博主表示：“维信诺暂时没摸过阔屏，<strong>华星已经送样了</strong>，懂自懂。”</p><p data-vmark=\"2c1b\">阔直板手机的形态可以参考华为最新推出的 Pura X View。据IT之家了解，该机搭载麒麟 9030S 处理器，售价 5999 元起。该机还配备一块 6.39 英寸 2232×1320 分辨率屏幕（比例 16:9.5），支持 120Hz 刷新率、2160Hz 高频 PWM 调光及 6500nits 局部峰值亮度。</p><p data-vmark=\"5ff7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/8f21bf6f-aba6-42cd-97f0-a4d8f1b4b7e9.jpg\" w=\"1080\" h=\"892\" data-vmark=\"3a5b\" data-mpos=\"2,0\" data-weibo=\"1\" class=\"no-alt-img\"></p><figcaption>▲ 华为 Pura X View</figcaption><p data-vmark=\"772c\">另外，该博主此前曾爆料华为 2027 年上半年阔屏影像旗舰搭载四摄双潜望镜头，采用 50Mp 激进望远方案，搭载 10X 超长焦镜头。当时该机就被外界推测为华为 Pura 100 Pro Max。<strong>若后续 Pura 100 正代旗舰序列落地阔直屏设计，有望继续拉升阔直板手机的配置</strong>。</p>",
+      "link": "https://www.ithome.com/1/049/984.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/984.htm"
+    },
+    {
+      "id": 9274,
+      "title": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060",
+      "summary": "IT之家 12 月 30 日消息，国产显卡厂商摩尔线程昨日宣布推出了新一代旗舰游戏显卡 MTT S180。IT之家注意到，up 主 @偑貓lonely 今日放出了他在摩尔线程发布会后的体验区对展示机进行跑分的视频。 视频显示，该显卡在 3DMark Speedway 基准测试中取得 3461 分，平均帧率为 34.62 FPS，成绩大致介于英伟达 GeForce RTX 4060 Ti 8GB 和 RTX 5060 8GB 之间。 规格方面，MTT S180 采用双芯粒 GP",
+      "content": "<p data-vmark=\"c173\">IT之家 12 月 30 日消息，国产显卡厂商摩尔线程昨日宣布推出了新一代旗舰游戏显卡 MTT S180。IT之家注意到，up 主 @偑貓lonely 今日放出了他在摩尔线程发布会后的体验区对展示机进行跑分的视频。</p><p data-vmark=\"bbde\">视频显示，该显卡在 3DMark Speedway 基准测试中取得 3461 分，平均帧率为 34.62 FPS，成绩大致介于英伟达 GeForce RTX 4060 Ti 8GB 和 RTX 5060 8GB 之间。</p><p data-vmark=\"d258\" style=\"text-align: center;\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV17W2kzSEAN&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"100%\" allowfullscreen=\"true\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2026-12/beb387ec-f0bb-48da-9d9c-06602cb591d5-b&quot;}]\"></iframe></p><p data-vmark=\"1c13\">规格方面，MTT S180 采用双芯粒 GPU 设计，基于摩尔线程“花港”架构，配备 96GB 显存，显存位宽为 768-bit（带宽 920GB/s），拥有 57.6 TFLOPS 渲染算力（FP32）、920 TFLOPS 稠密 AI 算力，既满足端侧大模型推理、视频生成，还能用于专业设计、数字创作、游戏及办公领域，支持 4 屏拼接。</p><p data-vmark=\"97f7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/013fa850-ab29-4346-94f4-fe732f8ccb3f.jpg\" w=\"1440\" h=\"961\" data-weibo=\"0\" data-vmark=\"18ce\" class=\"no-alt-img\"></p><p data-vmark=\"7a60\">此外，MTT S180 支持 DirectX 12 Ultimate、Vulkan 1.4、OpenGL 4.6 等图形 API，并配备硬件光线追踪单元。摩尔线程还为其提供了自研 MTAGR AI 超分辨率和帧生成技术。</p><p data-vmark=\"bda4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/05fff16a-07c3-4a6a-b27c-5e765fb7249d.png\" w=\"640\" h=\"284\" data-weibo=\"1\" data-vmark=\"d996\" class=\"no-alt-img\"></p><p data-vmark=\"b01e\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"7812\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/936.htm\">96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/982.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/982.htm"
+    },
+    {
+      "id": 9275,
+      "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+      "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下，他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统。 从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。 据IT之家了解，华为 Mate 40 Pro 手机于 2020 年 10 月 ",
+      "content": "<p data-vmark=\"2e79\">IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下，<strong>他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统</strong>。</p><p style=\"text-align: center;\" data-vmark=\"5cfe\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/59d86cf4-9f6b-4ea7-8934-48d7aeb28e33.png\" w=\"958\" h=\"1396\" data-weibo=\"0\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F2022252207%2FRym2u6a3W%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1c267c86119c185ce826c094538bb2fee22e0ad82798e2bfdae5fc028e37f4865e6d5b208f138b1e6\" data-vmark=\"55e5\"></p><p style=\"text-align: center;\" data-vmark=\"9356\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c7d8106f-2a22-430f-a6ef-58cee2f1fe0b.png\" w=\"958\" h=\"1396\" data-weibo=\"1\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F2022252207%2FRym2u6a3W%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d1497f57ec704f12ca7d7c1adaaefc9b09bcf5e3c00678bee8262a593f11f48c6d12330e8164584f18\" data-vmark=\"9b91\"></p><p style=\"text-align: center;\" data-vmark=\"229f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/90921cd1-e8f0-46d5-bdc0-9329fed126ba.png\" w=\"958\" h=\"1390\" data-weibo=\"2\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F2022252207%2FRym2u6a3W%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d13d63027efdaf1d9b5bfc49af4e1ad1431207f460caea45b2c421a3b4ed3f558c48cea515662e0f30\" data-vmark=\"3e3c\"></p><p data-vmark=\"ccc0\">从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。</p><p data-vmark=\"7f91\">据IT之家了解，华为 Mate 40 Pro 手机于 2020 年 10 月 22 日在海外发布，出厂预置 EMUI 11 操作系统，搭载 5 纳米 5G SoC 麒麟 9000 旗舰芯片（也提供 4G 版），搭载 6.76 英寸曲面屏，2772*1344 分辨率，90Hz 刷新率，触控采样率 240Hz，P3 色域，支持 3D 人脸识别和屏下指纹解锁。</p><p style=\"text-align: center;\" data-vmark=\"10a1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51a91eba-0947-4b74-bf75-1bb278513352.jpg\" w=\"1440\" h=\"960\" data-vmark=\"2b04\" data-weibo=\"3\" class=\"nowebp no-alt-img\" ></p><figcaption>▲ IT之家图赏：华为 Mate 40 Pro 秋日胡杨</figcaption><p data-vmark=\"f07b\">今年以来，已有多台非华为设备成功刷入了鸿蒙 HarmonyOS 系统，例如一加 Ace 5、MacBook Pro 等。同时，近日还诞生了 Droidmony 等开源项目，让华为鸿蒙 HarmonyOS 等系统成功跑在了不同品牌设备上。随着开发者和玩家们的不断探索，或许在未来的某一天，更多老机型能通过刷机再次焕发新生。</p>",
+      "link": "https://www.ithome.com/1/049/979.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/979.htm"
+    },
+    {
+      "id": 9276,
+      "title": "英特尔 Nova Lake 顶级旗舰 CPU 酷睿 Ultra 9 4990X BFC 跑分曝光：52 核 52 线程，CPU-Z 单核破千",
+      "summary": "IT之家 12 月 30 日消息，英特尔新一代 Nova Lake-S 桌面处理器的旗舰型号 —— 酷睿 Ultra 9 4990X BFC 的最新跑分数据曝光。 该处理器在 CPU-Z 测试中单核得分达到 1032 分，多核得分达到 44908 分，单核成绩突破 1000 分。 这款处理器在 CPU-Z 2017.1 测试中启用了全部 52 个核心，多线程倍率达 43.49。 作为对比，英特尔现款 Ultra 9 285K 单核得分为 890 分、多核得分为 18375 分",
+      "content": "<p data-vmark=\"2363\">IT之家 12 月 30 日消息，英特尔新一代 Nova Lake-S 桌面处理器的旗舰型号 —— 酷睿 Ultra 9 4990X BFC 的最新跑分数据曝光。</p><p data-vmark=\"50cb\">该处理器在 CPU-Z 测试中单核得分达到 1032 分，多核得分达到 44908 分，单核成绩突破 1000 分。</p><p data-vmark=\"bbd0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/44b01222-51c3-4923-ac3c-db62cc5c9e48.png\" w=\"898\" h=\"939\" data-mpos=\"2,2\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2Fwxnod%2Fstatus%2F2138183184244461929%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"082e\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"2053\">这款处理器在 CPU-Z 2017.1 测试中启用了全部 52 个核心，多线程倍率达 43.49。</p><p data-vmark=\"9eb9\">作为对比，英特尔现款 Ultra 9 285K 单核得分为 890 分、多核得分为 18375 分，4990X BFC 分别高出约 16% 和 144%。</p><p data-vmark=\"fbe7\">VideoCardz 指出，4990X BFC 的单核成绩比 CPU-Z 数据库中 i9-14900KS 的 949 分高出约 9%。</p><p data-vmark=\"650d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e371d615-5220-4083-9d15-0c2ac7d63c1b.jpg\" w=\"617\" h=\"618\" data-weibo=\"1\" data-vmark=\"3723\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"b816\">AMD 方面，锐龙 9 9950X3D2 的 CPU-Z 单核得分为 853 分、多核得分为 17182 分。4990X BFC 的单核成绩高出约 21%，多核成绩则达到 9950X3D2 的 2.6 倍。此外，32 核的锐龙线程撕裂者 9970X 的多核得分为 32662 分，同样低于这款英特尔旗舰处理器。</p><p style=\"text-align: center;\" data-vmark=\"eceb\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/60707b21-855a-4c58-9f78-4a0c1c61850c.jpg\" w=\"1136\" h=\"666\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"6c5e\"></p><p data-vmark=\"d475\">根据此前的爆料，酷睿 Ultra 9 4990X BFC 采用英特尔 Nova Lake-S 架构，采用双芯粒设计，预计配备 16 个性能核、32 个能效核和 4 个低功耗能效核，共计 52 核心 52 线程，并拥有 288MB 大缓存；其基础功耗据称为 175W。</p><p data-vmark=\"077f\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"3455\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/043/086.htm\">英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%</a>》</p></li><li><p data-vmark=\"2a5a\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/040/800.htm\">英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%</a>》</p></li><li><p data-vmark=\"1590\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/039/166.htm\">英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K</a>》</p></li><li><p data-vmark=\"9fdf\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/035/997.htm\">英特尔 Nova Lake-S 核显规模被曝缩水：移动版最高 12 核 Xe3P，桌面仅 2 个 Xe3 核心</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/978.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/978.htm"
+    },
+    {
+      "id": 9277,
+      "title": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片",
+      "summary": "IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27，这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。 外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修长的大尺寸折叠屏。 外屏几乎占据机身背部的整个上半部分，并内嵌两颗主摄像头，外屏可与设备上安装的各类应用配合使用。机身背部下",
+      "content": "<p data-vmark=\"68dc\">IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27，<strong>这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。</strong></p><p style=\"text-align: center;\" data-vmark=\"40b0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/98199276-c10e-482f-8c6d-5ba806d2ba0d.png?x-bce-process=image/format,f_auto\" w=\"660\" h=\"371\" data-weibo=\"0\" data-vmark=\"2914\" class=\"no-alt-img\"></p><p data-vmark=\"1c6f\">外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修长的大尺寸折叠屏。</p><p style=\"text-align: center;\" data-vmark=\"ec10\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0ebaa29f-a5ca-4bd3-a993-8de66e9b86a3.png?x-bce-process=image/format,f_auto\" w=\"800\" h=\"800\" data-weibo=\"1\" data-vmark=\"7e1f\" class=\"no-alt-img\"></p><p data-vmark=\"e118\">外屏几乎占据机身背部的整个上半部分，并内嵌两颗主摄像头，外屏可与设备上安装的各类应用配合使用。机身背部下半部分沿用 RAZR 2026 的塑料加素皮（vegan leather），框架为铝材方案，使用带纹理的塑料材质。IT之家附上相关渲染图如下：</p><p style=\"text-align: center;\" data-vmark=\"9fff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b6d8842f-91a5-41c7-a5ad-620a6ae2b722.png?x-bce-process=image/format,f_auto\" w=\"800\" h=\"800\" data-weibo=\"2\" data-vmark=\"5c14\" class=\"no-alt-img\"></p><p data-vmark=\"15e8\">硬件配置方面，消息称 RAZR 27 搭载高通第五代骁龙 8 芯片。配色方面，该机将提供深绿色、浅棕色和浅蓝绿色 3 种与 Pantone 联合甄选的配色。</p><p style=\"text-align: center;\" data-vmark=\"79e5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f172de3e-5631-43c1-bdcf-ce2ed8f785b1.png?x-bce-process=image/format,f_auto\" w=\"800\" h=\"800\" data-weibo=\"3\" data-vmark=\"5bb6\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/049/977.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/977.htm"
+    },
+    {
+      "id": 9278,
+      "title": "洛斐小顺青春 2 三模矮轴机械键盘国行发售：84 键款 399 元、100 键款 499 元",
+      "summary": "IT之家 12 月 30 日消息，洛斐 (Lofree) 此前发布的小顺青春 2 (Flow Lite 2) 三模矮轴机械键盘已于昨日开启国行渠道销售，84 键（75% 配列）到手价 399 元、100 键（96% 配列）到手价 499 元。 小顺青春 2 拥有流线型 ABS 外壳，厚度 22mm，支持 2° / 8° 两档倾角调节。其右上角集成 mini 状态屏和音量滚轮；内部采用 Gasket 结构，集成 1.2mm 开槽 PCB、夹心棉、底棉，内置 800hr 续航 3",
+      "content": "<p data-vmark=\"033f\">IT之家 12 月 30 日消息，洛斐 (Lofree) 此前发布的小顺青春 2 (Flow Lite 2) 三模矮轴机械键盘已于昨日开启国行渠道销售，84 键（75% 配列）到手价 399 元、100 键（96% 配列）到手价 499 元。</p><p data-vmark=\"f622\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/3c5d36a2-e692-4525-8c46-8960e7fdbc47.png\" w=\"1440\" h=\"661\" data-weibo=\"0\" data-vmark=\"f17e\" class=\"no-alt-img\"></p><p data-vmark=\"5cc6\">小顺青春 2 拥有流线型 ABS 外壳，<strong>厚度 22mm</strong>，支持 2° / &nbsp;8° 两档倾角调节。其<strong>右上角集成 mini 状态屏和音量滚轮</strong>；内部采用 Gasket 结构，集成 1.2mm 开槽 PCB、夹心棉、底棉，内置 800hr 续航 3000mAh 电池。</p><p data-vmark=\"0908\">该系列键盘原装的凯华 Echo 矮轴为线性手感，采用全 POM 材质，拥有透明上盖，触发力度 45±10gf，触发行程 1.2±0.3mm、总行程 2.8±0.25mm，可提供更为清晰的触觉反馈；配套 PBT 键帽。</p><dir><a contenteditable=\"false\" href=\"https://uland.taobao.com/coupon/edetail?traceId=2150465e17986238187515821e0fe7&amp;srItem=1&amp;e=eiyhdMj5t1ylhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLrD8bPCNHqbthnhVVZeseM%2BEDBv8OnFUZv6LHQnVu%2B4hIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjAyPS51dkcczj%2F4sdtHZ%2BsIfaSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjvZdyPvH0jFsIYt%2FUDzGQuqI2UqExBRSrmQebDsS0r%2FMZN%2FPqfiSWXR0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623818@2136718f_1426_1a2c6557444_88e6@01\" target=\"_blank\" data-wapurl=\"https://uland.taobao.com/coupon/edetail?traceId=2150463217986238191995555e11fd&amp;srItem=1&amp;e=mt7aW0s%2FSWelhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLt03G4jjYvhViSMpUU7%2FpFsaOD1KGCY%2Frfxp3YXjsrVVIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjDCxKrLF7ntYWYMn24TtOI0faSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjuUuZsb6u4E1X1ON2ekjrhJJo28uvDek1Xoxa7Z5dBiq5%2Fy2CR2JzCh0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623819@0bf8ee99_1459_1a2c655760a_d061@01\" data-iosurl=\"https://uland.taobao.com/coupon/edetail?traceId=2150465017986238196687605e0eee&amp;srItem=1&amp;e=hK2QmiYIU9alhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjL3Q0WDuOFzu8rtD16LpcmuaRuct6sLE6x%2BKLBK473y%2Fnde%2BqI6C7ZFnnXhaGCidEcpZ%2B2iTekrZ5yBOK%2B8KjzSp4CeVRmHohwfR2dShdZEMu75IN%2F4bg7skl3y7MM6%2BHo%2BMUwzxYlSKFDy9dwU5aH9Q3Db%2BpP4ERf3MhCm1AOVU%2FpmKTs3vf2GkFPreeypDzWflt96l7NnlvUawixfHqKOYSrbf909M7El8SlxnzaPt1EEh%2Ban93WsbcXllSXmHzzqnvkrv%2FI6vglM1ZJHcLCJg%3D%3D&amp;union_lens=lensId:TAPI@1798623819@216606ac_0e72_1a2c65577d2_0e85@01\" data-androidurl=\"https://uland.taobao.com/coupon/edetail?traceId=215045c217986238201385637e0e1a&amp;srItem=1&amp;e=rIaD%2BcXZyISlhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLAxsU2kfE%2FgWQLzzOBWXOYbyNSw4JpVBcrbad2BbM83hIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjPdicDFq3jJPEWFIg7HBuf8faSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjhkQfGDcHP1MFS3WFyrow5onnX34kpA7VeOA7O34FiaLlTk4mTD%2Bx%2FF0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623820@2107155a_1449_1a2c65579b6_240e@01\" data-hosnexturl=\"https://uland.taobao.com/coupon/edetail?traceId=2150459417986238209921703e0e0d&amp;srItem=1&amp;e=zV9OWWWCBAWlhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLgxdIuoWKZRATS9gX8EogsTLLDMoessOmzXUdik6VBXRnj8TiWl7RJXnXhaGCidEcpZ%2B2iTekrZ5yBOK%2B8KjzSkp21NkPFST4MofuYpzO2DW75IN%2F4bg7skl3y7MM6%2BHo%2BMUwzxYlSKFDy9dwU5aH9TAwaXb40BW%2FjF6q6ZbIFO4z2T67d41gv8mAgx3H238ZuX0%2BjnoJekbUawixfHqKOYSrbf909M7El8SlxnzaPt1EEh%2Ban93WsbcXllSXmHzzqnvkrv%2FI6vglM1ZJHcLCJg%3D%3D&amp;union_lens=lensId:TAPI@1798623821@2166e49c_141c_1a2c6557d08_2fc2@01\" data-hosurl=\"https://uland.taobao.com/coupon/edetail?traceId=215042d517986238206461967e0d25&amp;srItem=1&amp;e=0gMsfmJerLClhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLyJ59Axu3Un%2B1yJI4%2FdZn10so4Yyz9bZlooeDKa7bh8VIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjBAiHl2zZ146jbIB8M0hEHcfaSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjoErbrmrhH70Y2fdQqRe3t3q1goa4Ij7HKGTLVJ2cXEnzG0Y1cbGoml0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623820@212cc21e_136a_1a2c6557bac_b1ca@01\" data-uwpurl=\"https://uland.taobao.com/coupon/edetail?traceId=215046df17986238215198570e0f00&amp;srItem=1&amp;e=eGK%2BQc7Z6JylhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLt03G4jjYvhVMwTFdR7Jj7EahtZ7oU7GXitaxhP6OvWNIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjL00I8FEPWyT9AhSi7fLbv4faSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjg7KFj%2BOWJN9i7hV7K%2FX2yx7JDqhDQetg7wk8kAkp%2BpFs56lZBcT2iV0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623821@213dad2d_147d_1a2c6557f0d_9a95@01\" data-wxmpurl=\"https://uland.taobao.com/coupon/edetail?traceId=2150466d17986238219667398e0fee&amp;srItem=1&amp;e=3bPHBkjYtSqlhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLcLrjAQ7w7zX0kazmn1YzG8wYCIeYmCZP9VxZkCryLuBIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjCPewe6wqfZcF2Zxz4M7BJ0faSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjlszB92IZKmtgeGEU8l4hZjfqVXwwmX5oFONgaJzr0ox%2FHrqTX6dfcZ0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623822@21077362_149e_1a2c65580da_bde7@01\" data-itwxurl=\"https://uland.taobao.com/coupon/edetail?traceId=2150463c17986238224732518e0e61&amp;srItem=1&amp;e=qYxrb5cS19WlhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjL82cr4jAF03wPK%2BjFo%2Bk2%2BjVE2VqyhYRLcT0lcxCHKVpIQ4rJ8AcebxkmXp8EKhzw%2FlHwqYudMagk7BbPIUYUjDShw4Os5Km3WYMn24TtOI0faSpA5VHO1SaleuBleej2h1s25f8J3MUSFeXo5GTdjubpDOCYB%2Blu6PDMcAUqFSyfgPdLp7KS7DxHnIhXYbwHzoHSqD7BdUF0lICQcVnSQk7wSV3XDcCh28KbtdGyHAk12hGlWh0E3EM0a0EqYPHBoxsBuf1JtEuie%2FpBy9wBFg%3D%3D&amp;union_lens=lensId:TAPI@1798623822@216606b9_14ef_1a2c65582c8_ddae@01\" data-lpwxurl=\"https://uland.taobao.com/coupon/edetail?traceId=2150461917986238229283001e0d95&amp;srItem=1&amp;e=lRMduGKg5%2FilhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOUV9IBA4kmjLofH%2F1gLA5ABgub5loTEgjHWhT%2B03j4ueAMCYtgM9GDwE5VDj1lGQyXnXhaGCidEcpZ%2B2iTekrZ5yBOK%2B8KjzSj7t3w21GgPISWXIC8vO9yS75IN%2F4bg7skl3y7MM6%2BHo%2BMUwzxYlSKFDy9dwU5aH9WXUkTnq6ygn5apQJ7dxvfGBojGzLzaSlIE8%2BXtJ%2FT8u%2FaUDook%2BfWLUawixfHqKOYSrbf909M7El8SlxnzaPt1EEh%2Ban93WsbcXllSXmHzzqnvkrv%2FI6vglM1ZJHcLCJg%3D%3D&amp;union_lens=lensId:TAPI@1798623822@212c3be0_143f_1a2c6558489_920b@01\"   data-ncid=\"307814\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img.alicdn.com/bao/uploaded/i4/4033772616/O1CN01jhQzdi42RKC2vH2e_!!4611686018427386952-2-item_pic.png\" w=\"1440\" h=\"1440\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">天猫</span><span class=\"card-name\">洛斐 小顺青春 2 矮轴键盘</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">券后 399 元起</span><span class=\"card-btn-deep\">领 100 元券</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/049/952.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/952.htm"
+    },
+    {
+      "id": 9279,
+      "title": "京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口",
+      "summary": "IT之家 12 月 30 日消息，国家发展改革委、财政部昨日发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，明确 2027 年消费品以旧换新将重点支持新能源汽车、家庭安全节能适老化改造、家庭清洁机器人购置等领域，手机、平板等数码产品不再列入全国统一补贴范围。 政策发布后，电商平台陆续调整补贴商品。IT之家注意到，在京东“国家补贴”功能页面，部分地区上线了国补倒计时“这次真没了”；部分地区只能看到大家电和智能家居补贴领取入口，没有看到手机入口；还有部分地",
+      "content": "<p data-vmark=\"9cd2\">IT之家 12 月 30 日消息，国家发展改革委、财政部昨日发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，明确 2027 年消费品以旧换新将重点支持新能源汽车、家庭安全节能适老化改造、家庭清洁机器人购置等领域，<a target=\"_blank\" href=\"https://www.ithome.com/1/049/394.htm\">手机、平板等数码产品不再列入全国统一补贴范围</a>。</p><p data-vmark=\"0627\">政策发布后，电商平台陆续调整补贴商品。IT之家注意到，在京东“国家补贴”功能页面，<strong>部分地区上线了国补倒计时“这次真没了”</strong>；部分地区只能看到大家电和智能家居补贴领取入口，没有看到手机入口；还有部分地区仍有国补手机产品推荐。</p><p style=\"text-align: center;\" data-vmark=\"7cd3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e3daf42f-b039-4190-a710-c1fff43e58dc.jpg?x-bce-process=image/format,f_auto\" w=\"576\" h=\"1130\" data-vmark=\"3de9\" data-mpos=\"1,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1e12fd0986c3e4d832ff6dbf5f5a6bfb79bf5136db1d5cd88304b0d515238ba67e67969909a779d88\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"c2a4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e3b93df-b58c-407f-bfcc-d43621272260.jpg?x-bce-process=image/format,f_auto\" w=\"576\" h=\"1181\" data-vmark=\"0045\" data-mpos=\"1,0\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d13d5c4d4a3360afeee0d1ce8c5408083665d6aabcbe13f218a0b717b499e599b0e1c26c8374a96ef1\" class=\"no-alt-img\"></p><p data-vmark=\"41bd\">另外，小米通讯技术有限公司产品行销总监马志宇也在今天发文表示，<strong>27 年国补尘埃落定，线上渠道到今天已经下线不少，这两天线下国补还有机会</strong>。</p><p style=\"text-align: center;\" data-vmark=\"383e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fe1ec4bc-ce18-4ece-a19d-00fd9ccf2f2f.png?x-bce-process=image/format,f_auto\" w=\"798\" h=\"701\" data-vmark=\"e56a\" data-weibo=\"2\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F1653672333%2FRyiZ3kGqy%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"no-alt-img\"></p><p data-vmark=\"38c1\">2026 年数码家电政府补贴持续进行中，IT 之家为大家汇总国补领券地址，买数码家电之前记得领取。</p><p data-vmark=\"8be9\"><strong>数码补贴：<a href=\"https://u.jd.com/AO9cF1s\" target=\"_blank\" data-wapurl=\"https://u.jd.com/AO9DrqM\" data-iosurl=\"https://u.jd.com/Ag91Sjs\" data-androidurl=\"https://u.jd.com/AG9pxhC\" data-hosnexturl=\"https://u.jd.com/AO9fCAz\" data-hosurl=\"https://u.jd.com/Ar9P2XE\" data-uwpurl=\"https://u.jd.com/Ar9Jnih\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fA19cSnL%26EA_PTAG%3d17078.27.380\" data-ncid=\"122908\">点此领券</a></strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"b962\">手机 / 平板 / 3C 数码支持 8.5 折政府补贴，不超过 6000 元的产品至高立减 500 元。</p></li></ul><p data-vmark=\"c55b\"><strong>家电补贴：<a href=\"https://u.jd.com/A696EUt\" target=\"_blank\" data-wapurl=\"https://u.jd.com/AD9SCkn\" data-iosurl=\"https://u.jd.com/Ag9Wm7I\" data-androidurl=\"https://u.jd.com/A19f6P9\" data-hosnexturl=\"https://u.jd.com/AD9SlUd\" data-hosurl=\"https://u.jd.com/A69gZqX\" data-uwpurl=\"https://u.jd.com/AD91brW\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252fAD9gvRL%26EA_PTAG%3d17078.27.380\" data-ncid=\"122908\">点此领券</a></strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"5ff2\">多类家电支持 8.5 折政府补贴，单品至高补贴 1500 元。</p></li></ul><p><iframe src=\"https://img.ithome.com/videosubs/img_1797663735.html\" width=\"1\" height=\"1\" frameborder=\"0\"></iframe></p>",
+      "link": "https://www.ithome.com/1/049/951.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/951.htm"
+    },
+    {
+      "id": 9280,
+      "title": "玩家切割 XBOX Series S 主板自制掌上主机，原生玩《GTA 6》续航 1 小时",
+      "summary": "IT之家 12 月 30 日消息，据外媒 Game Rant 于美国东部时间 12 月 30 日报道，一位游戏玩家公布了一个极其惊艳的硬件改装作品 —— 他将一台 XBOX Series S 主机成功改造为了掌上游戏机。 与市面上挂着 XBOX 品牌的掌上 PC 不同，这台改装机保留了大量原装 XBOX Series S 硬件并具备相同性能，甚至能原生运行《侠盗猎车手 6》（GTA 6）。 网名为 wewillmakeitnow 的玩家在 Reddit 的 r/Handhel",
+      "content": "<p data-vmark=\"62de\">IT之家 12 月 30 日消息，据外媒 Game Rant 于美国东部时间 12 月 30 日报道，一位游戏玩家公布了一个极其惊艳的硬件改装作品 —— 他将一台 XBOX Series S 主机成功改造为了掌上游戏机。</p><p data-vmark=\"6a7b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/63bc6182-54fe-41d0-8853-8ce06e1f5dea.jpg\" w=\"640\" h=\"1387\" data-weibo=\"0\" data-vmark=\"3882\" class=\"no-alt-img\"></p><p data-vmark=\"bb45\">与市面上挂着 XBOX 品牌的掌上 PC 不同，这台改装机保留了大量原装 XBOX Series S 硬件并具备相同性能，甚至能原生运行《侠盗猎车手 6》（GTA 6）。</p><p data-vmark=\"8fa0\">网名为 wewillmakeitnow 的玩家在 Reddit 的 r/Handhelds 板块分享了这一成品项目，这台小型设备采用了原装 XBOX Series S 主板，经由该玩家切割、移除非必要组件并重新修复而成。</p><p data-vmark=\"2631\">完成主板瘦身后，他将其塞进了一套尺寸小得多的定制掌机外壳中，并加入了多项现代掌机配置，包括一块 7 英寸 1080p AMOLED 显示屏、两块内置 NVMe SSD 固态硬盘、内置电池、外部电源输入接口以及定制散热系统。</p><p data-vmark=\"13c4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5d2343e1-cc32-4311-9995-83a910e8620e.jpg\" w=\"640\" h=\"1387\" data-weibo=\"1\" data-vmark=\"cf95\" class=\"no-alt-img\"></p><p data-vmark=\"776f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/699b194e-0156-47c8-a02c-148e3c77bd91.jpg\" w=\"640\" h=\"1387\" data-weibo=\"2\" data-vmark=\"98b6\" class=\"no-alt-img\"></p><p data-vmark=\"c689\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7e76bee0-f762-41e7-a79a-0160907170b6.jpg\" w=\"640\" h=\"1387\" data-weibo=\"3\" data-vmark=\"730f\" class=\"no-alt-img\"></p><p data-vmark=\"43d1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea3d000f-db1e-4336-ae25-3c242b22c079.jpg\" w=\"640\" h=\"799\" data-weibo=\"4\" data-vmark=\"2a12\" class=\"no-alt-img\"></p><p data-vmark=\"49ee\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f3a945ec-ef2b-4da7-91f5-7831b3cf4c34.jpg\" w=\"640\" h=\"1175\" data-weibo=\"5\" data-vmark=\"6a45\" class=\"no-alt-img\"></p><p data-vmark=\"49d2\">此外，这台掌机还完整保留了原装 XBOX OS，并像原版主机一样支持 Wi-Fi 及无线手柄连接。机身还额外集成了一块副触摸屏，方便用户实时监控电池健康状况、剩余电量、设备温度以及调整显示设置。</p><p data-vmark=\"5f17\">IT之家查阅 Reddit 原帖了解到，这位玩家此前还完成过 PS4 便携主机改装项目，此次打造 XBOX Series S 掌机时对 APU（CPU 与 GPU）进行了降压处理，将整机重量（含电池）控制在 1 公斤以内，其中仅主机本体约重 870 克；副屏基于 ESP32-S3 方案打造，支持低电量安全关机。他在机身内置了电池，并坦言在原生运行《GTA 6》时续航约为 1 小时，但若在背包中搭配充电宝使用，游玩时间可翻倍。目前该机基本完工，仅剩内置手柄按键尚在调试中，暂需配对外部无线手柄游玩。</p>",
+      "link": "https://www.ithome.com/1/049/938.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/938.htm"
+    },
+    {
+      "id": 9281,
+      "title": "机械革命暗示 CES 2027 新品搭载 44 线程 AMD \"Medusa Point\" 处理器",
+      "summary": "IT之家 12 月 30 日消息，机械革命 (Mechrevo) 今日再度发布 CES 2027 展前预告：蛇发女妖手捧 44 个芯片组成的矩阵。 结合芯片制造商的产品规划来看，这里暗示的应该是 22 核心 44 线程的 AMD 旗舰 \"Medusa Point\" 处理器。 该处理器预计被称为 AMD 锐龙 AI 9 590HX，由 4× Zen6 + 4× Zen6c + 2× Zen6 LP 的 N3P 工艺主芯片和外挂的一颗 N2P 工艺 12 核心 Zen 6 CCD",
+      "content": "<p data-vmark=\"95a2\">IT之家 12 月 30 日消息，机械革命 (Mechrevo) 今日再度发布 CES 2027 展前预告：蛇发女妖手捧 44 个芯片组成的矩阵。</p><p data-vmark=\"dfb7\">结合芯片制造商的产品规划来看，<strong>这里暗示的应该是 22 核心 44 线程的 AMD 旗舰 \"Medusa Point\" 处理器</strong>。</p><p data-vmark=\"6bc5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/62a2eb42-a6a1-4a1e-8b31-59d82c34998e.png\" w=\"1254\" h=\"1881\" data-weibo=\"0\" data-vmark=\"0325\" class=\"no-alt-img\"></p><p data-vmark=\"7d6e\">该处理器预计被称为 AMD 锐龙 AI 9 590HX，由 4× Zen6 + 4× Zen6c + 2× Zen6 LP 的 N3P 工艺主芯片和外挂的一颗 N2P 工艺 12 核心 Zen 6 CCD 组成，此外其主芯片集成 8CU 新架构核显。</p><p data-vmark=\"459b\">考虑到其庞大的核心数量，<strong>此处理器不太可能用于一般核显本</strong>。机械革命的 22 核 \"Medusa Point\" 产品大概率属于游戏本范畴。</p>",
+      "link": "https://www.ithome.com/1/049/916.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/916.htm"
+    },
+    {
+      "id": 9282,
+      "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
+      "summary": "IT之家 12 月 30 日消息，彭博社当地时间昨日报道称，意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。 欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元（IT之家注：现汇率约合 711.43 亿元人民币）的补贴。 该补贴计划分为 2 个级别：较低层次的 4 个项目要求最先进 AI 处理器数量最终达到欧盟当前最强 AI 工厂的 3 倍，这四",
+      "content": "<p data-vmark=\"69d8\">IT之家 12 月 30 日消息，彭博社当地时间昨日报道称，<strong>意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划</strong>，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。</p><p data-vmark=\"6c24\">欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元<span class=\"exch-money-value\">（IT之家注：现汇率约合 711.43 亿元人民币）</span>的补贴。</p><p data-vmark=\"1e31\">该补贴计划分为 2 个级别：较低层次的 4 个项目要求最先进 AI 处理器数量最终达到欧盟当前最强 AI 工厂的 3 倍，这四个项目每个可获得 10 亿欧元的支持；另外 3 个旗舰项目补贴翻倍至每个 20 亿欧元，但要求 AI 处理器数量最终达到当前最强设施的 8 倍。</p><p data-vmark=\"7f51\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/58e136ab-65c6-4eea-bdea-3e35edbcd9f8.jpg\" w=\"940\" h=\"627\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-vmark=\"b69f\"></p><figcaption>图源：Pexels</figcaption><p data-vmark=\"2033\">报道指出，意大利曾计划竞争旗舰项目的补贴计划，但这意味着<strong>要至少部署 10 万颗芯片</strong>，需要大量的前期投入。另一方面，该补贴计划进度迟缓，大部分预算尚未得到批准。</p><p data-vmark=\"11fd\">另有消息指出，奥地利也放弃投标欧盟 AI 超级工厂补贴；德国云服务商 IONOS、德国建筑企业 Hochtief、沃达丰组成的竞标联合体也已解体；而德国电信 (Telekom) 正计划与该国巴伐利亚州政府合作寻求组建新的竞标集团。</p><blockquote class=\"ai-point\" data-ai-task=\"8befe605-2d3b-4aa6-90ac-ff44bd3f7272\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZ3d3cuc3BnbG9iYWwuY29tJTJGZW5lcmd5JTJGZW4lMkZuZXdzLXJlc2VhcmNoJTJGbGF0ZXN0LW5ld3MlMkZlbGVjdHJpYy1wb3dlciUyRjExMzAyNi1zbG93LXRpbWUtdG8tcG93ZXItY29zdHMtZXVyb3BlLWJpbGxpb25zLWluLWFpLWRhdGEtY2VudGVyLWludmVzdG1lbnQtZWMlMjIlMkMlMjJodHRwcyUzQSUyRiUyRmVjYXMuY2FzLmNuJTJGeHhrdyUyRmtiY2QlMkYyMDExMTVfMTUwMDA0JTJGbWwlMkZ4eGh6bHl6YyUyRjIwMjYwOSUyRnQyMDI2MDkwOF81MTE5OTM3Lmh0bWwlMjIlMkMlMjJodHRwcyUzQSUyRiUyRmRlYWxyb29tLmNvJTJGbmV3cyUyRjE4Mzc4Ni1kZXV0c2NoZS10ZWxla29tLWJhdmFyaWEtcGxhbi1zb3ZlcmVpZ24tYWktZ2lnYWZhY3RvcnktaW4tc2Nod2VpbmZ1cnQlMkYlMjIlNUQ=\"><h3 data-vmark=\"cf59\">延伸阅读</h3><p data-vmark=\"16e1\"><span data-ref-ids=\"983814\" data-ref-urls=\"0\">欧盟委员会希望这 100 亿欧元公共资金能进一步吸引 200 亿欧元私人投资，并计划到 2030 年承载全球 15% 的 AI 算力容量。</span></p><p data-vmark=\"be22\"><span data-ref-ids=\"983814\" data-ref-urls=\"\">欧洲算力需求承压背后：欧盟排名前五的云服务提供商全部来自美国，本土企业与公共机构持续依赖美国 AI 服务商；欧洲并不生产数据中心所需的大量关键零部件，电力成本可能达到美国和中国的两到三倍。</span></p><p data-vmark=\"4d13\"><span data-ref-ids=\"\" data-ref-urls=\"0\">另有数据显示，德国数据中心从项目获批到首次运营约需 42 个月，美国约 24 个月、阿联酋约 22.5 个月，电力接入被约四分之三的欧洲数据中心运营商视为最大挑战。</span></p><p data-vmark=\"6756\"><span data-ref-ids=\"\" data-ref-urls=\"1\">在潜在需求端，已有 18 个成员国签署联合采购协议，将分阶段采购算力服务；目前欧盟算力主要由遍布芬兰至西班牙的 19 个 AI 数据中心网络提供。</span></p><p data-vmark=\"7d6a\"><span data-ref-ids=\"\" data-ref-urls=\"2\">德国电信与巴伐利亚州政府已于 2026 年 12 月 21 日签署谅解备忘录，计划在施韦因富特建设德国首座主权 AI 超级工厂，园区占地约相当于 17 个足球场，满负荷耗电约 220 兆瓦，首期计划 2027 年投运。</span></p></blockquote>",
+      "link": "https://www.ithome.com/1/049/913.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/913.htm"
+    },
+    {
+      "id": 9283,
+      "title": "上海：到 2030 年智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps",
+      "summary": "IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。 《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定范围内具备自动感知、决策与闭环优化能力），并持续扩大量子城域网覆盖范围。 网络升级方面，《方案》提出做深做广 5G-A 3C",
+      "content": "<p data-vmark=\"0ef1\">IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。</p><p data-vmark=\"7c71\">《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定范围内具备自动感知、决策与闭环优化能力），并持续扩大量子城域网覆盖范围。</p><p data-vmark=\"fc56\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8941f7cc-3f46-4179-be48-0c02913d0a7e.jpg\" w=\"826\" h=\"762\" data-weibo=\"0\" class=\"nowebp no-alt-img\"  data-mpos=\"2,0\" data-vmark=\"0f8a\"></p><p data-vmark=\"df9f\">网络升级方面，《方案》提出做深做广 5G-A 3CC 网络，基站规模突破 3 万个；推进 50G-PON 进园区、进企业、进家庭，同步推进 FTTR 与 Wi-Fi7 协同部署。</p><p data-vmark=\"f918\">同时，上海城域承载网络将深化 IPv6 升级改造，推进行业专网、物联网等场景 IPv6 单栈部署，前瞻布局空芯光纤等新型光纤技术，储备下一代超大容量全光承载能力。</p><p data-vmark=\"fa5d\">6G 方面，《方案》提出推进创新发展部省协同试点，建设国家级 6G 通感算智一体化示范区，开展 6G 规模组网试验，适时启动 6G 商用。</p><p data-vmark=\"5059\">卫星互联网方面，到 2030 年上海企业运营的在轨卫星力争超 3000 颗，星座网络容量 150Tbps 以上；完善手机直连卫星网络服务能力，推进卫星物联网商用试验。</p><p data-vmark=\"d25e\">低空与海域覆盖方面，上海将综合应用 5G-A、专频专网、卫星通信为低空空域飞行航路提供分层网络服务；利用岸线、岛礁、灯塔等资源部署基站，提升近海覆盖。</p><p data-vmark=\"b5df\">算力布局方面，到 2030 年上海智能算力规模力争突破 500EFlops（FP16）；在青浦、松江、金山、临港、嘉定等核心承载区打造十万卡级超大规模智算集群。</p><p data-vmark=\"3eb2\">《方案》还提出在宝山、闵行、崇明等外环区域建设城市级算力集聚区，适配具身智能、低空飞行器、智能网联汽车等推理需求；推动传统数据中心向边缘智算中心转变。</p><p data-vmark=\"2c56\">算网能力方面，上海将加快智算中心间 400G/800G 全光算力网络建设，实现光层互联时延小于 1 毫秒；新建智算中心基准 PUE 低于 1.18，力争 2030 年低于 1.15。</p><p data-vmark=\"a99b\">绿色低碳方面，上海将推广“算力 + 储能”模式，推动“源网荷储”一体化部署，支持企业开展绿电直连、高效储能等算电协同实践。</p><p data-vmark=\"cf2a\">通信枢纽方面，上海到 2030 年互联网国际出口带宽力争突破 15Tbps；强化国际海缆及陆上干线保护，打造“出海一张网”，完善长三角区域互联互通光缆建设。</p><p data-vmark=\"ba20\">应用赋能方面，《方案》提出持续推进“5G+ 工业互联网”融合应用试点城市建设，梯度培育 5G 工厂；推动车联网发展，构建低时延、高可靠车用通信网络。</p><p data-vmark=\"145e\">城市治理方面，上海将支持专频专网、卫星物联网在物联感知场景应用，助力构建数字孪生城市体系，支撑量子城市空间智能建设；依托赛事挖掘高水平应用方案。</p><p data-vmark=\"2c59\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"349f\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/888.htm\">上海：加快推动 L3、L4 级自动驾驶汽车量产应用</a>》</p></li><li><p data-vmark=\"5bfd\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/049/826.htm\">上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗</a>》</p></li><li><p data-vmark=\"72f4\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/880.htm\">上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/849.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/849.htm"
+    },
+    {
+      "id": 9284,
+      "title": "勒索组织 The Gentlemen 宣称窃取台积电、AMD、IBM、日月光、安靠等企业数据",
+      "summary": "IT之家 12 月 30 日消息，网络攻击和数据泄露消息站点 French Breaches 当地时间 28 日报告称，勒索软件组织 The Gentlemen 宣称窃取了诸多重要半导体企业的数据。 图源：Pexels IT之家了解到，涉事企业包括台积电、AMD、IBM、安靠（封测）、日月光 & 矽品（封测）、ams OSRAM（数字光电）、Vishay（被动与分立器件）。如果这一宣称为真，将对全球半导体供应链造成广泛影响。 The Gentlemen 同时还宣称窃取了西班牙",
+      "content": "<p data-vmark=\"287a\">IT之家 12 月 30 日消息，网络攻击和数据泄露消息站点 French Breaches 当地时间 28 日报告称，勒索软件组织 <strong>The Gentlemen 宣称窃取了诸多重要半导体企业的数据</strong>。</p><p data-vmark=\"f9d3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/acff4d02-e8ed-4471-824b-2848e6c9f1f7.jpg\" w=\"940\" h=\"529\" data-weibo=\"0\" data-vmark=\"3885\" class=\"no-alt-img\"></p><figcaption>图源：Pexels</figcaption><p data-vmark=\"8a7b\">IT之家了解到，涉事企业包括台积电、AMD、IBM、安靠（封测）、日月光 &amp; 矽品（封测）、ams OSRAM（数字光电）、Vishay（被动与分立器件）。如果这一宣称为真，<strong>将对全球半导体供应链造成广泛影响</strong>。</p><p data-vmark=\"c958\">The Gentlemen 同时<strong>还宣称窃取了西班牙巴塞罗那著名景点圣家堂的数据</strong>。这座始建于 1882 年的大教堂于今年方才封顶，2025 年接待超 487 万名游客。</p><p data-vmark=\"387c\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"b553\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/026/087.htm\">台积电证实部分员工资料泄露，黑客开价 3 枚比特币兜售</a>》</p></li></ul><blockquote class=\"ai-point\" data-ai-task=\"046fb25a-4f22-496c-b4aa-fdaeead9c14f\" data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZhdHRhY2subWl0cmUub3JnJTJGZ3JvdXBzJTJGRzEwNTglMkYlMjIlMkMlMjJodHRwcyUzQSUyRiUyRmF0dGFjay5taXRyZS5vcmclMkZzb2Z0d2FyZSUyRlM5MDUxJTJGJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnNpbmEuY24lMkZiaWduZXdzJTJGMjAyNi0xMi0wNSUyRmRldGFpbC1pbmthendhdjQ3NzU4NTUuZC5odG1sJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZtLnRoZXBhcGVyLmNuJTJGbmV3c0RldGFpbF9mb3J3YXJkXzM0NDU5NjY5JTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnFxLmNvbSUyRnJhaW4lMkZhJTJGMjAyNjAyMjFBMDZINFowMCUyMiU1RA==\"><h3 data-vmark=\"594b\">延伸阅读</h3><p data-vmark=\"8ec8\"><span data-ref-ids=\"\" data-ref-urls=\"0,1\">公开资料显示，The Gentlemen 是一个勒索软件即服务（RaaS）组织，2025 年中期首次出现，当年 9 月起向附属成员开放该服务。据 MITRE ATT&amp;CK 记录，该组织与 Storm-2697、GOLD SHERWOOD 等威胁组织存在关联，惯用“双重勒索”手法，并维护 TOR 数据泄露站点用于发布受害者数据。</span></p><p data-vmark=\"1529\"><span data-ref-ids=\"\" data-ref-urls=\"2,3\">这并非 The Gentlemen 首次宣称攻击半导体产业链。2026 年 11 月，该组织曾声称入侵英伟达供应商健策精密，窃取约 873GB 机密文件，涉及 AI 芯片平台制造图纸与供应链细节。</span></p><p data-vmark=\"ba0f\"><span data-ref-ids=\"\" data-ref-urls=\"2,3\">两个月前的 2026 年 11 月，台积电亦曾证实部分在职及离职员工资料遭未经授权公开，相关数据与某云服务供应商系统相符，黑客当时开价 3 枚比特币兜售。</span></p><p data-vmark=\"bd7e\"><span data-ref-ids=\"\" data-ref-urls=\"4\">文中提到的圣家堂即圣家族大教堂，是位于西班牙巴塞罗那的罗马天主教大型教堂，由建筑师安东尼奥 · 高迪设计，始建于 1882 年，高迪于 1883 年接手主持工程。该建筑尚未完全竣工便已被联合国教科文组织列入世界遗产。其主塔耶稣基督塔于 2026 年 2 月正式封顶，塔高 172.5 米。</span></p></blockquote>",
+      "link": "https://www.ithome.com/1/049/843.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/843.htm"
+    },
+    {
+      "id": 9285,
+      "title": "上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗",
+      "summary": "IT之家 12 月 30 日消息，上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。 IT之家注意到，《方案》指出推进 6G 发展。推进 6G 创新发展部省协同试点各项任务，建设国家级 6G 通感算智一体化示范区，开展 6G 规模组网试验，适时启动 6G 商用。 《方案》还提到加快卫星互联网组网部署。推动低轨、中轨星座加速部署，探索多轨星座联动和算力星座规划。争取星地互联中心（上海）落地，支持卫星互联网企业与通信运营商共建共享地面段",
+      "content": "<p data-vmark=\"5807\">IT之家 12 月 30 日消息，上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。</p><p data-vmark=\"62c1\">IT之家注意到，《方案》指出推进 6G 发展。推进 6G 创新发展部省协同试点各项任务，建设国家级 6G 通感算智一体化示范区，开展 6G 规模组网试验，<strong>适时启动 6G 商用</strong>。</p><p data-vmark=\"1cf9\">《方案》还提到加快卫星互联网组网部署。推动低轨、中轨星座加速部署，探索多轨星座联动和算力星座规划。争取星地互联中心（上海）落地，支持卫星互联网企业与通信运营商共建共享地面段设施。<strong>完善手机直连卫星（NTN）网络服务能力</strong>，推进卫星物联网商用试验。聚力打造松江、浦东为核心，闵行、青浦、临港等为特色的“2+X”产业集群，构建“卫星、网络、终端、应用”全产业链生态体系。<strong>到 2030 年，本市企业运营在轨卫星力争超 3000 颗，星座网络容量 150Tbps 以上</strong>。</p><p data-vmark=\"2447\">智算方面，《方案》指出构建多层次智算供给体系。优化智算集群梯次布局，<strong>在青浦、松江、金山、临港、嘉定等核心承载区依托现有基础力争打造十万卡级超大规模智算集群</strong>，支撑十万亿参数大模型训练；在宝山、闵行、崇明等外环区域建设城市级算力集聚区，适配具身智能、低空飞行器、智能网联汽车等推理需求。推动传统数据中心、信息通信机房“腾笼换鸟”，向边缘智算中心转变。探索天基算力与地面智算一体化协同，深化“陆数海算天算”融合。提升自主 AI 芯片部署率，推动智算芯片兼容自主训推框架。<strong>到 2030 年，全市智能算力规模力争突破 500 EFlops（FP16）</strong>。</p>",
+      "link": "https://www.ithome.com/1/049/826.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/826.htm"
+    },
+    {
+      "id": 9286,
+      "title": "美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复",
+      "summary": "IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。 数据显示，亚马逊、微软、谷歌、Meta 在美国运营的数据中心中，近四分之三位于水资源高度紧张地区及其周边。而四家公司在美国规划中的站点里，约四分之一处于“极高”水资源压力区域。 随着这些科技巨头不断建设大型数据中心，企业开始通过修复河流、建设湿地、改善供水管网等项目抵消用水量，但相关做法也引发争议。 有研究显示，一座功率为 100MW 的美国大型数据中心每天消耗的水量约",
+      "content": "<p data-vmark=\"7502\">IT之家 12 月 30 日消息，据《金融时报》今日报道，美国 AI 数据中心扩张正在加剧当地水资源竞争。</p><p data-vmark=\"f150\">数据显示，亚马逊、微软、谷歌、Meta 在美国运营的数据中心中，近四分之三位于水资源高度紧张地区及其周边。而四家公司在美国规划中的站点里，约四分之一处于“极高”水资源压力区域。</p><p data-vmark=\"8acb\">随着这些科技巨头不断建设大型数据中心，企业开始通过修复河流、建设湿地、改善供水管网等项目抵消用水量，但相关做法也引发争议。</p><p data-vmark=\"f02a\">有研究显示，一座功率为 100MW 的美国大型数据中心每天消耗的水量约为 200 万升，相当于 6500 户家庭的日用水量。</p><p style=\"text-align: center;\" data-vmark=\"bb67\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1ad68fec-68fc-4f2d-a37b-66ce6ff4e626.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"911\" data-weibo=\"0\" data-vmark=\"fbe3\" class=\"no-alt-img\"></p><p data-vmark=\"5c10\">微软近期参与资助了美国怀俄明州小蛇河（Little Snake River）流域的一项生态修复工程。据介绍，当地数百年来一直受到海狸筑坝活动影响，海狸水坝能够将河水分散至周边洪泛平原，帮助储存水资源。随着海狸数量减少以及近年来干旱加剧，微软开始资助当地建设数十座仿照海狸水坝的小型人工坝。</p><p data-vmark=\"ba84\">这项工程旨在改善当地河流水资源状况，但并不能解决灌溉用地集中种植苜蓿等干草作物、干旱天气以及积雪融水减少等主要水资源压力。微软则可以将项目带来的水资源改善量计入企业水资源补偿账目，以抵消数据中心冷却芯片和服务器所消耗的部分水资源。</p><p data-vmark=\"dd7b\">随着数据中心数量快速增长，亚马逊、Meta、谷歌和微软等企业相继提出实现“水资源正效益”（Water Positive）的目标，即补充的水量超过自身数据中心或整体业务消耗的水量。相关措施包括改进冷却技术、修复水坝和河流生态、建设湿地、改善供水压力，以及维修漏水管道等。</p><p data-vmark=\"38be\">不过，企业如何衡量和宣传这些项目带来的水资源收益，正受到外界质疑。部分专家认为，水资源正效益概念可能掩盖数据中心对当地水系统造成的实际压力。与碳排放类似，企业可以通过其他地区的水资源修复项目抵消自身用水，但不同地区的水资源紧张程度并不相同。</p><p data-vmark=\"83d5\">美国杜兰大学水资源法律与政策研究所所长 Christopher Dalbom 表示，科技巨头对“水资源正效益”的定义具有误导性，因为相关项目并没有创造新的水资源。</p><p data-vmark=\"a7d8\">《金融时报》发现，美国近四分之三的大型科技企业数据中心位于水资源高度紧张地区。在亚马逊、谷歌、Meta 和微软计划建设的美国数据中心中，约四分之一位于水资源极度紧张的地区。</p><p style=\"text-align: center;\" data-vmark=\"1f89\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bc832c07-45f0-490f-8ec0-e2be9ac8fe9f.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"668\" data-weibo=\"1\" data-vmark=\"6141\" class=\"no-alt-img\"></p><figcaption>▲ 美国四大科技巨头旗下数据中心位于水资源紧张地区及其周边的比例</figcaption><p data-vmark=\"e851\">美国大约有 5 万个社区供水系统，其中大多数规模较小，仅服务数千名居民。加州大学河滨分校教授 Shaolei Ren 等学者的研究指出，许多供水系统缺乏满足大型数据中心高峰用水需求的富余能力。此外，数据中心通常在夏季消耗更多水资源，而这一时期居民、农业、制造业和发电行业对水的需求也更加旺盛。</p><p data-vmark=\"3c06\">数据中心的用水不仅来自设施内部，还包括发电环节的间接用水。服务器运行时会产生大量热量，需要持续通过空气或液体接触进行散热。与此同时，煤电、核电以及部分天然气发电设施也需要用水产生蒸汽和冷却设备，AI 芯片制造同样涉及大量水资源消耗。</p><p style=\"text-align: center;\" data-vmark=\"899d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b47caec0-c4f8-4eee-a221-8b781a42b6b2.png?x-bce-process=image/format,f_auto\" w=\"1075\" h=\"562\" data-weibo=\"2\" data-vmark=\"a941\" class=\"no-alt-img\"></p><figcaption>▲ 北美数据中心各月取水量变化</figcaption><p data-vmark=\"093d\">根据 OpenAI 本月公布的数据，用户在 ChatGPT 或 Codex 中发起一次请求，数据中心直接用水约为五分之一茶匙，发电环节产生的间接用水则略高于两茶匙。</p><p data-vmark=\"7ecf\">国际能源署称，一座功率为 100MW 的美国大型数据中心平均每天消耗约 200 万升水，相当于 6500 户家庭的日用水量。其中超过 60% 来自间接用水，包括发电所需的水资源。</p><p data-vmark=\"5b35\">企业水资源补偿项目还涉及统计口径问题。目前，多家科技公司采用世界资源研究所（WRI）制定的自愿性水资源核算标准。去年，Meta、微软、苹果、亚马逊云服务和谷歌等企业参与资助并推动了该标准更新，饮料企业可口可乐、雀巢水业务以及环保组织也参与其中。</p><p data-vmark=\"f972\">根据 WRI 的核算体系，企业可以通过全球不同地区的项目获得以升、加仑或立方米计算的水资源收益。不过，WRI 强调，其方法并非用于评估企业整体水资源影响，也不能直接证明企业已经实现水资源正效益。水资源问题具有明显的地域性，企业应披露各个流域的用水和补水地点、时间及数量。</p><p data-vmark=\"7a5d\">在四家大型云服务企业中，目前只有亚马逊和 Meta 承诺在当地层面平衡取水量与补水量，微软和谷歌的公开承诺则没有明确提出同等程度的本地平衡要求。企业还可以选择不同的补水核算范围，例如是否将作为废水排出的部分水量计入补水总量。</p><p data-vmark=\"1404\">这意味着，即使企业在干旱地区大量取水，也可能通过在全球其他水资源充足地区开展修复项目，实现账面上的水量平衡。加州大学河滨分校教授 Ren 指出，企业可能出现取走高价值水资源，却归还低价值水资源的情况。</p><p data-vmark=\"a453\">《金融时报》分析企业数据发现，自 2021 年以来，微软和 Meta 在全球水资源高度紧张地区的用水量均明显增加。2025 年，微软设施取水量中约有一半来自水资源高度紧张地区，Meta 的这一比例约为四分之一。</p><p data-vmark=\"31f2\">例如，微软近年来一直是爱荷华州西得梅因郊区最大的单一用水用户，占当地总需求约 2%，夏季部分时期这一比例升至 7%。但在包含西得梅因的得梅因地区，微软在 2025 财年取水量超过补水量的两倍。</p><p data-vmark=\"72b2\">对于减少数据中心用水，科技企业还在探索特殊的风冷技术。不过专家指出，空气冷却的效率通常低于液体冷却，为实现相同散热效果可能需要消耗更多电力，进而增加发电厂的用水压力。</p><p data-vmark=\"41f4\">微软数据中心基础设施工程师 Steve Solomon 也表示，并非所有数据中心都适合采用空气冷却。AI 芯片的运行温度明显高于传统云存储等用途的芯片，单纯依靠空气难以满足散热需求。微软目前采用的部分 AI 数据中心冷却系统会在初始阶段注入水，随后通过管道循环冷却液，为芯片散热。</p><p data-vmark=\"5207\">亚马逊则表示，其自有及运营数据中心在 2025 年的用水量有所下降，目前已经完成全球水资源正效益目标的四分之三。该公司计划通过减少用水、尽可能使用再生水，以及根据当地社区和流域需求开展补水项目实现目标。微软和谷歌也表示，其补水项目重点关注自身业务所在的水资源紧张地区。</p><p data-vmark=\"c185\">当地居民对数据中心建设的担忧则仍在持续。在美国爱荷华州克林顿市附近，数据中心开发运营商 QTS 正研究建设大型数据中心项目。当地居民担心项目可能使用地下含水层水资源，影响社区供水质量。QTS 表示，项目设计方案尚未最终确定，并称其自 2019 年以来建设的数据中心采用循环冷却方式，典型建筑每月消耗的当地水量仅相当于四户家庭。</p><p data-vmark=\"f0b6\">与此同时，微软资助的部分水资源修复项目也得到了当地环保组织支持。例如，在得克萨斯州圣安东尼奥附近，微软资助了一项人工湿地工程，帮助改善当地水质。当地爱德华兹含水层联盟执行主任 Annalisa Peace 表示，该组织在接受微软资金前进行了充分调查，并咨询了同行意见。</p><p data-vmark=\"bc5a\">美国亚利桑那州立大学教授、凤凰城市水务部门前负责人 Kathryn Sorensen 则认为，美国各地供水机构普遍需要科技企业资助老旧供水管道改造，减少管网漏水造成的水资源损失。</p><p data-vmark=\"35fd\">不过，企业补水项目通常主要核算数据中心直接用水，而没有完整覆盖发电环节产生的间接用水。根据《金融时报》测算，Meta 电力需求带来的用水量近年来大幅增加，但其水资源补偿仍主要针对设施内部直接用水，这部分仅占其整体水足迹的 3%。</p><p data-vmark=\"965e\">美国环保组织 Texas Living Waters 在今年 5 月向州议员提交的建议中提出，每年消耗超过 500 万加仑水资源的数据中心和工业用水企业，应按年度披露冷却系统、峰值用水量、水源，以及部分与电力供应相关的用水信息。</p><p data-vmark=\"0bae\">目前，美国联邦层面尚无统一的数据中心水资源核算标准。随着 AI 数据中心持续扩张，企业水资源补偿承诺能否真正缓解当地供水压力，以及如何提高用水数据透明度，仍是科技企业与当地社区面临的争议。</p>",
+      "link": "https://www.ithome.com/1/049/816.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/816.htm"
+    },
+    {
+      "id": 9287,
+      "title": "开发者为 ESP32 开发板移植微软 Windows 3.1 系统：能玩《纸牌》游戏，有点小卡",
+      "summary": "IT之家 12 月 30 日消息，Reddit 用户 u/honey_badger_ia 今日发文称，他成功为一块搭载 ESP32 微控制器的开发板移植微软 Windows 3.1 操作系统。 IT之家注意到，这名开发者选用了 LilyGO TTGO VGA32 v1.4 开发板，该产品搭载乐鑫 ESP32-PICO-D4，原生配备 VGA 视频输出、PS/2 键鼠接口，支持 SD 卡存储，并配备外置 PSRAM。 同时，这名开发者选择使用 FabGL2 PCEmulator",
+      "content": "<p data-vmark=\"8f26\">IT之家 12 月 30 日消息，Reddit 用户 u/honey_badger_ia 今日发文称，<strong>他成功为一块搭载 ESP32 微控制器的开发板移植微软 Windows 3.1 操作系统</strong>。</p><p data-vmark=\"7212\">IT之家注意到，这名开发者选用了 LilyGO TTGO VGA32 v1.4 开发板，该产品搭载乐鑫 ESP32-PICO-D4，原生配备 VGA 视频输出、PS/2 键鼠接口，支持 SD 卡存储，并配备外置 PSRAM。</p><p style=\"text-align: center;\" data-vmark=\"fc76\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4bc05b1f-a52d-4e8d-9e1c-436769ed859f.png\" w=\"1080\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"bb0d\"></p><p data-vmark=\"9fd1\">同时，这名开发者选择使用 FabGL2 PCEmulator 模拟器，省去了从零开始编写 x86 模拟器的工作。他利用现成模拟器的 VGA、PS/2 支持，在 ESP-IDF 6.1.1 开发框架下完成硬件适配。</p><p data-vmark=\"5b37\">最终这名开发者成功在开发板上启动了 Windows 3.1，目前系统的运行速度不算快，但已经具备基本可用性。系统自带游戏《纸牌》可以运行，<strong>只不过有点小卡</strong>。</p><p style=\"text-align: center;\" data-vmark=\"5642\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9a9b7302-8227-4504-b684-b1c5efbf936d.png\" w=\"1080\" h=\"1440\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"45a1\"></p>",
+      "link": "https://www.ithome.com/1/049/809.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/809.htm"
+    },
+    {
+      "id": 9288,
+      "title": "消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力",
+      "summary": "IT之家 12 月 30 日消息，据晚点 LatePost 今日消息，字节计划在 2027 年春节前后推出 Seedance 3.0，报道称“其参数规模在视频生成模型中前所未见”，字节还将重点强化该模型的 Agent 功能。 12 月 16 日，字节跳动火山引擎推出 Seedance 2.6 模型。谈及推出 Seedance 2.6 的原因，火山引擎总裁谭待称：“我们在训练过程中发现部分能力可以直接平移过来，也能形成一个不错的版本，因此决定先推出 Seedance 2.6，让",
+      "content": "<p data-vmark=\"4115\">IT之家 12 月 30 日消息，据晚点 LatePost 今日消息，字节计划在 2027 年春节前后推出 Seedance 3.0，报道称“其参数规模在视频生成模型中<strong>前所未见</strong>”，字节还将重点强化该模型的 Agent 功能。</p><p data-vmark=\"a829\">12 月 16 日，<a target=\"_blank\" href=\"https://www.ithome.com/1/042/676.htm\">字节跳动火山引擎推出 Seedance 2.6 模型</a>。谈及推出 Seedance 2.6 的原因，火山引擎总裁谭待称：“我们在训练过程中发现部分能力可以直接平移过来，也能形成一个不错的版本，<strong>因此决定先推出 Seedance 2.6</strong>，让创作者能更早获得前沿模型能力的支持。”</p><p data-vmark=\"0b91\">报道还提到，字节跳动旗下视频生成模型 Seedance 年化经常性收入（ARR）在下半年一度接近 45 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 300.7 亿元人民币）</span>，约为 6 月的两倍多，但目前已回落。</p><p data-vmark=\"283a\">上半年，AI 漫剧制作公司即使签千万元的年度采购合同，也很难拿到折扣。到了八九月，火山销售开始主动谈 Seedance 2.0 的折扣。现在，一些无法用完年框约定额度的客户可以私下转售，自行寻找买家、讨论折扣，火山不提供官方折扣。</p><p data-vmark=\"d5ce\">火山引擎相关负责人则表示，上述 Seedance ARR 数据不实。</p><p data-vmark=\"775d\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"5684\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/042/844.htm\">“模型会有非常大的变化”，字节火山引擎谭待称 Seedance 3.0 预计明年春节前后推出</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/049/808.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/808.htm"
+    },
+    {
+      "id": 9289,
+      "title": "字节跳动 UI-TARS 被曝 CVSS 10.0 满分漏洞，攻击者可远程执行命令",
+      "summary": "IT之家 12 月 30 日消息，据 The Hacker News 昨日报道，字节跳动开源项目 UI-TARS-desktop 存在 CVSS 评分 10.0 的严重安全漏洞，攻击者可在未经身份验证的情况下远程执行系统命令。 目前，该漏洞已被发现遭到野外利用，但 GitHub 源码中的修复尚未同步至 npm 发布版本，相关三个软件包仍存在安全风险。 该漏洞编号为 CVE-2026-81735，由 UI-TARS-desktop 项目中的 MCP（模型上下文协议）服务器引入，",
+      "content": "<p data-vmark=\"5166\">IT之家 12 月 30 日消息，据 The Hacker News 昨日报道，字节跳动开源项目 UI-TARS-desktop 存在 CVSS 评分 10.0 的严重安全漏洞，攻击者可在未经身份验证的情况下远程执行系统命令。</p><p data-vmark=\"3119\">目前，该漏洞已被发现遭到野外利用，但 GitHub 源码中的修复尚未同步至 npm 发布版本，相关三个软件包仍存在安全风险。</p><p style=\"text-align: center;\" data-vmark=\"cd25\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a21dc3af-7f67-49cd-95c9-576b249399f5.png\" w=\"1440\" h=\"891\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"588a\"></p><p data-vmark=\"ea63\">该漏洞编号为 CVE-2026-81735，由 UI-TARS-desktop 项目中的 MCP（模型上下文协议）服务器引入，CVSS 评分达到 10.0，属于严重级别漏洞。</p><p data-vmark=\"6279\">具体而言，当相关 MCP 服务器以 HTTP 模式运行时，由于缺少身份验证机制，服务默认监听所有网络接口，能够访问服务器端口的攻击者无需提供凭据即可调用相关功能。其中，命令服务器提供的 <code>run_command</code> 工具可以执行攻击者提交的系统命令，文件系统服务器则允许攻击者读取和写入文件。</p><p style=\"text-align: center;\" data-vmark=\"fd35\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d160bcc0-5bfd-4e1e-b82f-922549cbc0aa.jpg\" w=\"1173\" h=\"482\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"7565\"></p><p data-vmark=\"2deb\">安全机构 Pluto Security 称，该公司于 2026 年 6 月发现并报告了该漏洞，字节跳动已在 GitHub 上合并了一个针对该问题的补丁，但未同步至 npm 软件包，因此直接从 npm 安装的用户仍可能受到影响。</p><p data-vmark=\"8ad4\">截至 2026 年 12 月底，仍存在漏洞的三个 npm 软件包及其版本分别为：<code>mcp-http-server</code> 1.2.4、<code>@agent-infra/mcp-server-commands</code> 1.2.29 和 <code>@agent-infra/mcp-server-filesystem</code> 1.2.29。</p><p data-vmark=\"cd12\">Pluto Security 于当地时间 12 月 28 日进行测试时发现，通过 npm 安装最新版本仍会获得存在漏洞的代码。</p><p data-vmark=\"2089\">此外，Pluto Security 还发现 UI-TARS-desktop 存在另一个 DNS 重绑定漏洞，编号为 GHSA-h392-jwjc-v348，CVSS 评分为 9.6。该漏洞可能使攻击者通过恶意网页访问仅监听本地回环地址的服务，进一步扩大攻击范围。</p>",
+      "link": "https://www.ithome.com/1/049/807.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/807.htm"
+    },
+    {
+      "id": 9290,
+      "title": "宇树王兴兴新公司“长昇科技”成立，涉生物医学及集成电路业务",
+      "summary": "IT之家 12 月 30 日消息，宇树科技创始人王兴兴的新公司成立，涉生物医学及集成电路业务。 上海长昇科技有限公司于 12 月 29 日成立，法定代表人为闻均飞，经营范围包含：生物医学工程技术服务；细胞技术研发和应用；集成电路设计；集成电路销售；集成电路芯片及产品销售；人工智能基础软件开发等。 股权穿透显示，该公司由芯灵创新（上海）企业管理咨询合伙企业（有限合伙）、芯生创新（上海）企业管理咨询合伙企业（有限合伙）共同持股，二者皆为王兴兴的控股企业。 IT之家注意到，王兴兴今",
+      "content": "<p data-vmark=\"a21e\">IT之家 12 月 30 日消息，宇树科技创始人王兴兴的新公司成立，涉生物医学及集成电路业务。</p><p data-vmark=\"f468\"><strong>上海长昇科技有限公司</strong>于 12 月 29 日成立，法定代表人为闻均飞，经营范围包含：生物医学工程技术服务；细胞技术研发和应用；集成电路设计；集成电路销售；集成电路芯片及产品销售；人工智能基础软件开发等。</p><p data-vmark=\"1b53\">股权穿透显示，该公司由芯灵创新（上海）企业管理咨询合伙企业（有限合伙）、芯生创新（上海）企业管理咨询合伙企业（有限合伙）共同持股，<strong>二者皆为王兴兴的控股企业</strong>。</p><p style=\"text-align: center;\" data-vmark=\"f17c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/f8a29aca-8188-4b99-b4e1-aa80f65efc4a.jpg\" w=\"694\" h=\"436\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"f998\"></p><p data-vmark=\"aff6\">IT之家注意到，<a href=\"https://www.ithome.com/1/034/724.htm\" target=\"_blank\">王兴兴今年 11 月在第九届中国企业论坛上表示</a>，随着 AI 能力不断增强，<strong>未来最重要的是数据和算力</strong>。</p><p data-vmark=\"8c83\">王兴兴认为，未来几十年，算力上下游产业链将成为前景最好的产业，涵盖半导体、算力公司以及机器人终端算力应用等领域。针对行业现状，王兴兴表示，<strong>当前芯片产能远远不够</strong>，未来芯片产能需求将呈现数十倍至数百倍的增长，大规模提升芯片产能是产业发展的迫切需求。</p>",
+      "link": "https://www.ithome.com/1/049/803.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/803.htm"
+    },
+    {
+      "id": 9291,
+      "title": "国产刻蚀再提速：中微公司 Nanova ICP 设备全球出货突破 2000 个反应腔",
+      "summary": "IT之家 12 月 30 日消息，中微公司今日宣布，公司自主研发的 Primo Nanova 12 英寸电感耦合等离子体（ICP）刻蚀设备全球出货突破 2000 个反应腔。 ▲ 图源：中微公司 IT之家了解到，Primo Nanova 是中微公司面向逻辑芯片、DRAM、3D NAND 存储芯片推出的 ICP 低能等离子体刻蚀设备，可最多配置 6 个反应腔及可选集成除胶反应腔，搭载中微公司自主知识产权的低电容耦合 3D 线圈、多区细分动态温控静电吸盘、高致密耐等离子侵蚀腔体涂层",
+      "content": "<p data-vmark=\"a327\">IT之家 12 月 30 日消息，中微公司今日宣布，<strong>公司自主研发的 Primo Nanova 12 英寸电感耦合等离子体（ICP）刻蚀设备全球出货突破 2000 个反应腔</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1c06\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/384d5777-1b44-4697-a2ce-603fe67e2209.png\" w=\"900\" h=\"592\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"ffad\"></p><figcaption>▲ 图源：中微公司</figcaption><p data-vmark=\"0479\">IT之家了解到，Primo Nanova 是中微公司面向逻辑芯片、DRAM、3D NAND 存储芯片推出的 ICP 低能等离子体刻蚀设备，可最多配置 6 个反应腔及可选集成除胶反应腔，搭载中微公司自主知识产权的低电容耦合 3D 线圈、多区细分动态温控静电吸盘、高致密耐等离子侵蚀腔体涂层等技术，能够独立调控离子浓度与离子能量。</p><p data-vmark=\"17f3\">这款国产蚀刻设备最初发布于 2018 年，采用了中微公司的电感耦合等离子体刻蚀技术。<a href=\"https://www.ithome.com/0/557/132.htm\" target=\"_blank\">2021 年达成第 100 台反应腔交付</a>，2024 年达成第 500 台反应腔交付。</p>",
+      "link": "https://www.ithome.com/1/049/802.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/049/802.htm"
+    },
+    {
+      "id": 9292,
+      "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
+      "summary": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome.",
+      "content": "<p>We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node</p>\n<p>The post <a href=\"https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/\">Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+      "link": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
+      "source": "ServeTheHome",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "服务器",
+        "海外"
+      ],
+      "guid": "https://www.servethehome.com/?p=108529"
+    },
+    {
+      "id": 9293,
+      "title": "Intel Core Ultra 9 4990X BFC \"Nova Lake\" CPU-Z Screenshot Reveals Crazy Core and Cache Configurations",
+      "summary": "Some of the first CPU-Z screenshots of the Intel Core Ultra 9 4990X BFC processor are emerging on social media, revealing its over-the-top CPU core configuration. The 4990X BFC is expected to be the halo-segment SKU in Intel's next-generati",
+      "content": "Some of the first CPU-Z screenshots of the Intel Core Ultra 9 4990X BFC processor are emerging on social media, revealing its over-the-top CPU core configuration. The 4990X BFC is expected to be the halo-segment SKU in Intel's next-generation Core Ultra Series 4 &quot;Nova Lake&quot; processor family that comes in the LGA1951 package. The processor features two 8P+16E Compute tiles interfacing an SoC tile that features a common 2-channel DDR5 memory interface and PCIe Gen 5 platform I/O between the two. Each of the two tiles features 8 &quot;Coyote Cove&quot; P-cores, 16 &quot;Arctic Wolf&quot; E-cores spread across four E-core clusters; and a massive 144 MB of shared L3 cache. The total L3 cache of the 4990X BFC hence goes up to 288 MB. <br />\r\n<br />\r\nIntel &quot;Nova Lake-S&quot; introduces low-power island E-cores (LPE-cores) to the socketed desktop platform. These cores are located in the SoC tile. The CPU-Z screenshot hence reveals a core configuration of 16P+32E+4LPE. Each of the 16 P-cores has 48 KB of L1D cache, 64 KB of L1I cache, and 3 MB of dedicated L2 cache. Each of the 32 E-cores and 4 LPE-cores has 32 KB of L1D and 64 KB of L1I. The E-cores are clumped in E-core clusters with 4 cores, each. An E-core cluster shares 4 MB of L2 cache among its E-cores. At the last-level, each compute tile has 144 MB of L3 cache, and so the total L3 cache on the package is 288 MB. The screenshot also reveals what looks like a top P-core frequency of 5.70 GHz.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/UAmylDvg4xWhYc2r.jpg\" target=\"_blank\" data-width=\"994\" data-height=\"992\" ><img src=\"https://tpucdn.com/img/UAmylDvg4xWhYc2r_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/8bBjyg4Isos3TKDA.jpg\" target=\"_blank\" data-width=\"617\" data-height=\"618\" ><img src=\"https://tpucdn.com/img/8bBjyg4Isos3TKDA_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "82ffdd56019eb9bc3948cabbf680ee1f"
+    },
+    {
+      "id": 9294,
+      "title": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level",
+      "summary": "Moore Threads yesterday held a media event to launch its flagship gaming GPU, the MTT S180. Its star attraction is a massive 96 GB video memory that runs at a bandwidth of 920 GB/s, and over 58 TFLOPS in FP32 performance. The company had, a",
+      "content": "Moore Threads yesterday held a media event to launch its flagship gaming GPU, the MTT S180. Its star attraction is a massive 96 GB video memory that runs at a bandwidth of 920 GB/s, and over 58 TFLOPS in FP32 performance. The company had, at the time, not shared any gaming performance benchmarks, leaving us with no clue just how fast the card is. It turns out, that one of the media experience zone machines had 3DMark running.<br />\r\n<br />\r\nThe MTT S180 yielded a 3DMark Speedway (default settings) score of 3461 points, with an average framerate of 34.62 FPS. This puts its performance level in the same test roughly halfway between the GeForce RTX 4060 Ti 8 GB and the current RTX 5060 8 GB. Speedway tests DirectX 12 Ultimate API features such as DXR 1.1 ray tracing, variable rate shading tier-2, mesh shaders, and sampler feedback; and has a default rendering resolution of 1440p.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/hPbG8Rnq5EV5wUt8.jpg\" target=\"_blank\" data-width=\"1920\" data-height=\"1096\" ><img src=\"https://tpucdn.com/img/hPbG8Rnq5EV5wUt8_thm.jpg\" width=\"228\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "4130c91218a54734f70545534c012688"
+    },
+    {
+      "id": 9295,
+      "title": "(PR) Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+      "summary": "Samsung Electronics Co., Ltd. today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES 2027. The lineup includes the 57-inch Odyssey Neo G9",
+      "content": "Samsung Electronics Co., Ltd. today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES 2027.<br />\r\n<br />\r\nThe lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED G9, 32-inch Odyssey OLED G8, and 42-inch Odyssey OLED G7. With a variety of screen sizes, resolutions, and refresh rates, the new Odyssey lineup gives players more choice, whether they are looking for speed in competitive games or a wider view of their favorite game worlds.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/oUoAfHjdzNaCPGRj.jpg\" target=\"_blank\" data-width=\"1495\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/oUoAfHjdzNaCPGRj_thm.jpg\" width=\"202\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/IgOrGwRgZTVzSc7j.jpg\" target=\"_blank\" data-width=\"1553\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/IgOrGwRgZTVzSc7j_thm.jpg\" width=\"210\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/yI8SIyojSkiz5rKh.jpg\" target=\"_blank\" data-width=\"1214\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/yI8SIyojSkiz5rKh_thm.jpg\" width=\"164\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/sCaFKMWxj2AmoIYT.jpg\" target=\"_blank\" data-width=\"975\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/sCaFKMWxj2AmoIYT_thm.jpg\" width=\"132\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/l8PSTsyynaVeRZiN.jpg\" target=\"_blank\" data-width=\"1160\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/l8PSTsyynaVeRZiN_thm.jpg\" width=\"157\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "439d84b29d3255f3c6036d5d82bd7ef0"
+    },
+    {
+      "id": 9296,
+      "title": "(PR) DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
+      "summary": "TrendForce's latest research on the memory industry indicates that server procurement momentum in Asia has weakened significantly. This follows the introduction of restrictions on remote access to computing resources and advanced-node wafer",
+      "content": "TrendForce's latest research on the memory industry indicates that server procurement momentum in Asia has weakened significantly. This follows the introduction of restrictions on remote access to computing resources and advanced-node wafer starts by the U.S. Department of Commerce's Bureau of Industry and Security (BIS). Meanwhile, global demand for consumer electronics remains sluggish. <br />\r\n<br />\r\nDRAM suppliers are expected to expand HBM production to absorb available capacity. However, slowing overall DRAM demand growth and pricing constraints under certain long-term agreements (LTAs) are expected to narrow conventional DRAM contract price increases to 3-8% QoQ in 1Q27. The NAND Flash market, meanwhile, is projected to face oversupply in 2027, with overall contract prices expected to decline by 3-8% QoQ in the first quarter.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Cv7MLLKjrnWnNqFU.jpg\" target=\"_blank\" data-width=\"1080\" data-height=\"560\" ><img src=\"https://tpucdn.com/img/Cv7MLLKjrnWnNqFU_thm.jpg\" width=\"251\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "cdb0bc50d642a7113e19eb99c672efed"
+    },
+    {
+      "id": 9297,
+      "title": "ThinkBook 6-in-1 Leak: Lenovo Will Apparently Show Off Even More Weird Folding Laptops At CES 2027",
+      "summary": "Lenovo has made something of a name for itself with its annual foldable laptop showcase at CES, and 2027 appears to be no different, with a recent leak from Windows Latest suggesting that Lenovo will show off a new ThinkBook laptop that is ",
+      "content": "Lenovo has made something of a name for itself with its <a href=\"https://www.techpowerup.com/303170/lenovo-yoga-book-9i-is-an-incredibly-versatile-dual-screen-convertible-pc-a-walkthrough\" target=\"_blank\">annual foldable laptop showcase at CES</a>, and 2027 appears to be no different, with a recent leak from <a rel=\"nofollow\" href=\"https://www.windowslatest.com/2026/12/29/exclusive-lenovos-thinkbook-6-in-1-concept-turns-a-laptop-into-two-side-by-side-monitors-on-a-kickstand-with-a-detachable-keyboard/\" target=\"_blank\">Windows Latest</a> suggesting that Lenovo will show off a new ThinkBook laptop that is capable of six different form factors. It's being called the Lenovo ThinkBook 6-in-1 in the leak, and it appears to feature two detachable displays that can be joined to each other and to the laptop's keyboard deck in a number of ways. <br />\r\n<br />\r\nAccording to the leak, the Lenovo ThinkBook 6-in-1 will have Intel's Core Ultra 7 Series 3 CPU onboard, so it has potential as a potent creative powerhouse. The outlet lists the available configurations as a traditional laptop with a single display above the keyboard deck and another hiding under the keyboard; a dual-screen laptop with one display flat on the desk and the other in a traditional laptop position; vertically stacked screens utilizing the kickstand to support the displays, with the keyboard deck operating in wireless mode between the user and the display tower; two displays side-by-side in landscape orientation; and tented with the two displays facing outwards in order to share content with a person sitting opposite the user.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/7Z6k781ReLiB0YD2.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/7Z6k781ReLiB0YD2_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/HB0inD6sqwaASXf5.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/HB0inD6sqwaASXf5_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/RNsocgcUBgR8DHKX.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/RNsocgcUBgR8DHKX_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356250/thinkbook-6-in-1-leak-lenovo-will-apparently-show-off-even-more-weird-folding-laptops-at-ces-2027\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356250/thinkbook-6-in-1-leak-lenovo-will-apparently-show-off-even-more-weird-folding-laptops-at-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "2cfa427f1fde0570d3ad086abc8eb588"
+    },
+    {
+      "id": 9298,
+      "title": "Mchose Officially Launches GT75 HE Gaming Keyboard with Full CNC Aluminium Case and 16 kHz Polling",
+      "summary": "Following the launch of the Ace75 HE gaming keyboard, Mchose has officially unveiled the GT75 HE, a new take on the 75% Hall effect gaming keyboard featuring a louder, mecha-inspired chassis design and translucent keycaps. The GT75 will be ",
+      "content": "Following the <a href=\"https://www.techpowerup.com/352843/mchose-launches-ace75-hall-effect-gaming-keyboard-on-kickstarter\" target=\"_blank\">launch of the Ace75 HE gaming keyboard</a>, Mchose has officially unveiled the GT75 HE, a new take on the 75% Hall effect gaming keyboard featuring a louder, mecha-inspired chassis design and translucent keycaps. The GT75 will be available in two colors: Black and Gold and Silver. Both versions come with color-matched keycaps, and the launch price is $199 on the <a rel=\"nofollow\" href=\"https://www.mchose.store/products/mchose-gt75-aluminum-hall-effect-gaming-keyboard?variant=53629930045735\" target=\"_blank\">Mchose store</a>.<br />\r\n<br />\r\nThe keycaps, arguably the most striking feature of the GT75 HE, are translucent, frosted polycarbonate in Cherry profile, and they have white UV printed legends. Mchose says that the GT75 has a 16 kHz polling rate and a 256 kHz PCB scan rate, bringing latency as low as 0.06 ms. The keyboard operates over USB Type-C exclusively, and it includes the typical analogue features, like rapid trigger, SOCD, DKS, ModTap, and of course adjustable actuation, with claimed rapid trigger sensitivity as low as 0.001 mm and an actuation distance range of 0.1-3.4 mm.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/m0aLUUwlL6jqKD9K.jpg\" target=\"_blank\" data-width=\"1000\" data-height=\"750\" ><img src=\"https://tpucdn.com/img/m0aLUUwlL6jqKD9K_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/oNnrpivHnmMuTZeg.jpg\" target=\"_blank\" data-width=\"935\" data-height=\"698\" ><img src=\"https://tpucdn.com/img/oNnrpivHnmMuTZeg_thm.jpg\" width=\"174\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/ebWYRKl3eE2GymPC.jpg\" target=\"_blank\" data-width=\"1713\" data-height=\"785\" ><img src=\"https://tpucdn.com/img/ebWYRKl3eE2GymPC_thm.jpg\" width=\"284\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/iOAA53V0vicak3ar.jpg\" target=\"_blank\" data-width=\"1000\" data-height=\"750\" ><img src=\"https://tpucdn.com/img/iOAA53V0vicak3ar_thm.jpg\" width=\"173\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356237/mchose-officially-launches-gt75-he-gaming-keyboard-with-full-cnc-aluminium-case-and-16-khz-polling\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356237/mchose-officially-launches-gt75-he-gaming-keyboard-with-full-cnc-aluminium-case-and-16-khz-polling",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "1967801263f5b5ac8988dc238c68c54e"
+    },
+    {
+      "id": 9299,
+      "title": "GIGABYTE Reveals Triple-Mode AORUS OLED Monitors Ahead of CES 2027",
+      "summary": "GIGABYTE has just detailed its monitor lineup for CES 2027, as picked up by the Chinese outlet MyDrivers. It has seven models, including five that let you switch between higher resolution and a higher refresh rate. The flagship is the 31.5-",
+      "content": "GIGABYTE has just detailed its monitor lineup for CES 2027, as picked up by the Chinese outlet <a rel=\"nofollow\" href=\"https://news.mydrivers.com/1/1176/1176863.htm\" target=\"_blank\">MyDrivers</a>. It has seven models, including five that let you switch between higher resolution and a higher refresh rate. The flagship is the 31.5-inch AORUS FO32U36MP, which runs at 4K 360 Hz, QHD 520 Hz, or FHD 680 Hz. Those are the same refresh rates as <a href=\"https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027\" target=\"_blank\">Samsung's new triple-mode panel</a>. Its sibling is the FO32U24MP, and that one drops to 4K 240 Hz, QHD 360 Hz, and FHD 480 Hz. Moving down the stack, there's also the 26.5-inch AORUS FO27Q40MP and the more affordable MO27Q40, both going from QHD at 400 Hz up to 750 Hz at 1080p. These four are 5th-gen QD-OLEDs with an RGB stripe layout, which should make text look a bit cleaner. <br />\r\n<br />\r\nThe fifth model is the 27-inch M27U16M, the only IPS model here, and it does 4K at 165 Hz or FHD at 480 Hz. The last two models are RGB Tandem WOLEDs. The MO27Q54GP can do QHD at 540 Hz or 1080p at 720 Hz, while the FHD 540 Hz GO25F54G is GIGABYTE's first 24.5-inch OLED monitor. ASUS ROG has <a href=\"https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027\" target=\"_blank\">also announced</a> OLED monitors with matching modes for CES 2027, and MSI's <a href=\"https://www.techpowerup.com/355933/msi-debuts-worlds-first-triple-mode-rgb-stripe-oled-gaming-monitors-in-27-and-32-inches-alongside-a-49-inch-dual-mode-ultrawide\" target=\"_blank\">triple-mode QD-OLEDs</a> hit the same numbers too. Therefore, it looks like pricing will be the key differentiator this year. These monitors from GIGABYTE could arrive as early as Q1 2027, but we don't know for sure yet. GIGABYTE's CES event on January 5 might clear that up, and the TechPowerUp team will also be on the ground in Las Vegas.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/0uBfv8MDPYdHlfon.jpg\" target=\"_blank\" data-width=\"1492\" data-height=\"661\" ><img src=\"https://tpucdn.com/img/0uBfv8MDPYdHlfon_thm.jpg\" width=\"293\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/Acg0p5EWqiyTcuom.jpg\" target=\"_blank\" data-width=\"1903\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Acg0p5EWqiyTcuom_thm.jpg\" width=\"258\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356247/gigabyte-reveals-triple-mode-aorus-oled-monitors-ahead-of-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "40cce97b4b9ead18e4f6f80e62395df8"
+    },
+    {
+      "id": 9304,
+      "title": "Nova Lake leak: Intel Core Ultra 9 4990X BFC 259% faster vs AMD Ryzen 9 9950X3D2 in multi-core benchmark",
+      "summary": "The Intel Core Ultra 9 4990X Nova Lake desktop CPU allegedly boasts an eye-watering 52 cores. Combined with a ton of L3 \"BFC\" cache, the Core Ultra 9 4990X has the potential to be the CPU to beat in 2027. A leaked CPU-Z benchmark has now pu",
+      "content": "The Intel Core Ultra 9 4990X Nova Lake desktop CPU allegedly boasts an eye-watering 52 cores. Combined with a ton of L3 \"BFC\" cache, the Core Ultra 9 4990X has the potential to be the CPU to beat in 2027. A leaked CPU-Z benchmark has now put the Core Ultra 9 4990X miles ahead of current-gen AMD and Intel CPUs.",
+      "link": "https://www.notebookcheck.net/Nova-Lake-leak-Intel-Core-Ultra-9-4990X-BFC-259-faster-vs-AMD-Ryzen-9-9950X3D2-in-multi-core-benchmark.1491889.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Nova-Lake-leak-Intel-Core-Ultra-9-4990X-BFC-259-faster-vs-AMD-Ryzen-9-9950X3D2-in-multi-core-benchmark.1491889.0.html"
+    },
+    {
+      "id": 9305,
+      "title": "China unveils gaming GPU with 96 GB of VRAM – impressive, but there's a catch",
+      "summary": "Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a gaming graphics card with a staggering 96 GB of VRAM – three times as much as Nvidia's GeForce RTX 5090. However, whether the GPU can actually compete with Nvidia remains q",
+      "content": "Chinese GPU manufacturer Moore Threads has unveiled the MTT S180, a gaming graphics card with a staggering 96 GB of VRAM – three times as much as Nvidia's GeForce RTX 5090. However, whether the GPU can actually compete with Nvidia remains questionable.",
+      "link": "https://www.notebookcheck.net/China-unveils-gaming-GPU-with-96-GB-of-VRAM-impressive-but-there-s-a-catch.1491903.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/China-unveils-gaming-GPU-with-96-GB-of-VRAM-impressive-but-there-s-a-catch.1491903.0.html"
+    },
+    {
+      "id": 9306,
+      "title": "New mini PC goes on sale with 16-core Intel CPU, 32 GB RAM, and three SSD slots",
+      "summary": "The Chuwi UniBox Pro 358H uses the Intel Core Ultra X7 358H with Arc B390 graphics and costs $1,429 in the US. With the same processor, memory, and storage capacity, the Acemagic F2A costs $1,069 and the Minisforum M2 Pro $1,439.",
+      "content": "The Chuwi UniBox Pro 358H uses the Intel Core Ultra X7 358H with Arc B390 graphics and costs $1,429 in the US. With the same processor, memory, and storage capacity, the Acemagic F2A costs $1,069 and the Minisforum M2 Pro $1,439.",
+      "link": "https://www.notebookcheck.net/New-mini-PC-goes-on-sale-with-16-core-Intel-CPU-32-GB-RAM-and-three-SSD-slots.1491876.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-mini-PC-goes-on-sale-with-16-core-Intel-CPU-32-GB-RAM-and-three-SSD-slots.1491876.0.html"
+    },
+    {
+      "id": 9307,
+      "title": "Samsung announces two 45-inch OLED gaming monitors with Razer and a new 57-inch Odyssey",
+      "summary": "The two curved 45-inch models belong to the 2027 Samsung Odyssey lineup and offer up to 5,120 x 2,160 pixels. The new 57-inch Odyssey Neo G9 can switch from 240 Hz to 360 Hz at a lower resolution. Samsung will show all of them at CES 2027.",
+      "content": "The two curved 45-inch models belong to the 2027 Samsung Odyssey lineup and offer up to 5,120 x 2,160 pixels. The new 57-inch Odyssey Neo G9 can switch from 240 Hz to 360 Hz at a lower resolution. Samsung will show all of them at CES 2027.",
+      "link": "https://www.notebookcheck.net/Samsung-announces-two-45-inch-OLED-gaming-monitors-with-Razer-and-a-new-57-inch-Odyssey.1491877.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Samsung-announces-two-45-inch-OLED-gaming-monitors-with-Razer-and-a-new-57-inch-Odyssey.1491877.0.html"
+    },
+    {
+      "id": 9308,
+      "title": "Huawei's next camera flagships could switch to a wide-screen design",
+      "summary": "A new leak says Huawei is testing two wide phones with 6.39-inch LTPO OLED screens for the Pura 100 series. The Pro Max may get a dual-layer panel, a design that can raise brightness and lower power use.",
+      "content": "A new leak says Huawei is testing two wide phones with 6.39-inch LTPO OLED screens for the Pura 100 series. The Pro Max may get a dual-layer panel, a design that can raise brightness and lower power use.",
+      "link": "https://www.notebookcheck.net/Huawei-s-next-camera-flagships-could-switch-to-a-wide-screen-design.1491866.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Huawei-s-next-camera-flagships-could-switch-to-a-wide-screen-design.1491866.0.html"
+    },
+    {
+      "id": 9309,
+      "title": "GameSir launches TKL gaming keyboard in partnership with Dungeon & Fighter",
+      "summary": "After years-long hiatus, GameSir has released a new keyboard. The wired gaming keyboard is a special edition based on a RPG game with themed keycaps, a red aluminum frame, custom-made Kailh magnetic switches, and an 8 kHz polling rate.",
+      "content": "After years-long hiatus, GameSir has released a new keyboard. The wired gaming keyboard is a special edition based on a RPG game with themed keycaps, a red aluminum frame, custom-made Kailh magnetic switches, and an 8 kHz polling rate.",
+      "link": "https://www.notebookcheck.net/GameSir-launches-TKL-gaming-keyboard-in-partnership-with-Dungeon-Fighter.1491077.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/GameSir-launches-TKL-gaming-keyboard-in-partnership-with-Dungeon-Fighter.1491077.0.html"
+    },
+    {
+      "id": 9310,
+      "title": "Geekom previews laptop with upgradeable 64 GB 9600 MT/s RAM",
+      "summary": "Ahead of CES 2027, Geekom has revealed the GeekBook P14 Ultra, a new laptop powered by Intel’s Core Ultra X7 358H processor and Arc B390 integrated graphics. One of its more notable features is support for up to 64 GB of replaceable LPCAMM2",
+      "content": "Ahead of CES 2027, Geekom has revealed the GeekBook P14 Ultra, a new laptop powered by Intel’s Core Ultra X7 358H processor and Arc B390 integrated graphics. One of its more notable features is support for up to 64 GB of replaceable LPCAMM2 memory running at 9,600 MT/s.",
+      "link": "https://www.notebookcheck.net/Geekom-previews-laptop-with-upgradeable-64-GB-9600-MT-s-RAM.1491233.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Geekom-previews-laptop-with-upgradeable-64-GB-9600-MT-s-RAM.1491233.0.html"
+    },
+    {
+      "id": 9311,
+      "title": "Gigabyte unveils seven new gaming monitors with refresh rates of up to 750Hz",
+      "summary": "Gigabyte has announced seven gaming monitors for CES 2027, led by a 31.5-inch QD-OLED model that runs at 360Hz in 4K or 680Hz in FHD. Four of them could go on sale in the first quarter of 2027.",
+      "content": "Gigabyte has announced seven gaming monitors for CES 2027, led by a 31.5-inch QD-OLED model that runs at 360Hz in 4K or 680Hz in FHD. Four of them could go on sale in the first quarter of 2027.",
+      "link": "https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html"
+    },
+    {
+      "id": 9312,
+      "title": "Intel-powered Evangelion gaming handheld with 144 Hz OLED and 85 Wh battery launched",
+      "summary": "The Evangelion edition of the OneXPlayer 3 is now available for presale in China. The purple gaming handheld pairs Intel's Arc G3 Extreme with 32 GB of RAM and a 2 TB SSD, and joins the larger, red OneXPlayer X2 Eva.",
+      "content": "The Evangelion edition of the OneXPlayer 3 is now available for presale in China. The purple gaming handheld pairs Intel's Arc G3 Extreme with 32 GB of RAM and a 2 TB SSD, and joins the larger, red OneXPlayer X2 Eva.",
+      "link": "https://www.notebookcheck.net/Intel-powered-Evangelion-gaming-handheld-with-144-Hz-OLED-and-85-Wh-battery-launched.1491717.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Intel-powered-Evangelion-gaming-handheld-with-144-Hz-OLED-and-85-Wh-battery-launched.1491717.0.html"
+    },
+    {
+      "id": 9313,
+      "title": "Lightweight laptop with Lunar Lake CPU and 2.8K, 120 Hz display is now available",
+      "summary": "The Colorful Yuan Air 14 Pro 2026 is now available in China, two weeks after preorders opened. The 14-inch laptop weighs about 1 kg and comes with an efficient Lunar Lake chipset.",
+      "content": "The Colorful Yuan Air 14 Pro 2026 is now available in China, two weeks after preorders opened. The 14-inch laptop weighs about 1 kg and comes with an efficient Lunar Lake chipset.",
+      "link": "https://www.notebookcheck.net/Lightweight-laptop-with-Lunar-Lake-CPU-and-2-8K-120-Hz-display-is-now-available.1491636.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lightweight-laptop-with-Lunar-Lake-CPU-and-2-8K-120-Hz-display-is-now-available.1491636.0.html"
+    },
+    {
+      "id": 9314,
+      "title": "Powerful AMD mini PCs go on sale from about $2,092 with up to 128 GB RAM and 2 TB SSD",
+      "summary": "The Galax XTR Station 395 costs about $2,092 in China with 64 GB of RAM, while the Plus model with 128 GB costs about $3,885. Rival GMKtec also charges far more for 128 GB than for 64 GB in its US store, but the price gap is smaller there.",
+      "content": "The Galax XTR Station 395 costs about $2,092 in China with 64 GB of RAM, while the Plus model with 128 GB costs about $3,885. Rival GMKtec also charges far more for 128 GB than for 64 GB in its US store, but the price gap is smaller there.",
+      "link": "https://www.notebookcheck.net/Powerful-AMD-mini-PCs-go-on-sale-from-about-2-092-with-up-to-128-GB-RAM-and-2-TB-SSD.1491183.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Powerful-AMD-mini-PCs-go-on-sale-from-about-2-092-with-up-to-128-GB-RAM-and-2-TB-SSD.1491183.0.html"
+    },
     {
       "id": 9078,
       "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
@@ -1733,6 +2601,81 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Free-app-runs-Huawei-s-HarmonyOS-7-on-Android-phones-without-root-access-or-a-virtual-machine.1490935.0.html"
+    },
+    {
+      "id": 9300,
+      "title": "Moore Threads Shows Off Its Own DLSS Rival Called MTAGR",
+      "summary": "Moore Threads just had its developer conference in Beijing on December 29, and alongside the new MTT S180 gaming card, the company also showed off MTAGR, its answer to NVIDIA's DLSS. It combines AI upscaling with frame generation and works ",
+      "content": "Moore Threads just had its developer conference in Beijing on December 29, and alongside the <a href=\"https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory\" target=\"_blank\">new MTT S180</a> gaming card, the company also showed off MTAGR, its answer to NVIDIA's DLSS. It combines AI upscaling with frame generation and works on both Windows and Linux. MTAGR 1.0 actually dates back to last December, when it was announced with the Huagang architecture, but Moore Threads has just shown it off now. Slides <a rel=\"nofollow\" href=\"https://www.ithome.com/1/048/936.htm\" target=\"_blank\">captured by IT Home</a> list one SDK covering the company's own MUSA platform, Direct3D 12, and Vulkan. There are also plugins for major 3D engines that are supposed to work right out of the box. Moore Threads also mentions open-source collaboration with game developers, though it's not clear which parts will actually be open.<br />\r\n<br />\r\nTo show the tech off, Moore Threads took an abandoned hallway scene, zoomed in 3x, and scored the result on PSNR, which measures how close an image is to a reference. MTAGR got 38.33, while DLSS 4.5 Preset K got 35.89. That data, however, comes from the company's own lab, and Preset K is the older DLSS 4 model. NVIDIA has since moved on to Presets M and L, though it <a href=\"https://www.techpowerup.com/345191/nvidia-dlss-4-5-comes-to-all-geforce-rtx-gpus-today\" target=\"_blank\">kept K for the remaining modes</a> at launch. We also couldn't find any frame rate or latency numbers, or a list of supported games, which is important for an upscaling tech meant to go up against DLSS. It's also unclear whether older cards like the MTT S80 will get it. That card <a href=\"https://www.techpowerup.com/320204/moore-threads-mtt-s80-dgpu-struggles-to-keep-up-with-modern-radeon-igpus\" target=\"_blank\">struggled against Radeon Integrated Graphics</a>, so it's probably in dire need of some MTAGR action.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/dt6wkWYpiZVuBQOr.jpg\" target=\"_blank\" data-width=\"1508\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/dt6wkWYpiZVuBQOr_thm.jpg\" width=\"204\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/UeBr6BFmNQY0YxGH.jpg\" target=\"_blank\" data-width=\"1565\" data-height=\"483\" ><img src=\"https://tpucdn.com/img/UeBr6BFmNQY0YxGH_thm.jpg\" width=\"421\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/U6Sxxxe4tJfNe8CY.jpg\" target=\"_blank\" data-width=\"1565\" data-height=\"419\" ><img src=\"https://tpucdn.com/img/U6Sxxxe4tJfNe8CY_thm.jpg\" width=\"486\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356246/moore-threads-shows-off-its-own-dlss-rival-called-mtagr",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "cec6a6d10852233bf0383a6f3941f3e9"
+    },
+    {
+      "id": 9301,
+      "title": "ASUS, Acer, and MSI Inventories Jump Nearly 140% as Brands Stockpile Components",
+      "summary": "ASUS, Acer, and MSI reportedly have $19.5 billion worth of inventory, and while that might sound like they are sitting on a pile of unsold laptops and PCs, most of it is actually parts. Going by their Q3 2026 financials, compiled by TechNew",
+      "content": "ASUS, Acer, and MSI reportedly have $19.5 billion worth of inventory, and while that might sound like they are sitting on a pile of unsold laptops and PCs, most of it is actually parts. Going by their Q3 2026 financials, compiled by <a rel=\"nofollow\" href=\"https://finance.technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level\" target=\"_blank\">TechNews</a>, the three brands were holding NT$645.4 billion in stock at the end of September. That's nearly 140% more than a year ago at the same time. ASUS makes up $14.6 billion of that, and its pile has almost tripled in size over the past year. Roughly 60% of it is raw materials, since the company has apparently been buying components early to get ahead of shortages and price hikes. That was probably a smart move given the current market conditions. Some of its finished stock is servers, as a few data center customers reportedly fell behind schedule and slipped from Q3 to Q4.<br />\r\n<br />\r\nAs for MSI, its outlook is similar. Its raw materials are up over 150% while finished goods actually dropped by about 4%. Acer is a bit different, since its stockpile is mostly full of finished products, at about half of its $2.9 billion. A big part of the problem is weak consumer demand, as we have <a href=\"https://www.techpowerup.com/353538/pc-shipments-drop-20-1-in-q3-2026-hp-and-dell-hit-hardest?cp=2\" target=\"_blank\">covered before</a>. Acer Chairman Jason Chen said this month that PC demand fell by double digits in 2026 because memory and SSD costs drove up system prices. IDC also expects 2027 PC shipments to be the <a href=\"https://www.techpowerup.com/355499/pc-shipments-to-hit-their-lowest-level-since-2005-in-2027\" target=\"_blank\">lowest since 2005</a>. One would expect such a huge backlog of inventory to lead to lower prices, but it doesn't look like that's coming. Chen says <a href=\"https://www.techpowerup.com/355630/nand-flash-pricing-starts-to-collapse-down-by-up-to-20-for-512-gb-tlc-wafers\" target=\"_blank\">falling NAND spot prices</a> will take time to reach finished systems. He also previously expected <a href=\"https://www.techpowerup.com/352880/acer-expects-pc-prices-to-rise-by-up-to-20-in-q4-peak-around-mid-2027\" target=\"_blank\">PC prices to peak</a> around mid-2027.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/h01YaFKKUyPHv5C9.jpg\" target=\"_blank\" data-width=\"1440\" data-height=\"800\" ><img src=\"https://tpucdn.com/img/h01YaFKKUyPHv5C9_thm.jpg\" width=\"234\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/sm4L2RD8FeQPgOgs.jpg\" target=\"_blank\" data-width=\"1040\" data-height=\"778\" ><img src=\"https://tpucdn.com/img/sm4L2RD8FeQPgOgs_thm.jpg\" width=\"174\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/0VchawoER6kRkNZZ.jpg\" target=\"_blank\" data-width=\"1015\" data-height=\"570\" ><img src=\"https://tpucdn.com/img/0VchawoER6kRkNZZ_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356244/asus-acer-and-msi-inventories-jump-nearly-140-as-brands-stockpile-components",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "4d3552928a6d2282d3acdddc95c1f8b2"
+    },
+    {
+      "id": 9302,
+      "title": "ASUS Wants 239 Older Laptop Models Retired Over Unpatched Security Vulnerability",
+      "summary": "ASUS apparently wants users to ditch 239 of its older laptop models due to an abandoned touchpad driver that has a security vulnerability. The company posted the notice on December 9, and its support page was also updated on December 28 to ",
+      "content": "ASUS apparently wants users to ditch 239 of its older laptop models due to an abandoned touchpad driver that has a security vulnerability. The company posted the notice on December 9, and its <a rel=\"nofollow\" href=\"https://www.asus.com/support/faq/1057861/\" target=\"_blank\">support page</a> was also updated on December 28 to recommend that owners stop using the affected machines altogether. The flaw is tracked as <a rel=\"nofollow\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-137719\" target=\"_blank\">CVE-2026-137719</a> with a severity score of 7.3 (High), and it sits in a component called ASGCoInstaller. The installer apparently pulls files from a folder that even a basic Windows account can write to. Therefore, if there were a rigged library in there, it could end up running with system rights. The attacker would already need access to an account on your laptop. CISA's assessment also found no sign of active exploitation.<br />\r\n<br />\r\nAs for which laptops ASUS wants retired, the list is extensive and covers everything from the <a href=\"https://www.techpowerup.com/204844/asus-reveals-the-zenbook-ux305-broadwell-powered-13-3-inch-laptop\" target=\"_blank\">Zenbook UX305</a> and <a href=\"https://www.techpowerup.com/216761/asus-republic-of-gamers-announces-g752\" target=\"_blank\">ROG G752</a> to the liquid-cooled ROG GX700. Some laptops aren't even that old, which is concerning. The <a rel=\"nofollow\" href=\"https://edgeup.asus.com/2019/studiobook-s-w700-mobile-workstation-ultrabook/\" target=\"_blank\">StudioBook S W700</a> debuted at CES 2019 and has a Core i7-8750H, a perfectly viable CPU for everyday tasks. Some older models also probably had a bit of life left in them. The driver itself has reached end of life, so it looks unlikely that ASUS will patch this issue. The company does offer a small tool that deletes risky files, though that's only a band-aid solution. We also don't know if it affects any touchpad features. To see if your ASUS laptop is on the chopping block, look up the &quot;System Model&quot; in msinfo32 and compare it with the CVE list below.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/HHkk5EBdPIgyHLUM.jpg\" target=\"_blank\" data-width=\"694\" data-height=\"488\" ><img src=\"https://tpucdn.com/img/HHkk5EBdPIgyHLUM_thm.jpg\" width=\"185\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/D6nJl7qVkgfFfeNA.jpg\" target=\"_blank\" data-width=\"694\" data-height=\"462\" ><img src=\"https://tpucdn.com/img/D6nJl7qVkgfFfeNA_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/OjMvrSPTlGniutUG.jpg\" target=\"_blank\" data-width=\"1028\" data-height=\"615\" ><img src=\"https://tpucdn.com/img/OjMvrSPTlGniutUG_thm.jpg\" width=\"217\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356240/asus-wants-239-older-laptop-models-retired-over-unpatched-security-vulnerability\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356240/asus-wants-239-older-laptop-models-retired-over-unpatched-security-vulnerability",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "809505b129f6de0a99196e2d7d8a6a00"
+    },
+    {
+      "id": 9303,
+      "title": "Intel's Optional Telemetry Software Reportedly Writes Up to 11.5 GB to SSDs Per Day",
+      "summary": "According to a Reddit user, Intel's optional telemetry tool called the Computing Improvement Program (CIP) is reportedly writing over a dozen gigabytes of data per day to SSDs, causing additional wear and tear on the already expensive NAND ",
+      "content": "According to a Reddit user, Intel's optional telemetry tool called the Computing Improvement Program (CIP) is reportedly writing over a dozen gigabytes of data per day to SSDs, causing additional wear and tear on the already expensive NAND Flash drives. The user, u/R8Z3RX, noted that about 11.5 GB was written by esrv_svc.exe, the telemetry service, in just 24 hours. This data was written to a 96.9 MB file, meaning it was rewritten over 82 times in a day. Intel's CIP program is an optional tool that users can download to voluntarily provide Intel with data about system performance in applications, which the company uses for future product updates.<br />\r\n<br />\r\nFor example, if a driver is not performing as it should, CIP logs telemetry data and sends it to Intel labs to identify the cause and issue future updates based on the report. This tool can be offered for installation with the Intel Driver &amp; Support Assistant. However, this program shouldn't be writing dozens of gigabytes without specific requirements, yet it is doing so anyway. To check if the installed telemetry is writing more than usual, you can go to Task Manager &gt; Details, right-click a column header, select columns, choose &quot;I/O write bytes,&quot; find the esrv_svc.exe service, and see the counts from when the program started.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/iR8sTWAhCFrt4NNW.jpg\" target=\"_blank\" data-width=\"1285\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/iR8sTWAhCFrt4NNW_thm.jpg\" width=\"174\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356239/intels-optional-telemetry-software-reportedly-writes-up-to-11-5-gb-to-ssds-per-day\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356239/intels-optional-telemetry-software-reportedly-writes-up-to-11-5-gb-to-ssds-per-day",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "eb82add1dde55839d8dc3db743233aba"
+    },
+    {
+      "id": 9315,
+      "title": "Lenovo’s LOQ 17 with the RTX 5070 is still a good gaming laptop in late 2026",
+      "summary": "Lenovo’s LOQ 17 is a 17-inch gaming laptop that pairs a fast Core i7-14700HX with a GeForce RTX 5070 and a matte 165 Hz Full HD IPS display. At around €1,700, it’s still worth considering in late 2026.",
+      "content": "Lenovo’s LOQ 17 is a 17-inch gaming laptop that pairs a fast Core i7-14700HX with a GeForce RTX 5070 and a matte 165 Hz Full HD IPS display. At around €1,700, it’s still worth considering in late 2026.",
+      "link": "https://www.notebookcheck.net/Lenovo-s-LOQ-17-with-the-RTX-5070-is-still-a-good-gaming-laptop-in-late-2026.1490948.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lenovo-s-LOQ-17-with-the-RTX-5070-is-still-a-good-gaming-laptop-in-late-2026.1490948.0.html"
     },
     {
       "id": 8981,
@@ -3498,6 +4441,21 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/New-pocket-sized-5G-AI-device-with-4-inch-display-and-99-g-weight-set-to-launch.1489689.0.html"
+    },
+    {
+      "id": 9316,
+      "title": "Affordable RTX 5070 gaming laptop receives 40% discount at Walmart",
+      "summary": "Deal | Walmart has taken 40% off the 2026 MSI Cyborg 15 Max, which is equipped with a decently powerful Nvidia GeForce RTX 5070. The discounted 15-inch gaming laptop also features a Raptor Lake processor and an easily upgradeable SSD.",
+      "content": "Deal | Walmart has taken 40% off the 2026 MSI Cyborg 15 Max, which is equipped with a decently powerful Nvidia GeForce RTX 5070. The discounted 15-inch gaming laptop also features a Raptor Lake processor and an easily upgradeable SSD.",
+      "link": "https://www.notebookcheck.net/Affordable-RTX-5070-gaming-laptop-receives-40-discount-at-Walmart.1490372.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-28",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Affordable-RTX-5070-gaming-laptop-receives-40-discount-at-Walmart.1490372.0.html"
     },
     {
       "id": 8942,
