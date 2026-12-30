@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-30",
-  "total": 9316,
+  "total": 9374,
   "list": [
     {
       "id": 9250,
@@ -869,6 +869,843 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Powerful-AMD-mini-PCs-go-on-sale-from-about-2-092-with-up-to-128-GB-RAM-and-2-TB-SSD.1491183.0.html"
+    },
+    {
+      "id": 9317,
+      "title": "英特尔首款Nova Lake-H笔记本处理器现身Geekbench",
+      "summary": "英特尔下一代酷睿Ultra 4000系列（代号Nova Lake）近期几乎每天都有跑分信息流出，但此前出现的大多属于面向LGA 1954平台的桌面版Nova Lake-S，例如酷睿Ultra 7 4850K，以及旗舰型号酷睿Ultra 9 4990X BFC。此次现身Geekbench的酷睿Ultra 9 4950H，被认为是高端Nova Lake移动处理器的首次跑分曝光，也是Nova Lake-H系列首次出现在该平台上。 阅读全文",
+      "content": "<p>英特尔下一代酷睿Ultra 4000系列（代号Nova Lake）近期几乎每天都有跑分信息流出，但此前出现的大多属于面向LGA 1954平台的桌面版Nova Lake-S，例如酷睿Ultra 7 4850K，以及旗舰型号酷睿Ultra 9 4990X BFC。此次现身Geekbench的酷睿Ultra 9 4950H，被认为是高端Nova Lake移动处理器的首次跑分曝光，也是Nova Lake-H系列首次出现在该平台上。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593410.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593410.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593410.htm"
+    },
+    {
+      "id": 9318,
+      "title": "索尼PS6 APU现身AMD新版RDNA 5驱动 硬件测试或已进入实质阶段",
+      "summary": "尽管索尼近期释放出不急于推出PS6的信号，但下一代主机的硬件测试似乎仍在按预期节奏推进。据AnandTech论坛用户发现，AMD最新的驱动版本中出现了多款新APU的相关条目，其中部分被认为与PlayStation 6有关。 阅读全文",
+      "content": "<p>尽管索尼近期释放出不急于推出PS6的信号，但下一代主机的硬件测试似乎仍在按预期节奏推进。据AnandTech论坛用户发现，AMD最新的驱动版本中出现了多款新APU的相关条目，其中部分被认为与PlayStation 6有关。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593408.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1593408.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1593408.htm"
+    },
+    {
+      "id": 9319,
+      "title": "黑客借《超级马力欧兄弟》漏洞在红白机的2KB内存中运行1.7KB神经网络",
+      "summary": "多名黑客近日利用《超级马力欧兄弟》中的一个速通漏洞，把一个神经网络装进任天堂红白机（NES）仅有的2KB内存，并借此运行任意代码，其中包括一个近似《毁灭战士》（Doom）的画面。生成式AI模型和神经网络通常是需要数GB内存的复杂程序，但其基本原理可以在几乎任何规模的硬件上实现，这次实验就是一个例子。 阅读全文",
+      "content": "<p>多名黑客近日利用《超级马力欧兄弟》中的一个速通漏洞，把一个神经网络装进任天堂红白机（NES）仅有的2KB内存，并借此运行任意代码，其中包括一个近似《毁灭战士》（Doom）的画面。生成式AI模型和神经网络通常是需要数GB内存的复杂程序，但其基本原理可以在几乎任何规模的硬件上实现，这次实验就是一个例子。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593398.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1593398.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1593398.htm"
+    },
+    {
+      "id": 9320,
+      "title": "​英特尔或跳过Xe4“Druid”游戏显卡 2028年数据中心GPU直接转向Xe5",
+      "summary": "英特尔据传已取消基于Xe4“Druid”架构的消费级显卡计划。由于英特尔此前并未推出基于Xe3P的Arc显卡，若消息属实，这家公司将连续跳过两代消费级独立显卡。 阅读全文",
+      "content": "<p>英特尔据传已取消基于Xe4“Druid”架构的消费级显卡计划。由于英特尔此前并未推出基于Xe3P的Arc显卡，若消息属实，这家公司将连续跳过两代消费级独立显卡。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593378.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593378.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593378.htm"
+    },
+    {
+      "id": 9321,
+      "title": "双RTX 5090非官方“复活”SLI？玩家改装方案刷新3DMark成绩",
+      "summary": "对于如今的大多数PC DIY玩家来说，通过安装多块显卡几乎成倍提升游戏帧数的时代早已远去。英伟达SLI等技术上一次真正可用，是在配备NVLink桥接接口的RTX 30系列“Ampere”显卡上。2021年初，随着游戏逐渐不再提供多GPU配置文件，英伟达停止了SLI的开发，转而专注于提升单卡性能。 阅读全文",
+      "content": "<p>对于如今的大多数PC DIY玩家来说，通过安装多块显卡几乎成倍提升游戏帧数的时代早已远去。英伟达SLI等技术上一次真正可用，是在配备NVLink桥接接口的RTX 30系列“Ampere”显卡上。2021年初，随着游戏逐渐不再提供多GPU配置文件，英伟达停止了SLI的开发，转而专注于提升单卡性能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593376.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593376.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593376.htm"
+    },
+    {
+      "id": 9322,
+      "title": "玩本地AI大模型要注意SSD寿命 一年可能就完蛋",
+      "summary": "2026年不仅云端大模型能力大提升，可本地部署的AI大模型也一样出彩，27B/35B级别的性能就很强了，但是有个SSD寿命问题要要注意下。本地大模型部署通常需要大容量显存的显卡，但是今年有很多大模型优化之后在16GB及以下的显卡上都能跑，这里面就要涉及到KV Cache缓存了，简单来说就是把显存装不下的数据放到本地硬盘中，当前大部分都是SSD硬盘。 阅读全文",
+      "content": "<p>2026年不仅云端大模型能力大提升，可本地部署的AI大模型也一样出彩，27B/35B级别的性能就很强了，但是有个SSD寿命问题要要注意下。本地大模型部署通常需要大容量显存的显卡，但是今年有很多大模型优化之后在16GB及以下的显卡上都能跑，这里面就要涉及到KV Cache缓存了，简单来说就是把显存装不下的数据放到本地硬盘中，当前大部分都是SSD硬盘。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593368.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593368.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593368.htm"
+    },
+    {
+      "id": 9323,
+      "title": "四季度晶圆代工增量近九成归台积电所有 2026年营收预计达1760亿美元",
+      "summary": "在行业迎来2026年最后一个季度之际，台积电凭借出色的产能保障能力，以及不断推出先进架构和封装技术来满足众多客户的需求，已经确立了主导地位。根据最新预测，2026年第四季度全球晶圆代工市场的营收增量中，近90%将直接来自台积电。也就是说，本季度全球晶圆代工销售额每增加10美元，就有近9美元流入这家台湾芯片制造商的口袋。 阅读全文",
+      "content": "<p>在行业迎来2026年最后一个季度之际，台积电凭借出色的产能保障能力，以及不断推出先进架构和封装技术来满足众多客户的需求，已经确立了主导地位。根据最新预测，2026年第四季度全球晶圆代工市场的营收增量中，近90%将直接来自台积电。也就是说，本季度全球晶圆代工销售额每增加10美元，就有近9美元流入这家台湾芯片制造商的口袋。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593350.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593350.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593350.htm"
+    },
+    {
+      "id": 9324,
+      "title": "英伟达获批新专利 用AI控制摆动喷嘴精准“点射”浸没式液冷难以触及的热点",
+      "summary": "英伟达一项新获授权的专利提出了一种方案：利用人工智能驱动的喷嘴，把冷却液直接推向服务器内长期存在的热点区域。这相当于用AI来驱散AI负载自身产生的热量。 阅读全文",
+      "content": "<p>英伟达一项新获授权的专利提出了一种方案：利用人工智能驱动的喷嘴，把冷却液直接推向服务器内长期存在的热点区域。这相当于用AI来驱散AI负载自身产生的热量。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593348.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593348.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593348.htm"
+    },
+    {
+      "id": 9325,
+      "title": "英特尔酷睿Ultra 9 4990X BFC“Nova Lake”现身：52核、288MB L3 睿频功耗高达474瓦",
+      "summary": "英特尔酷睿Ultra 9 4990X BFC处理器的首批CPU-Z截图近日在社交媒体上流出，其夸张的核心配置引发关注。该处理器预计是英特尔下一代酷睿Ultra 4系列“Nova Lake”家族中的旗舰型号，采用LGA1951封装。它由两个8P+16E计算模块和一个SoC模块组成。 阅读全文",
+      "content": "<p>英特尔酷睿Ultra 9 4990X BFC处理器的首批CPU-Z截图近日在社交媒体上流出，其夸张的核心配置引发关注。该处理器预计是英特尔下一代酷睿Ultra 4系列“Nova Lake”家族中的旗舰型号，采用LGA1951封装。它由两个8P+16E计算模块和一个SoC模块组成。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593344.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593344.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593344.htm"
+    },
+    {
+      "id": 9326,
+      "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+      "summary": "IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。 AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。 驱动中出现的相关条目包括 ATLite1 B0 和 ATLite3。由于 AMD 此前曾使用 Lite 后缀",
+      "content": "<p data-vmark=\"c80e\">IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。</p><p data-vmark=\"b31a\">AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。</p><p data-vmark=\"8508\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/62da5fb7-9f2f-4180-a4fc-d7cf5851d839.jpg\" w=\"1440\" h=\"810\" data-weibo=\"0\" data-vmark=\"f366\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"5b0f\">驱动中出现的相关条目包括 ATLite1 B0 和 ATLite3。由于 AMD 此前曾使用 Lite 后缀命名游戏主机 GPU，例如 PS5 的 GPU 代号为 Navi10Lite，因此他推测这两款芯片将与索尼下一代游戏硬件有关。</p><p data-vmark=\"159d\">其中，两种不同配置可能分别对应传闻中的 PS6 家用主机 Orion，以及 PS6 掌机 Canis。不过，目前索尼和 AMD 均未确认这些代号与 PlayStation 硬件之间存在关联。</p><p data-vmark=\"f568\">另外，ATLite1 已经出现 B0 修订标记。芯片研发通常以 A0 代表首个实体版本，而 B0 则意味着芯片经过初步测试后进行了重要修订，通常涉及问题修复和设计改进。</p><p data-vmark=\"31ae\">索尼目前尚未公布 PS6 的正式发布时间。IT之家此前报道，索尼集团总裁兼 CEO 十时裕树 12 月 17 日在接受瑞穗证券高级分析师 Yasuo Nakane 采访时表示，PS5 目前表现良好，索尼没有必要积极推动新一代主机换代。</p><p data-vmark=\"de6e\">十时裕树透露，PS5 累计销量已经达到 1 亿台，玩家参与度也维持在较高水平。索尼希望在保持现有玩家活跃度的同时，逐步推动硬件销量增长，并在规划未来产品时考虑玩家反馈。</p>",
+      "link": "https://www.ithome.com/1/050/060.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/060.htm"
+    },
+    {
+      "id": 9327,
+      "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+      "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mate XT 非凡大师图赏 IT之家附华为 Mate XT 非凡大师本次更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务 (设置> 桌面",
+      "content": "<p data-vmark=\"c654\">IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙<strong> HarmonyOS 7.0.0.130 SP6</strong> 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。</p><p style=\"text-align: center;\" data-vmark=\"2bfd\"><img src=\"https://img.ithome.com/newsuploadfiles/2024/9/57e25e38-1605-4e65-8de3-a8e5c17752a4.jpg\" w=\"1440\" h=\"960\" data-weibo=\"0\" data-vmark=\"ae9a\" class=\"no-alt-img\"></p><figcaption>▲ IT之家开箱：华为 Mate XT 非凡大师图赏</figcaption><p data-vmark=\"f8d7\">IT之家附华为 Mate XT 非凡大师本次更新内容如下：</p><blockquote><h2 data-vmark=\"6c11\">亮点功能</h2><h3 data-vmark=\"5dde\">桌面</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"4924\">1. <strong>桌面新增 AI 快捷栏</strong>，按住 AI 圆环可直接说话，点击可探索更多 AI 服务 (设置&gt; 桌面和个性化 &gt; 桌面设置 &gt; AI 快捷栏)</p></li><li><p data-vmark=\"2bdf\">2. <strong>新增待机屏保功能</strong>，可自定义切换数字时钟、萌宠时钟、沉浸卡片、氛围播控；数字时钟支持自定义字体颜色和样式，萌宠时钟支持点击或隔空手势互动；氛围播控支持舞台灯光效果，营造沉浸式光影氛围</p></li><li><p data-vmark=\"78e1\">3. 在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右下方区域下滑进入控制中心 (设置&gt; 桌面和个性化 &gt; 桌面设置 &gt; 桌面下滑 &gt; 小艺搜索、通知中心、控制中心)</p></li></ul><h3 data-vmark=\"f58d\">壁纸</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"bc16\">1. 3D 空间壁纸新增 1 套空间时钟壁纸和多套 3D 影像壁纸</p></li><li><p data-vmark=\"480b\">2. <strong>支持通过部分三方应用将照片生成 3D 模型</strong>，保存至图库后，即可将该 3D 模型设置为壁纸</p></li></ul><h2 data-vmark=\"80dd\">图库</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"56b0\">1. 支持批量将 HEIF 格式图片转为 JPG 格式，一次选择多张，转换更高效 (图库&gt; 照片页或某一相册内 &gt; 多选 HEIF 格式图片 &gt; 更多 &gt; 转为 JPG 格式)</p></li><li><p data-vmark=\"306f\">2. 修复图库编辑动态图片无法保存的问题</p></li></ul><h2 data-vmark=\"bba0\">时钟</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"807f\">新增轮班制闹钟，<strong>支持根据不同班次情况自定义闹钟</strong>，起床闹钟设置更便捷</p></li></ul><h2 data-vmark=\"aa92\">畅连</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"3897\">支持当面快速建群，和身边朋友选择相同进群口令或者通过碰一碰邀请，快速进入同一个群聊 (参与方均需支持该功能)</p></li></ul><h2 data-vmark=\"53ef\">应用助手</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"1e1c\">支持弹幕通知功能，<strong>部分应用消息将以悬浮弹幕形式实时显示在游戏界面</strong>，无需切屏即可掌握重要信息 (游戏界面&gt; 顶部中间下拉 &gt; 游戏工具 &gt; 消息管理 &gt; 弹幕通知，应用助手需要升级至 16.5.1.300 及以上版本)</p></li></ul><h2 data-vmark=\"4a51\">显示</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"11d3\"><strong>深色模式支持随日落到日出自动切换</strong> (设置&gt; 显示和亮度 &gt; 深色模式 &gt; 定时开启 &gt; 日落到日出)</p></li></ul><h2 data-vmark=\"d907\">情景模式</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"9149\">新增智感畅行模式，<strong>支持智能路况提醒、通话自动免提、智能延迟熄屏等功能</strong>，还能设置触发条件自动生效该模式，让出行工作更智能 (设置&gt; 情景模式 &gt; 智感畅行)</p></li></ul><h2 data-vmark=\"290c\">多屏协同</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"bc86\">本设备与鸿蒙电脑、平板、三折叠手机建立多屏协同后，<strong>支持在鸿蒙电脑、平板、三折叠手机的协同界面通过人脸或指纹解锁本设备</strong></p></li></ul><h2 data-vmark=\"c2b4\">系统</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0980\">1. <strong>新增三分屏窗口功能</strong>，可并列打开三个应用同时进行多项任务，部分应用间还支持便捷拖拽图片、文字或文档，工作、学习更高效 (在双应用分屏界面，从屏幕底部长按上滑到顶部，或点击任一应用窗口顶部菜单，均可开启三分屏)</p></li><li><p data-vmark=\"296e\">2. 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏&gt; 点击录屏实况胶囊，进入实况卡片 &gt; 点击画笔图标)</p></li><li><p data-vmark=\"abc6\">3. 优化部分场景设备互联、来电铃声的使用体验应用优化部分应用的使用体验</p></li></ul></blockquote><p style=\"text-align: center;\" data-vmark=\"f681\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0df4cc06-428e-4d14-a82b-284e03cf1d92.jpg?x-bce-process=image/format,f_auto\" w=\"992\" h=\"1251\" data-weibo=\"1\"  data-vmark=\"7b1a\" class=\"no-alt-img\"></p><p data-vmark=\"cd0b\">值得一提的是，<strong>本次版本升级不限量开放</strong>，升级方式：设置 &gt; 搜索“软件更新”&gt; 检查更新。</p>",
+      "link": "https://www.ithome.com/1/050/057.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/057.htm"
+    },
+    {
+      "id": 9328,
+      "title": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
+      "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价当日下跌 2.8%，使其第四季度累计跌幅达到 34%，创下 26 年来最差季度表现。竞争对手 SK 海力士当日下跌 2.9%，同样创下自 2008 年以来的最大单季跌幅。 这轮下跌凸显出，今年早些时候",
+      "content": "<p data-vmark=\"4b79\">IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。</p><p style=\"text-align: center;\" data-vmark=\"32a8\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/11/bd47b90f-07be-4a7b-9104-9898391d8825.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"960\" data-weibo=\"0\" data-vmark=\"9fdf\" class=\"no-alt-img\"></p><p data-vmark=\"5b7e\"><sup class=\"superscript\"></sup></p><p data-vmark=\"e039\">周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价当日下跌 2.8%，<strong>使其第四季度累计跌幅达到 34%，创下 26 年来最差季度表现</strong>。<sup class=\"superscript\"></sup>竞争对手 SK 海力士当日下跌 2.9%，同样创下自 2008 年以来的最大单季跌幅。</p><p data-vmark=\"409b\">这轮下跌凸显出，<strong>今年早些时候 AI 热潮的最大受益者，如今在市场质疑其增长可持续性的抛售潮中受创最深</strong>。<sup class=\"superscript\"></sup>交易员目前的关注焦点已转向芯片价格走弱，以及可能放缓 AI 基础设施建设的安全性担忧。<sup class=\"superscript\"></sup></p><p data-vmark=\"cdd9\">eToro 亚太及中东首席分析师乔希・吉尔伯特（Josh Gilbert）表示：“投资者并不担心这两家巨头今天的盈利情况，<strong>他们担心的是这种盈利能持续多久</strong>。市场已经越过创纪录的利润，提前定价下一个下行周期。”<sup class=\"superscript\"></sup></p><p data-vmark=\"c977\">受存储芯片巨头拖累，<strong>韩国综合股价指数（KOSPI）也录得 26 年来最大单季跌幅</strong>。自 9 月底以来，KOSPI 累计下跌 24%，在全球主要股指中表现垫底，其次是中国台湾地区加权指数。<sup class=\"superscript\"></sup>不过，<strong>凭借上半年的强劲涨幅，KOSPI 全年仍收涨 23%。</strong></p><p data-vmark=\"93e3\">IT之家注意到，今年上半年，全球最大科技公司的大规模资本支出推动韩国存储厂商利润屡创新高，曾吸引大量资金涌入。<sup class=\"superscript\"></sup>仅仅几个月前，三星电子和 SK 海力士的市值双双突破 1 万亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 6.68 万亿元人民币）</span>。<sup class=\"superscript\"></sup></p><p data-vmark=\"fdb4\">尽管两家公司今年仍有望交出创纪录的业绩，<strong>但市场已开始质疑这一势头能维持多久</strong>。<sup class=\"superscript\"></sup>分析师已开始下调三星电子和 SK 海力士 2027 年及 2028 年的盈利预期，理由是随着产能增加芯片价格面临下跌，同时 AI 建设节奏预计将放缓。<sup class=\"superscript\"></sup></p><p data-vmark=\"28a9\">即使本轮股价回调已将两家存储巨头的估值压低至数十年来的最低水平，市场仍几乎看不到抄底买盘的迹象。<sup class=\"superscript\"></sup>吉尔伯特指出：“<strong>不到 3 倍的远期市盈率看起来很便宜，但前提是盈利能够兑现。</strong>”<sup class=\"superscript\"></sup>但他同时也补充道：“很多利空消息已经被计入股价。如果科技巨头继续保持资本支出，且在新产能落地之际存储芯片价格能够守住阵地，那可能会成为 2027 年吸引买家回流的催化剂。”</p>",
+      "link": "https://www.ithome.com/1/050/054.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/054.htm"
+    },
+    {
+      "id": 9329,
+      "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+      "summary": "IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，就会有好消息发布。 中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据：去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上。 目前，中国首个全国产十万卡 AI 超集群已经正式落成，并接入国家超算互联网。上面提到的智谱，今年建设的 1GW 级算力数据中",
+      "content": "<p data-vmark=\"1ad7\">IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。<strong>近期，就会有好消息发布</strong>。</p><p data-vmark=\"5ea2\">中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据：<strong>去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上</strong>。</p><p data-vmark=\"1956\">目前，中国首个全国产十万卡 AI 超集群已经正式落成，并接入国家超算互联网。上面提到的智谱，今年建设的 1GW 级算力数据中心，<strong>同样全部采用国产 AI 芯片</strong>。</p><p data-vmark=\"2aed\">据IT之家此前报道，在 2026 昇腾开源软件大会上，DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作。围绕本次大会提出的“国芯训国模”倡议，昇腾方面表示，<a target=\"_blank\" href=\"https://www.ithome.com/1/041/169.htm\">这是国内 AI 产业发展的必经路径</a>，核心是要在模型开发、预训练、后训练及数据处理全流程中，推动模型厂商、硬件厂商与开源社区框架厂商形成深度协同，而非仅在模型发布阶段做临时信息对接。</p><p data-vmark=\"4533\">另外，DeepSeek 算子方面的研究员刘胜与在 12 月 27 日晚发布长文，总结了自己的 2026 年。他表示，为了缩小国模和顶尖模型的差距，自己还是在努力地教模型怎么写算子，在看轨迹、造数据、打磨 skill、提供反馈。<a target=\"_blank\" href=\"https://www.ithome.com/1/048/403.htm\">刘胜与还提到，AI 明年底强大到难以想象，自己还不能“大睡”，同时今年来了很多华为卡</a>。</p>",
+      "link": "https://www.ithome.com/1/050/053.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/053.htm"
+    },
+    {
+      "id": 9330,
+      "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+      "summary": "IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布，TRAE Agent Team 现已支持本地运行。可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。 无需将项目上传至 GitHub，Agent Team 就能直接读写本地代码、文档，使",
+      "content": "<p data-vmark=\"e067\">IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布，<strong>TRAE Agent Team 现已支持本地运行。</strong>可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。</p><p style=\"text-align: center;\" data-vmark=\"bcd4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/56187ba1-995a-48f2-a11e-59125e49768a.jpg?x-bce-process=image/format,f_auto\" w=\"754\" h=\"322\" data-weibo=\"0\" data-vmark=\"b749\" class=\"no-alt-img\"></p><p data-vmark=\"fb91\">TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。</p><p data-vmark=\"acd3\">无需将项目上传至 GitHub，<strong>Agent Team 就能直接读写本地代码、文档，使用本机已有的开发环境和工具</strong>。</p><p style=\"text-align: center;\" data-vmark=\"b41b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e8736b0-d844-4519-8bd2-1400531afd48.jpg?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"864\" data-weibo=\"1\" data-vmark=\"37f9\" class=\"no-alt-img\"></p><p data-vmark=\"0666\">IT之家注：将 TRAE 更新至最新版本，切换到 Agent Team，点击右侧「电脑」Tab，即可查看已连接的本地设备。新创建的团队和已有团队均已支持本地运行。</p><p data-vmark=\"c9a7\">如果用户平时使用不止一台电脑，现在可以将它们同时连接至 Agent Team。使用同一个 TRAE 账号登录，Agent Team 将沿用此前已授权的设备，无需重复配置。</p><p style=\"text-align: center;\" data-vmark=\"b4e9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a9893510-f88d-45d3-9b1b-8156d2b896ef.png?x-bce-process=image/format,f_auto\" w=\"1086\" h=\"1448\" data-weibo=\"2\" data-vmark=\"4aaa\" class=\"no-alt-img\"></p><p data-vmark=\"2433\">此外，每台本地设备的访问权限均由用户自主控制，支持随时授权「允许访问」或「撤销访问权限」。即使在多人协作的团队空间中，本地设备也仅对用户自己开放，其他团队成员无法查看或操作。</p>",
+      "link": "https://www.ithome.com/1/050/050.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/050.htm"
+    },
+    {
+      "id": 9331,
+      "title": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元",
+      "summary": "IT之家 12 月 30 日消息，OneXPlayer 3 EVA 初号机联名限量版已于昨晚上架京东开启预售，仅有 32GB 内存 + 2TB 硬盘版本，定价为 12999 元。 京东 OneXPlayer 3 EVA 初号机联名限量版 8.8 英寸 OLED 原生横屏 win 游戏掌机 三合一笔记本游戏机掌机 OneXPlayer 3 G3e EVA 限量版 32GB+2TB12999 元直达链接 该机采用 EVA 初号机经典紫绿橙配色，机身表面印有初号机线稿图案，可拆卸手",
+      "content": "<p data-vmark=\"0000\">IT之家 12 月 30 日消息，OneXPlayer 3 EVA 初号机联名限量版已于昨晚上架京东开启预售，仅有 32GB 内存 + 2TB 硬盘版本，定价为 12999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tnd5i7U\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tyLLSwT\" data-iosurl=\"https://u.jd.com/tYd5Nwu\" data-androidurl=\"https://u.jd.com/t3dktYU\" data-hosnexturl=\"https://u.jd.com/tSdETKx\" data-hosurl=\"https://u.jd.com/tvLtoKo\" data-uwpurl=\"https://u.jd.com/t3d9vVl\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftndxA2v%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tPdJvHA\" data-lpwxurl=\"https://u.jd.com/tvdlgL2\"   data-ncid=\"308008\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/612629/7/5052/172259/6b320c93Ffc656f01/00833e83e894f821.jpg\" w=\"1000\" h=\"1000\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> OneXPlayer 3 EVA 初号机联名限量版</span></span><span class=\"card-abstract\"> 8.8 英寸 OLED 原生横屏 win 游戏掌机 三合一笔记本游戏机掌机 OneXPlayer 3 G3e EVA 限量版 32GB+2TB</span><span class=\"card-controls\"><span class=\"price\">12999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p data-vmark=\"0002\">该机采用 EVA 初号机经典紫绿橙配色，机身表面印有初号机线稿图案，可拆卸手柄、背部支架、磁吸键盘均完成主题定制，整体视觉辨识度拉满。</p><p style=\"text-align: center;\" data-vmark=\"7e77\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d5b4b6e9-ec22-4645-84e0-61a28722d73d.jpg\" w=\"1440\" h=\"900\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"32c9\"></p><p data-vmark=\"0004\">该机采用模块化磁吸配件系统，支持掌机、平板、笔记本三种形态无缝切换：装上分体手柄即可畅玩 3A 大作；卸下手柄变身 779g 随身平板；吸附专属磁吸键盘后成为便携轻薄笔记本。</p><p style=\"text-align: center;\" data-vmark=\"f050\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fc6ed354-d754-4b0f-8a05-c16f35fe7ef4.jpg\" w=\"1440\" h=\"900\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"f6e0\"></p><p data-vmark=\"0006\">该机搭载 Intel Arc G3 Extreme 处理器，采用 14 核心 14 线程设计，最高睿频 4.7GHz，支持 35W 满血性能释放；集成 Arc B390 核显，配备 12 个 Xe3 核心，原生支持光线追踪与 XeSS 3.0 超分辨率技术，游戏帧率最高可提升 4 倍。</p><p style=\"text-align: center;\" data-vmark=\"26fd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fae97abf-e908-4d8c-ba5f-4c171e4f46d7.jpg\" w=\"1440\" h=\"900\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"de12\"></p><p data-vmark=\"0008\">该机配备 8.8 英寸 AMOLED 原生横屏，分辨率为 1920×1200，支持 30Hz-144Hz VRR 自适应高刷，峰值亮度达 1100nit，覆盖 100% DCI-P3 色域，对比度高达 1000000:1。</p><p style=\"text-align: center;\" data-vmark=\"a429\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0a8a767c-7e6c-4f22-9ab4-7dba9e8f4b76.jpg\" w=\"1200\" h=\"1093\" data-weibo=\"3\" alt=\"8.8 英寸 AMOLED 屏幕展示\"  class=\"nowebp\" data-vmark=\"66a6\"></p><p data-vmark=\"000a\">其散热系统配备 11203mm² VC 均热板与 16644mm² 高密度铝鳍片，搭配最高 4200RPM 静音风扇，可实现 6.87CFM 大风量输出，保障长时间游戏不烫手、不降频。</p><p style=\"text-align: center;\" data-vmark=\"37ee\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/38ff7097-6ec0-4978-8610-ef603b3f4641.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1524\" data-weibo=\"4\" alt=\"散热系统结构展示\" data-vmark=\"0c88\"></p><p data-vmark=\"000c\">该机内置 85Wh 电池，PCMark 办公续航测试可达 25 小时以上；存储采用 32GB LPDDR5X 内存 + 2TB M.2 2280 PCIe 4.0 SSD 组合，同时支持 Mini SSD 与 TF 卡双扩展，存储空间无瓶颈。</p><p style=\"text-align: center;\" data-vmark=\"7eff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5ea24b82-0d1a-45e9-b161-07f320aae550.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1463\" data-weibo=\"5\" alt=\"电池与存储扩展展示\" data-vmark=\"f69d\"></p><p data-vmark=\"000e\">手柄配置上，该机搭载电竞级电容摇杆、霍尔两段式可调节扳机、自定义双背键与可换十字键，摇杆带炫彩 RGB 氛围灯与防磨钢圈，按键布局经过上千次人体工学调试。</p><p style=\"text-align: center;\" data-vmark=\"c081\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4ac6f25c-a964-49f3-98bc-2c6da96de9bd.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1911\" data-weibo=\"6\" alt=\"手柄操控配件展示\" data-vmark=\"ecf9\"></p><p data-vmark=\"f21a\">接口方面，该机配备双 USB4 全功能接口、USB-A 3.2 接口与 3.5mm 音频接口，支持直连壹号显卡扩展坞、外接 8K 电视，可一秒变身主机模式畅玩大屏游戏。</p><p style=\"text-align: center;\" data-vmark=\"f53f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79a41cf8-2384-4870-8388-e0a4d3d0cf92.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1788\" data-weibo=\"7\" alt=\"接口与扩展能力展示\" data-vmark=\"31c0\"></p><p data-vmark=\"0011\">该机预装正版 Windows 11，内置本地 AI 大模型支持一键部署 Qwen、DeepSeek、Llama 4 等主流大模型，无需联网即可本地运行；同时搭载壹号玩家中心控制中枢，支持云存档同步、性能档位调节、一键冻结游戏等实用功能。</p><p style=\"text-align: center;\" data-vmark=\"5ac9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/88abeab5-1839-4312-ba1e-3fe021834dd9.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"2604\" data-weibo=\"8\" alt=\"系统与 AI 功能展示\" data-vmark=\"bfcb\"></p><p data-vmark=\"0013\">IT之家附详细参数如下：</p><p style=\"text-align: center;\" data-vmark=\"6b45\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d4d0bf9f-b1ee-48e2-a883-6b458a61a394.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1832\" alt=\"产品参数配置表 1\" data-vmark=\"277a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/21c82137-49ce-46dd-a8de-de3eafca2d9e.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1768\" alt=\"产品参数配置表 2\" data-vmark=\"bda9\"></p>",
+      "link": "https://www.ithome.com/1/050/049.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/049.htm"
+    },
+    {
+      "id": 9332,
+      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+      "summary": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB 幻彩蓝 幻彩粉 幻夜黑 幻彩白 据IT之家此前报道，最新爆料显示，nova 17 超能版中端线搭载 10000mAh+ ",
+      "content": "<p data-vmark=\"f25c\">IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。</p><p style=\"text-align: center;\" data-vmark=\"9290\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/01dd75f8-69fc-4aab-a211-8200087bd605.jpg\" w=\"1440\" h=\"2181\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d10e2c2257e87c07fc7b9bbe319a62f978737316962a893d16126b525eddf7df98ff150d45f9cc0b60\" data-vmark=\"26bd\"></p><p data-vmark=\"8310\">IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息：</p><h3 data-vmark=\"2847\">颜色</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"05aa\">幻彩蓝</p></li><li><p data-vmark=\"e2d2\">幻彩粉</p></li><li><p data-vmark=\"b4f0\">幻夜黑</p></li><li><p data-vmark=\"92c6\">幻彩白</p></li></ul><h3 data-vmark=\"7ebe\">版本</h3><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"de95\">12GB+256GB</p></li><li><p data-vmark=\"8b27\">12GB+512GB</p></li></ul><p style=\"text-align: center;\" data-vmark=\"af04\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/92059a7c-acb0-446d-9d5f-c9bb9b54a637.jpg\" w=\"1353\" h=\"1040\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d106e7da10f9bcc94f127cb101281f50bf7da5a2a59cd335b1102ac515612cab7eb2538d5e00908dfc\" data-vmark=\"e9eb\"></p><h3 data-vmark=\"6f85\">幻彩蓝</h3><p style=\"text-align: center;\" data-vmark=\"b73c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fad48287-3ba1-4f93-bf5d-a2c6f156ce1d.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d126b1e709c14173ea84614fedca14d022e6d6f7d21e89a0f2d559f9e753f6f6791aab567894be49be\" data-vmark=\"3e3f\"></p><p style=\"text-align: center;\" data-vmark=\"c595\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/42921e1e-6647-4a24-915c-94f3254495d3.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d18d5a7a20383a7321bccd899185542edeb8a6149c6887543af31543b2f132e215b4a5aa584edc4be2\" data-vmark=\"148e\"></p><p style=\"text-align: center;\" data-vmark=\"7285\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7aee08fb-06cf-41c0-bc72-2e129cd0dc41.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d11050b60e8a67ad76bbffe214012475e8f13e53ca8f0e5b87ce0b77b6c27ed0763e6db67572c3a05a\" data-vmark=\"b51f\"></p><p style=\"text-align: center;\" data-vmark=\"45a1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4029f8e9-8844-4f6a-ad19-441d918107e6.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d120a5122b30e55379c3e6f1c99050fac5fce594d0b2827dc9f1f4b569efd470b0a8a3119ad39e17fc\" data-vmark=\"547f\"></p><p style=\"text-align: center;\" data-vmark=\"7fb4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a7eb8a9c-7de2-43a4-a626-b89d71bbd429.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d14624a206e9c0f0bb9b415499e17a32b64c67aa4a61b1d7bb90b178270cb0a3cc900f7a0c12891f0e\" data-vmark=\"3cd7\"></p><p style=\"text-align: center;\" data-vmark=\"571e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bd39fd05-1aa1-4890-bd05-6d781f9df8a0.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d122a9f04eae8fa8d2ba6e15e5b5e653380b4df882ca5fcced626c658509cbfc61c345344f4f511663\" data-vmark=\"e9b0\"></p><p style=\"text-align: center;\" data-vmark=\"4429\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/135e23f8-45b0-4a85-b5f8-8d3c742d073b.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d195f3013c034868b750f5d48d25a4dd7c4f2eb4cd2023a1f5ee238d2d5c360d31bb18f3b7af6e8a5c\" data-vmark=\"487c\"></p><p style=\"text-align: center;\" data-vmark=\"bd74\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fbf39c2d-59bf-4ce2-808e-1d6ca2a2b220.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d16659adcad60cc21b70a6eeb0eb5bce241427fff6942e35eb5ce8d8b500cb4beb845ff1fef5b4a57a\" data-vmark=\"0a6e\"></p><p style=\"text-align: center;\" data-vmark=\"4cef\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/95fe745a-e3e2-4ebd-8037-d5e3ef289fbd.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1fc2efe3384a9a0f1e475497f9cc7772190960d920ec0430f0ef34bef992d47b3efad7deda465afab\" data-vmark=\"5a85\"></p><p style=\"text-align: center;\" data-vmark=\"3d64\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f02226d7-1a3b-4204-9e80-d6afeea7cb0d.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1dea62eae05bedb4e6c895411bd0a72b2454873c7069c2acad09e8b13e7bac0233f87d458c7943a2a\" data-vmark=\"9d76\"></p><p style=\"text-align: center;\" data-vmark=\"24b4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f8ba1b63-8088-455b-8011-51a68afc6ec1.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1104571a71e92896339e7b62df8998c9d98eeebba4491b5afdbfd06ead7af8ff5b066a128660b579d\" data-vmark=\"46e9\"></p><h3 data-vmark=\"5e32\">幻彩粉</h3><p style=\"text-align: center;\" data-vmark=\"e232\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2f3290f5-07ad-493a-b2fa-7774e57ed1e9.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1ad77762bc5fa41f5d880a5614a68f14da88974c261d51c82427d54cf23845dfb94fc2faa7d2eec64\" data-vmark=\"d0f5\"></p><p style=\"text-align: center;\" data-vmark=\"a566\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7b69bfb5-8aa0-431c-9d4b-88cc55892415.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d13742b2d04946a51d24bb47daadbd437478f97d6910629ba232d24cff5e2020d0561b3be42d0e5b09\" data-vmark=\"20b0\"></p><p style=\"text-align: center;\" data-vmark=\"64bd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/94f6e265-b926-4122-a411-0c959f4fe8f9.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d15069fbc44810443b99270ab9cb50f4200f0db74be5435db7035e579c388dc3a33220b34341d80eba\" data-vmark=\"329c\"></p><p style=\"text-align: center;\" data-vmark=\"8219\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1ce23c94-79bf-4004-96f3-5ea0eed1ef6f.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d12abd3cffcc94bf6b892cc37f3455d89ea8aa55a61ca559fffb57cb694aec14f0b2db10863a0b7af1\" data-vmark=\"83a8\"></p><p style=\"text-align: center;\" data-vmark=\"3d36\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c98cff13-8e93-49b9-9736-a5bd01328273.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c998124a56faee260699e0d94b1a66d0c02de66d90c956823e763adf2c4baecf890a7e675fd11af5\" data-vmark=\"97da\"></p><p style=\"text-align: center;\" data-vmark=\"b908\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4a421edb-5612-4be9-aa36-01c6b428a574.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1a591e200921746d6db2221afbb7bf1993939d53581687c6b67a51415ad7674d8cfc7bbd109d6c7e6\" data-vmark=\"dfeb\"></p><p style=\"text-align: center;\" data-vmark=\"25f1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1bff19d1-0a86-4a02-b4f5-be8da6c69387.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1fb6675f2d5a29905fab7eadafdc903052519e073c6616fb0887abf56f0cbbd21f2f169dec7508d04\" data-vmark=\"6181\"></p><p style=\"text-align: center;\" data-vmark=\"fcc2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cb980324-d53d-422d-af3a-6e41bd6146ae.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1d6b885c9555306a642db3661e04bbea0eb670b875052066348eed1c12ad686ca6a283cd21fd60198\" data-vmark=\"b6fb\"></p><p style=\"text-align: center;\" data-vmark=\"5ad9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3872c41e-6e7f-45fe-b447-a97fb2f51d30.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1e73670d31e4eb3b5172fdaa56865a52c8806c92e5dd0cc4888406bcb394f0d134c4a558aff87e049\" data-vmark=\"3f6f\"></p><p style=\"text-align: center;\" data-vmark=\"7037\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2816921c-2626-4251-ac7a-0d317e84cdca.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c8f04103d7f661a2364c282192bf62d41eb7cafff6c5937264fae5dc2b2062dea0c4941fdd3de1ad\" data-vmark=\"f058\"></p><p style=\"text-align: center;\" data-vmark=\"961c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1746cc03-8661-4f10-969f-a6b38f844374.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1255f8364e7d292f8b358dc92ed33656a26fdee68f031d6cbee19ee3bb651b55d69c2c2b6ba75cbf1\" data-vmark=\"4133\"></p><h3 data-vmark=\"f18f\">幻夜黑</h3><p style=\"text-align: center;\" data-vmark=\"154e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b5f4e5bc-156e-48ae-bb4f-4300af12541e.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d137932f6a19bec004d3c7472ad340ae182d7490bfc2b9fe5114c7038b9d3dd06894bcbda93f0adb9e\" data-vmark=\"1cfd\"></p><p style=\"text-align: center;\" data-vmark=\"cc95\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ad460b37-2d4c-4399-a511-fe92f3cd11f5.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d100de3a8989beca784e33b2e5cbcd31ad46473a51964fd17aa89b96d80c1cffaee8846e56ab8d94d9\" data-vmark=\"1a5a\"></p><p style=\"text-align: center;\" data-vmark=\"1a00\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d7be401e-27cc-48ef-8041-3a080d14c390.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d12e314d0ba7f5c9c9d446045522861ea64f5d79c6645052042b63a3073ed222c140cf239f3d1185ea\" data-vmark=\"ce7c\"></p><p style=\"text-align: center;\" data-vmark=\"dd57\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d200cfcd-2425-4bb4-9832-c95a3376e7bf.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c78f8a66eed5e633d0e435a85be1f2ba4dd28e73bff60c4afedbdc6b7c0767f0316880037873549b\" data-vmark=\"d845\"></p><p style=\"text-align: center;\" data-vmark=\"54f1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f67594b9-201c-4369-9347-8f881309b445.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d105835e39517bfa90287c7d15d49ed37a79d394a0339ae4a21b13d6102f6942b8785052106c3cd26a\" data-vmark=\"7d64\"></p><p style=\"text-align: center;\" data-vmark=\"37c9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/86083503-856c-45c8-ad1b-42fe4a56ea9d.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1cb590f9959a8c75d4c6c294c96826a5f2aefb949b898c036a855d16c7dcd8d83617ac0ae0d6cb897\" data-vmark=\"6daa\"></p><p style=\"text-align: center;\" data-vmark=\"a735\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5678e871-9c05-4b03-86d1-5feb27437eb1.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1588b41537ed947446d0f621952a4fb3ebce2275b116aab4351e5077620fb02ab3d59c786b743c297\" data-vmark=\"f329\"></p><p style=\"text-align: center;\" data-vmark=\"58e8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5e9fc3cf-6985-4e48-a5a5-3fe876523952.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c614699e298ff8ebcc5f3065db0ec48682ed0d1661d79049da91a7d8c28701a92c7136c60a3d4d6a\" data-vmark=\"2842\"></p><p style=\"text-align: center;\" data-vmark=\"d04b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79d55120-f25d-444b-ba34-a6ef8cf93421.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1e46ae59e1cc5a563052159e73f83e55e7c28f65f3268b75952188c379a728103ccb63e1905a7bd75\" data-vmark=\"532d\"></p><p style=\"text-align: center;\" data-vmark=\"6f3a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/490332c5-6971-4134-90ce-ab1c874773c5.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d14caa1a004efc0d18c28903fc51a5bbf275053c32107889a0aeb776bea9badef3045e1fcfdbc95c90\" data-vmark=\"20db\"></p><p style=\"text-align: center;\" data-vmark=\"232b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/80cd3ee9-578a-4100-aef1-ff411f637e3b.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d171bba77dd8eb8367de86519ffe04490aa51ad1ad17c1b4072024dbac4604c6d1bb77783a8bebffeb\" data-vmark=\"e46e\"></p><h3 data-vmark=\"24b6\">幻彩白</h3><p style=\"text-align: center;\" data-vmark=\"9e4e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d356ee08-8173-4c84-bff6-e183ab960e87.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1a4cec7e7b0e0c693da3b54fac6593a113fed2294e96c32b5739d03b2115f2bccd9cdaec3ee8f6054\" data-vmark=\"abb4\"></p><p style=\"text-align: center;\" data-vmark=\"4ec2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5c10c157-e8c9-42af-ae07-2d4f7a8348d2.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c6e5cdbea00ac1f5993991fbc59a27e7b38f5db7849fd8f60daab090c0ce881c4575fd5234666266\" data-vmark=\"ad2e\"></p><p style=\"text-align: center;\" data-vmark=\"e2ba\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c6472ca4-a767-47c2-80ec-d805893c6a4a.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d118a87c44b5f3349c758a12e2abd4df1606a2f36786b839dab1c4e03a4424226b862d64bce2f427b8\" data-vmark=\"014a\"></p><p style=\"text-align: center;\" data-vmark=\"ea8c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d4e43c3d-758e-415a-83f3-113626ba9d0d.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1e2d2cf9095c756735987c32e3b09d17e8ef9287ca3242fb73987cb4307f028ba15380795fe61ffa4\" data-vmark=\"bce3\"></p><p style=\"text-align: center;\" data-vmark=\"a696\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0f4d44b2-50ff-47a7-a369-f43f0e71f138.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d11e55cffe66d331f71ae06642e35b6260218ea1a71ae28b8fa7780d530921c19bb22d02f874291787\" data-vmark=\"d51e\"></p><p style=\"text-align: center;\" data-vmark=\"4ea4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f8b09b39-c4cc-4977-b768-6aad904311c1.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d10497e8d581d7c1db6d2e3f32581ddafd733e52ab7eb68d9119a6be155846f15f59568015c9e68d1b\" data-vmark=\"cf5b\"></p><p style=\"text-align: center;\" data-vmark=\"accc\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d8eff08d-5007-4140-b48c-74a3850f451a.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1c9182fbb68ee0425ff85993d060068fb112f2e27455bfcefbee110a8217ddbac4d4317bd20b74826\" data-vmark=\"171e\"></p><p style=\"text-align: center;\" data-vmark=\"af01\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/363c40be-2907-4af4-9d52-fa52a136b20a.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d18efb5b662a3c0a055f623ec556de869d971eb8bac78f03db7d37f58ee8e6c72a6dd6ccaa277fab3f\" data-vmark=\"8fcf\"></p><p style=\"text-align: center;\" data-vmark=\"3a4f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fa67363d-4eae-40fa-a8bd-24b36be7e98c.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d1dc27af9b7c243c09fc1f4cd1e0b0269e55e2029adffc3acd9568ab52b622e42dd7b7fcf6b170a768\" data-vmark=\"1117\"></p><p style=\"text-align: center;\" data-vmark=\"5976\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/016b6df3-412b-460b-87fa-b2b5ad64e039.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\" data-marks=\"1931fd9d012eb6d12573aa3fcb41016952052b17f72b354785291ebf8ebfaf39fbd22df5c6a09ddc7288cd5f6dcc88bf\" data-vmark=\"f913\"></p><p style=\"text-align: center;\" data-vmark=\"a201\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c52082e7-74f1-4643-908c-5ee173e62acc.jpg\" w=\"800\" h=\"800\" class=\"nowebp no-alt-img\" data-mpos=\"0,2\"  data-vmark=\"3d32\"></p><p data-vmark=\"5f00\">据IT之家此前报道，最新爆料显示，<a target=\"_blank\" href=\"https://www.ithome.com/1/047/939.htm\">nova 17 超能版中端线搭载 10000mAh+ 巨容量电池</a>，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh 电池，采用方圆大矩阵 Deco 设计。</p><p data-vmark=\"9fe3\">根据 @数码闲聊站 披露的信息，nova 17 超能版和标准版将采用常规比例，并配备“万级（毫安时）大电池”，大内存给了 8GB+512GB；阔直板顶配给到了 12GB+1TB，7000mAh+66W+50W，2 亿红枫三摄，50Mp 3.7X 潜望长焦，6.68mm/199g，“K9 芯刀法很精准，主要看价格了。”</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"b0b9\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5436\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/050/048.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/048.htm"
+    },
+    {
+      "id": 9333,
+      "title": "没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三",
+      "summary": "IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。 根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成绩，一举打入 3DMark “名人堂”。 该测试平台采用了两张经过水冷改造的华硕 RTX 5090 显卡，以及英特尔酷睿",
+      "content": "<p data-vmark=\"32a0\">IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。</p><p data-vmark=\"698a\">根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成绩，一举打入 3DMark “名人堂”。</p><p data-vmark=\"d690\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8a1b1616-cbc8-405a-9935-f2a531f80829.png\" w=\"898\" h=\"1395\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d19e6581ce948873b65e92e1832ff18b73c22eb38db9fb48f9d6af32a2dfbd5497eb91716dd6c09c46\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2Fmadness727%2Fstatus%2F2138050708683321478%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"a25b\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"48a2\">该测试平台采用了两张经过水冷改造的华硕 RTX 5090 显卡，以及英特尔酷睿 i9-14900K 处理器，最终 3DMark Time Spy Extreme 总分达 40160 分（其中显卡得分为 55507 分，CPU 得分为 15647 分）。3DMark 页面已收录并验证这项成绩。</p><p data-vmark=\"dda3\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/73116edc-de5c-41a6-897d-20e718e49814.jpg\" w=\"1081\" h=\"742\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\"  data-vmark=\"9919\"></p><p data-vmark=\"c9ca\">这一尝试的特别之处在于，RTX 5090 并未配备 NVLink 接口，也不支持传统意义上的硬件 SLI 连接。英伟达自 2021 年起就不再为 RTX 20 系列及更早显卡新增 SLI 驱动配置文件，后续支持主要交由游戏开发者通过游戏原生多 GPU 功能实现。</p><p data-vmark=\"cbec\">截至发稿，Madness! 及社区尚未公开此次解锁所使用的工具和技术方案。由于 RTX 5090 没有 NVLink 接口，两张显卡之间的数据交换可能需要通过 PCIe 总线完成，但具体实现方式仍有待确认。</p><p data-vmark=\"a527\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8abbb578-21cf-414f-8457-92562f9fadfb.jpg\" w=\"1207\" h=\"615\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"47da\"></p><p data-vmark=\"72a2\">此外，Madness! 还透露，相关解锁方案已经能够在 DirectX 11 基准测试中运行。这意味着此次尝试可能不局限于 DirectX 12 的原生多 GPU 功能，但目前尚无更多技术细节公开。</p>",
+      "link": "https://www.ithome.com/1/050/039.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/039.htm"
+    },
+    {
+      "id": 9334,
+      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+      "summary": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro ",
+      "content": "<p data-vmark=\"1800\">IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。</p><p data-vmark=\"0758\">SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。</p><p style=\"text-align: center;\" data-vmark=\"0b43\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e6a6f8cd-0f95-444a-a10d-daee9924a671.png?x-bce-process=image/format,f_auto\" w=\"898\" h=\"1264\" data-mpos=\"2,0\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FSKundojjala%2Fstatus%2F2137919316477833243%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"19d0\" class=\"no-alt-img\"></p><p data-vmark=\"71e8\">苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro Max 仍采用高通基带。昆多贾拉预计，随着苹果进一步完成基带芯片自主替代，高通 2027 年来自苹果的业务收入还将继续大幅下降。</p><p data-vmark=\"b37c\">据《Digital Trends》数据，高通 2025 年来自苹果的收入约为 60 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 400.93 亿元人民币）</span>，预测到 2027 年这一数字可能降至 5 亿美元<span class=\"exch-money-value \">（现汇率约合 33.41 亿元人民币）</span>以下。</p><p data-vmark=\"2471\">苹果与高通已经续签全球专利授权协议，新协议自 2027 年 4 月 1 日起生效。即使苹果逐步停止采购高通基带芯片，仍需要根据相关协议向高通支付专利授权费用。</p><p data-vmark=\"5c43\">相比苹果业务收缩，安卓市场的表现同样不容乐观。昆多贾拉认为，内存短缺推高智能手机价格、压低市场销量，以及高端市场竞争加剧，是高通安卓处理器收入预计下降 24% 的主要原因。</p><p data-vmark=\"205b\">与此同时，高通旗舰处理器的价格也给手机厂商带来成本压力。据《Digital Trends》，新一代高通旗舰芯片的单颗采购价格最高达 350 美元<span class=\"exch-money-value\">（现汇率约合 2,339 元人民币）</span>。</p><p data-vmark=\"364f\">另外，三星正考虑让 2028 年推出的 Galaxy S28 系列全面采用自家 Exynos 芯片，以降低对高通平台的依赖。如果这一计划最终实施，高通将面临又一项重要客户业务流失风险。</p><p data-vmark=\"8b42\">此外，内存供应紧张也在影响安卓手机市场。市场预测显示，2027 年安卓智能手机出货量可能下降 15.8%，进一步加大手机芯片供应商面临的压力。</p><p data-vmark=\"576d\">高通其实已经开始为手机业务增长放缓做准备。公司 CEO 克里斯蒂亚诺 · 阿蒙（Cristiano Amon）今年 7 月曾表示，公司在一定程度上已经用数据中心业务替代了苹果业务带来的收入机会。</p><p data-vmark=\"034b\">根据高通此前公布的目标，公司预计 2027 财年数据中心业务收入将达到 50 亿美元<span class=\"exch-money-value\">（现汇率约合 334.11 亿元人民币）</span>，并计划到 2029 年将数据中心业务收入提升至 150 亿美元<span class=\"exch-money-value\">（现汇率约合 1,002.33 亿元人民币）</span>。公司还在积极拓展汽车、物联网及其他非手机芯片业务。</p><p data-vmark=\"c97a\">昆多贾拉预计，随着数据中心、汽车和物联网业务持续增长，手机业务在高通芯片业务中的收入占比将降至一半以下。</p>",
+      "link": "https://www.ithome.com/1/050/030.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/030.htm"
+    },
+    {
+      "id": 9335,
+      "title": "华擎推出 OSD Pilot 应用：无需操控实体按键即可调整显示器设定",
+      "summary": "IT之家 12 月 30 日消息，华擎 (ASRock) 今日宣布推出 ASRock OSD Pilot 应用程序。得益于这一应用，用户可以在 Windows PC 上通过直观的 GUI 使用鼠标调整华擎显示器设定，无需操控显示器上的实体按键。 该应用方便用户快速调整亮度、对比度、输入来源，支持一键套用各种显示预设模式。对于部分高级型号，其还可设置瞄准辅助、游戏画面调校，管理 PIP、PBP、KVM 功能，而在 OLED 上还有防烧屏保护设定功能。 此外，当一套 Window",
+      "content": "<p data-vmark=\"01c5\">IT之家 12 月 30 日消息，华擎 (ASRock) 今日宣布推出 ASRock OSD Pilot 应用程序。得益于这一应用，<strong>用户可以在 Windows PC 上通过直观的 GUI 使用鼠标调整华擎显示器设定</strong>，无需操控显示器上的实体按键。</p><p data-vmark=\"1b8b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2019597c-d498-4faf-a8b9-b095d6bc06a8.png\" w=\"1200\" h=\"600\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"bf55\"></p><p data-vmark=\"0964\">该应用方便用户<strong>快速调整亮度、对比度、输入来源</strong>，<strong>支持一键套用各种显示预设模式</strong>。对于部分高级型号，其还可设置瞄准辅助、游戏画面调校，管理 PIP、PBP、KVM 功能，而在 OLED 上还有防烧屏保护设定功能。</p><p data-vmark=\"fa03\">此外，当一套 Windows PC 系统连接多台显示器时，华擎 OSD Pilot 可在主界面统一显示各屏幕的规格、排布，边框高亮功能则能让用户明确了解此时调整设置的对象。</p><p data-vmark=\"1f81\"><span class=\"referenceTitle\">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"058a\"><a href=\"https://www.asrock.com/microsite/OSD%20Pilot/index.asp\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://www.asrock.com/microsite/OSD%20Pilot/index.asp</span></a></p></li></ul>",
+      "link": "https://www.ithome.com/1/050/026.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/026.htm"
+    },
+    {
+      "id": 9336,
+      "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+      "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（AI）服务器用的高附加值 DRAM，导致移动 DRAM 供应趋紧；相比之下，NAND 闪存则面临终端需求低迷与库存压力的双重夹",
+      "content": "<p data-vmark=\"a02f\">IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。<strong>预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。</strong></p><p style=\"text-align: center;\" data-vmark=\"dc39\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/11/17ff6a08-00a9-4331-826c-880012aae481.jpg?x-bce-process=image/format,f_auto\" w=\"1000\" h=\"556\" data-weibo=\"0\" data-vmark=\"6bbb\" class=\"no-alt-img\"></p><p data-vmark=\"4bfc\">分析指出，存储厂商将产能集中投向人工智能（AI）服务器用的高附加值 DRAM，导致移动 DRAM 供应趋紧；相比之下，NAND 闪存则面临终端需求低迷与库存压力的双重夹击，价格下行压力持续加大。</p><p data-vmark=\"529f\">根据 IT 市场调研机构群智咨询（Sigmaintell）30 日发布的数据，预计明年第一季度移动低功耗内存 LPDDR4X 4GB 与 LPDDR5X 12GB 的固定交易价，将分别较上一季度上涨 21% 和 13%。这意味着在今年第四季度稍显放缓后，移动 DRAM 价格有望重返两位数涨幅。</p><p data-vmark=\"55ce\"><strong>此次涨价主要源于供应短缺，而非智能手机需求全面复苏</strong>。各大主流存储厂商纷纷将资源倾注于盈利能力更强的高带宽内存（HBM）及服务器用 DDR5 规格产品，使得分配给移动 DRAM 的产能相应缩减。</p><p data-vmark=\"74a8\">群智咨询解释称：“随着存储厂商集中扩产服务器 DRAM，移动 DRAM 供应日趋紧张，<strong>据悉三星电子已向苹果提出约 30% 的供货涨价要求，苹果亦已接受</strong>。”据传，SK 海力士在洽谈移动 DRAM 供货合同的过程中，也面临着客户普遍接受涨价要求的市场氛围。</p><p data-vmark=\"b9b7\">IT之家从报道中了解到，这种供应紧缺同样蔓延至上一代 DRAM 市场：预计明年第一季度 DDR4 2GB 与 16GB 的固定交易价将分别环比上涨 8% 和 6%，原因在于厂商围绕尖端产品重组产能结构，导致 DDR4 等旧款 DRAM 供应日益减少。</p><p data-vmark=\"e71c\"><strong>反观 NAND 闪存市场，则是另一番截然不同的景象</strong>。用于存储手机照片与视频的通用闪存存储（UFS）3.1 256GB 固定交易价，预计将于明年第一季度环比下跌 8%。这主要是由于智能手机厂商正缩减新采购量，转而集中消化现有库存。同时，主要搭载于电视及入门级电子设备中的嵌入式多媒体卡（eMMC）5.1 16GB 固定交易价预计也将下跌 16%—— 在终端需求不振的同时，行业正加速向 UFS 世代切换，进一步加重了供应商的库存负担。</p><p data-vmark=\"d823\">NAND 价格的下跌趋势还波及到了存储设备市场，就连此前价格表现相对坚挺的消费级 512GB 固态硬盘（SSD），其固定交易价也预计将在明年第一季度环比下滑 4%。</p><p data-vmark=\"44bc\">群智咨询指出：“在 DRAM 方面，向 AI 服务器产品倾斜的产能结构调整正支撑价格上涨；而在通用 NAND 领域，供应过剩的迹象正逐步显现，这种分化走势将成为明年存储市场的主要特征。”</p>",
+      "link": "https://www.ithome.com/1/050/025.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/025.htm"
+    },
+    {
+      "id": 9337,
+      "title": "卖二手机不怕数据遭“翻新”了！电子产品信息清除技术要求强制性国家标准明年 1 月 1 日起实施",
+      "summary": "IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起，《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。 图源：Pexels 一是提供让消费者放心的信息清除方法。该标准规定了必须彻底清除的用户数据范围，给出了数据覆写、块擦除等信息清除技术。 二是规范二手电子产品流通市场。该标准要求回收经营者必须对二",
+      "content": "<p data-vmark=\"49dc\">IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起，<strong>《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施</strong>。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。</p><p data-vmark=\"fd7f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/56b7d6ec-b8cc-402e-9405-19ed97698506.jpg\" w=\"940\" h=\"627\" data-weibo=\"0\" data-vmark=\"fc55\" class=\"nowebp no-alt-img\"></p><figcaption>图源：Pexels</figcaption><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"20b6\"><strong> 一是提供让消费者放心的信息清除方法。</strong>该标准规定了必须彻底清除的用户数据范围，给出了数据覆写、块擦除等信息清除技术。</p></li><li><p data-vmark=\"d62b\"><strong>二是规范二手电子产品流通市场。</strong>该标准要求回收经营者必须对二手电子产品进行信息清除，销售前要验证信息清除效果，未清除用户数据的产品禁止再销售或运输出境。</p></li><li><p data-vmark=\"e30a\"><strong>三是</strong><strong>压实</strong><strong>生产者</strong><strong>主体</strong><strong>责任。</strong>该标准要求电子产品须向用户提供内置信息清除功能，无法开发内置功能的，应提供免费信息清除服务或第三方清除工具信息。</p></li></ul></blockquote><p data-vmark=\"e19d\">市场监管总局表示，该标准的实施将进一步规范电子产品厂商、回收经营者的信息清除活动，保护用户个人信息，助力循环经济规范有序发展。</p><p data-vmark=\"1e63\">IT之家附《数据安全技术电子产品信息清除技术要求》强制性国家标准一图知如下：</p><p data-vmark=\"518d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea5ddb20-0489-4153-ab70-9a4671e2c14d.png\" w=\"900\" h=\"16900\" data-weibo=\"1\" data-vmark=\"87a7\" class=\"nowebp no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/050/024.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/024.htm"
+    },
+    {
+      "id": 9338,
+      "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
+      "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越，支持跨端拖拽内容、键盘跨设备输入等。 ▲ 图源：华为官网 | 鸿蒙平板键鼠共享 前置条件 1、体验新功能前，请确认您的平板设备已升级至 HarmonyOS 7.0.0.130SP12 版本，且共享的手机设备已升级至 HarmonyOS 5 及以上版本。升级路径：设置 > 搜索“软件更新”>",
+      "content": "<p data-vmark=\"407d\">IT之家 12 月 30 日消息，华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越，<strong>支持跨端拖拽内容、键盘跨设备输入等</strong>。</p><p style=\"text-align: center;\" data-vmark=\"f770\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/18b2bbbc-03ea-40a9-bf8d-ecec69aa8257.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"745\" data-weibo=\"0\" data-vmark=\"6bbd\" class=\"no-alt-img\"></p><figcaption>▲ 图源：华为官网 | 鸿蒙平板键鼠共享</figcaption><h3 data-vmark=\"8e18\">前置条件</h3><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0288\">1、体验新功能前，请确认您的平板设备已升级至 HarmonyOS 7.0.0.130SP12 版本，且共享的手机设备已升级至 HarmonyOS 5 及以上版本。升级路径：设置 &gt; 搜索“软件更新”&gt; 检查更新；</p></li><li><p data-vmark=\"d60f\">2、在平板在发起共享前，请确保已同时连接键盘与鼠标。</p></li></ul></blockquote><p data-vmark=\"8133\">IT之家注意到，开启键鼠共享后，一套键鼠可同时链接平板与手机：光标滑至屏幕边缘，可穿梭在两块屏幕之间，不用切换输入设备。文本、图片、文档可以直接拖拽至对端；回复消息、编辑笔记时，还能借助平板键盘，给手机输入文字。</p><p style=\"text-align: center;\" data-vmark=\"1f23\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8977ca90-da54-49dd-9e30-cb373fa7c8d1.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"753\" data-weibo=\"1\" data-vmark=\"e226\" class=\"no-alt-img\"></p><p data-vmark=\"9bf8\">具体操作步骤如下：</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"51b4\">1、平板在发起共享前，先同时连接键盘与鼠标；</p></li><li><p data-vmark=\"6561\">2、在平板和手机上登录同一华为账号；</p></li><li><p data-vmark=\"94bd\">3、在平板和手机上，进入设置 &gt; 多设备共享 &gt; 键鼠共享 &gt; 点击进入开启键鼠共享开关；并在平板该页面，键鼠共享的设备右侧下拉列表中选择待共享的手机设备，即可开启。</p></li></ul></blockquote><p style=\"text-align: center;\" data-vmark=\"2a6d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f5ccf6e9-2c6d-4dd0-afd7-06c830bbf705.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"988\" data-weibo=\"2\" data-vmark=\"bf21\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/050/021.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/021.htm"
+    },
+    {
+      "id": 9339,
+      "title": "雷神预告 ZERO Air 15 轻薄游戏本赛车版，CES 2027 展出",
+      "summary": "IT之家 12 月 30 日消息，雷神 (THUNDEROBOT) 今日宣布将在 CES 2027 展出全新 ZERO Air 15 轻薄游戏本的赛车版。其 A 面以白色为基调，红黑两色点缀塑造出醒目的车道图案。 2026 款 ZERO Air 15 搭载英特尔酷睿 Ultra 3x6H \"Panther Lake 4844\" 处理器、NVIDIA（英伟达）GeForce RTX 5060 / 5070 笔记本电脑 GPU。其采用镁合金材质、均热板散热，在 1.54kg 的机",
+      "content": "<p data-vmark=\"474c\">IT之家 12 月 30 日消息，雷神 (THUNDEROBOT) 今日宣布将在 CES 2027 展出<strong>全新 ZERO Air 15 轻薄游戏本的赛车版</strong>。其 A 面以白色为基调，红黑两色点缀塑造出醒目的车道图案。</p><p data-vmark=\"cbd8\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ff8e73aa-f8aa-4582-b4b6-5ade871aad3e.jpg\" w=\"1080\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"0d24\"></p><p data-vmark=\"5a4f\">2026 款 ZERO Air 15 搭载英特尔酷睿 Ultra 3x6H \"Panther Lake 4844\" 处理器、NVIDIA（英伟达）GeForce RTX 5060 / 5070 笔记本电脑 GPU。其采用镁合金材质、均热板散热，<strong>在 1.54kg 的机身内支持 160W 性能释放</strong>。</p><p data-vmark=\"096f\">IT之家注意到，<a href=\"https://www.ithome.com/0/975/572.htm\" target=\"_blank\">雷神此前展出过赛道版的 ZERO Air 16</a>，那款产品 A 面设计与此次预热的款式基本一致，但 C 面键帽与机身均为白色。</p>",
+      "link": "https://www.ithome.com/1/050/020.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/020.htm"
+    },
+    {
+      "id": 9340,
+      "title": "Frore 发布 AirJet Mini G3 固态主动散热芯片，解热能力提升 1/3",
+      "summary": "IT之家 12 月 30 日消息，Frore Systems 当地时间今日发布其第三代 AirJet Mini 全固态 MEMS 主动风冷散热芯片以及 AirJet PAK 5C-G3 散热模块。 AirJet Mini G3 在相同尺寸、质量、功耗、噪声下将总散热能力从二代的 7.5W 提升至 10W，同时背压从 1,750 Pa 增至 2,000 Pa，这意味其在相同安装环境下支持更高性能释放，为无风扇紧凑型系统带来更优秀的持续表现。 AirJet MiniG3G2 尺寸",
+      "content": "<p data-vmark=\"0688\">IT之家 12 月 30 日消息，Frore Systems 当地时间今日发布其第三代 AirJet Mini 全固态 MEMS 主动风冷散热芯片以及 AirJet PAK 5C-G3 散热模块。</p><p data-vmark=\"333a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c55b0c8b-0cf1-4158-b160-cfa7984d4da5.png\" w=\"1440\" h=\"935\" data-weibo=\"0\" data-vmark=\"7f78\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"9ccb\">AirJet Mini G3 在相同尺寸、质量、功耗、噪声下<strong>将总散热能力从二代的 7.5W 提升至 10W</strong>，同时<strong>背压从 1,750 Pa 增至 2,000 Pa</strong>，这意味其在相同安装环境下支持更高性能释放，为无风扇紧凑型系统带来更优秀的持续表现。</p><table align=\"center\"><tbody><tr class=\"firstRow\"><td valign=\"middle\" align=\"center\">AirJet Mini</td><td valign=\"middle\" align=\"center\">G3</td><td valign=\"middle\" align=\"center\">G2</td></tr><tr><td valign=\"middle\" align=\"center\">尺寸</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"2\">27×41.5×2.75 (mm)</td></tr><tr><td valign=\"middle\" align=\"center\">质量</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"2\">7 g</td></tr><tr><td valign=\"middle\" align=\"center\">总解热能力</td><td valign=\"middle\" align=\"center\">10 W</td><td valign=\"middle\" align=\"center\">7.5 W</td></tr><tr><td valign=\"middle\" align=\"center\">最大功耗</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"2\">1.2 W</td></tr><tr><td valign=\"middle\" align=\"center\">背压</td><td valign=\"middle\" align=\"center\">2,000 Pa</td><td valign=\"middle\" align=\"center\">1,750 Pa</td></tr><tr><td valign=\"middle\" align=\"center\">最大噪声</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"2\">24 dB(A)</td></tr></tbody></table><p data-vmark=\"5174\"><strong>首批搭载 AirJet Mini G3 芯片的超薄笔记本电脑即将面世</strong>。Frore Systems 将在 CES 2027 展示全新笔电设计。</p><p data-vmark=\"69ae\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1a5ef21b-23d3-4db3-aa9c-4a0b0c005729.png\" w=\"1440\" h=\"846\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"c85d\"></p><p data-vmark=\"72a1\">AirJet PAK 5C-G3 则整合多个散热芯片，能以 7.5 W 的自身功耗去除 60 W 的热量，最大噪声 32 dB(A)，同样能提供 2,000 Pa 背压。对于单板计算机等紧凑型工业 / 边缘设备而言，其解热能力优于传统风扇。</p>",
+      "link": "https://www.ithome.com/1/050/015.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/015.htm"
+    },
+    {
+      "id": 9341,
+      "title": "联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元",
+      "summary": "IT之家 12 月 30 日消息，联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD，售价 19999 元。 联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45TOPS）+ 后摩 M50 dNPU（160 TOPS INT8）的异构 AI 计算架构，实现 INT4/INT8 混合精度量化推理，基准测试精度达到 BF16 全精度的 98.3%，Decode 速度平均约 15~50 Token/s。 联想 AI",
+      "content": "<p data-vmark=\"e4db\">IT之家 12 月 30 日消息，联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD，<strong>售价 19999 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"ab91\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5822e356-881c-491a-8855-6ef9b0638815.jpg?x-bce-process=image/format,f_auto\" w=\"750\" h=\"1978\" data-mpos=\"2,0\" data-weibo=\"0\"  data-vmark=\"f1e0\" class=\"no-alt-img\"></p><p data-vmark=\"9947\">联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45TOPS）+ 后摩 M50 dNPU（160 TOPS INT8）的异构 AI 计算架构，实现 INT4/INT8 混合精度量化推理，基准测试精度达到 BF16 全精度的 98.3%，Decode 速度平均约 15~50 Token/s。</p><p data-vmark=\"17b2\">联想 AI 主机 P7 配备 80GB 内存（此芯 P1 侧 32GB + 后摩 M50 侧 48GB）与 1TB PCIe 4.0 SSD；TDP 30W、支持移动电源供电；<strong>至高可运行 125B MoE 大模型</strong>。</p><p style=\"text-align: center;\" data-vmark=\"dabe\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9cf1f242-d4ad-4701-a900-b12751cf1aab.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1963\" data-weibo=\"1\" data-vmark=\"30ce\" class=\"no-alt-img\"></p><p data-vmark=\"773e\">创作能力方面，联想 AI 主机 P7 支持图像、视频、音乐等多模态生成：图像至高可达 2400×1792 分辨率，视频至高可达 1344×768 分辨率，音乐至高可生成 200+ 秒内容；覆盖通用推理、文本生成、编程、OCR、ASR / TTS、语义检索等多种 AI 任务。</p><p style=\"text-align: center;\" data-vmark=\"0df8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/14af4dbb-7646-4117-8509-2faebe2426fd.jpg?x-bce-process=image/format,f_auto\" w=\"750\" h=\"750\" data-weibo=\"2\" alt=\"多模态创作图\" data-vmark=\"4aa9\"></p><p data-vmark=\"317d\">IT之家附这款产品主要参数：</p><p style=\"text-align: center;\" data-vmark=\"d87f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b53fd618-da8a-41ce-9088-a24561d08c6e.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1164\" data-weibo=\"3\" data-vmark=\"2fb4\" class=\"no-alt-img\"></p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tSd6bh2\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tydQeFz\" data-iosurl=\"https://u.jd.com/tvdwkbr\" data-androidurl=\"https://u.jd.com/tYdqYCj\" data-hosnexturl=\"https://u.jd.com/tydimTf\" data-hosurl=\"https://u.jd.com/tSdMeny\" data-uwpurl=\"https://u.jd.com/t2dOdhc\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ft3dGyZv%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/t2dItmc\" data-lpwxurl=\"https://u.jd.com/tSd84qj\"   data-ncid=\"307959\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/594385/37/1423/288996/6b06b351Fc5103cd7/08ee320320f67c54.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">联想（Lenovo）AI 主机 P7</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">19999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/050/011.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/011.htm"
+    },
+    {
+      "id": 9342,
+      "title": "全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元",
+      "summary": "IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。 京东海信 UX 首款 RGB-MiniLED 显示器 32 英寸玲珑真彩背光 AI 画质芯片 黑曜屏 4K160Hz 双模电竞 游戏显示屏 9999 元直达链接 据介绍，海信 UX 是全球首款 RGB-Mini LED 显示器，搭载玲珑真彩背光系统，拥有 6912 个玲珑控色分区、2000nits 真彩高亮度；支持 4K 160Hz 和 F",
+      "content": "<p data-vmark=\"0000\">IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。</p><dir><a href=\"https://u.jd.com/t3dqyuX\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tvdw9Pa\" data-iosurl=\"https://u.jd.com/tvdu3mG\" data-androidurl=\"https://u.jd.com/t3dMe6u\" data-hosnexturl=\"https://u.jd.com/tythVNF\" data-hosurl=\"https://u.jd.com/tyduKYN\" data-uwpurl=\"https://u.jd.com/tSd6EH9\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftPdCVnJ%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tydKTou\" data-lpwxurl=\"https://u.jd.com/tPdGyQm\"   data-ncid=\"307956\" contenteditable=\"false\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/610476/17/7161/127231/6b33b306F795cd151/0083320320b6edd3.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">海信 UX 首款 RGB-MiniLED 显示器 32 英寸</span></span><span class=\"card-abstract\">玲珑真彩背光 AI 画质芯片 黑曜屏 4K160Hz 双模电竞 游戏显示屏</span><span class=\"card-controls\"><span class=\"price\"> 9999 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p data-vmark=\"00a9\">据介绍，海信 UX 是全球首款 RGB-Mini LED 显示器，搭载玲珑真彩背光系统，拥有 6912 个玲珑控色分区、2000nits 真彩高亮度；支持 4K 160Hz 和 FHD 320Hz 双模切换。</p><p data-vmark=\"8ed2\">其采用红、绿、蓝三色独立 Mini LED 背光方案，配合定制穹顶透镜与首创 RGB 黄金光路矩阵，从物理层面防串色、防偏色（IT之家注：可实现 100% BT.2020 原生色域与 108bits 控色精度）。</p><p data-vmark=\"44ed\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9cdbd976-1d1e-4736-9ad2-e45cbdf237e6.jpg?x-bce-process=image/format,f_auto\" w=\"1200\" h=\"1425\" data-weibo=\"0\"  alt=\"海信UX显示器详情图\" data-vmark=\"bfca\"></p><p data-vmark=\"bfcd\">该显示器搭载旗舰电视同款的信芯 AI 画质芯片 H7，实现光色同控与 3 倍以上控制精度；同时配备黑曜屏，具备镜面抗反、深邃黑场超通透的特点，从物理层面根治 OLED 烧屏隐患，并支持硬件低蓝光，有害蓝光减少 42%。</p>",
+      "link": "https://www.ithome.com/1/050/009.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/009.htm"
+    },
+    {
+      "id": 9343,
+      "title": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜",
+      "summary": "IT之家 12 月 30 日消息，地平线今日在官方微博发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片单月装机量达到 282002 颗，市场份额达 29.6%，跃居当月中国高阶智驾域控芯片市场首位。 地平线表示，在连续 10 个月保持增长后，该公司首次在这一榜单中拿下高阶智驾域控芯片单月装机量第一，超过此前位居榜首的英伟达。 根据榜单，2026 年 11 月国内 ADAS（高级驾驶辅助系统）域控芯片装机量前十名如下： IT之家注",
+      "content": "<p data-vmark=\"82b1\">IT之家 12 月 30 日消息，地平线今日在官方微博发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片单月装机量达到 282002 颗，市场份额达 29.6%，跃居当月中国高阶智驾域控芯片市场首位。</p><p style=\"text-align: center;\" data-vmark=\"7b90\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/13aa8bfb-e0a7-4828-a5c6-86577765b598.png?x-bce-process=image/format,f_auto\" w=\"702\" h=\"622\" data-mpos=\"2,0\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F5704666369%2FRyjoC4dY9%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" data-vmark=\"66c6\" class=\"no-alt-img\"></p><p data-vmark=\"575b\">地平线表示，在连续 10 个月保持增长后，<strong>该公司首次在这一榜单中拿下高阶智驾域控芯片单月装机量第一，超过此前位居榜首的英伟达</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7521\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c3b60c12-fd44-43e9-9c04-d6f85e2a354f.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"920\" data-weibo=\"1\" data-vmark=\"647e\" class=\"no-alt-img\"></p><p data-vmark=\"73d6\">根据榜单，2026 年 11 月国内 ADAS（高级驾驶辅助系统）域控芯片装机量前十名如下：</p><p style=\"text-align: center;\" data-vmark=\"b5f6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/75a3e4c0-1699-423e-ac5d-5be11d448a19.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"920\" data-weibo=\"2\" data-vmark=\"42f0\" class=\"no-alt-img\"></p><p data-vmark=\"1e1f\">IT之家注意到，地平线与英伟达的市场排名在短短一个月内发生了逆转。今年 10 月，英伟达和地平线的装机量分别为 248715 颗和 214850 颗，市场份额分别为 30.5% 和 26.3%。</p><p style=\"text-align: center;\" data-vmark=\"0b1d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/df81986e-5c97-4f1a-8c9c-e3ace3187183.jpg?x-bce-process=image/format,f_auto\" w=\"690\" h=\"920\" data-weibo=\"3\" data-vmark=\"02be\" class=\"no-alt-img\"></p><p data-vmark=\"8112\">根据上述数据计算，<strong>今年 11 月，地平线装机量环比增长约 31.3%，英伟达则环比下降约 28%</strong>，两者的市场份额差距达到 10.8 个百分点。</p><p data-vmark=\"bc04\">NE 时代分析指出，随着地平线征程系列芯片不断覆盖不同算力和价格区间，加之 HSD 城区辅助驾驶系统实现量产，其产品在主流车型中的应用范围持续扩大。目前，比亚迪已有 30 余款车型与地平线实现量产合作，大众旗下也有超过 7 款量产车型搭载相关芯片及智驾方案。</p><p data-vmark=\"aed6\">值得一提的是，今年 9 月 5 日，地平线创始人兼 CEO 余凯在 2026 亚布力企业家论坛上曾表示，地平线在大算力芯片领域排名行业第二，仅次于英伟达，<strong>公司 2027 年的目标是在中国高阶自动驾驶芯片市场超过英伟达</strong>。</p>",
+      "link": "https://www.ithome.com/1/050/007.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/007.htm"
+    },
+    {
+      "id": 9344,
+      "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
+      "summary": "IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元（IT之家注：现汇率约合 300.7 亿元人民币）的消息，字节跳动方面回应称，相关信息完全错误，与实际差距较大。 字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。 晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元（现汇率约合 3",
+      "content": "<p data-vmark=\"ad66\">IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 300.7 亿元人民币）</span>的消息，字节跳动方面回应称，<strong>相关信息完全错误，与实际差距较大</strong>。</p><p style=\"text-align: center;\" data-vmark=\"f38b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/cd1761ac-f5c8-4c87-ac19-93931e62aece.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"816\" data-weibo=\"0\" data-vmark=\"b67b\" class=\"no-alt-img\"></p><p data-vmark=\"a476\">字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。</p><p data-vmark=\"1956\">晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元<span class=\"exch-money-value \">（现汇率约合 300.7 亿元人民币）</span>，达到今年 6 月的两倍多，但目前已有所回落。火山引擎相关负责人当时已表示，上述 ARR 数据不实。</p><p data-vmark=\"76fa\">IT之家注意到，字节跳动 CEO 梁汝波此前已就视频生成模型的算力消耗问题作出回应。</p><p data-vmark=\"6220\">在 12 月 16 日举行的火山引擎 FORCE 原动力大会上，梁汝波表示，视频生成模型与语言模型的技术架构存在较大差异，Seedance 生成视频时无需使用高带宽内存（HBM）。</p><p data-vmark=\"75a8\">经过技术优化，字节跳动将五年前为搜索和推荐业务设计、现已淘汰的芯片重新集成互联，用于视频生成，<strong>单颗芯片成本仅为 30 美元（现汇率约合 200.5 元人民币），且不占用大模型训练所需的高规格芯片</strong>。</p><p data-vmark=\"9b85\">梁汝波还透露，在字节跳动全部推理 Token 中，视频生成的 Token 消耗量仅占 1.4%。</p><p data-vmark=\"8ae8\">另据火山引擎此前披露，截至今年 11 月底，字节跳动整体大模型业务 ARR 已突破 500 亿元人民币。火山引擎总裁谭待也曾透露，Seedance 超过一半的收入来自海外市场。</p>",
+      "link": "https://www.ithome.com/1/050/001.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/001.htm"
+    },
+    {
+      "id": 9345,
+      "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
+      "summary": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%；预计全年销量约 1,044 万台，同比下滑 2%。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到阶段性高点后，连续五个月同比负增长，直至 9 月才重回增长通道。9 月销量同比增长 9%；10 月增长动能进一步放大，当月销量",
+      "content": "<p data-vmark=\"0018\">IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%；<strong>预计全年销量约 1,044 万台，同比下滑 2%</strong>。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。</p><p style=\"text-align: center;\" data-vmark=\"b750\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/fdcdb605-85bb-407b-87d5-ea03614c439f.png?x-bce-process=image/format,f_auto\" w=\"1080\" h=\"711\" data-weibo=\"0\" data-vmark=\"f7f1\" class=\"no-alt-img\"></p><p data-vmark=\"a9f8\">从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到阶段性高点后，连续五个月同比负增长，<strong>直至 9 月才重回增长通道</strong>。9 月销量同比增长 9%；10 月增长动能进一步放大，当月销量达到 98 万台，同比增长 32%。</p><p data-vmark=\"54ca\">IT之家从该报告获悉，2026 年全年折叠屏手机市场预计同比下滑 2%，主要受到成本和供给两端压制。二、三季度，存储芯片价格上涨传导至整机 BOM 成本，推动折叠屏手机产品价格上行，抑制了价格敏感度较高的大众消费需求，<strong>二三季度合计销量同比下降 25%</strong>。</p><p data-vmark=\"bde2\">报告还提到，<strong>四季度回暖主要由苹果、华为新品拉动</strong>，但苹果的带动作用仍偏短期。</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"aa86\"><strong>品牌格局方面：</strong>预计 2026 年全年，华为以 61% 的市场份额稳居第一。苹果凭借第四季度上市的 iPhone Duo，预计实现约 99 万台销量，以约 9% 的全年市场份额跃居第二，三星以 7% 的份额位列全年第三。</p></li><li><p data-vmark=\"6a74\"><strong>价格结构方面：</strong>折叠屏手机市场进一步向超高端偏移。10,000 元及以上价位份额升至约 64%，主要受华为 Mate X7、华为 Pura X Max 和 iPhone Duo 的拉动；其中，15,000 元以上价位销量同比增长 277%。万元以下价位普遍收缩，6,000~9,999 元销量份额降至 27%，销量同比下滑 27%；6,000 元以下销量份额从 27% 下降至 9%，同比下滑 67%。低价折叠屏手机空间显著收窄，市场价值重心持续集中在万元以上价位。</p></li><li><p data-vmark=\"a172\"><strong>产品形态方面：</strong>横向内折仍是基本盘，销量占比约 71%，销量同比增长 20%；竖折销量占比 24%，销量同比下滑 37%；三折占比 5%，销量同比增长 14%；横向外折近乎归零。未来将延续横向内折、竖折两大主流形态，三折持续渗透，横向外折进一步边缘化。</p></li></ul></blockquote><p data-vmark=\"6992\"><strong>CINNO Research 预计中国折叠屏手机销量将达到约 1,200 万台，同比增长约 15%</strong>。主要是苹果、华为旗舰产品周期延续，Mate X8 等新品有望持续放量；竖折、三折等创新形态逐步打开新的消费场景；万元以上高端市场仍具备较强的需求韧性。</p><p style=\"text-align: center;\" data-vmark=\"d40b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/20ff896f-91d6-4783-8df2-4c3ef1e8b504.jpg?x-bce-process=image/format,f_auto\" w=\"1500\" h=\"970\" data-weibo=\"1\" data-vmark=\"f346\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/050/000.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/000.htm"
+    },
+    {
+      "id": 9346,
+      "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "summary": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
+      "content": "<article>\n                                <p><a href=\"https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai\" target=\"_blank\">Moore Threads' brand-new S180 graphics card</a> impresses on paper, thanks to a massive 96GB VRAM pool and theoretical compute throughput that would seem to put it in the ballpark of Nvidia's GeForce RTX 5080. But making GPUs that deliver on all the theoretical performance they're capable of is a steep challenge for new contenders in this market, as both Moore Threads' past cards and Intel's Arc products have demonstrated. And if early performance results are any indication, the S180 may not have overcome those challenges. </p><p><a href=\"https://x.com/9550pro/status/2138158820774092877\" target=\"_blank\">In a result shared on X by HXL</a>, the S180 put up a score of 3462, or 34.62 FPS, in the 3DMark Speed Way test. For reference, Speed Way is a 2560x1440 ray-traced benchmark that came out in 2022.</p><p>That result pales in comparison to the RTX 5080, which puts up a score of 9071, or 90.72 FPS, in the same benchmark according to a new run we produced just this morning. We had to pull the entry-level RTX 5060 off the shelf to produce a comparable result. The 5060 delivers a score of 3525, or 35.25 FPS. And AMD's flagship RX 9070 XT is a little under twice as fast, at 6364.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2387px;\"><p class=\"vanilla-image-block\" style=\"padding-top:57.48%;\"><img id=\"Zagr5bXpUJKsCMkufkGk7e\" name=\"mtts180-3DMarkSpeedWay\" alt=\"Moore Threads MTT S180 performance results\" src=\"https://cdn.mos.cms.futurecdn.net/Zagr5bXpUJKsCMkufkGk7e-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"1\" width=\"2387\" height=\"1372\" attribution=\"\" endorsement=\"\" class=\"inline expandable\" /><a href='https://cdn.mos.cms.futurecdn.net/Zagr5bXpUJKsCMkufkGk7e-1920-80.png' target='_blank' class='expand-button icon-expand-image icon' ></a></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p>Of course, we should take this early result with a truckload of salt, as low performance in this one benchmark could stem from any number of causes. For one, Speed Way is a ray-traced test, and the S180's RT performance may lag its raster capabilities. That’s not an unprecedented state of affairs in today’s GPU market. </p><p>Making an effective RT core that works well in tandem with the rest of the GPU is hard work. Even AMD's latest RDNA 4 cards trail their comparable Nvidia Blackwell competition in our GPU Hierarchy despite putting up impressive raster results. And AMD has been making DirectX 12 Ultimate-ready graphics cards for just over six years at this point, on top of its decades of prior experience making GPUs. Moore Threads has only been around for six years in total, and its first products launched just four years ago.  </p><p>For two, we don't know how mature the S180's drivers are at this point. Shipping GPU silicon itself is just the start of a gaming card’s life cycle. Ensuring broad compatibility and the best performance with the untold thousands of games out there across all the possible graphics APIs one might encounter is an enormous task, one that Intel had to shoulder when it launched its Arc A-series products. </p><p>The S180 seems to be a major revamp of Moore Threads’ GPU and instruction set architectures, so whatever software work went into optimizing its older gaming products might not be transferable to this new generation. And its apparent dual-die design and consequent reliance on an on-package interconnect might present performance challenges that monolithic chips aren’t subject to. </p><p>All that said, 3DMark is a prime target for vendor optimization work because of its stature in the industry, and in my own experience with the development process of early graphics silicon, driver optimizations are unlikely to produce massive performance increases for a given workload unless they fix something that was extremely broken to begin with. I wouldn’t expect miracles from further driver refinement.</p><p>In any event, we’ll need to see a broader range of real-world gaming results across raster and RT titles before making a final verdict on the S180’s standing in the modern GPU market. But this early result suggests Moore Threads has a long way to go on the RT side to catch up with the latest and greatest from Nvidia and AMD. </p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "iiZUapmZhGR9qfpzh76LMm"
+    },
+    {
+      "id": 9347,
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+      "content": "<article>\n                                <p>Chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U.S. faces when it comes to export controls. The <a href=\"https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1\"><em>Financial Times</em></a> highlights this with its investigation into Gate of the Era, a Chinese data center company that signed a $671 million (RMB 4.5 billion) deal with the local government in 2024 to operate a data center in Wuhu. The city, located about 200 miles west of Shanghai, is an emerging data center hub in China.</p><p>Despite its legitimate data center business, Gate of the Era has been reportedly involved in AI chip smuggling. Reports indicate that the company took in an estimated revenue of $400 million selling several hundred racks with eight B200 AI GPUs, placing it among the firms that <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-companies-allegedly-smuggled-in-usd1bn-worth-of-nvidia-ai-chips-in-the-last-three-months-despite-increasing-export-controls-some-companies-are-already-flaunting-future-b300-availability\">allegedly smuggled $1 billion worth of Nvidia chips</a> in mid-2025. Nevertheless, the company denied that it sold Nvidia B200 chips.</p><p>But even as the U.S. attempts to enforce its export controls within its borders and has been pressuring its allies to do the same, Washington does not have the same influence within China. Even though Beijing told customs officials to <a href=\"https://www.tomshardware.com/tech-industry/chinese-customs-told-to-block-h200-imports-report-claims-directive-would-effectively-ban-the-nvidia-ai-chip-from-china\">block H200 imports</a> earlier this year, domestic Chinese authorities still view U.S. export controls as “extraterritorial overreach.”</p><p>“Chinese companies that smuggle AI chips alongside licit lines of business may be viewed domestically as fully compliant with Chinese law and sufficiently protected from U.S. retaliation,” Georgetown University Center for Security and Emerging Technology senior data research analyst Jacob Feldgoise told the <em>Financial Times</em>. It’s also the reason why these firms have access to “hundreds of millions of dollars in financing needed to smuggle these chips at scale.”</p><p><a href=\"https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security\">Megaspeed is another infamous example</a> of this practice. The company gained notoriety recently after U.S. intelligence services claimed that its former executive, Alice Huang, was involved in an <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/us-intelligence-believes-jensen-huang-had-romantic-relationship-with-chinese-spy-in-honeypot-operation-spy-suspect-linked-to-company-accused-of-smuggling-usd2-billion-in-ai-chips\">affair with Nvidia CEO Jensen Huang</a> while also being <a href=\"https://www.tomshardware.com/tech-industry/policy/alice-huang-reportedly-instrumental-in-securing-over-usd7-5-billion-of-nvidia-ai-gpu-imports-during-three-year-relationship-with-jensen-huang-helped-move-240-000-banned-chips-into-china-mostly-h100-and-h200\">instrumental in the smuggling of $7.5 billion worth of AI chips</a> into China. More importantly, her husband, fund manager Kang Wei, used his connections to build a web of companies that included Megaspeed and invested in several AI data center ventures. He also reportedly <a href=\"https://www.tomshardware.com/tech-industry/how-shanghai-fund-manager-kang-wei-introduced-his-wife-alice-huang-to-jensen-and-built-usd7-5-billion-nvidia-ai-gpu-smuggling-operation-mistresss-husband-joked-she-was-the-ceos-personal-assistant\">introduced Ms. Huang to the Nvidia chief</a>, even joking that she was Jensen’s “personal assistant.”</p><p>The U.S. has already <a href=\"https://www.tomshardware.com/tech-industry/us-blacklists-megaspeed-but-leaves-potential-loophole-for-lower-performance-chips-company-at-center-of-jensen-huang-affair-scandal-added-to-entity-list\">blacklisted Megaspeed</a>, while <a href=\"https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds\">Singapore charged the company</a> under its Corruption, Drug Trafficking, and Other Serious Crimes Act. However, Ms. Huang, who <a href=\"https://www.tomshardware.com/tech-industry/suspected-chinese-spy-at-center-of-jensen-huang-affair-surfaces-in-beijing-alice-huang-last-spotted-heading-to-shanghai-after-being-detained-questioned-in-singapore-in-2025-allegedly-helped-china-smuggle-hundreds-of-thousands-of-banned-chips\">surfaced in Beijing</a> in November, remains out of reach of U.S. authorities.</p><p>This highlights the difficulty that the U.S. faces when it comes to controlling where its most advanced AI chips end up. Washington and Beijing are currently locked in an AI race, with the White House taking steps to ensure that it retains a technological edge over its East Asian rival by blocking access to Nvidia GPUs.</p><p>Nevertheless, the unraveling of Jensen Huang’s affair with Alice Huang highlighted the continued smuggling of powerful AI GPUs into China. A series of <a href=\"https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang\">hearings with multiple House committees</a> and the Senate Banking Committee finally got the Nvidia CEO to admit that AI chips were being diverted to China, with one U.S. senator even telling Mr. Huang, “<a href=\"https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned\">Your only priority is Nvidia’s profits and U.S. national security be damned</a>.”</p><p>A few weeks after these hearings, the <a href=\"https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking\">Senate passed an overarching bill</a> with wide bipartisan support that included tighter provisions on export controls, among others. The <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power\">House of Representatives unanimously passed it</a> soon after, with President Donald Trump initially saying that <a href=\"https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures\">he would sign the bill</a> into law despite his reservations and Chinese threats. The president changed his tune a few days later, though, saying that <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority\">he won’t sign or veto it</a>, meaning that it will automatically become law on January 1, 2027, if he sticks to his word.</p><p>The new law supposedly makes it far more difficult to divert Nvidia AI chips into China and imposes far harsher penalties. It also strips the executive branch of some of its discretionary power, including mandatory license denials to countries of concern, like China, restrictions on the issuance of general licenses, and an 18-month waiting period before the Commerce Department can modify technical thresholds, which are also subject to congressional consultation.</p><p>These measures are designed to more effectively limit the flow of Nvidia’s AI chips into China, but it remains to be seen how effective they will be. The amount of money companies spend on AI chips makes smuggling so lucrative that companies and individuals are willing to take the risk. This is further complicated by the fact that some Chinese authorities do not recognize U.S. export controls, with reports saying that you could buy these banned chips if you know the right people and have the cash for them.</p><p>Both <a href=\"https://www.cotton.senate.gov/news/press-releases/cotton-huizenga-to-lutnick-stronger-export-controls-of-ai-chips-is-needed/\">lawmakers</a> and administration officials agree that export controls are a challenging problem, and no measure will ever completely stop smuggling. Still, the U.S. believes that it <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown\">needs to take steps to keep China behind</a> in the AI race or risks facing a new reality where it may no longer be the leading technological power on Earth.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "FkLEfWDEZDjSBdeJyXZEk"
+    },
+    {
+      "id": 9348,
+      "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor  — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot",
+      "summary": "Our monitor expert called this \"one of the best HDR OLEDs I’ve reviewed\" and a \"good value\" just last month when it was $900.",
+      "content": "<article>\n                                <p>It's not often, especially in recent years, that a great product gets a lot more affordable not long after we review it. But that's what's happening with the Samsung Odyssey OLED G8 G80SH, a 32-inch, 4K QD-OLED gaming monitor with a 240 Hz refresh rate and 98W of built-in USB-C power for connecting and powering a (non-gaming) laptop with a single cable. We called the monitor a \"good deal\" and \"one of the best HDR OLEDs\" <a href=\"https://www.tomshardware.com/monitors/gaming-monitors/samsung-odyssey-g8-g80sh-32-inch-4k-oled-gaming-monitor-review\">when we reviewed it</a> just over a month ago, back when it was selling for $899. Now it's <a href=\"https://computers.woot.com/offers/samsung-ls32hg800snxza-32-inch-4k-oled-g8-monitor-sil?ref=w_cnt_lnd_cat_pc_6_1\">on sale at Woot for $220 off, just $679. </a></p><ul><li><a href=\"https://computers.woot.com/offers/samsung-ls32hg800snxza-32-inch-4k-oled-g8-monitor-sil?ref=w_cnt_lnd_cat_pc_6_1\">Check out this deal at Woot</a></li></ul><p>Our reviewer said the G8 G80SH  \"delivers a stunning image with no need for calibration and addictive gaming that will keep you playing for hours.\" It sports a matte anti-glare screen coating and is great for HDR content, thanks in part to DisplayHDR True Black 500 certification and 1,000-nit peak brightness. This is a great screen at the lowest price we've seen. <br /><br />The only real negatives about this screen are that it lacks internal speakers (which you wouldn't want to use anyway) and the absence of variable brightness for SDR content. </p><div class=\"product star-deal\"><a data-dimension112=\"76497608-0465-11f2-85ed-cd35df72c2bd\" data-action=\"Star Deal Block\" data-label=\"Odyssey G8 G80SH\" data-dimension48=\"Odyssey G8 G80SH\" data-dimension25=\"$679.99\" href=\"https://computers.woot.com/offers/samsung-ls32hg800snxza-32-inch-4k-oled-g8-monitor-sil?ref=w_cnt_lnd_cat_pc_6_1\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1500px;\"><p class=\"vanilla-image-block\" style=\"padding-top:77.47%;\"><img id=\"cTH5ZSf8yHzeXxJaDMi54M\" name=\"Odyssey G8 G80SH\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/cTH5ZSf8yHzeXxJaDMi54M-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1500\" height=\"1162\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><p><strong><a href=\"https://computers.woot.com/offers/samsung-ls32hg800snxza-32-inch-4k-oled-g8-monitor-sil?ref=w_cnt_lnd_cat_pc_6_1\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"76497608-0465-11f2-85ed-cd35df72c2bd\" data-action=\"Star Deal Block\" data-label=\"Odyssey G8 G80SH\" data-dimension48=\"Odyssey G8 G80SH\" data-dimension25=\"$679.99\">Odyssey G8 G80SH: was $899.99 now $679.99</a></strong><br />Samsung's Odyssey G6 G80SH is a high-end 32-inch, 240Hz, QD-OLED that delivers 99% DCI-P3+ color gamut, 1,000 nits of peak brightness, and includes 98W of power delivery through its USB-C port.<a class=\"view-deal button\" href=\"https://computers.woot.com/offers/samsung-ls32hg800snxza-32-inch-4k-oled-g8-monitor-sil?ref=w_cnt_lnd_cat_pc_6_1\" target=\"_blank\" rel=\"nofollow\" data-dimension112=\"76497608-0465-11f2-85ed-cd35df72c2bd\" data-action=\"Star Deal Block\" data-label=\"Odyssey G8 G80SH\" data-dimension48=\"Odyssey G8 G80SH\" data-dimension25=\"$679.99\">View Deal</a></p></div><p>Connectivity is ample, with the Odyssey OLED G8 G80SH offering one DisplayPort 2.1, two HDMI 2.1 ports, the USB-C port supporting up to 98W, along with a 3.5mm headphone output and two USB Type-A (5 Gbps) ports. Remember that you'll need to bring your own speakers, but anything on our <a href=\"https://www.tomshardware.com/best-picks/best-pc-speakers\">Best PC Speakers</a> list will sound miles better than anything that could fit in a monitor. And with a screen this good, you'll definitely want audio that matches the immersion of the pixels in front of you. </p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "qDrPNu7WoJAeWA9MtNSkc"
+    },
+    {
+      "id": 9349,
+      "title": "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors",
+      "summary": "The WL-UTD62M is a solid Thunderbolt 5 dock from Wavlink, offering port variety and consistent performance.",
+      "content": "<article>\n                                <p>If you're in the market for a new <a href=\"https://www.tomshardware.com/peripherals/docking-stations-hubs/testing-the-top-thunderbolt-5-docks-with-up-to-140w-power-delivery-10-gbe-and-even-internal-m-2-ssd-slots-razer-caldigit-hyper-ivanky-and-wavlink-go-head-to-head\"><u>Thunderbolt 5 docking station</u></a>, the <a href=\"https://www.tomshardware.com/peripherals/docking-stations-hubs/testing-thunderbolt-5-docks-vectotech-v-core-vs-orico-tb5-thunderbolt-5-dock\"><u>sheer number of choices</u></a> can be a bit overwhelming. There are options in the $200 range, along with premium docks that can hit $600 or more. Wavlink has a new option that basically splits the difference in the form of the WL-UTD62M.</p><p>The WL-UTD62M is a 15-port Thunderbolt 5 dock with active cooling, an internal M.2 slot for SSD expansion, and support for up to two 8K monitors or four 4K monitors. The dock carries a street price of $389, so let's take a deep dive into all that it offers.</p><h2 id=\"design-of-the-wavlink-wl-utd62m\">Design of the Wavlink WL-UTD62M</h2><p>Like many premium docks, the WL-UTD62M features an aluminum unibody design to help dissipate heat. In this case, the aluminum is anodized dark grey, which gives it a somewhat menacing \"monolith\" appearance. Thunderbolt docks are notorious for running warm, and to ensure that all of your peripherals are operating optimally at all times, Wavlink added dual cooling fans at the bottom of the WL-UTD62M. With the dock sitting on my desk, I could not hear the fans at an arm’s length away. The only way that I could hear them, under load, was when I had my ear practically on top of the dock.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/6v6adzTbxkWnMAdJgtfe9a-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/gQ3sgMZitFmtwUDD8cvaAa-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/NfnhW7vbsmzog9XimNoHCa-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure></figure><p>The WL-UTD62M is designed to stand vertically on your desk, although you could lay it on its side if you choose. The dock measures 6.12 x 3.87 x 2.93 inches, making it compact enough not to take up a huge amount of real estate on your desk.</p><p>Wavlink includes an external 180-watt power adapter with the WL-UTD62M, along with a 1-meter Thunderbolt 5 cable for connecting to the host PC or Mac, a screwdriver, and a thermal pad for your SSD. </p><h2 id=\"wavlink-wl-utd62m-specifications\">Wavlink WL-UTD62M Specifications</h2><div ><table><tbody><tr><td class=\"firstcol \" ><p><strong>External Power Supply</strong></p></td><td  ><p>180 watts</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Maximum Power to Host</strong></p></td><td  ><p>140 watts</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Front Ports</strong></p></td><td  ><p>1x Thunderbolt 5 (35W PD), 1x 10 Gbps USB-C, 1x 10 Gbps USB-A, 1x SD/microSD Reader, 1x 3.5 mm audio jack</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Rear Ports</strong></p></td><td  ><p>3x 10 Gbps USB-A, 2x HDMI 2.1, 1x 2.5 GbE, 1x Thunderbolt 5, 1x Thunderbolt 5 (Host)</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Monitor Support</strong></p></td><td  ><p>Up to four 4K monitors in Windows 11, up to three 4K monitors in macOS</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Total Number of Ports</strong></p></td><td  ><p>15</p></td></tr><tr><td class=\"firstcol \" ><p><strong>Price (MSRP)</strong></p></td><td  ><p><a href=\"https://www.newegg.com/p/pl?d=Wavlink+WL-UTD62M\">$349.99</a></p></td></tr></tbody></table></div><div data-widget-type=\"review\" data-model-name=\"Wavlink WL-UTD62M,Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\"></div><h2 id=\"ports-on-the-wavlink-wl-utd62m\">Ports on the Wavlink WL-UTD62M</h2><p>When it comes to available ports, Wavlink didn't skimp. Starting at the front, there's a Thunderbolt 5 port (35W PD), a 10 Gbps USB-C port, a 10 Gbps USB-A port, a microSD slot, an SD slot, and a 3.5 mm audio jack. Moving around to the back, you'll find a 2.5 GbE port, three 10 Gbps USB-A ports, two <a href=\"https://www.tomshardware.com/news/hdmi-2-1-cables-are-about-to-get-longer-a-lot-longer\"><u>HDMI 2.1</u></a> ports, a <a href=\"https://www.tomshardware.com/news/thunderbolt-5-debuts-120-gbps-speed-is-three-times-faster-than-previous-gen\"><u>Thunderbolt 5</u></a> port, and an upstream Thunderbolt 5 port (140W) to the host machine.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/r4wXGt65KFFEWSRFN2Co9a-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/LeJz3LhqyFYwWp5qerv6Ca-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure></figure><p>But that’s not all that the WL-UTD62M has to offer with regard to expansion. There’s a circular panel on the side of the dock that is held in place by a single screw. If you remove that screw, you’ll find an M.2 4x4 slot that can accept up to an <a href=\"https://www.tomshardware.com/reviews/best-ssds,3891.html\"><u>8TB PCIe 4.0 SSD</u></a>.</p><h2 id=\"performance-and-everyday-usability-of-the-wavlink-wl-utd62m\">Performance and Everyday Usability of the Wavlink WL-UTD62M</h2><p>I used the WL-UTD62M with a wide range of devices to get a feel for its performance, ease of use, and limitations. In this case, I tested with a Thunderbolt 5-equipped desktop PC (which was used for SSD testing), an <a href=\"https://www.tomshardware.com/desktops/mini-pcs/mac-mini-m4-pro-hands-on\"><u>Apple Mac Mini (M4)</u></a>, and an <a href=\"https://www.tomshardware.com/video-games/handheld-gaming/msi-claw-8-ex-ai-plus-review\"><u>MSI Claw 8 EX AI+</u></a> handheld gaming PC.</p><figure role=\"gallery\"><figure><img src=\"https://cdn.mos.cms.futurecdn.net/nezxPx9ZTVKBQ4UfDd4s9a-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure><figure><img src=\"https://cdn.mos.cms.futurecdn.net/3JzvJmQZefJna6T3HxWz9a-1920-80.jpg\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" /><figcaption><small role=\"credit\">Tom's Hardware</small></figcaption></figure></figure><p>My first test was to see how the WL-UTD62M handles monitors, which it did with ease. I first connected my 49-inch, 240 Hz DQHD OLED gaming monitor. It was properly identified at the correct resolution and refresh rate in Windows 11 and macOS Golden Gate. I next removed my 49-inch monitor and connected two 15.6-inch 1080p monitors over HDMI without issue. At full tilt, I was able to connect four displays at once to the WL-UTD62M by connecting two USB-C monitors via the Thunderbolt 5 ports and the other two via the dual HDMI 2.1 ports in Windows 11.</p><p>Beyond the monitor juggling, I also ran the dock through my usual gamut of accessories, including microSD and SD cards, USB-A and USB-C thumb drives, a USB receiver for my wireless mouse, among other devices. I also used the front Thunderbolt 5 port (35-watt PD) to fast-charge an iPad mini and an iPhone Air.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1999px;\"><p class=\"vanilla-image-block\" style=\"padding-top:71.19%;\"><img id=\"fQDTwBpbfkdyLpkixyiQ8a\" name=\"image4\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" src=\"https://cdn.mos.cms.futurecdn.net/fQDTwBpbfkdyLpkixyiQ8a-1920-80.png\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1999\" height=\"1423\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>Since the WL-UTD62M includes an internal M.2 slot, I’d be remiss if I didn’t throw an SSD in there to test transfer speeds. In this case, I used the same 1TB PCIe 4.0 SSD that I use for Thunderbolt and USB-C dock testing. I then connected the WL-UTD62M to my Windows 11 desktop that includes native Thunderbolt 5 ports.  </p><p>In CrystalDiskMark, the WL-UTD62M hit 5,559.9 MBps in sequential reads and 4,157.5 MBps in sequential writes. These speeds were roughly in line with other Thunderbolt 5 docks with internal M.2 slots that we’ve tested.</p><h2 id=\"bottom-line\">Bottom Line</h2><p>The Wavlink WL-UTD62M Thunderbolt 5 dock did all that I asked of it and performed well. It offers a robust set of ports, including dual HDMI ports and a 2.5 GbE port for networking. It would have been nice to get an additional downstream Thunderbolt 5 port (for a total of three instead of two), but I can excuse that omission given the internal M.2 slot.</p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:1999px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.28%;\"><img id=\"NY5onTkcgP4w7FnWyTv8sZ\" name=\"image2\" alt=\"Wavlink WL-UTD62M 15-port Thunderbolt 5 dock\" src=\"https://cdn.mos.cms.futurecdn.net/NY5onTkcgP4w7FnWyTv8sZ-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"1999\" height=\"1125\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Tom's Hardware)</span></figcaption></figure><p>If you are a multi-monitor fiend, the WL-UTD62M supports up to four 4K monitors as long as you’re running Windows 11. If you’re on a Mac, the limit is three, so keep that in mind. With a price tag of $389.99, the WL-UTD62M hits the sweet spot of pricing for Thunderbolt 5 docks, although the <a href=\"https://www.tomshardware.com/peripherals/docking-stations-hubs/testing-three-sub-usd400-thunderbolt-5-docking-stations\"><u>UGREEN Maxidok</u></a> comes in a bit cheaper (<a href=\"https://www.amazon.com/UGREEN-Maxidok-Thunderbolt-Transfer-Charging/dp/B0FRM8Q873/\"><u>$319</u></a>) if you’re looking to save a few bucks.</p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "mesh7hP6AE32m4S3vyVxVk"
+    },
+    {
+      "id": 9350,
+      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+      "summary": "An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let the underutilized NPU handle frame generation.",
+      "content": "<article>\n                                <p>A handheld gaming enthusiast has developed frame generation software for the ASUS ROG Xbox Ally X using the XDNA 2 NPU built into its AMD Ryzen AI Z2 Extreme APU. <a href=\"https://github.com/sdil87/ally-fg\"><u><em>Ally FrameGen</em></u></a> allows the handheld to achieve smoother gameplay without dramatically increasing power draw. The mod even beats out popular GPU-based frame generation options, managing 10 more FPS in <em>Death Stranding,</em> compared to OptiScaler and Lossless scaling.</p><p>SDil87’s Reddit post states that they love gaming at 13-17 W on their Xbox Ally X, but wanted smoother gameplay without using more power. They point out that frame generation software using the GPU competes with the game, decreasing native frame rates, while a 50 TOPS XNDA 2 NPU does effectively nothing for most games.</p><figure><blockquote class=\"reddit-card\"  ><a href=\"https://www.reddit.com/r/XboxAlly/comments/1yu9gwz/ally_framegen_npupowered_frame_generation_for_rog\">Ally FrameGen — NPU-powered Frame Generation for ROG Xbox Ally X</a><figcaption><cite> from <a href=\"https://www.reddit.com/r/XboxAlly\">r/XboxAlly</a></cite></figcaption></blockquote></figure><p>SDil87 wanted to take advantage of that NPU, so they built Ally FrameGen, an NPU-based frame-generation overlay — the GPU can chug along as normal, without competing for resources with the frame generation software. It reportedly runs as an overlay with “no DLL swaps or injection,” meaning it won’t modify any game files that could potentially break it or trigger anti-cheat software. Since it runs as an overlay, though, the game must be in Borderless Windowed or Windowed mode.</p><p>Ally FrameGen supports 2x, 3x, 4x, and adaptive FPS frame generation, but isn’t limited to games, also featuring smooth video playback. On the GitHub repository, the developer says it even works with YouTube in the handheld’s browser. The developer also considered ease of handheld navigation on Ally FrameGen, making use of controller button combinations instead of needing an on-screen keyboard.</p><p>SDil87 tested Ally FrameGen’s performance in the 13 W Silent mode, and with the 2x FPS setting, it managed to take <em>Death Stranding Director’s Cut</em> from 42 FPS to 75 FPS at 1080p, and from 51 FPS to 89 FPS at 900p. Using NPU frame generation only dropped the game’s native FPS by 11-13%, while the GPU-based OptiScaler and Lossless Scaling lost 23-31%. At 2x, OptiScaler achieved 63 FPS at 1080p and 80 FPS at 900p, while Lossless Scaling got 58 FPS and 72 FPS, respectively.</p><p>The developer also says they found Ally FrameGen to have about 10-13 ms less latency compared to Lossless Scaling in their testing. The higher FPS and lower GPU impact on Ally FrameGen contribute to the lower input lag, but the developer admits that (like all Frame Generation software) it still won’t feel like native FPS.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "Khac5roeH9qNU289hLwp24"
+    },
+    {
+      "id": 9351,
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "summary": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application.",
+      "content": "<article>\n                                <p>One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo), or the equivalent of 16 HBM4 memory stacks that operate at 8 GT/s. </p><p>What Innosilicon demonstrated is a rather large chip, presumably with multiple DRAM devices stacked directly on top of the compute die. The company told us that what it had on display was an actual product, not just a technology demonstration. Yet, for obvious reasons, Innosilicon did not disclose what exactly the processor does or who ordered it. One thing is clear: we are dealing with a processor with formidable compute capabilities that is particularly hungry for memory bandwidth. </p><figure class=\"van-image-figure  inline-layout\" data-bordeaux-image-check=\"\" ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:2560px;\"><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"gjfLJ5VhLmkZPuYT4nrymn\" name=\"IMG_3461-innosilicon\" alt=\"Innosilicon\" src=\"https://cdn.mos.cms.futurecdn.net/gjfLJ5VhLmkZPuYT4nrymn-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"2560\" height=\"1440\" attribution=\"\" endorsement=\"\" class=\"inline\" /></p></div></div><figcaption itemprop=\"caption description\" class=\" inline-layout\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Innosilicon)</span></figcaption></figure><p>One of the intriguing questions about the processor (assuming there is no typo in the specification, as even 3.2 TB/s would have been plenty) is: what does it take to get 32 TB/s of memory bandwidth? Assuming that Innosilicon uses DRAM devices with a rather modest data transfer rate of 2 GT/s, we are looking at a whopping 131,072-bit memory interface. If we double the data transfer rate to 4 GT/s, we are still looking at a 65,536-bit memory bus. </p><p>While one can hardly imagine a processor with such a wide memory bus even on a fairly large silicon interposer, hundreds of thousands of connections between two dies are well within the capabilities of modern hybrid bonding technologies. Meanwhile, the actual memory configuration of the system-on-chip is unknown, and we may be dealing with a wide-and-slow DRAM subsystem, a narrow-and-fast subsystem, or a subsystem that features a fairly high data transfer rate and a rather wide interface. </p><p>DRAM-on-Logic has been discussed in the industry for a while as there are quite a few reasons why companies like Innosilicon, Global Unichip Corp. (GUC), and Samsung Foundry have developed their own DRAM-on-Logic solutions besides sheer memory bandwidth. For example, GUC reckons that its DoL memory has an access latency of around 30 ns and consumes about 0.5 pJ per bit transferred, down from 200 ns and 3 pJ per bit in the case of HBM4, according to the company. Also, since there is no need for conventional high-speed memory PHYs, chip designers can use the die real estate otherwise occupied by these PHYs for additional compute units. </p><p>Of course, there are a number of catches with DRAM-on-Logic as well. Firstly, DRAM and logic dies are produced using vastly different process technologies, yet bonding pads on both dies have to line up perfectly, which is challenging and adds to the cost. Then again, HBM4 integration is not cheap either.  </p><p>Secondly, it remains to be seen whether individual DRAM dies (which are most likely custom dies) can be thoroughly tested before they are attached to the processor, as one faulty DRAM die can render the whole assembly useless.  </p><p>Finally, the last thing one wants to put between a power-hungry processor and its heat spreader is several layers of temperature-sensitive DRAM. JEDEC's specification defines a maximum temperature of 85°C for standard DDR5 and 95°C for HBM4 applications. Meanwhile, GUC once indicated that its DoL solution can sustain 125°C. </p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "Af8LsVKs3Eyegd3b3jHxSA"
+    },
+    {
+      "id": 9352,
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "content": "<article>\n                                <p>Despite its performance benefits in some games, Nvidia never added Resizable BAR support to its GeForce RTX 20- and GTX 16-series (codenamed Turing) graphics cards. Now, a developer who goes by the name Wallsy has released Scorpion’s Rebar, a <a href=\"https://github.com/Wallsy19/scorpions-rebar\">free tool on GitHub</a> that enables the feature on these legacy models. The tool runs off a bootable USB drive and does not require flashing the motherboard’s firmware or the graphics card’s vBIOS. One <a href=\"https://www.tomshardware.com/reviews/nvidia-geforce-rtx-2070-founders-edition,5851.html\">GeForce RTX 2070</a> owner reported a 17% gain in frame rates in the <em>Dead Space</em> remake after also changing Nvidia’s GeForce driver settings.</p><p>A processor usually sees a graphics card’s memory through a tiny memory address window that's 256MB wide. On a graphics card with 8GB of onboard memory, that represents only 1/32 of the memory at a time, meaning larger transfers have to be broken up and serialized. Resizable BAR resizes that window to match the entire GPU memory address space, so the processor can transport game data to the graphics card without breaking it into small chunks. Some games <a href=\"https://www.tomshardware.com/news/resizable-bar-intel-z490-motherboard-benchmarks\">run faster</a> as a result.</p><p>Nvidia added <a href=\"https://www.tomshardware.com/news/geforce-driver-465-89-resizable-bar-support\">Resizable BAR support</a> starting with the GeForce RTX 30-series (codenamed Ampere) graphics cards in 2021, but <a href=\"https://www.tomshardware.com/news/nvidia-geforce-rtx-3090-3-percent-performance-boost-resizable-bar\">left out its previous Turing models</a>. Modders got around that hurdle in 2024 with NvStrapsReBar, but it required <a href=\"https://www.tomshardware.com/pc-components/gpus/nvidia-turing-graphics-cards-get-resizable-bar-support-if-youre-willing-to-flash-a-modified-uefi\">flashing modified firmware onto the motherboard</a>, and not everyone is comfortable with the risk involved since it could brick hardware if it goes wrong. Scorpion’s Rebar does not require flashing of any kind, but there is a small catch.</p><p>According to the project's description, users have to boot off a USB drive with Scorpion’s Rebar so that the tool can change a setting in the graphics card’s working registers before the operating system loads. The tool enlarges the window for Resizable BAR. It then writes a mark into the graphics card’s memory through the old window and reads it back through the new one. If the mark comes back wrong, the tool restores everything back to normal. Loading a shim before the operating system boots could be a trust issue of its own for some, although the project's code is all available on GitHub for review. </p><p>The inconvenience with Scorpion’s Rebar is that the registers forget the change with every restart, so users have to boot the system off the USB drive each time they power on their systems. Users can alternatively create a small 512MB partition on a drive with free space and store the Scorpion’s Rebar utility there. That way, they do not have to leave a USB drive connected to the system permanently. Not every motherboard BIOS can start from such a partition, though.</p><p>Resizable BAR will not magically put Turing graphics cards on the same performance level as newer models, either. As the developer simply put it, “Do not expect wonders: some games gain, some do nothing, some lose a little.” </p><p><a href=\"https://www.tomshardware.com/pc-components/gpus/nvidia-gpu-owners-may-be-losing-performance-because-of-a-simple-setting-thats-disabled-by-default-enabling-resizable-bar-with-profile-inspector-can-enhance-gpu-performance-by-up-to-10-percent-in-3dmark\">Nvidia keeps a list of supported games</a> for Resizable BAR instead of globally enabling the feature, and according to the developer, 58 games are on it in the GeForce 610.47 driver. The Scorpion's Rebar tool comes with a lightweight Windows app that can switch Resizable BAR on for unsupported games and can test which setting runs best. It leaves off 15 games that Nvidia purposely blocks, including <em>Grand Theft Auto V</em> and <em>Hogwarts Legacy</em>.</p><h2 id=\"graphics-cards-confirmed-to-work-with-scorpion-s-rebar\">Graphics Cards Confirmed to Work With Scorpion’s Rebar</h2><div ><table><thead><tr><th class=\"firstcol \" ><p>Graphics Card</p></th><th  ><p>Window Opened</p></th><th  ><p>Windows Version</p></th><th  ><p>Confirmed By</p></th></tr></thead><tbody><tr><td class=\"firstcol \" ><p>GeForce GTX 1650</p></td><td  ><p>4GB</p></td><td  ><p>11</p></td><td  ><p>Owner</p></td></tr><tr><td class=\"firstcol \" ><p>GeForce RTX 2060 6GB (TU104)</p></td><td  ><p>8GB</p></td><td  ><p>10 and 11</p></td><td  ><p>Developer</p></td></tr><tr><td class=\"firstcol \" ><p>GeForce RTX 2060 12GB</p></td><td  ><p>16GB</p></td><td  ><p>11</p></td><td  ><p>Owner</p></td></tr><tr><td class=\"firstcol \" ><p>GeForce RTX 2070</p></td><td  ><p>8GB</p></td><td  ><p>11</p></td><td  ><p>Owner</p></td></tr><tr><td class=\"firstcol \" ><p>GeForce RTX 2080 Super</p></td><td  ><p>8GB</p></td><td  ><p>10</p></td><td  ><p>Owner</p></td></tr><tr><td class=\"firstcol \" ><p>GeForce RTX 2080 Ti</p></td><td  ><p>16GB</p></td><td  ><p>11</p></td><td  ><p>Owner</p></td></tr><tr><td class=\"firstcol \" ><p>Radeon RX 6750 GRE 12GB</p></td><td  ><p>16GB</p></td><td  ><p>10</p></td><td  ><p>Owner</p></td></tr></tbody></table></div><p>According to one owner’s test on a GeForce RTX 2070, the performance in <em>Dead Space </em>remake<em> </em>improved by 17%, from 86 FPS to 101 FPS, with Nvidia’s driver settings changed, including a 1.5GB Resizable BAR limit. Scorpion’s Rebar was already active at 86 FPS, so the test does not reveal how much the tool contributes by itself. A <a href=\"https://www.tomshardware.com/reviews/nvidia-geforce-rtx-2080-super-turing-ray-tracing,6243.html\">GeForce RTX 2080 Super</a> saw a smaller 9% improvement in the same title at 1440p (2560x1440) on High settings and DLSS Balanced with the driver setting fully on instead of off. Frame rates in a second game, <em>Data Center Tycoon</em>, barely budged. </p><p>The developer says the tool never touches a game’s files or memory, so anti-cheat software in online games should see an ordinary system with Resizable BAR on. However, not every game has been tested, and compatibility issues could still arise. </p><p>Owners and the developer have confirmed six GeForce graphics cards that work with Scorpion’s Rebar. The GeForce GTX 16-series models are mostly untested, and only the <a href=\"https://www.tomshardware.com/reviews/geforce-gtx-1650-turing-gpu,6096.html\">GeForce GTX 1650</a> is confirmed to work so far. The tool also aims to make newer graphics cards, including the GeForce RTX <a href=\"https://www.tomshardware.com/features/nvidia-ada-lovelace-and-geforce-rtx-40-series-everything-we-know\">40-series</a> (Ada Lovelace) and <a href=\"https://www.tomshardware.com/pc-components/gpus/nvidia-blackwell-rtx-50-series-gpus-everything-we-know\">50-series</a> (Blackwell) and AMD's Radeon <a href=\"https://www.tomshardware.com/reviews/amd-radeon-rx-480-polaris-10,4616.html\">RX 400</a> (Polaris) to <a href=\"https://www.tomshardware.com/pc-components/gpus/amd-rdna4-rx-9000-series-gpus-specifications-pricing-release-date\">RX 9000</a> (RDNA 4) series, run Resizable BAR on legacy motherboards that lack the option. The <a href=\"https://www.tomshardware.com/news/amd-releases-rx-6750-gre-in-asia-clearing-out-navi-22-inventory\">Radeon RX 6750 GRE</a> seemingly works, and it was on a motherboard that already had the option.</p><p>To get Scorpion’s Rebar to work, users still need to enable the Above 4G Decoding option inside their motherboard’s firmware. The standard version needs Secure Boot off, while a second version works with Secure Boot enabled after a one-time approval of the developer’s key. BitLocker users should have their recovery key ready since Windows may ask for it. Scorpion’s Rebar is untested with sleep and hibernation. It is also untested on laptops, where the developer warns that Windows can crash to a blue screen.</p><p>The project is less than two weeks old. Version 1.0.0 came out on December 16 and has since been followed by version 1.9.0 on December 28, which includes a self-updater. The developer changed the project to an open-source license today, so other developers can modify the code and share their own versions.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "rbtYoHnwhSFQC63J6cXBNg"
+    },
+    {
+      "id": 9353,
+      "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+      "summary": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+      "content": "<article>\n                                <p>Gamers active around 2010 might remember all the hubbub about building machines with two GPUs, in setups called SLI or CrossFireX, depending on whether they used Nvidia or AMD graphics cards. Although SLI went away in the RTX 3000 era, multi-GPU rendering pops up on occasion. Hardware enthusiast Madness <a href=\"https://x.com/madness727/status/2138050708683321478/photo/2\" target=\"_blank\">just posted a tweet</a> saying he employed two RTX 5090s and an SLI mod to \"cheese\" the 3DMark Time Spy Extreme leaderboards.</p><p>Madness' scores for that benchmark are <a href=\"https://www.3dmark.com/spy/67454439\" target=\"_blank\">40160</a> and 38925, respectively, putting his setup in places #3 and #5 of <a href=\"https://www.3dmark.com/search#advanced?test=spy%20X&amp;cpuId=&amp;gpuId=&amp;gpuCount=2&amp;gpuType=ALL&amp;deviceType=ALL&amp;storageModel=ALL&amp;modelId=&amp;showRamDisks=false&amp;memoryChannels=0&amp;country=&amp;scoreType=overallScore&amp;hofMode=false&amp;showInvalidResults=false&amp;freeParams=&amp;minGpuCoreClock=&amp;maxGpuCoreClock=&amp;minGpuMemClock=&amp;maxGpuMemClock=&amp;minCpuClock=&amp;maxCpuClock=\" target=\"_blank\">the leaderboard</a> as of this writing. The boards are littered with modded setups, and the current highest score is a configuration with two Blackwell RTX Pro 6000 cards.</p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2138050708683321478\"><p lang=\"en\" dir=\"ltr\">NVIDIA SLI Has been Unlocked and can be Enabled on RTX50 series GPUs!Thanks to this Unlock I was able to cheese the 3DMARK Timespy Extreme standings and score #3 in the Hall of Fame with Two RTX5090 and 14900kHuge props to the incredible guys in the OC community for making this a reality! You're awesomeLink to the score: 3dm/169325865<a href=\"https://twitter.com/cantworkitout/status/2138050708683321478\">December 29, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>His efforts sit just behind those of Frenchman Dr. Antoine, who managed to somehow boost his cards' GPU clock to an absurd 7600 MHz, a significant step up from Madness' 6200 MHz. The RTX 5090 results are all from today, too, indicating that whichever mod was used, it's very recent, and Madness didn't reveal it.</p><p>The bigger question here, though, is what <em>type</em> of mod that was. The last card to support SLI was the RTX 3090 — the only card in the entire 3000-series to do so, too. Consumer RTX cards no longer have an SLI/NVLink bridge to directly exchange data between GPUs.</p><p>Therefore, any SLI enablement will almost certainly be done via software, leveraging the same mechanisms as standard multi-GPU setups that use the PCIe bus for data exchange — and with the corresponding performance drawbacks. For reference, a high score for just the one RTX 5090 is around 37,000, illustrating how doubling the cards doesn't necessarily double performance.</p><p>While modern software can use multiple GPUs via DirectX 12 or Vulkan's standard namesake features, it needs to be specifically programmed to do so and handle all sorts of edge cases like mismatched cards. That's the case with GravityMark, whose leaderboard was already littered with dual RTX 5090 setups.</p><p>Time Spy Extreme, however, <a href=\"https://support.benchmarks.ul.com/support/solutions/articles/44002136148-time-spy-engine\" target=\"_blank\">can only use</a> good ol' SLI or CrossFireX, features provided directly by the graphics drivers that present a pair of cards as if it were just the one. The likeliest path to success, then, is a driver mod.</p><p>Some sleuthing dug up an RTX 5090 SLI soft-mod called <a href=\"https://github.com/ShynixOC/AfrUnlock\" target=\"_blank\">AFR Unlock</a>, but according to its README file, it specifically targets the 3DMark Fire Strike benchmark, in DirectX 11 mode, and Nvidia driver version 572.83. It's possible that there's another \"SLI\" soft-mod out there, maybe based on this one.</p><p>The \"AFR\" in the name probably means Alternate Frame Rendering, a multi-GPU rendering method where one card renders even frames, and the other renders odd ones. This brute-force method is prone to timing issues and precludes VRAM pooling, but it does work.</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "WXvoSSRFQn88VmJVpKtKrX"
+    },
+    {
+      "id": 9354,
+      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
+      "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
+      "content": "<article>\n                                <p>Following <a href=\"https://www.tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved\">OpenAI and Georgia county leaders</a> being hit with a RICO lawsuit, another data center is facing a potential class-action case that invokes the same statute. According to the <a href=\"https://ecf.vaed.uscourts.gov/cgi-bin/DktRpt.pl?421362864004685-L_1_0-1\">59-page complaint</a> filed in a Virginia federal court, Vantage’s VA2 data center campus in Sterling, located in Virginia's Loudoun County, has been generating so much noise that several residents can no longer enjoy living in their homes. It has gotten to the point that some residents have started blocking their windows with mattresses or installing Plexiglass sheets just to attenuate the sound invading their homes.</p><p>“You just hear this noise, it’s just like, you just want to curse, you know, it’s that bad,” one of the residents was quoted as saying in the complaint. But more than the noise that the site generated, the plaintiffs are making a case for a RICO claim due to Vantage’s alleged pattern of deception when it was applying for the data center’s permit.</p><p>The plaintiffs claim that Dominion Energy had been warning the developer that it could not connect the site to the grid for years, and that by August 2022, Vantage knew or should have known that it needed onsite power if it wanted to hit its planned operational target date. Despite that, it told the county’s Department of Planning and Zoning that a nearby substation would serve the project and told community members that it would run on grid power.</p><p>In October 2022, the company revised its submitted plans to Loudoun’s Department of Building and Development, which depicted a site that could potentially accommodate gas turbines. It then made another submission in February 2023, with the plans showing what appeared to be eight gas-powered turbines. Vantage also applied for eight gas-powered turbines and more than 40 diesel generators in March 2023 to the Virginia Department of Environmental Quality (DEQ). But even as the county board granted the company’s application for an emergency diesel generator permit, Vantage failed to tell them about its pending gas turbine application at the state level.</p><p>Some of the residents alleged that these are examples of multiple violations of the federal wire and mail fraud statutes, with the plaintiffs claiming that the company received approval “by means of materially false representations” and used interstate wire and mail services “for the purpose of executing these schemes.” What’s more interesting is that this used the federal RICO statute, which has more stringent requirements than Georgia’s state-level RICO statute. That means the complainants face additional legal hurdles to establish a pattern of racketeering.</p><p>Vantage, on the other hand, said that it complies with applicable regulations and is doing something about the issues that residents have raised. “While we don’t comment on active litigation, Vantage has listened to our neighbors’ concerns and taken steps to address them,” a company spokesperson told <a href=\"https://www.wusa9.com/article/news/investigations/sterling-neighbors-sue-vantage-claim-data-center-hid-plans-gas-power-plant/65-cdd065e2-a2fa-4765-bbd8-a6040ec0c826\"><em>WUSA9</em></a>. “We continue to operate in compliance with all applicable local, state, and federal regulations, and we remain committed to being a responsive neighbor. We have a path to grid power and will be decommissioning the onsite power plant when technically feasible.”</p><p>But even if the courts decline to hear the RICO claim, the case could still move forward based entirely on their noise complaints. <a href=\"https://www.tomshardware.com/tech-industry/data-centers/it-sounds-like-someone-set-up-a-vacuum-like-in-your-living-room-michigan-residents-sue-ai-data-center-emitting-noise-24-7-company-fined-for-industrial-noise-ordinance-violations-offers-to-buy-homes-from-residents\">Residents of Dowagiac, Michigan</a>, and <a href=\"https://www.tomshardware.com/tech-industry/data-centers/wisconsin-residents-file-class-action-lawsuit-against-microsofts-worlds-most-powerful-ai-data-center-due-to-data-center-noise-plaintiffs-also-mention-construction-noise-and-extreme-light-pollution-from-usd7-3-billion-facility\">Sturtevant, Wisconsin</a>, have filed separate lawsuits against data centers because of the noise they generate, with one complainant saying, “It sounds like someone set up a vacuum, like in your living room.”</p><p><em>Download the Tom's Hardware app for up-to-the-minute updates on </em><a href=\"https://apps.apple.com/us/app/toms-hardware-pc-tech-news/id6785006008\"><em>iOS</em></a><em> and </em><a href=\"https://play.google.com/store/apps/details?id=com.futureplc.peregrine.tomshardware&amp;hl=en_GB\"><em>Android</em></a><em>. Also add us as a </em><a href=\"https://www.google.com/preferences/favorites?q=tomshardware.com\"><em>Favorite on Google</em></a><em> to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.</em></p>\n                                                            </article>",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+      "source": "Tom's Hardware",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "评测"
+      ],
+      "guid": "XNgqEUhXjTbhxirtRjks4F"
+    },
+    {
+      "id": 9355,
+      "title": "Open-Source NVIDIA Nouveu Drivers on Linux Reach 60% Performance Parity with Proprietary Counterparts",
+      "summary": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of ",
+      "content": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of NVIDIA Nouveau and NVK open-source drivers, which seek to act as an alternative to the the closed-source NVIDIA driver stack in the Mesa kernel driver. While the <a href=\"https://www.techpowerup.com/350134/nvidia-open-source-linux-nvk-driver-gets-experimental-dlss-support\" target=\"_blank\">developers behind the NVK and Nouveu drivers have been hard at work implementing</a> hardware enablement and gaming features, it seems as though the driver stack still has a way to go before it can be considered a drop-in replacement for NVIDIA's solution, according to recent benchmarks by <a rel=\"nofollow\" href=\"https://www.phoronix.com/review/nvidia-nouveau-eoy2026/3\" target=\"_blank\">Phoronix</a>, who compared the open-source drivers to NVIDIA's proprietary drivers to close out 2026. <br />\r\n<br />\r\nAcross the board, the open-source driver stack was slower than NVIDIA's proprietary solution, with the geometric mean revealing that the combinations 61% of the performance of the proprietary driver on the NVIDIA RTX 4080 and 59% of the closed-source performance on the RTX 5080. For the most part, all of the benchmarks bore out the same result—open-source drivers scored around 50-70% of the performance of the closed-source drivers—but there were a few standouts. For one, the NVK driver doesn't yet support ray tracing on NVIDIA hardware, so any Vulkan rendering benchmark that required ray tracing could not be completed on Vulkan.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Y1jBVCmbe3BvtAkb.jpg\" target=\"_blank\" data-width=\"1440\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Y1jBVCmbe3BvtAkb_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/lHDzhRIUhvwrOMec.jpg\" target=\"_blank\" data-width=\"600\" data-height=\"281\" ><img src=\"https://tpucdn.com/img/lHDzhRIUhvwrOMec_thm.jpg\" width=\"278\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356272/open-source-nvidia-nouveu-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "bef5e14d77cd5043033d67f3b00757fe"
+    },
+    {
+      "id": 9356,
+      "title": "Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway",
+      "summary": "While recent reports out of Sony suggest that the console maker is in no rush to release the PS6, it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users ",
+      "content": "While <a href=\"https://www.techpowerup.com/355916/sony-says-the-ps5-is-still-selling-so-the-ps6-can-wait\" target=\"_blank\">recent reports out of Sony suggest that the console maker is in no rush to release the PS6</a>, it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users on the <a rel=\"nofollow\" href=\"https://forums.anandtech.com/threads/rdna-5-udna-cdna-next-speculation.2624468/page-225#post-41688843\" target=\"_blank\">AnandTech</a> forum, new AMD driver versions make mention of several new AMD APUs, some of which are thought to be PlayStation 6 APUs. The two new supposed APU references are &quot;AT Lite1 B0&quot; and &quot;AT Lite3,&quot; both of which coincide with previous internal naming conventions for AMD silicon destined to show up in either the AMD Halo APUs or in game consoles.<blockquote class=\"quote\">AMD is testing AT2 / AlphaTrion2...<br />\r\nWith some other interesting configs like an<br />\r\n&quot;AT Lite1 B0&quot;<br />\r\nand the one you know, &quot;ATLite3&quot;</blockquote><div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/rGwr25HCZXDGEJoO.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"644\" ><img src=\"https://tpucdn.com/img/rGwr25HCZXDGEJoO_thm.jpg\" width=\"242\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "1df161c8cefe501c4a1618d8dc6f2917"
+    },
+    {
+      "id": 9357,
+      "title": "Intel \"Nova Lake-S\" and AMD \"Zen 6\" Desktop CPUs Could Get NPU Overclocking",
+      "summary": "Intel's upcoming \"Nova Lake-S\" desktop processors are ready for launch, but the expected CES 2027 show is still a few days away. Popular leaker Jaykihn is sharing more information about the configuration Intel will offer. Reportedly, the Ne",
+      "content": "Intel's upcoming &quot;Nova Lake-S&quot; desktop processors are ready for launch, but the expected CES 2027 show is still a few days away. Popular leaker Jaykihn is sharing more information about the configuration Intel will offer. Reportedly, the Neural Processing Unit (NPU), now being shipped in its 6th version with &quot;Nova Lake,&quot; will feature an unlocked clock generator for the first time since Intel started including NPUs in its processors. The NPU 6 is reportedly composed of four tiles, with the average frequency across all &quot;Nova Lake-S&quot; SKUs being around 2.35 GHz. This delivers approximately 77 INT8 TOPS, with higher frequencies yielding a few more TOPS. All of this will be customizable in 50 MHz increments, allowing overclockers to adjust the NPU frequency by a couple of hundred MHz and find a balance between power consumption and performance.<br />\r\n<br />\r\nHowever, Intel is not alone in this, as AMD's upcoming &quot;Zen 6&quot; CPUs are also reportedly gaining NPU overclocking capabilities, according to Jaykihn. This will mark the next-generation desktop platforms as the first to support NPU fine-tuning, allowing enthusiasts to extract more TOPS from their silicon. The leaker also claims that Intel's software advantage with the OpenVINO toolkit makes software NPU acceleration much more practical than what AMD currently offers, so we will have to wait for reviews to see how the situation unfolds.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/GAH2EuY38O0DdDFy.jpg\" target=\"_blank\" data-width=\"1047\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/GAH2EuY38O0DdDFy_thm.jpg\" width=\"142\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/9MwCdqDAmhA4F9GV.jpg\" target=\"_blank\" data-width=\"902\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/9MwCdqDAmhA4F9GV_thm.jpg\" width=\"122\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "311fc029997fb00bb6127419686b49f2"
+    },
+    {
+      "id": 9358,
+      "title": "NVIDIA SLI Makes Unofficial Return with Dual GeForce RTX 5090 Configuration",
+      "summary": "Most of today's PC DIY enthusiasts have long forgotten the era when installing multiple graphics cards was a way to nearly double game FPS using technologies like NVIDIA SLI. This was last possible with the RTX 30-Series \"Ampere,\" which fea",
+      "content": "Most of today's PC DIY enthusiasts have long forgotten the era when installing multiple graphics cards was a way to nearly double game FPS using technologies like NVIDIA SLI. This was last possible with the RTX 30-Series &quot;Ampere,&quot; which featured an NVLink bridge connector. NVIDIA halted SLI development in early 2021 when game profiles stopped supporting multi-GPU setups, shifting focus to enhancing performance from a single graphics card. However, a user named Madness has managed to create a workaround that effectively forces SLI-like processing on two GeForce RTX 5090 GPUs, achieving a total output of 40,160 points in the 3DMark Time Spy Extreme benchmark, earning third place in the Hall of Fame list. Although the benchmark uses DirectX 12, Madness claims that DirectX 11 is also supported by this unlock.<br />\r\n<br />\r\nWithout an NVLink bridge, the two GPUs rely on the PCIe interface for inter-GPU communication. Depending on the motherboard's PCIe topology, CPU, and driver support, this setup can allow the two cards to exchange data directly through PCIe peer-to-peer transfers. However, PCIe connectivity alone is not sufficient for multi-GPU rendering. The crucial part is likely how the unlock makes both GPUs available to the benchmark's multi-GPU rendering path. 3DMark Time Spy uses DirectX 12's explicit multi-adapter functionality with a linked-node configuration, allowing two identical GPUs to render alternate frames and effectively work together. Madness claims that the unlock would work on DirectX 11 titles as well, suggesting that SLI-like processing is possible again on other titles.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/6WQQ9TzIiRVUJeE5.jpg\" target=\"_blank\" data-width=\"900\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/6WQQ9TzIiRVUJeE5_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/8De8e8gLffPmA9wU.jpg\" target=\"_blank\" data-width=\"720\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/8De8e8gLffPmA9wU_thm.jpg\" width=\"98\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/HxU1YFH42F85KLc6.jpg\" target=\"_blank\" data-width=\"1081\" data-height=\"742\" ><img src=\"https://tpucdn.com/img/HxU1YFH42F85KLc6_thm.jpg\" width=\"189\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/z0zDG7RVXcHg7hY1.jpg\" target=\"_blank\" data-width=\"362\" data-height=\"281\" ><img src=\"https://tpucdn.com/img/z0zDG7RVXcHg7hY1_thm.jpg\" width=\"167\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "7ee6410120c03eddea419fe5b56e8d16"
+    },
+    {
+      "id": 9359,
+      "title": "(PR) ASRock Launches OSD Pilot for Intuitive Monitor Control on Windows PCs",
+      "summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced the launch of ASRock OSD Pilot, a new Windows application that enables users to ",
+      "content": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced the launch of ASRock OSD Pilot, a new Windows application that enables users to conveniently access and adjust supported monitor settings directly from their PCs. With an intuitive graphical interface, OSD Pilot simplifies display management and reduces the need to navigate physical monitor controls.<br />\r\n<br />\r\n<b>Intuitive Interface with Everyday Settings Within Easy Reach</b><br />\r\nASRock OSD Pilot brings frequently used monitor settings together in a clean, user-friendly interface. Users can easily adjust brightness, contrast, and input sources, or switch between supported display presets, including Standard, FPS, RTS, MOBA, Movie, sRGB, and ECO. Whether gaming, watching movies, or handling everyday tasks, users can quickly optimize their viewing experience with just a few clicks.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/7zTqjAeTwsWWYmS3.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/7zTqjAeTwsWWYmS3_thm.jpg\" width=\"260\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "030e9ae160f1ff07154de48703169e5f"
+    },
+    {
+      "id": 9360,
+      "title": "(PR) GIGABYTE AI TOP ATOM 64 GB Now Available, Expanding Options for Desktop AI Development",
+      "summary": "GIGABYTE, the world's leading technology brand, today announced the market availability of the 64 GB unified-memory version of GIGABYTE AI TOP ATOM, expanding its existing 128 GB offering. Based on the NVIDIA DGX Spark platform, both config",
+      "content": "GIGABYTE, the world's leading technology brand, today announced the market availability of the 64 GB unified-memory version of GIGABYTE AI TOP ATOM, expanding its existing 128 GB offering. Based on the NVIDIA DGX Spark platform, both configurations share the same compact hardware design, allowing AI developers, machine learning engineers, researchers, educators, and AI enthusiasts to select the memory capacity that best fits their model sizes and workloads. The 64 GB version further offers 1 TB and 2 TB M.2 NVMe PCIe 4.0 SSD options, providing users with storage choices based on their individual requirements.<br />\r\n<br />\r\nDesigned for desktop and on-premises AI development, GIGABYTE AI TOP ATOM brings dedicated AI computing capabilities into a compact form factor. It supports local model inference, prototype development, data analysis, and application validation in offices, laboratories, and educational environments. By processing data locally, users can maintain greater control over project data and development resources. For workloads requiring additional computing resources, built-in NVIDIA ConnectX-7 networking enables developers to cluster up to four AI TOP ATOM units with NVIDIA Sync, providing a larger memory pool and greater compute capability.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/CgFD9uS42eawMxKX.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/CgFD9uS42eawMxKX_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356258/gigabyte-ai-top-atom-64-gb-now-available-expanding-options-for-desktop-ai-development\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356258/gigabyte-ai-top-atom-64-gb-now-available-expanding-options-for-desktop-ai-development",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "28082c7f77d140d28ebff5d3e23454c4"
+    },
+    {
+      "id": 9361,
+      "title": "(PR) Frore Systems Unveils AirJet Mini G3, Unleashing Performance for Ultra-Thin, Silent AI Notebooks",
+      "summary": "Ahead of CES 2027, Frore Systems, the pioneering developer of AirJet, the world's first solid-state active cooling chip, today unveiled AirJet Mini G3 - its most powerful AirJet Mini yet, more than doubling the performance of the original A",
+      "content": "Ahead of CES 2027, Frore Systems, the pioneering developer of AirJet, the world's first solid-state active cooling chip, today unveiled AirJet Mini G3 - its most powerful AirJet Mini yet, more than doubling the performance of the original AirJet Mini in the same compact footprint. AirJet Mini G3 is built to unleash the performance of AI notebooks that are thin, light and silent. For consumers, that means notebooks with no fan noise, no dust build-up and the sustained performance to run the AI features people increasingly rely on.<br />\r\n<br />\r\nUltra-thin notebooks have always forced a trade-off. Fans are noisy, collect dust and take up space, while fanless designs stay quiet but slow down as they heat up. AirJet ends that trade-off. Instead of spinning blades, tiny membranes inside AirJet vibrate at ultrasonic frequencies, beyond human hearing, pulling cool air in and pushing heat out, so notebooks can stay silent and keep running at full speed.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Dg4Fd9xCiaKieJ3W.jpg\" target=\"_blank\" data-width=\"1775\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/Dg4Fd9xCiaKieJ3W_thm.jpg\" width=\"240\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356257/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356257/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "3513fcff28344e68e0fce43b4f93390f"
+    },
+    {
+      "id": 9362,
+      "title": "Tiny 27 g 4G phone with OLED display becomes available to pre-order for ¥2,800",
+      "summary": "Measuring just 70 mm long and weighing 27 g, the LONG-CZ J60 4G features a 0.66-inch OLED display, physical keypad, Bluetooth connectivity and expandable storage. The miniature mobile phone is now available to pre-order in Japan for an intr",
+      "content": "Measuring just 70 mm long and weighing 27 g, the LONG-CZ J60 4G features a 0.66-inch OLED display, physical keypad, Bluetooth connectivity and expandable storage. The miniature mobile phone is now available to pre-order in Japan for an introductory price of around $17.",
+      "link": "https://www.notebookcheck.net/Tiny-27-g-4G-phone-with-OLED-display-becomes-available-to-pre-order-for-yen2-800.1492348.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Tiny-27-g-4G-phone-with-OLED-display-becomes-available-to-pre-order-for-yen2-800.1492348.0.html"
+    },
+    {
+      "id": 9363,
+      "title": "Affordable gaming laptop with 20-core Intel CPU, RTX 5060 and 240 Hz QHD+ display gets $950 price cut",
+      "summary": "Deal | The MSI Crosshair 16 Max HX is now $250 cheaper than it was in November. The discounted configuration features a 115 W RTX 5060, a Core Ultra 7 255HX and a faster display than the more expensive variant we recently reviewed.",
+      "content": "Deal | The MSI Crosshair 16 Max HX is now $250 cheaper than it was in November. The discounted configuration features a 115 W RTX 5060, a Core Ultra 7 255HX and a faster display than the more expensive variant we recently reviewed.",
+      "link": "https://www.notebookcheck.net/Affordable-gaming-laptop-with-20-core-Intel-CPU-RTX-5060-and-240-Hz-QHD-display-gets-950-price-cut.1492345.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Affordable-gaming-laptop-with-20-core-Intel-CPU-RTX-5060-and-240-Hz-QHD-display-gets-950-price-cut.1492345.0.html"
+    },
+    {
+      "id": 9364,
+      "title": "Why the RTX 5070 with 8 GB of VRAM is enough for gaming laptops like Lenovo’s LOQ 17",
+      "summary": "Although a GeForce RTX 5070 with 12 GB of VRAM is now available, the 8 GB version remains a good choice for gaming laptops with Full HD displays, such as the Lenovo LOQ 17.",
+      "content": "Although a GeForce RTX 5070 with 12 GB of VRAM is now available, the 8 GB version remains a good choice for gaming laptops with Full HD displays, such as the Lenovo LOQ 17.",
+      "link": "https://www.notebookcheck.net/Why-the-RTX-5070-with-8-GB-of-VRAM-is-enough-for-gaming-laptops-like-Lenovo-s-LOQ-17.1492349.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Why-the-RTX-5070-with-8-GB-of-VRAM-is-enough-for-gaming-laptops-like-Lenovo-s-LOQ-17.1492349.0.html"
+    },
+    {
+      "id": 9365,
+      "title": "Lenovo's compact 0.65L mini PC with Intel Panther Lake and 16 GB RAM gets a $460 discount",
+      "summary": "Deal | The Lenovo Yoga Mini with an Intel Core Ultra 5 325 and 16 GB of RAM is $460 off at Best Buy, bringing the price down to $599.99. That puts it in the same price range as some Intel Wildcat Lake mini PCs, but you get a more powerful P",
+      "content": "Deal | The Lenovo Yoga Mini with an Intel Core Ultra 5 325 and 16 GB of RAM is $460 off at Best Buy, bringing the price down to $599.99. That puts it in the same price range as some Intel Wildcat Lake mini PCs, but you get a more powerful Panther Lake processor and useful extras.",
+      "link": "https://www.notebookcheck.net/Lenovo-s-compact-0-65L-mini-PC-with-Intel-Panther-Lake-and-16-GB-RAM-gets-a-460-discount.1492211.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Lenovo-s-compact-0-65L-mini-PC-with-Intel-Panther-Lake-and-16-GB-RAM-gets-a-460-discount.1492211.0.html"
+    },
+    {
+      "id": 9366,
+      "title": "Asus teased a new laptop for CES 2027, and \"Think smaller\" may be the biggest clue",
+      "summary": "No specs, no price, and no release date just yet: Here is what Asus' 16-second Zenbook Duo teaser does tell us ahead of CES 2027.",
+      "content": "No specs, no price, and no release date just yet: Here is what Asus' 16-second Zenbook Duo teaser does tell us ahead of CES 2027.",
+      "link": "https://www.notebookcheck.net/Asus-teased-a-new-laptop-for-CES-2027-and-Think-smaller-may-be-the-biggest-clue.1492328.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Asus-teased-a-new-laptop-for-CES-2027-and-Think-smaller-may-be-the-biggest-clue.1492328.0.html"
+    },
+    {
+      "id": 9367,
+      "title": "SpaceX lifted Claude to train Grok until Anthropic cut access",
+      "summary": "Elon Musk's AI ambitions appear to have leaned on a rival for more than a year. Grok has been illegally trained by what are arguably the best artificial intelligence models out there, it turns out.",
+      "content": "Elon Musk's AI ambitions appear to have leaned on a rival for more than a year. Grok has been illegally trained by what are arguably the best artificial intelligence models out there, it turns out.",
+      "link": "https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-cut-access.1492331.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-cut-access.1492331.0.html"
+    },
+    {
+      "id": 9368,
+      "title": "PS6 console and handheld AMD chips possibly spotted, hinting at earlier release date",
+      "summary": "A new finding in AMD RDNA 5 drivers could point to a PS6 release date in 2027 after all. The codenames for the chips resemble the identifiers used for PS5-generation hardware. High storage and memory prices led to speculation about delays f",
+      "content": "A new finding in AMD RDNA 5 drivers could point to a PS6 release date in 2027 after all. The codenames for the chips resemble the identifiers used for PS5-generation hardware. High storage and memory prices led to speculation about delays for Sony’s next home console and handheld.",
+      "link": "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html"
+    },
+    {
+      "id": 9369,
+      "title": "Free tool unlocks all 2,304 CUDA cores on an Nvidia GTX 1650, as many as the RTX 2070 has",
+      "summary": "The budget graphics card normally runs with only 896 CUDA cores. After the unlock, it reached about twice the computing power in one test, and its tensor cores for AI calculations work as well. However, the full unlock only works on one GTX",
+      "content": "The budget graphics card normally runs with only 896 CUDA cores. After the unlock, it reached about twice the computing power in one test, and its tensor cores for AI calculations work as well. However, the full unlock only works on one GTX 1650 version.",
+      "link": "https://www.notebookcheck.net/Free-tool-unlocks-all-2-304-CUDA-cores-on-an-Nvidia-GTX-1650-as-many-as-the-RTX-2070-has.1492325.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Free-tool-unlocks-all-2-304-CUDA-cores-on-an-Nvidia-GTX-1650-as-many-as-the-RTX-2070-has.1492325.0.html"
+    },
+    {
+      "id": 9370,
+      "title": "Hisense's first RGB Mini LED monitor arrives months late with lower refresh rates than announced",
+      "summary": "The 32-inch Hisense UX was supposed to launch in September with 4K resolution at 180 Hz. Sales in China now start on January 5, and the monitor only reaches 160 Hz at 4K. The price of 9,999 yuan (about $1,500) has not changed.",
+      "content": "The 32-inch Hisense UX was supposed to launch in September with 4K resolution at 180 Hz. Sales in China now start on January 5, and the monitor only reaches 160 Hz at 4K. The price of 9,999 yuan (about $1,500) has not changed.",
+      "link": "https://www.notebookcheck.net/Hisense-s-first-RGB-Mini-LED-monitor-arrives-months-late-with-lower-refresh-rates-than-announced.1492301.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Hisense-s-first-RGB-Mini-LED-monitor-arrives-months-late-with-lower-refresh-rates-than-announced.1492301.0.html"
+    },
+    {
+      "id": 9371,
+      "title": "Google's first Googlebook mini PC may get a separate power input, new code hints",
+      "summary": "The mini PC codenamed Lime was expected to run on USB-C power alone. New code for the device now describes a separate power input for up to 100 W, but this figure is only a placeholder. A second version of the code does not include the inpu",
+      "content": "The mini PC codenamed Lime was expected to run on USB-C power alone. New code for the device now describes a separate power input for up to 100 W, but this figure is only a placeholder. A second version of the code does not include the input.",
+      "link": "https://www.notebookcheck.net/Google-s-first-Googlebook-mini-PC-may-get-a-separate-power-input-new-code-hints.1492217.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Google-s-first-Googlebook-mini-PC-may-get-a-separate-power-input-new-code-hints.1492217.0.html"
+    },
+    {
+      "id": 9372,
+      "title": "New gaming mouse lets players change the position of its sensor without physically moving it",
+      "summary": "Pulsar's upcoming P1 Supercaliber uses two optical sensors and AI to let gamers customise the position of a virtual sensor. The wireless gaming mouse, developed using research by South Korean academics, will be showcased at CES 2027.",
+      "content": "Pulsar's upcoming P1 Supercaliber uses two optical sensors and AI to let gamers customise the position of a virtual sensor. The wireless gaming mouse, developed using research by South Korean academics, will be showcased at CES 2027.",
+      "link": "https://www.notebookcheck.net/New-gaming-mouse-lets-players-change-the-position-of-its-sensor-without-physically-moving-it.1492010.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-gaming-mouse-lets-players-change-the-position-of-its-sensor-without-physically-moving-it.1492010.0.html"
+    },
+    {
+      "id": 9373,
+      "title": "New leak reveals two wide-screen phones, one with a dual-layer OLED display",
+      "summary": "A new leak says Huawei is testing two wide phones with 6.39-inch LTPO OLED screens for the Pura 100 series. The Pro Max may get a dual-layer panel, a design that can raise brightness and lower power use.",
+      "content": "A new leak says Huawei is testing two wide phones with 6.39-inch LTPO OLED screens for the Pura 100 series. The Pro Max may get a dual-layer panel, a design that can raise brightness and lower power use.",
+      "link": "https://www.notebookcheck.net/New-leak-reveals-two-wide-screen-phones-one-with-a-dual-layer-OLED-display.1491866.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-leak-reveals-two-wide-screen-phones-one-with-a-dual-layer-OLED-display.1491866.0.html"
     },
     {
       "id": 9078,
@@ -2676,6 +3513,21 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Lenovo-s-LOQ-17-with-the-RTX-5070-is-still-a-good-gaming-laptop-in-late-2026.1490948.0.html"
+    },
+    {
+      "id": 9374,
+      "title": "Samsung Galaxy Book 7 Ultra and Book 7 Pro charging speeds leak ahead of launch",
+      "summary": "CES 2027 could be where Samsung unveils its new laptops, the Galaxy Book 7 series. Two Pro models and one Ultra model are expected, but the company has not shared any information on either.",
+      "content": "CES 2027 could be where Samsung unveils its new laptops, the Galaxy Book 7 series. Two Pro models and one Ultra model are expected, but the company has not shared any information on either.",
+      "link": "https://www.notebookcheck.net/Samsung-Galaxy-Book-7-Ultra-and-Book-7-Pro-charging-speeds-leak-ahead-of-launch.1491385.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Samsung-Galaxy-Book-7-Ultra-and-Book-7-Pro-charging-speeds-leak-ahead-of-launch.1491385.0.html"
     },
     {
       "id": 8981,
