@@ -1,7 +1,525 @@
 {
-  "updatedAt": "2026-12-30",
-  "total": 9374,
+  "updatedAt": "2026-12-31",
+  "total": 9413,
   "list": [
+    {
+      "id": 9375,
+      "title": "深圳华强北二手DDR4内存价格大跌，部分型号跌幅超七成",
+      "summary": "被称为中国最大电子一条街的深圳福田区华强北，12月内存价格较今年峰值大幅回落，部分模组价格已跌至历史新低。与10月相比，个别型号的降幅尤为突出。 阅读全文",
+      "content": "<p>被称为中国最大电子一条街的深圳福田区华强北，12月内存价格较今年峰值大幅回落，部分模组价格已跌至历史新低。与10月相比，个别型号的降幅尤为突出。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593548.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593548.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593548.htm"
+    },
+    {
+      "id": 9376,
+      "title": "魅族AI Cube定于1月6日发布 确认支持5G独立通话",
+      "summary": "魅族将于2027年1月6日发布搭载Flyme AIOS的方形AI设备Meizu AI Cube。魅族将这款设备定位为手机的搭档，但也为它配备了集成5G调制解调器的处理器和SIM卡槽。魅族在微博上解释，这样一来，用户出门时即使只带上AI Cube，也能上网和打电话。 阅读全文",
+      "content": "<p>魅族将于2027年1月6日发布搭载Flyme AIOS的方形AI设备Meizu AI Cube。魅族将这款设备定位为手机的搭档，但也为它配备了集成5G调制解调器的处理器和SIM卡槽。魅族在微博上解释，这样一来，用户出门时即使只带上AI Cube，也能上网和打电话。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593534.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593534.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593534.htm"
+    },
+    {
+      "id": 9377,
+      "title": "AI电力饥渴难解，谷歌和Meta把目光投向了地下",
+      "summary": "12月31日，据科技媒体TechCrunch报道，随着AI数据中心用电需求持续攀升，Google、Meta等科技巨头正将目光投向地下深处。过去一年，多家地热能源初创企业不断刷新钻探深度，试图利用温度更高的地下岩层提供全天候清洁电力，2027年有望成为地热发电加速商业化的一年。 阅读全文",
+      "content": "<p>12月31日，据科技媒体TechCrunch报道，随着AI数据中心用电需求持续攀升，Google、Meta等科技巨头正将目光投向地下深处。过去一年，<strong>多家地热能源初创企业不断刷新钻探深度，</strong>试图利用温度更高的地下岩层提供全天候清洁电力，2027年有望成为地热发电加速商业化的一年。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593522.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593522.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593522.htm"
+    },
+    {
+      "id": 9378,
+      "title": "任天堂国行Switch上市7年迎来最终告别 今起主机、手柄不再提供官方维修",
+      "summary": "在陆续关闭游戏商店和网络服务后，上市7年的国行Nintendo Switch如今连官方维修服务也画上了句号。根据腾讯Nintendo Switch此前发布的公告，今日起，国行Switch标准版、OLED版主机及相关配件将不再提供官方维修服务，相关客户服务也将同步停止。 阅读全文",
+      "content": "<p>在陆续关闭游戏商店和网络服务后，上市7年的国行Nintendo Switch如今连官方维修服务也画上了句号。根据腾讯Nintendo Switch此前发布的公告，<strong>今日起，国行Switch标准版、OLED版主机及相关配件将不再提供官方维修服务，相关客户服务也将同步停止。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593514.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/game/1593514.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/game/1593514.htm"
+    },
+    {
+      "id": 9379,
+      "title": "苹果愿支付给三星30%的DRAM采购溢价 SK海力士也酝酿涨价",
+      "summary": "据韩媒援引IT市场研究机构Sigmaintell消息，苹果已同意向三星电子支付约30%的移动DRAM采购溢价。这背后的主要原因是各家大型芯片厂商将产能转向利润率更高的AI服务器内存产品，导致移动DRAM芯片供应受限。 阅读全文",
+      "content": "<p>据韩媒援引IT市场研究机构Sigmaintell消息，苹果已同意向三星电子支付约30%的移动DRAM采购溢价。这背后的主要原因是各家大型芯片厂商将产能转向利润率更高的AI服务器内存产品，导致移动DRAM芯片供应受限。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593506.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593506.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593506.htm"
+    },
+    {
+      "id": 9380,
+      "title": "“正面临前所未有网络攻击” 法国总理提醒公众为服务中断做好准备",
+      "summary": "当地时间12月30日，法国总理勒科尔尼在社交媒体发文称，法国正面临一波前所未有的网络攻击浪潮，人工智能已经使网络攻击工业化。他提醒公众，一旦检测到攻击，政府可能不得不暂时关闭一些数字服务以控制损失，公众应该为服务中断做好准备。 阅读全文",
+      "content": "<p>当地时间12月30日，法国总理勒科尔尼在社交媒体发文称，法国正面临一波前所未有的网络攻击浪潮，人工智能已经使网络攻击工业化。他提醒公众，一旦检测到攻击，政府可能不得不暂时关闭一些数字服务以控制损失，公众应该为服务中断做好准备。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593500.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593500.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593500.htm"
+    },
+    {
+      "id": 9381,
+      "title": "美国出口管制临近 中国芯片制造高度依赖外国设备与技术",
+      "summary": "企业记录显示，中国芯片制造商在设备和技术专长上高度依赖国外，这暴露出北京推进半导体自给自足的薄弱环节，而美国一轮全面的新出口管制即将落地。对50多份此前未公开的中国企业记录的梳理显示了这种依赖，包括近期向日本厂商下达的设备订单、进口荷兰设备重置成本的大幅攀升，以及中国服务企业从二手设备上拆取稀缺备件的努力。这些发现表明，中国面临的困难不只是用国产设备替代外国设备，还包括让已安装在工厂里、价值数十亿美元的设备继续运转。 阅读全文",
+      "content": "<p>企业记录显示，中国芯片制造商在设备和技术专长上高度依赖国外，这暴露出北京推进半导体自给自足的薄弱环节，而美国一轮全面的新出口管制即将落地。对50多份此前未公开的中国企业记录的梳理显示了这种依赖，包括近期向日本厂商下达的设备订单、进口荷兰设备重置成本的大幅攀升，以及中国服务企业从二手设备上拆取稀缺备件的努力。<strong>这些发现表明，中国面临的困难不只是用国产设备替代外国设备，还包括让已安装在工厂里、价值数十亿美元的设备继续运转。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593466.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593466.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593466.htm"
+    },
+    {
+      "id": 9382,
+      "title": "GTX 1650 借免费工具“满血复活”：被屏蔽的光追与张量核心重新启用",
+      "summary": "一张被认为不支持光线追踪和 DLSS 的 GTX 1650 显卡，近日借助一款免费工具解锁了完整的芯片规格，在游戏中的表现大幅提升。GTX 1650 官方并不面向光线追踪或 DLSS 设计。由于缺少专用的 RT 核心和张量核心，它虽然可以运行这些功能，却无法达到可用的帧率。 阅读全文",
+      "content": "<p>一张被认为不支持光线追踪和 DLSS 的 GTX 1650 显卡，近日借助一款免费工具解锁了完整的芯片规格，在游戏中的表现大幅提升。GTX 1650 官方并不面向光线追踪或 DLSS 设计。由于缺少专用的 RT 核心和张量核心，它虽然可以运行这些功能，却无法达到可用的帧率。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593462.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593462.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593462.htm"
+    },
+    {
+      "id": 9383,
+      "title": "Zoho证实两名员工遭社交工程攻击 客户数据外泄",
+      "summary": "软件公司 Zoho 已承认发生数据泄露事件。两名员工遭遇社交工程攻击后上当受骗，攻击者利用其中一个被攻陷的账户窃取了客户数据。Zoho 是一家提供客户关系管理工具、电子邮件与存储方案以及客户支持软件的公司。 阅读全文",
+      "content": "<p>软件公司 Zoho 已承认发生数据泄露事件。两名员工遭遇社交工程攻击后上当受骗，攻击者利用其中一个被攻陷的账户窃取了客户数据。Zoho 是一家提供客户关系管理工具、电子邮件与存储方案以及客户支持软件的公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593438.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593438.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593438.htm"
+    },
+    {
+      "id": 9384,
+      "title": "开发者在Claude里发现更多设备指纹工具 甚至会收集用户是否开启广告拦截器",
+      "summary": "早前 Claude Desktop 因内置加密的设备检查模块秘密收集信息而遭到用户抗议，A 社已经在新发布的版本中删除该检查模块。不过有开发者对客户端逆向后还发现更多设备指纹采集机制，这些机制继续收集各类信息。 阅读全文",
+      "content": "<p>早前 Claude Desktop 因内置加密的设备检查模块秘密收集信息而遭到用户抗议，A 社已经在新发布的版本中删除该检查模块。不过有开发者对客户端逆向后还发现更多设备指纹采集机制，这些机制继续收集各类信息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593426.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593426.htm",
+      "source": "CNBeta",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593426.htm"
+    },
+    {
+      "id": 9385,
+      "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+      "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网页内容。它还集成了拼写检查、媒体控制等 ",
+      "content": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网页内容。它还集成了拼写检查、媒体控制等 Windows 系统服务。该版本只支持 x64 PC。\n<p></p>",
+      "link": "https://www.solidot.org/story?sid=86302",
+      "source": "Solidot",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.solidot.org/story?sid=86302"
+    },
+    {
+      "id": 9386,
+      "title": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取",
+      "summary": "IT之家 12 月 31 日消息，存储模组企业时创意 (SCY) 今日表示其推出了客户端 M.2 固态硬盘 C11000。这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口，可提供至高 11GB/s 顺序读取性能。 C11000 采用 M.2 2280 外形规格，厚度≤2.25mm，适配轻薄型设备。其提供 512GB / 1TB / 2TB 三种可选容量，顺序写入至高可达 10GB/s，随机读写分别至高可达 1700K IOPS 与 1600K",
+      "content": "<p data-vmark=\"b163\">IT之家 12 月 31 日消息，存储模组企业时创意 (SCY) 今日表示其推出了客户端 M.2 固态硬盘 C11000。这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口，<strong>可提供至高 11GB/s 顺序读取性能</strong>。</p><p data-vmark=\"38ca\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5040a569-ea3c-4e4c-9171-62cd344b4d24.jpg\" w=\"1080\" h=\"540\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"8742\"></p><p data-vmark=\"1259\">C11000 采用 M.2 2280 外形规格，厚度≤2.25mm，适配轻薄型设备。其提供 512GB / 1TB / 2TB 三种可选容量，<strong>顺序写入至高可达 10GB/s</strong>，<strong>随机读写分别至高可达 1700K IOPS 与 1600K IOPS</strong>，为各类消费级存储工作负载提供可靠性能。</p><p data-vmark=\"bbff\">其采用低功耗设计，主控支持动态写入加速算法，结合 ECC 与 4K LDPC 纠错。产品工作温度范围 0~+70℃，支持自适应热保护，具备 APST 自主功率状态转换及 SMART、TRIM、主动 GC（IT之家注：垃圾回收）等数据管理机制。</p>",
+      "link": "https://www.ithome.com/1/050/597.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/597.htm"
+    },
+    {
+      "id": 9387,
+      "title": "微星推出 18\" 大屏游戏本 Katana 18 HX A14W，14 代酷睿 HX + 至高 5070",
+      "summary": "IT之家 12 月 31 日消息，微星 (MSI) 近期推出了 18\" 大屏游戏笔记本电脑 Katana 18 HX (A14W)。 其基于英特尔酷睿处理器 HX 系列（第 14 代），搭配英伟达 GeForce RTX 5050 / 5060 / 5070 笔记本电脑 GPU，独显显存规格均为 8GB GDDR7。 IT之家了解到，Katana 18 HX (A14W) 支持 180W 性能释放，内置 80Whr 电池，质量 2.55kg；可选 1920×1200 144H",
+      "content": "<p data-vmark=\"4a2f\">IT之家 12 月 31 日消息，微星 (MSI) 近期推出了 <strong>18\" 大屏游戏笔记本电脑</strong> &nbsp;Katana 18 HX (A14W)。</p><p data-vmark=\"b59f\">其基于英特尔酷睿处理器 HX 系列（第 14 代），搭配英伟达 GeForce RTX 5050 / 5060 / 5070 笔记本电脑 GPU，独显显存规格均为 8GB GDDR7。</p><p data-vmark=\"3a49\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/93a07dff-b256-4c94-9cac-852ed7817d7e.jpg\" w=\"1152\" h=\"864\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1dfdd9c4761c32a0a1c3c50324b345b3baf8e1e750c1d314a4771d50dc62eb89b041238cfbb53bc26\" data-vmark=\"934a\"></p><p data-vmark=\"cc1e\">IT之家了解到，Katana 18 HX (A14W) <strong>支持 180W 性能释放</strong>，内置 80Whr 电池，<strong>质量 2.55kg</strong>；可选 1920×1200 144Hz 或 2560×1600 240Hz <span class=\"no-auto-spacing\">100%DCI-P3</span> 规格的 IPS 屏幕。</p><p data-vmark=\"6e44\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/efb879ae-3445-4a82-aa9a-979972990e9f.jpg\" w=\"1152\" h=\"768\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1bdcb9d51d3d356504004728d2ef8fa89e12836d53c2a5f1d4b30a4b386fe402f2123ccab277104ec\" data-vmark=\"db11\"></p><p data-vmark=\"7074\">这一机型部分配置支持 DDR5 内存，亦有 DDR4 配置；提供 2 个 M.2 NVMe SSD 盘位 (Gen5 + Gen4)；配备 Wi-Fi 6E &amp; 蓝牙 5.4 无线网卡；集成 HD 摄像头、2 个 2W 扬声器、四区 RGB 键盘。</p><p data-vmark=\"2cfe\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/20eb4ac2-590e-4768-815a-9c02eabc8b5e.jpg\" w=\"1152\" h=\"1152\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d1a7da8524684b5e09ddc9dfd0f39a198c11ec6165265aba89ad035cb7f37a9e21fe13531a6212365e\" data-vmark=\"b0af\"></p><p data-vmark=\"913e\">而在外部，该机型提供 2 个全功能 USB-C 10Gbps、3 个 USB-A 5Gbps、HDMI 2.1 (FRL)、2.5GbE RJ-45、3.5mm 二合一音频插孔。</p><p data-vmark=\"6d82\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4243be0f-5d0c-48fd-b829-319a8819f916.jpg\" w=\"1440\" h=\"720\" data-weibo=\"3\" class=\"nowebp no-alt-img\"  data-vmark=\"bdb8\"></p>",
+      "link": "https://www.ithome.com/1/050/593.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/593.htm"
+    },
+    {
+      "id": 9388,
+      "title": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+      "summary": "IT之家 12 月 31 日消息，上交所官网信息显示，长江存储控股股份有限公司科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。 该公司 IPO 申请于 2026 年 8 月 21 日获受理，保荐机构为中信证券与中信建投证券，拟募资 330 亿元。 IT之家注：此次中止属于程序性安排，而非终止或撤回。长存控股招股书引用的经审计财务报表截止日为 2026 年 3 月 31 日。 根据《首次公开发行股票注册管理办法》第四十六条，招股说明书引用的财务报表在最近",
+      "content": "<p data-vmark=\"b283\">IT之家 12 月 31 日消息，上交所官网信息显示，长江存储控股股份有限公司科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。</p><p data-vmark=\"b5b3\">该公司 IPO 申请于 2026 年 8 月 21 日获受理，保荐机构为中信证券与中信建投证券，拟募资 330 亿元。</p><p data-vmark=\"6746\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e17109d9-4069-4751-9060-645e775ed704.jpg\" w=\"1440\" h=\"911\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"e38a\" data-mpos=\"2,2\" ></p><p data-vmark=\"6006\">IT之家注：此次中止属于程序性安排，而非终止或撤回。长存控股招股书引用的经审计财务报表截止日为 2026 年 3 月 31 日。</p><p data-vmark=\"244d\">根据《首次公开发行股票注册管理办法》第四十六条，招股说明书引用的财务报表在最近一期截止日后六个月内有效，特殊情况下可延长，但至多不超过三个月。</p><p data-vmark=\"8938\">按此计算，3 月 31 日的报表最晚须在 12 月 31 日前完成更新，时间窗口恰好在本月底闭合。财务资料有效期届满需要补充提交，是注册制下审核流程的常规触发条件，与公司的经营状况或合规性无直接关联。</p><p data-vmark=\"bc5e\">众所周知，长存控股是国产 3D NAND 闪存龙头，产品覆盖存储芯片、智能终端与固态硬盘，自有品牌“致态”在消费市场具有一定知名度。公司 2022 年推出晶栈 Xtacking 3.0 技术，成为全球首批突破 200 层 3D NAND 闪存产品的企业之一。</p><p data-vmark=\"7d4f\">据 TrendForce 数据计算，2026 年一季度长存控股在全球 NAND Flash 厂商中按销售金额和出货量排名均位列第三、中国第一。</p><p data-vmark=\"d8cc\">财务数据方面，招股书显示长存控股自 2024 年扭亏后盈利快速攀升。2025 年实现营业收入 631.85 亿元，归母净利润 142.11 亿元；2026 年一季度实现营业收入 470.42 亿元，归母净利润 333.79 亿元，单季利润已超过 2025 年全年的两倍。截至 2026 年一季度末，公司资产负债率降至 43.65%，较 2023 年末的 61.30% 明显改善。</p><p data-vmark=\"62b4\">募资投向方面，330 亿元将用于产线建设升级和技术研发提升，其中 208 亿元用于量产线技术升级，122 亿元用于研发。公司在招股书中表示，募投项目旨在提升产线代次、产品性能与研发水平，以保持国际一流存储厂商的竞争力。</p>",
+      "link": "https://www.ithome.com/1/050/587.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/587.htm"
+    },
+    {
+      "id": 9389,
+      "title": "机械革命预告新款蛟龙 16 Pro 游戏本，“搭载 AMD 最新 X3D 技术”",
+      "summary": "IT之家 12 月 31 日消息，机械革命 (Mechrevo) 今日宣布，“搭载 AMD 最新 X3D 技术”的新款蛟龙 16 Pro 游戏笔记本电脑即将于 2027 年 1 月发布。 根据这一表述，新款蛟龙 16 Pro 应该会采用 AMD 即将发布的锐龙 7 9800HX3D。这颗处理器拥有至高可达 5.1GHz 的 8 个 \"Zen 5\" CPU 内核，通过 3D V-Cache 实现合计 96MB 的 L3 缓存。 相较 2025 年初公布的锐龙 9 9955HX3",
+      "content": "<p data-vmark=\"8780\">IT之家 12 月 31 日消息，机械革命 (Mechrevo) 今日宣布，“搭载 AMD 最新 X3D 技术”的新款蛟龙 16 Pro 游戏笔记本电脑即将于 2027 年 1 月发布。</p><p data-vmark=\"1c89\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5ebf94c9-b380-4f1c-a725-3e19a72e3994.png\" w=\"1280\" h=\"2276\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"9385\"></p><p data-vmark=\"0dda\">根据这一表述，新款蛟龙 16 Pro <strong>应该会采用 AMD 即将发布的锐龙 7 9800HX3D</strong>。这颗处理器拥有至高可达 5.1GHz 的 8 个 \"Zen 5\" CPU 内核，通过 3D V-Cache 实现合计 96MB 的 L3 缓存。</p><p data-vmark=\"d57b\">相较 2025 年初公布的锐龙 9 9955HX3D，<strong>锐龙 7 9800HX3D 可在不显著影响游戏表现的同时降低 \"Zen 5 HX3D\" 移动平台入手成本</strong>。不过其游戏性能是否能胜过基于新一代微架构的移动端新品仍需实际测试检验。</p>",
+      "link": "https://www.ithome.com/1/050/580.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/580.htm"
+    },
+    {
+      "id": 9390,
+      "title": "科睿带来 Q70X5 显示器：27\" QHD 360Hz 三模，到手价 1298.7 元",
+      "summary": "IT之家 12 月 31 日消息，惠科系显示器品牌科睿 (KOORUI) 近日推出 Q70X5 显示器。其基于 27\" Fast IPS LCD 面板，支持 QHD 360Hz / FHD 480Hz / HD 710Hz，获得 VESA DisplayHDR 400 认证，到手价 1,298.7 元。 IT之家了解到，Q70X5 导入 Oxide 2.0 背板技术，以 IGZTO（氧化铟镓锌锡）半导体材料制作 TFT（薄膜晶体管）。其 30 cm²/V·s 的电子迁移率显著",
+      "content": "<p data-vmark=\"d75f\">IT之家 12 月 31 日消息，惠科系显示器品牌科睿 (KOORUI) 近日推出 Q70X5 显示器。其基于 27\" Fast IPS LCD 面板，<strong>支持 QHD 360Hz / FHD 480Hz / HD 710Hz</strong>，获得 VESA DisplayHDR 400 认证，到手价 1,298.7 元。</p><p data-vmark=\"0676\">IT之家了解到，Q70X5 导入 Oxide 2.0 背板技术，以 IGZTO（氧化铟镓锌锡）半导体材料制作 TFT（薄膜晶体管）。其 30 cm²/V·s 的<strong>电子迁移率显著优于传统的 a-Si（非晶硅）</strong>，可提供更快像素充电速度、更低漏电流，改善面板透光率与抗干扰能力。</p><p data-vmark=\"2af5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3e56e6eb-46ed-49f1-ba3f-523fbeb01e84.jpg\" w=\"1000\" h=\"800\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"bf01\"></p><p data-vmark=\"3660\">这款显示器 SDR 亮度 350nits、HDR 亮度 400nits；<strong>标准灰阶 (GtG) 响应时间 1ms</strong>，开启 DIC 2.0 动态模糊消除后响应时间低至 0.3ms；色深 8bit + FRC，<strong>色域 95% DCI-P3</strong>，色偏 ΔE≤1。</p><p data-vmark=\"6757\">其提供 2 个 HDMI 2.1、1 个 DisplayPort 1.4，另有一个音频输出插孔；<strong>原装支架支持四向调节</strong>，兼容 100×100 (mm) VESA 壁挂规范。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tvMMhlw\" target=\"_blank\" data-wapurl=\"https://u.jd.com/t2MtGjo\" data-iosurl=\"https://u.jd.com/tvChfIG\" data-androidurl=\"https://u.jd.com/tPCmBbG\" data-hosnexturl=\"https://u.jd.com/tYCh3EW\" data-hosurl=\"https://u.jd.com/t2M8SWJ\" data-uwpurl=\"https://u.jd.com/tvMdOZS\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftyMuHGq%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tnMdLSN\" data-lpwxurl=\"https://u.jd.com/t3M6VJm\"   data-ncid=\"308817\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/607484/29/1417/96650/6b2a2ef9Fa8ceea18/0083320320a573a3.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> KOORUI Q70X5 显示器</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 1298.7 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/050/522.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/522.htm"
+    },
+    {
+      "id": 9391,
+      "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
+      "summary": "IT之家 12 月 31 日消息，PC DIY 硬件制造商 TRYX（创氪星系）昨日推出了处理器液冷散热器新品 NOVA 360 ARGB。其基于 Asetek Gen9 定制方案，具备 320W 热设计功耗，售价 699 元。 NOVA 360 ARGB 采用丙二醇冷却工质；水泵转速 1000~3200 RPM，噪声 23 dB(A)，功耗 5W；通过 420mm 水管连接至 27mm 厚度的方形铝制冷排；吹排风扇为三颗 12025 规格的 ROTA ARGB Lite。 ",
+      "content": "<p data-vmark=\"1973\">IT之家 12 月 31 日消息，PC DIY 硬件制造商 TRYX（创氪星系）昨日推出了处理器液冷散热器新品 NOVA 360 ARGB。其基于 Asetek Gen9 定制方案，<strong>具备 320W 热设计功耗</strong>，售价 699 元。</p><p data-vmark=\"5ba5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/40f2fee8-e41d-4b31-a13b-7a88b94bf8e2.jpg\" w=\"1440\" h=\"720\" data-weibo=\"0\" data-vmark=\"a36a\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"c190\">NOVA 360 ARGB 采用丙二醇冷却工质；水泵转速 1000~3200 RPM，<strong>噪声 23 dB(A)</strong>，功耗 5W；通过 420mm 水管连接至 27mm 厚度的方形铝制冷排；吹排风扇为三颗 12025 规格的 ROTA ARGB Lite。</p><p data-vmark=\"a224\">其冷头以 Pogo Pin 金属触点磁吸集成 <strong>3.95\" 720×720 60Hz 500nits</strong> 方形 IPS LCD 屏幕，支持自定义调整屏幕朝向、显示内容。吹排风扇采用 SLF 轴承和 PC 扇叶，转速 500~2200 RPM，最大风冷 74.59 CFM、最大静压 3.03 mmAq、最大噪声 32.92 dB(A)。</p><p data-vmark=\"fa59\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/39c18586-4bbd-4e3e-97b6-b000b7af6f55.jpg\" w=\"800\" h=\"320\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-marks=\"1931fd9d012eb6d18b20181cc816f2a80ddc19a70cb94defe3a329b4b95f7f1672c4bacb0011638c86a740fcc2ffdce5\" data-vmark=\"95ba\"></p><p data-vmark=\"b540\">IT之家了解到，TRYX 为 NOVA 360 ARGB <strong>提供冷却系统 6 年、显示模组 3 年质保</strong>。其还支持电机自动恢复功能：当检测到气泡阻塞水泵叶轮转动时，会自动进入脉冲波排障模式，推动液冷回归正常工作模式。</p><p data-vmark=\"a145\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3d7dc5de-2b8d-4f48-a9a4-34e43c0f8826.jpg\" w=\"800\" h=\"320\" data-weibo=\"2\" class=\"nowebp no-alt-img\"  data-vmark=\"578d\"></p><dir><a href=\"https://u.jd.com/t3MKO1S\" target=\"_blank\" data-wapurl=\"https://u.jd.com/t2MQaBC\" data-iosurl=\"https://u.jd.com/tyMduqS\" data-androidurl=\"https://u.jd.com/tYMIxp3\" data-hosnexturl=\"https://u.jd.com/t2CeSoq\" data-hosurl=\"https://u.jd.com/tYCmr7p\" data-uwpurl=\"https://u.jd.com/tPChIao\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ft2MiuRp%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tYMKdTT\" data-lpwxurl=\"https://u.jd.com/tnMMEEQ\"  data-ncid=\"308709\" contenteditable=\"false\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/580642/40/14735/191894/6b0537a5F99b09f13/00833203203e6f14.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> TRYX NOVA 360 ARGB 液冷 白色</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 699 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><dir><a href=\"https://u.jd.com/tYMQqNO\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tSMsQfr\" data-iosurl=\"https://u.jd.com/tvMCAY7\" data-androidurl=\"https://u.jd.com/tYMLi8l\" data-hosnexturl=\"https://u.jd.com/tvMd1Ba\" data-hosurl=\"https://u.jd.com/tPMI1Ww\" data-uwpurl=\"https://u.jd.com/t3MKnDg\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftSMzVRF%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tyCoBYg\" data-lpwxurl=\"https://u.jd.com/tyChqki\"  data-ncid=\"308709\" contenteditable=\"false\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/594541/34/199/35401/6b0537a6F9b4d8017/0083320320b3401a.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\"> TRYX NOVA 360 ARGB 液冷 黑色</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 699 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/050/495.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/495.htm"
+    },
+    {
+      "id": 9392,
+      "title": "国产 x86 CPU 厂商兆芯科创板 IPO 审核状态恢复为“已问询”，拟募资 41.69 亿元研发新一代处理器",
+      "summary": "IT之家 12 月 31 日消息，上海证券交易所信息显示，上海兆芯集成电路股份有限公司科创板 IPO 审核状态于 12 月 28 日恢复为“已问询”，并同步更新了招股说明书。 此前，该公司因发行上市申请文件中财务资料过有效期，审核状态曾处于“中止（财报更新）”。 根据 12-28 招股书，兆芯本次拟募资约 41.69 亿元，募集资金将投向四个研发项目，IT之家总结如下： 新一代服务器处理器项目 10.12 亿元， 新一代桌面处理器项目 10.86 亿元， 先进工艺处理器研发项",
+      "content": "<p data-vmark=\"149d\">IT之家 12 月 31 日消息，上海证券交易所信息显示，上海兆芯集成电路股份有限公司科创板 IPO 审核状态于 12 月 28 日恢复为“已问询”，并同步更新了招股说明书。</p><p data-vmark=\"df23\">此前，该公司因发行上市申请文件中财务资料过有效期，审核状态曾处于“中止（财报更新）”。</p><p data-vmark=\"6946\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e068d918-599d-41d0-9a04-740a7b00f538.jpg\" w=\"1440\" h=\"880\" data-weibo=\"0\" data-vmark=\"cba0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" ></p><p data-vmark=\"54d0\">根据 12-28 招股书，兆芯本次拟募资约 41.69 亿元，募集资金将投向四个研发项目，IT之家总结如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"6e1d\">新一代服务器处理器项目 10.12 亿元，</p></li><li><p data-vmark=\"c406\">新一代桌面处理器项目 10.86 亿元，</p></li><li><p data-vmark=\"3bdd\">先进工艺处理器研发项目 11.43 亿元，</p></li><li><p data-vmark=\"9e1d\">研发中心项目 9.27 亿元。</p></li></ul><p data-vmark=\"c2a4\">公开资料显示，兆芯成立于 2013 年，已实现多代兼容 x86 指令集通用处理器的自主研发及量产。IT之家注意到，其产品线分为开先系列桌面及嵌入式处理器、开胜系列服务器处理器，并配套提供 I/O 扩展芯片。</p><p data-vmark=\"5ba2\">目前，兆芯正在开发新一代高频高性能桌面处理器，以及基于新一代大核微架构的服务器处理器，重点提升主频、核心数量、运算性能及能效表现；同时在开展下一代 DDR、PCIe 及互连总线等技术研究，并探索 2.5D、3D 先进封装技术及相关计算架构。</p><p data-vmark=\"5d3d\">财务数据显示，兆芯 2023 年至 2025 年营业收入分别约为 7.27 亿元、7.18 亿元和 11.11 亿元，2025 年同比增长 54.79%；对应归母净利润分别约为-6.33 亿元、-9.94 亿元和-10.28 亿元。2026 年前三季度，公司营收为 9.18 亿元，研发投入 5.87 亿元，归母净亏损约 9.32 亿元，尚未实现盈利。</p><p data-vmark=\"ccb4\">截至 2026 年 9 月 30 日，兆芯拥有研发人员 534 名，占员工总数的 70.63%，累计获得授权发明专利 1477 项。</p>",
+      "link": "https://www.ithome.com/1/050/467.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/467.htm"
+    },
+    {
+      "id": 9393,
+      "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+      "summary": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估算，相关攻击活动已波及全球 90 多个国家和地区的数千台 iPhone，涉及越南、墨西哥、菲律宾、埃及、法国、德国等地。 ",
+      "content": "<p data-vmark=\"9c7e\">IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。</p><p data-vmark=\"8b1c\">该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。</p><p style=\"text-align: center;\" data-vmark=\"f16b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7071fc3d-9e03-4668-81ab-ac4e9db2d511.jpg\" w=\"1440\" h=\"810\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"361b\"></p><p data-vmark=\"10e4\">iVerify 根据 12 月下旬监测到的网络流量估算，相关攻击活动已波及全球 90 多个国家和地区的数千台 iPhone，涉及越南、墨西哥、菲律宾、埃及、法国、德国等地。</p><p data-vmark=\"ba18\">与将服务器地址直接写入代码的早期版本不同，新版 P7 可从公共云存储下载图片并读取其中隐藏的信息，攻击者无需更新恶意软件本身即可更换服务器，增加了安全封堵的难度。</p><p data-vmark=\"14d7\">研究人员发现，这些图片存放在亚马逊 AWS、阿里云、腾讯云的 25 个云存储中。iVerify 于 12 月 22 日向三家云服务商通报相关情况。</p><p style=\"text-align: center;\" data-vmark=\"13f1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/99df49bc-2d30-477d-88af-bcb07e857b71.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"5bc8\"></p><p data-vmark=\"b14c\">P7 可在负责显示 iPhone 主屏幕的 SpringBoard 进程中运行，无需等待远程指令便会开始收集数据，包括系统钥匙串保存的密码和令牌、涉及 62 款加密货币钱包应用的数据、苹果备忘录、微信消息数据库、微信及 WhatsApp 和 Telegram 中的图片，以及已安装应用列表。</p><p data-vmark=\"efad\">IT之家注意到，这类攻击还利用了假冒短剧、电子书等网站传播恶意软件。截至 12 月 22 日，研究人员已发现至少 107 个仍在运行的网站加载了其中一套漏洞利用工具，部分攻击活动还利用谷歌展示广告吸引用户访问虚假视频网站。</p><p data-vmark=\"5b44\">此外，同一批服务器还接收来自另一款窃密软件的数据，涉及运行 iOS 13.7 至 iOS 17.2.1 的旧款 iPhone。</p><p data-vmark=\"e8fb\">iVerify 高度确信，该软件与谷歌今年 3 月披露的 Coruna 漏洞利用工具有关，而 P7 则通过源自 DarkSword 的漏洞利用工具传播。</p><p data-vmark=\"9dc9\">iVerify 表示，苹果已修复上述攻击所利用的相关漏洞，但其他基于 DarkSword 的攻击工具已开始尝试利用公开的 iOS 27 漏洞。该机构建议用户尽快升级至 iOS 27.3.1，不支持 iOS 27 的机型则应安装适用的 iOS 18.7.13、16.7.16 或 15.8.8 安全更新。</p><p data-vmark=\"3bca\">对于怀疑设备已经遭到感染的用户，iVerify 建议先更新系统，再通过其他安全设备修改重要账户的密码。重启手机虽然可以终止针对 iOS 18 的窃密程序运行，但无法挽回已经泄露的数据。</p>",
+      "link": "https://www.ithome.com/1/050/404.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/404.htm"
+    },
+    {
+      "id": 9394,
+      "title": "“大号安卓手机”：三星 16 英寸 Googlebook 笔记本证件照首曝",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 SamMobile 今天（12 月 31 日）发布博文，称在韩国 Safety Korea 数据库中发现三星 16 英寸 Googlebook 安卓笔记本的踪迹，型号为 XE960XSA。 系统方面，这款安卓笔记本搭载基于安卓的 Googlebook OS 平台，三星可能会在原版基础上略作定制，并加入 One UI 的界面与功能。 配置方面，该机预计采用高通骁龙 X Elite 系列处理器，配备 16GB 内存，并支持 6GHz 频",
+      "content": "<p data-vmark=\"9468\">IT之家 12 月 31 日消息，科技媒体 SamMobile 今天（12 月 31 日）发布博文，<strong>称在韩国 Safety Korea 数据库中发现三星 16 英寸 Googlebook 安卓笔记本的踪迹，型号为 XE960XSA。</strong></p><p data-vmark=\"2ee9\">系统方面，这款安卓笔记本搭载基于安卓的 Googlebook OS 平台，三星可能会在原版基础上略作定制，并加入 One UI 的界面与功能。</p><p data-vmark=\"d80b\">配置方面，该机预计采用高通骁龙 X Elite 系列处理器，配备 16GB 内存，并支持 6GHz 频段的 Wi-Fi，即 Wi-Fi 6E 或 Wi-Fi 7。</p><p data-vmark=\"72c6\">电池方面，IT之家此前报道，贸易记录显示，<a href=\"https://www.ithome.com/1/044/368.htm\" target=\"_blank\">16 英寸版本的电池额定容量为 60.6Wh</a>，与 Galaxy Book 4 Edge（16 英寸）相同，预估上市后宣传的典型值为 61.8Wh。</p><p style=\"text-align: center;\" data-vmark=\"4d97\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea776a79-f061-41fb-b8de-351665a94a54.png?x-bce-process=image/format,f_auto\" w=\"530\" h=\"235\" data-weibo=\"0\" data-vmark=\"06cd\" class=\"no-alt-img\"></p><p data-vmark=\"4bf4\">外观上，从认证图片来看，新机沿用了 Galaxy Book 6 Pro 与 Galaxy Book 6 Ultra 的极简设计语言，顶盖上方仅有一枚小巧的三星 Logo，配色为银色。</p><p style=\"text-align: center;\" data-vmark=\"cf1d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d65ce3e9-b46f-4b8d-a686-ecfeecc870ad.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"810\" data-weibo=\"1\" data-vmark=\"834c\" class=\"no-alt-img\"></p><p data-vmark=\"7cb2\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"9747\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/044/368.htm\">三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/396.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/396.htm"
+    },
+    {
+      "id": 9395,
+      "title": "七彩虹将推《凡人修仙传》动画联名 iGame AMD 主板",
+      "summary": "IT之家 12 月 31 日消息，七彩虹 (Colorful) 今日预热了 iGame × 《凡人修仙传》动画联名产品系列中的主板产品。从右上角的图标可以确认，这款主板基于 AMD 芯片组。 如果仔细观察预热媒体资源中的这款主板，可以发现其右上角散热装甲处印有《凡人修仙传》主题图案，同时其外形规格至少达到 Micro-ATX 水平。 结合主板电池位置、左下角电容排布，内存插槽反光、右下侧单一 SATA 接口凸出等细节来看，这款联名主板有可能基于 iGame B850M ULT",
+      "content": "<p data-vmark=\"ac62\">IT之家 12 月 31 日消息，七彩虹 (Colorful) 今日预热了 iGame × 《凡人修仙传》动画联名产品系列中的主板产品。从右上角的图标可以确认，<strong>这款主板基于 AMD 芯片组</strong>。</p><p data-vmark=\"e7ba\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f24779e1-196a-4e2b-a087-9ce3fa869724.png\" w=\"1024\" h=\"576\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"50c8\"></p><p data-vmark=\"2427\">如果仔细观察预热媒体资源中的这款主板，可以发现其<strong>右上角散热装甲处印有《凡人修仙传》主题图案</strong>，同时其外形规格至少达到 Micro-ATX 水平。</p><p data-vmark=\"c014\">结合主板电池位置、左下角电容排布，内存插槽反光、右下侧单一 SATA 接口凸出等细节来看，这款联名主板<strong>有可能基于 iGame B850M ULTRA-OC V14 打造</strong>，当然也有可能基于全新设计。</p><p data-vmark=\"019c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/63040a5f-bb6a-4ac7-8aad-16b712cd6ee7.png\" w=\"800\" h=\"800\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"a5d8\"></p><figcaption>▲ iGame B850M ULTRA-OC V14</figcaption><p data-vmark=\"4336\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"2830\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/048/542.htm\">七彩虹预热〈凡人修仙传〉动画联名 iGame 硬件，包含整机、显卡</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/392.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/392.htm"
+    },
+    {
+      "id": 9396,
+      "title": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力",
+      "summary": "IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。 黑石集团旗下数据中心开发商 QTS 联席首席执行官塔格・格里森（Tag Greason）发现，就连自己 87 岁的母亲都开始过问公司项目的用水问题，这让他意识到，公众对数据中心建设的担忧已经相当普遍，公司必须改变以往的做法。 IT之家注意到，数据中心开",
+      "content": "<p data-vmark=\"233a\">IT之家 12 月 31 日消息，据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改善与当地社区的关系，甚至直接向居民发放现金，以争取他们对项目建设的支持。</p><p style=\"text-align: center;\" data-vmark=\"879c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/4/f0ab67e6-9e71-4d95-ac65-31fa692dae0a.png?x-bce-process=image/format,f_auto\" w=\"650\" h=\"366\" data-weibo=\"0\" data-vmark=\"2c69\" class=\"no-alt-img\"></p><p data-vmark=\"eef2\">黑石集团旗下数据中心开发商 QTS 联席首席执行官塔格・格里森（Tag Greason）发现，就连自己 87 岁的母亲都开始过问公司项目的用水问题，这让他意识到，公众对数据中心建设的担忧已经相当普遍，公司必须改变以往的做法。</p><p data-vmark=\"c90f\">IT之家注意到，数据中心开发商 NorthPoint 已提出一项总额达 4,500 万美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 3 亿元人民币）</span>的居民补贴计划，旨在争取宾夕法尼亚州黑兹尔镇居民对当地数据中心项目的支持。<strong>按照该方案，符合条件的家庭每户可获得 1 万美元（现汇率约合 66,754 元人民币）补贴，资金将在首栋数据中心建筑取得使用许可后发放。</strong></p><p data-vmark=\"5a28\">另一家数据中心开发商 Digital Realty 则于今年 10 月宣布，计划为堪萨斯州德索托市居民提供连续 10 年、每户每年最高 1,000 美元<span class=\"exch-money-value \">（现汇率约合 6,675 元人民币）</span>的费用抵扣，用于减轻水电费、房产税等家庭开支。</p><p data-vmark=\"a033\">过去，开发商通常通过设立有限责任公司隐去购地主体身份、签署保密协议等方式推进项目，但这些手段如今越来越难奏效。</p><p data-vmark=\"4e09\">今年美国中期选举期间，多名反对数据中心建设的候选人成功当选。<strong>47 项涉及数据中心建设的投票议案中，有 46 项的表决结果不利于数据中心扩张。</strong></p><p data-vmark=\"1a70\">部分开发商还开始聘请当地居民担任社区联络员，借助他们在邻里之间的信任关系争取项目支持，另一些企业则聘请专业说客，与当地消防部门、教育机构等展开接触。</p><p data-vmark=\"aa38\">不过，这些做法也引发了争议。部分社会活动人士和研究人员认为，开发商正试图利用一些地区长期经济低迷的困境，换取当地居民对项目的支持。</p><p data-vmark=\"7604\">聘请知名人士出面游说也可能适得其反。今年 8 月，数据中心开发商 PNK 集团邀请纽约市前市长埃里克・亚当斯（Eric Adams）为其位于威斯康星州的项目站台，却遭到现场居民的嘘声和起哄。</p><p data-vmark=\"e7af\">为了改善与社区的关系，QTS 近期还聘请了 Airbnb 前公共政策副总裁西奥・耶丁斯基（Theo Yedinsky），希望借鉴这家短租平台与各地社区打交道的经验。</p>",
+      "link": "https://www.ithome.com/1/050/391.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/391.htm"
+    },
+    {
+      "id": 9397,
+      "title": "机械革命将推 RTX Spark 笔记本电脑，CES 2027 公布",
+      "summary": "IT之家 12 月 31 日消息，机械革命 (Mechrevo) 的 CES 2027 预热仍在继续。该品牌今日晒出了一张半透明的笔记本电脑内部结构图，中间是金属框封装中的条状长方形芯片，四周则是绿色的电路板线条。 从这一系列设计元素可以推断出，此图指向应该就是英伟达 GB10 RTX Spark 超级芯片处理器（尽管英伟达官方的 GB10 渲染图和机械革命预热图存在一定差异）。 消息人士 @巨炮快评 此前暗示过非迷你主机形态的机械革命 RTX Spark 产品。作为知名笔电",
+      "content": "<p data-vmark=\"b8f9\">IT之家 12 月 31 日消息，机械革命 (Mechrevo) 的 CES 2027 预热仍在继续。该品牌今日晒出了一张半透明的笔记本电脑内部结构图，中间是金属框封装中的条状长方形芯片，四周则是绿色的电路板线条。</p><p data-vmark=\"11c1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6871d9a3-cfe4-4f7e-b9d2-e82c9ca01585.png\" w=\"1254\" h=\"1881\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"2569\"></p><p data-vmark=\"ea9f\">从这一系列设计元素可以推断出，<strong>此图</strong><strong>指向应该就是英伟达 GB10 RTX Spark 超级芯片处理器</strong>（尽管英伟达官方的 GB10 渲染图和机械革命预热图存在一定差异）。</p><p data-vmark=\"56a0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d2501d0e-1663-41c6-80b6-650f058fd5b8.jpg\" w=\"1024\" h=\"576\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"4e30\"></p><p data-vmark=\"44e2\">消息人士 @巨炮快评 此前暗示过非迷你主机形态的机械革命 RTX Spark 产品。作为知名笔电制造商，<strong>机械革命将以何种方式呈现其对移动端 RTX Spark 终端设备的理解值得关注</strong>。</p><p data-vmark=\"540f\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"a29b\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/038/918.htm\">机械革命宣布参展 CES 2027：英伟达 RTX Spark 产品线继续扩充，英特尔 Nova Lake、AMD Medusa 新机有望亮相</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/389.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/389.htm"
+    },
+    {
+      "id": 9398,
+      "title": "iQOO 16R 手机现身跑分平台：185Hz 中屏、2 亿主摄，预计 1 月登场",
+      "summary": "IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 iQOO 16R 手机。 平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @ 4.21 GHz+3 Cores @ 3.50 GHz+4 Cores @ 2.70 GHz 组成，处理器识别为天玑 95",
+      "content": "<p data-vmark=\"b578\">IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/30/25fefbf0-6085-4e28-af0e-f7b3ff6611bd.png?x-bce-process=image/format,f_auto\" data-topic-id=\"68330\">iQOO 16</span>R 手机。</p><p data-vmark=\"4cb4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b60fc08b-95b5-446b-bd5a-25b4c2a36dc2.jpg\" w=\"684\" h=\"893\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1bad12af08845f11e40fe4e8d37400b21c6b21af60b643c45e9ecccafccfb3e7ae5e731e92f4b0e3b\" data-vmark=\"f8ae\"></p><p data-vmark=\"a347\">平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @ 4.21 GHz+3 Cores @ 3.50 GHz+4 Cores @ 2.70 GHz 组成，处理器识别为天玑 9500。</p><p data-vmark=\"398a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6f7028b1-3598-480d-a7c9-fea3f9f25a77.png\" w=\"750\" h=\"363\" data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fm.weibo.cn%2Fdetail%2F5380148801309455%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"1\" data-mpos=\"0,0\"  data-vmark=\"b0e8\"></p><p data-vmark=\"ea96\">不过，此前爆料显示该机搭载<strong>独家定制天玑 9600M 竞速版</strong> + 独显芯片 Q，支持上百款 185FPS 游戏；正面配备 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。</p><p data-vmark=\"4cb5\">作为对比，iQOO 16 手机于今年 9 月发布，零售价 5999 元起，首批搭载第六代骁龙 8 超级至尊版、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。</p><p data-vmark=\"5bc7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/9/4dc4581b-82f9-404b-b80d-1482f6b36a82.jpg\" w=\"1440\" h=\"1081\" data-vmark=\"b304\" data-mpos=\"2,0\" class=\"lazy nowebp no-alt-img\" title=\"消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版\" data-weibo=\"2\"></p><figcaption>▲ iQOO 16</figcaption><p data-vmark=\"a80b\">关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。</p>",
+      "link": "https://www.ithome.com/1/050/381.htm",
+      "source": "IT 之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/381.htm"
+    },
+    {
+      "id": 9399,
+      "title": "时代少年团代言！nova 17系列及全场景新品发布会",
+      "summary": "北京时间1月5日14:30，华为nova 17系列及全场景新品发布会，我们不见不散。",
+      "content": "<p>北京时间1月5日14:30，华为nova 17系列及全场景新品发布会，我们不见不散。</p>",
+      "link": "https://news.mydrivers.com/1/1177/1177341.htm",
+      "source": "快科技 / 驱动之家",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "硬件",
+        "资讯"
+      ],
+      "guid": "https://news.mydrivers.com/1/1177/1177341.htm"
+    },
+    {
+      "id": 9402,
+      "title": "New budget GMKtec AMD Mini PC goes on sale with Ryzen 7 CPU, 24 GB RAM, $100 off",
+      "summary": "The GMKtec M10 Plus Mini PC has officially gone on sale in the US on GMKtec's online store. The affordable Mini PC is powered by an AMD Ryzen 7 7735HS CPU alongside 24 GB of RAM and 512 GB of storage. GMKtec has listed the Mini PC with a $1",
+      "content": "The GMKtec M10 Plus Mini PC has officially gone on sale in the US on GMKtec's online store. The affordable Mini PC is powered by an AMD Ryzen 7 7735HS CPU alongside 24 GB of RAM and 512 GB of storage. GMKtec has listed the Mini PC with a $100 discount.",
+      "link": "https://www.notebookcheck.net/New-budget-GMKtec-AMD-Mini-PC-goes-on-sale-with-Ryzen-7-CPU-24-GB-RAM-100-off.1492840.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-budget-GMKtec-AMD-Mini-PC-goes-on-sale-with-Ryzen-7-CPU-24-GB-RAM-100-off.1492840.0.html"
+    },
+    {
+      "id": 9403,
+      "title": "GTA VI on PC: Tequila 1.0.0's PS5 Pro Ray Tracing costs the RTX 4090 just 2 FPS on Ocean Drive",
+      "summary": "GTA VI at 4K and 74 FPS on an RTX 4090 sounds great. Then you learn that Frame Generation is doing half the work.",
+      "content": "GTA VI at 4K and 74 FPS on an RTX 4090 sounds great. Then you learn that Frame Generation is doing half the work.",
+      "link": "https://www.notebookcheck.net/GTA-VI-on-PC-Tequila-1-0-0-s-PS5-Pro-Ray-Tracing-costs-the-RTX-4090-just-2-FPS-on-Ocean-Drive.1492715.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/GTA-VI-on-PC-Tequila-1-0-0-s-PS5-Pro-Ray-Tracing-costs-the-RTX-4090-just-2-FPS-on-Ocean-Drive.1492715.0.html"
+    },
+    {
+      "id": 9404,
+      "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+      "summary": "Two Claude subscribers filed a proposed class action against Anthropic over a device-check test in Claude Desktop. The complaint alleges inspections without user consent; Anthropic says fewer than 10% of eligible accounts were reached on De",
+      "content": "Two Claude subscribers filed a proposed class action against Anthropic over a device-check test in Claude Desktop. The complaint alleges inspections without user consent; Anthropic says fewer than 10% of eligible accounts were reached on Dec. 30.",
+      "link": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+    },
+    {
+      "id": 9405,
+      "title": "New AMOLED smartwatch offers GPS, ECG and fall detection",
+      "summary": "The Newgen Medicals FBT-235 smartwatch is now available in Europe for €99.99. It comes with integrated GPS, a 1.92-inch AMOLED display and up to 15 days of advertised battery life. A Bosch motion sensor can trigger emergency calls through a",
+      "content": "The Newgen Medicals FBT-235 smartwatch is now available in Europe for €99.99. It comes with integrated GPS, a 1.92-inch AMOLED display and up to 15 days of advertised battery life. A Bosch motion sensor can trigger emergency calls through a connected smartphone if it detects a fall.",
+      "link": "https://www.notebookcheck.net/New-AMOLED-smartwatch-offers-GPS-ECG-and-fall-detection.1492747.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-AMOLED-smartwatch-offers-GPS-ECG-and-fall-detection.1492747.0.html"
+    },
+    {
+      "id": 9406,
+      "title": "HP OmniBook X Flip 16 with OLED touchscreen, Panther Lake processor drops under $750",
+      "summary": "Deal | HP's OmniBook X Flip features a vibrant 1200p OLED display, Intel's Core Ultra 5 325 processor, 16 GB of memory, and 512 GB of storage. On the connectivity front, there are two Thunderbolt 4 ports, two USB-A, HDMI 2.1, and an audio j",
+      "content": "Deal | HP's OmniBook X Flip features a vibrant 1200p OLED display, Intel's Core Ultra 5 325 processor, 16 GB of memory, and 512 GB of storage. On the connectivity front, there are two Thunderbolt 4 ports, two USB-A, HDMI 2.1, and an audio jack, as well as support for the latest wireless standards.",
+      "link": "https://www.notebookcheck.net/HP-OmniBook-X-Flip-16-with-OLED-touchscreen-Panther-Lake-processor-drops-under-750.1492744.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/HP-OmniBook-X-Flip-16-with-OLED-touchscreen-Panther-Lake-processor-drops-under-750.1492744.0.html"
+    },
+    {
+      "id": 9407,
+      "title": "New rugged smartwatch debuts with GPS, AMOLED display, and 15-day runtime",
+      "summary": "The Rogbid Apex C is a new rugged smartwatch that features a 1.43-inch AMOLED display, AI-powered running analysis, Bluetooth calling, and a 520 mAh battery. Available in Stealth Black and Summit Silver color options, it costs $59.99.",
+      "content": "The Rogbid Apex C is a new rugged smartwatch that features a 1.43-inch AMOLED display, AI-powered running analysis, Bluetooth calling, and a 520 mAh battery. Available in Stealth Black and Summit Silver color options, it costs $59.99.",
+      "link": "https://www.notebookcheck.net/New-rugged-smartwatch-debuts-with-GPS-AMOLED-display-and-15-day-runtime.1491867.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-rugged-smartwatch-debuts-with-GPS-AMOLED-display-and-15-day-runtime.1491867.0.html"
+    },
+    {
+      "id": 9408,
+      "title": "Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut",
+      "summary": "Deal | The 14-inch Apple MacBook Pro with the M5 Pro chip is currently available at a $400 discount. Interestingly, the configuration on sale features the processor we felt was better suited to Apple's smaller MacBook Pro during our review ",
+      "content": "Deal | The 14-inch Apple MacBook Pro with the M5 Pro chip is currently available at a $400 discount. Interestingly, the configuration on sale features the processor we felt was better suited to Apple's smaller MacBook Pro during our review earlier this year.",
+      "link": "https://www.notebookcheck.net/Apple-MacBook-Pro-with-15-core-M5-Pro-chip-24-GB-RAM-and-2-TB-SSD-gets-400-price-cut.1492743.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Apple-MacBook-Pro-with-15-core-M5-Pro-chip-24-GB-RAM-and-2-TB-SSD-gets-400-price-cut.1492743.0.html"
+    },
+    {
+      "id": 9409,
+      "title": "Meizu AI Cube: key specs of AI companion device leaked ahead of launch",
+      "summary": "A leak has revealed some key specs of Meizu's AI device scheduled for release in January 2027. The Flyme AIOS-powered device will have an AMOLED display, a 5G processor, calling features, and support for fast charging.",
+      "content": "A leak has revealed some key specs of Meizu's AI device scheduled for release in January 2027. The Flyme AIOS-powered device will have an AMOLED display, a 5G processor, calling features, and support for fast charging.",
+      "link": "https://www.notebookcheck.net/Meizu-AI-Cube-key-specs-of-AI-companion-device-leaked-ahead-of-launch.1491900.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Meizu-AI-Cube-key-specs-of-AI-companion-device-leaked-ahead-of-launch.1491900.0.html"
+    },
+    {
+      "id": 9410,
+      "title": "Free app now runs Windows 11 programs on Macs and Linux PCs as well as Android phones",
+      "summary": "PocketNT 0.5.0 shows a Windows desktop in a window on Macs with Apple chips and on Linux PCs. Only the Mac version needs a virtual machine. Both versions are in beta, and the Mac version has so far been tested on only one Mac with an M6 chi",
+      "content": "PocketNT 0.5.0 shows a Windows desktop in a window on Macs with Apple chips and on Linux PCs. Only the Mac version needs a virtual machine. Both versions are in beta, and the Mac version has so far been tested on only one Mac with an M6 chip.",
+      "link": "https://www.notebookcheck.net/Free-app-now-runs-Windows-11-programs-on-Macs-and-Linux-PCs-as-well-as-Android-phones.1492628.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Free-app-now-runs-Windows-11-programs-on-Macs-and-Linux-PCs-as-well-as-Android-phones.1492628.0.html"
+    },
+    {
+      "id": 9411,
+      "title": "New Nubia smartwatch with 1.43-inch AMOLED display and up to 30 days of battery life goes on sale",
+      "summary": "The Nubia Watch GT Pro costs 649 yuan (about $97) in China with a promotion. It has the same battery capacity and display resolution as the Watch GT from 2024, and Nubia promises up to 30 days of battery life, or 12 days in classic mode.",
+      "content": "The Nubia Watch GT Pro costs 649 yuan (about $97) in China with a promotion. It has the same battery capacity and display resolution as the Watch GT from 2024, and Nubia promises up to 30 days of battery life, or 12 days in classic mode.",
+      "link": "https://www.notebookcheck.net/New-Nubia-smartwatch-with-1-43-inch-AMOLED-display-and-up-to-30-days-of-battery-life-goes-on-sale.1492627.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/New-Nubia-smartwatch-with-1-43-inch-AMOLED-display-and-up-to-30-days-of-battery-life-goes-on-sale.1492627.0.html"
+    },
+    {
+      "id": 9412,
+      "title": "Palm-sized Lenovo mini PC with 80 GB of RAM and a dedicated AI chip is now available",
+      "summary": "Lenovo has put the final version of the AI Host P7 on sale in China. The 320 g mini PC is built to run large AI models locally, but its memory comes with a limitation.",
+      "content": "Lenovo has put the final version of the AI Host P7 on sale in China. The 320 g mini PC is built to run large AI models locally, but its memory comes with a limitation.",
+      "link": "https://www.notebookcheck.net/Palm-sized-Lenovo-mini-PC-with-80-GB-of-RAM-and-a-dedicated-AI-chip-is-now-available.1492205.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Palm-sized-Lenovo-mini-PC-with-80-GB-of-RAM-and-a-dedicated-AI-chip-is-now-available.1492205.0.html"
+    },
     {
       "id": 9250,
       "title": "中国国台办指责台湾迎合美国芯片出口管制法案“背弃自身利益”",
@@ -1706,6 +2224,51 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/New-leak-reveals-two-wide-screen-phones-one-with-a-dual-layer-OLED-display.1491866.0.html"
+    },
+    {
+      "id": 9400,
+      "title": "AMD's 22-Core \"Medusa Point\" APU Could Show Up in a Mechrevo Laptop at CES",
+      "summary": "Mechrevo's latest CES 2027 teaser features Medusa, the mythical Greek monster, so it isn't too hard to guess which chip it's about. The Chinese laptop brand put out a poster on December 30 with the snake-haired figure holding up a grid of 4",
+      "content": "Mechrevo's latest CES 2027 teaser features Medusa, the mythical Greek monster, so it isn't too hard to guess which chip it's about. The Chinese laptop brand put out a poster on December 30 with the snake-haired figure holding up a grid of 44 glowing chips, which is, as far as computer products go, one of the more ambitious posters I have ever come across. It doesn't mention AMD or a product name anywhere on it, just &quot;CES 2027&quot; and &quot;see you in January.&quot; As our readers might know, AMD's Zen 6 mobile family is called &quot;Medusa Point,&quot; and its flagship is expected to have 22 cores and 44 threads. We also recently saw a <a href=\"https://www.techpowerup.com/355919/amds-22-core-zen-6-medusa-point-apu-shows-up-in-geekbench\" target=\"_blank\">Geekbench run</a> from that chip, in which it scored 21,277 multi-core points. The name is still unconfirmed, but the Ryzen AI 9 590HX has been floated as a possibility.<br />\r\n<br />\r\nWhat makes the most sense for this chip is a gaming laptop. It reportedly pairs a <a href=\"https://www.techpowerup.com/336850/amd-ryzen-9-medusa-point-apu-comes-with-22-zen-6-cores-and-rdna-3-5-igpu\" target=\"_blank\">10-core main die with an extra 12-core CCD</a>, but the iGPU only has eight compute units. Therefore, a discrete GPU will probably do most of the heavy lifting. We have seen a few Mechrevo teasers floating around for CES 2027. One of them was the <a href=\"https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop\" target=\"_blank\">water-cooled Yaoshi 16 Ultra</a> we covered recently. There's another poster that shows a thin laptop lying on a large &quot;5090,&quot; which probably indicates a laptop with an RTX 5090 mobile inside. The CPUs are still unconfirmed, so the one with the RTX 5090 might not feature AMD's Medusa Point chip. The TechPowerUp team will have a chance to go hands-on with these laptops, as they will be on the ground at CES 2027 in Las Vegas. <a href=\"https://www.techpowerup.com/355886/amds-ces-2027-teaser-focuses-on-gaming-and-laptops\" target=\"_blank\">AMD's event</a> is on January 5, so we might get to see Medusa Point debut then.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/mHEEmXKi7GpDkESD.jpg\" target=\"_blank\" data-width=\"671\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/mHEEmXKi7GpDkESD_thm.jpg\" width=\"91\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/5nj1oBZTFj07aXjT.jpg\" target=\"_blank\" data-width=\"638\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/5nj1oBZTFj07aXjT_thm.jpg\" width=\"86\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356278/amds-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "9916f7a2240dc7813d7b0873d1fc0835"
+    },
+    {
+      "id": 9401,
+      "title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
+      "summary": "The humble GTX 1650 was never meant for ray tracing or DLSS, at least not officially. It could still run them, but not at any useable frame rate because it lacks dedicated RT and Tensor cores. However, one owner's card now runs both far bet",
+      "content": "The humble GTX 1650 was never meant for ray tracing or DLSS, at least not officially. It could still run them, but not at any useable frame rate because it lacks dedicated RT and Tensor cores. However, one owner's card now runs both far better than it should, thanks to a free tool. <a rel=\"nofollow\" href=\"https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449\" target=\"_blank\">ZuzeTt on GitHub</a> unlocked the full chip on their GTX 1650, taking it from 896 CUDA cores to 2,304. That's the same count as an RTX 2070, a card in a completely different league than the GTX 1650. This is possible because some GTX 1650 cards were <a href=\"https://www.techpowerup.com/269191/galax-designs-a-geforce-gtx-1650-ultra-with-tu106-silicon\" target=\"_blank\">built using the larger TU106 die</a>, with its RT and Tensor cores disabled. The tool is called nv-uefi-unlocker, and we have covered it before. In October, it <a href=\"https://www.techpowerup.com/354316/new-uefi-tool-lifts-nvidias-tensor-cap-on-rtx-20-to-40-series-cards-in-windows\" target=\"_blank\">lifted the tensor cap on RTX cards</a> and recently, it <a href=\"https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series\" target=\"_blank\">enabled dormant cores on RTX 40-series</a> &quot;Ada Lovelace&quot; GPUs.<br />\r\n<br />\r\nAfter using the tool and unlocking the extra CUDA cores as well as RT and Tensor cores, this particular GTX 1650 showed quite a big leap in gaming. In Cyberpunk 2077 at 1080p with mostly medium settings and DLSS off, the average framerate went from 42.8 to 59.3 FPS, a 39% higher result. Before the unlock, using DLSS Balanced with the second-gen transformer model would drag the card down to 20.2 FPS, which is slower than if DLSS was never turned on in the first place. With the unlock, the card averages 71.4 FPS at the same settings. Ray tracing is still quite hard to run, as even with DLSS helping, the unlocked 1650 can only manage around 32 FPS in this game. The card is also limited in other areas such as its 4 GB of VRAM and 90 W power limit, so we can only expect so much from it.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/26Ak1T0JUmbmz9BY.jpg\" target=\"_blank\" data-width=\"491\" data-height=\"380\" ><img src=\"https://tpucdn.com/img/26Ak1T0JUmbmz9BY_thm.jpg\" width=\"168\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/yABUEDJHwI5DR2gm.jpg\" target=\"_blank\" data-width=\"516\" data-height=\"357\" ><img src=\"https://tpucdn.com/img/yABUEDJHwI5DR2gm_thm.jpg\" width=\"188\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/5MDuIOGitjeqWzHB.jpg\" target=\"_blank\" data-width=\"1286\" data-height=\"704\" ><img src=\"https://tpucdn.com/img/5MDuIOGitjeqWzHB_thm.jpg\" width=\"237\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool",
+      "source": "TechPowerUp",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "801f5c9c873155aa32230550a4822564"
+    },
+    {
+      "id": 9413,
+      "title": "Leaked Sony Bravia TVs for 2027 include new OLED, True RGB, and MK III models",
+      "summary": "A new leak spoils Sony's 2027 lineup, headlined by a new OLED TV option. Possible upgrades to the Bravia 8 II could include an LG Tandem WOLED panel, larger screen sizes, and more HDMI 2.1 ports. True RGB LED TVs like the Bravia 9 II should",
+      "content": "A new leak spoils Sony's 2027 lineup, headlined by a new OLED TV option. Possible upgrades to the Bravia 8 II could include an LG Tandem WOLED panel, larger screen sizes, and more HDMI 2.1 ports. True RGB LED TVs like the Bravia 9 II should join third-generation MK III models.",
+      "link": "https://www.notebookcheck.net/Leaked-Sony-Bravia-TVs-for-2027-include-new-OLED-True-RGB-and-MK-III-models.1492355.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Leaked-Sony-Bravia-TVs-for-2027-include-new-OLED-True-RGB-and-MK-III-models.1492355.0.html"
     },
     {
       "id": 9078,
