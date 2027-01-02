@@ -1,7 +1,482 @@
 {
-  "updatedAt": "2027-01-01",
-  "total": 9519,
+  "updatedAt": "2027-01-02",
+  "total": 9556,
   "list": [
+    {
+      "id": 9520,
+      "title": "内存库存升至15周 笔记本需求走弱促使PC厂商削减2027年DRAM订单",
+      "summary": "经历了艰难的2026年后，PC厂商原本期待新一年有所缓解，但内存库存高企正迫使他们调整采购策略。PC厂商持有的DRAM库存已从2026年第四季度初的7至10周供应量，升至12月的12至15周，远超正常运营水平，这意味着未来的内存订单将明显减少。 阅读全文",
+      "content": "<p>经历了艰难的2026年后，PC厂商原本期待新一年有所缓解，但内存库存高企正迫使他们调整采购策略。PC厂商持有的DRAM库存已从2026年第四季度初的7至10周供应量，升至12月的12至15周，远超正常运营水平，这意味着未来的内存订单将明显减少。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593832.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593832.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593832.htm"
+    },
+    {
+      "id": 9521,
+      "title": "龙芯称3B6600处理器可媲美英特尔与AMD 7纳米及3纳米工艺产品",
+      "summary": "中国芯片设计企业龙芯表示，其3B6600处理器的性能能够达到英特尔和AMD采用7纳米及3纳米制程工艺生产的产品的水平。龙芯董事长兼创始人胡伟武在一段视频中介绍了相关情况，该视频由中央电视台新闻和光明网等中国媒体发布。 阅读全文",
+      "content": "<p>中国芯片设计企业龙芯表示，其3B6600处理器的性能能够达到英特尔和AMD采用7纳米及3纳米制程工艺生产的产品的水平。龙芯董事长兼创始人胡伟武在一段视频中介绍了相关情况，该视频由中央电视台新闻和光明网等中国媒体发布。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593828.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593828.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593828.htm"
+    },
+    {
+      "id": 9522,
+      "title": "免费工具解锁 RTX 2070 Super 隐藏核心 性能逼近 RTX 2080 Super",
+      "summary": "一款名为 nv-uefi-unlocker 的免费工具近期持续引发关注，它可以让用户启用显卡上被锁定的核心。此前已有用户在 RTX 40 系列和 GTX 1650 上成功解锁被禁用的核心，而这一次轮到问世已超过七年的 RTX 2070 Super。 阅读全文",
+      "content": "<p>一款名为 nv-uefi-unlocker 的免费工具近期持续引发关注，它可以让用户启用显卡上被锁定的核心。此前已有用户在 RTX 40 系列和 GTX 1650 上成功解锁被禁用的核心，而这一次轮到问世已超过七年的 RTX 2070 Super。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593820.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593820.htm"
+    },
+    {
+      "id": 9523,
+      "title": "AMD拟在2027年延续AM4平台支持 并扩大低端产品线",
+      "summary": "AMD的AM4接口的生命周期可能比外界预期更长。在迎接新年的一次问答活动中，AMD日本分公司的一名售前代表将延长AM4支持以及推出更多低端产品列为公司2027年的目标之一。 阅读全文",
+      "content": "<p>AMD的AM4接口的生命周期可能比外界预期更长。在迎接新年的一次问答活动中，AMD日本分公司的一名售前代表将延长AM4支持以及推出更多低端产品列为公司2027年的目标之一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593818.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593818.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593818.htm"
+    },
+    {
+      "id": 9524,
+      "title": "华硕CES悬念拉满 神秘三风扇三槽厚显卡正式亮相预热海报",
+      "summary": "在修改发布会文案降低预期之后，华硕释出展前海报，露出一款外观尚未官宣的三风扇显卡新品。华硕在国内的预热海报右下角，出现了采用黑色外壳和三风扇散热设计显卡，从外观来看，厚度可能达到三槽。 阅读全文",
+      "content": "<p>在修改发布会文案降低预期之后，华硕释出展前海报，露出一款外观尚未官宣的三风扇显卡新品。华硕在国内的预热海报右下角，出现了采用黑色外壳和三风扇散热设计显卡，从外观来看，厚度可能达到三槽。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593816.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593816.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593816.htm"
+    },
+    {
+      "id": 9525,
+      "title": "电子“指挥”原子核 新方法有望提升量子计算机可靠性",
+      "summary": "美国罗切斯特大学的研究团队发现了一种电子与原子核之间的特殊相互作用，可以让硅芯片中数千个微小“原子磁体”同步旋转。这一技术有望减少量子计算机中的一大干扰来源，同时简化科学家对量子系统的控制方式。相关成果已发表于《科学》杂志。 阅读全文",
+      "content": "<p>美国罗切斯特大学的研究团队发现了一种电子与原子核之间的特殊相互作用，可以让硅芯片中数千个微小“原子磁体”同步旋转。这一技术有望减少量子计算机中的一大干扰来源，同时简化科学家对量子系统的控制方式。相关成果已发表于《科学》杂志。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1593814.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/science/1593814.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/science/1593814.htm"
+    },
+    {
+      "id": 9526,
+      "title": "OpenAI承认Codex在关闭分析功能后仍上传开发者代码",
+      "summary": "OpenAI近日确认，其Codex桌面应用存在一处缺陷，导致该应用在近七个月的时间里持续将本地代码变更上传至公司服务器，即使用户已经明确关闭分析功能。这一问题由一名开发者在GitHub上发布调查后曝光。调查显示，即便Codex中的分析选项和ChatGPT中的“为所有人改进模型”设置均处于关闭状态，Codex仍会触发一项独立的分析请求，并上传原始Git差异数据。 阅读全文",
+      "content": "<p>OpenAI近日确认，其Codex桌面应用存在一处缺陷，导致该应用在近七个月的时间里持续将本地代码变更上传至公司服务器，即使用户已经明确关闭分析功能。这一问题由一名开发者在GitHub上发布调查后曝光。调查显示，即便Codex中的分析选项和ChatGPT中的“为所有人改进模型”设置均处于关闭状态，Codex仍会触发一项独立的分析请求，并上传原始Git差异数据。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593806.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593806.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593806.htm"
+    },
+    {
+      "id": 9527,
+      "title": "Google上调Pixel 11系列售价 部分机型涨幅达350美元",
+      "summary": "2027年才刚刚开始两天，Google便已悄然上调Pixel 11系列设备的价格，部分机型涨幅高达数百美元。此次调价主要影响高存储容量版本，而非整个产品线。例如，起售价899美元的入门版本保持不变，但受影响的机型价格上涨了80至350美元不等。 阅读全文",
+      "content": "<p>2027年才刚刚开始两天，Google便已悄然上调Pixel 11系列设备的价格，部分机型涨幅高达数百美元。此次调价主要影响高存储容量版本，而非整个产品线。例如，起售价899美元的入门版本保持不变，但受影响的机型价格上涨了80至350美元不等。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593804.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593804.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593804.htm"
+    },
+    {
+      "id": 9528,
+      "title": "私自上传用户未提交代码？OpenAI回应",
+      "summary": "用户仅仅发送一句 “hi”，电脑里尚未提交保存的本地代码改动就被上传至 OpenAI 服务器。1 月 1 日，安全研究机构 Mooth 在测试 ChatGPT 桌面端时发现该异常。 阅读全文",
+      "content": "<p>用户仅仅发送一句 “hi”，电脑里尚未提交保存的本地代码改动就被上传至 OpenAI 服务器。1 月 1 日，安全研究机构 Mooth 在测试 ChatGPT 桌面端时发现该异常。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593754.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593754.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593754.htm"
+    },
+    {
+      "id": 9529,
+      "title": "玩家用空气炸锅自制KFConsole 靠RTX5050余热给炸鸡保温",
+      "summary": "等了六年，肯德基和酷冷至尊联手开发的游戏电脑KFConsole还是买不到。YouTube博主TrashBench不想再等了，干脆用一台7.5升的空气炸锅自己做了一台。早在2020年12月，KFConsole就已亮相。这台游戏电脑专门设了一个炸鸡保温仓，设计思路是利用电脑硬件运行时产生的热量，让玩家边玩游戏边给炸鸡保温。 阅读全文",
+      "content": "<p>等了六年，肯德基和酷冷至尊联手开发的游戏电脑KFConsole还是买不到。YouTube博主TrashBench不想再等了，干脆用一台7.5升的空气炸锅自己做了一台。早在2020年12月，KFConsole就已亮相。这台游戏电脑专门设了一个炸鸡保温仓，设计思路是利用电脑硬件运行时产生的热量，让玩家边玩游戏边给炸鸡保温。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593750.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593750.htm",
+      "source": "CNBeta",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "科技"
+      ],
+      "guid": "https://www.cnbeta.com.tw/articles/tech/1593750.htm"
+    },
+    {
+      "id": 9530,
+      "title": "无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视",
+      "summary": "IT之家 1 月 2 日消息，据 Notebookcheck 今日报道，玩家 Dieison Play 借助一款名为 ViceBox 的 Mod，成功实现了在《GTA 6》里玩《GTA 6》的壮举，用的还是男主角杰森家里的电视。 要实现这一“套娃”操作，需要同时运行两份《GTA 6》。其中，PC 负责运行安装了 ViceBox Mod 的第三方重编译版《GTA 6》，另一份游戏则在索尼 PS5 主机上运行，随后通过 Elgato 视频采集卡将主机画面实时传输至杰森家中的电视。",
+      "content": "<p data-vmark=\"093a\">IT之家 1 月 2 日消息，据 Notebookcheck 今日报道，玩家 Dieison Play 借助一款名为 ViceBox 的 Mod，成功实现了在《GTA 6》里玩《GTA 6》的壮举，用的还是男主角杰森家里的电视。</p><p data-vmark=\"5aeb\">要实现这一“套娃”操作，需要同时运行两份《GTA 6》。其中，PC 负责运行安装了 ViceBox Mod 的第三方重编译版《GTA 6》，另一份游戏则在索尼 PS5 主机上运行，随后通过 Elgato 视频采集卡将主机画面实时传输至杰森家中的电视。</p><p style=\"text-align: center;\" data-vmark=\"60aa\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/87a628f3-6318-4a4b-859e-2f099ccfb012.png\" w=\"898\" h=\"898\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FGTA6Alerts%2Fstatus%2F2138694210010435759%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,2\"  data-vmark=\"7b8f\"></p><p data-vmark=\"238f\">从技术原理来看，ViceBox 修改了《GTA 6》内置的 Bink 2 视频播放系统，让游戏中的电视能够接收外部应用程序的实时画面，摆脱预录视频的限制，同时保留游戏场景中的光照、反射和透视效果。</p><p data-vmark=\"0746\">根据开发者 Spermobak-dev 在 GitHub 公布的项目介绍，ViceBox 还提供了交互式游戏启动器，玩家可以让杰森坐到电视机前，使用键鼠或手柄从最多 8 款 PC 游戏或应用中进行选择。</p><p data-vmark=\"6876\">该 Mod 支持 DirectX 8 至 12、Vulkan 和 OpenGL 游戏，还能借助 Windows 图形捕获功能，将 Chrome、Edge、Firefox 等浏览器以及普通 Windows 桌面应用的窗口显示在杰森家的电视上。开发者还展示了在杰森家游玩经典作品《GTA：罪恶都市》的效果。</p><p data-vmark=\"90d7\">除了电视，ViceBox 在 1.3.0 版本中还为杰森的手机带来了 TikTok 和 YouTube 应用图标，玩家可以掏出游戏中的手机刷短视频，屏幕画面还会随手机角度变化，并保留玻璃反光和手部遮挡效果。</p><p data-vmark=\"5de4\">IT之家附 ViceBox 开源项目地址：<br><a href=\"https://github.com/spermobak-dev/ViceBox?utm_source=chatgpt.com\"><span class=\"link-text-start-with-http\">https://github.com/spermobak-dev/ViceBox</span></a></p>",
+      "link": "https://www.ithome.com/1/050/984.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/984.htm"
+    },
+    {
+      "id": 9531,
+      "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+      "summary": "IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像，以及超越 iPhone Duo 的无痕技术。 博主还透露，目前 OPPO 和荣耀都在测试软件层面的 UI 适配和 AI 交互。 IT之家注意到，博主 @数码闲聊站 去年底（2026 年 12 月 24 日）曾爆料，OPPO 阔折叠新机代号为“云雀”，目前已开始试产，该机电池典型值 7",
+      "content": "<p data-vmark=\"20b4\">IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像，<strong>以及超越 iPhone Duo 的无痕技术</strong>。</p><p style=\"text-align: center;\" data-vmark=\"580e\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/0461f071-cb62-4d65-90c8-39f4b86199bb.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"495\" data-weibo=\"0\" data-vmark=\"0046\" class=\"no-alt-img\"></p><p data-vmark=\"167a\">博主还透露，目前 OPPO 和荣耀都在测试软件层面的 UI 适配和 AI 交互。</p><p style=\"text-align: center;\" data-vmark=\"8ffd\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/6c1a78f4-1d81-4fed-956c-5fbd7689538c.jpg?x-bce-process=image/format,f_auto\" w=\"966\" h=\"222\" data-mpos=\"2,1\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d196529a3fb8b20d08474aff7bc2dc1aa42c1df256e9985562171106161dcbd1a96c54d37b54024507\" data-vmark=\"f730\" class=\"no-alt-img\"></p><p data-vmark=\"56ed\">IT之家注意到，博主 @数码闲聊站 去年底（2026 年 12 月 24 日）曾爆料，OPPO 阔折叠新机代号为“云雀”，<strong>目前已开始试产</strong>，该机电池典型值 7000mAh±（额定双电芯 4560+2210=6770mAh）。</p><p data-vmark=\"1610\">此外，OPPO 阔折叠拥有 2nm AI 旗舰芯、7.6 英寸无感折痕内屏，以及哈苏 2 亿像素大底三摄影像 + 原色镜头，支持北斗卫星通信，还将拥有“AI 新玩法”。</p><p style=\"text-align: center;\" data-vmark=\"24a1\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/302278f2-25f7-4d66-a836-a46dbb805a6b.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11/format,f_auto\" w=\"1440\" h=\"1027\" data-ai=\"1\" data-mpos=\"0,0\" data-weibo=\"2\"  data-vmark=\"5828\" class=\"no-alt-img\"></p><p data-vmark=\"fae6\">荣耀阔折叠方面，荣耀 CEO 李健 2026 年 12 月 31 日曾官方爆料，明年 MWC，<strong>首款搭载阿莱电影感影调的折叠屏手机（阔折叠）</strong>将与大家见面。</p><p data-vmark=\"bc47\">李健在 2026 年 11 月还曾透露，<a target=\"_blank\" href=\"https://www.ithome.com/1/031/085.htm\">荣耀的阔折叠手机<strong>“完全没有什么折痕”</strong></a>。</p><p data-vmark=\"8a46\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"dab2\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/050/226.htm\">李健：荣耀首款阿莱电影感影调阔折叠手机及全新影像产品，MWC2027 见</a>》</p></li><li><p data-vmark=\"2ddd\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/046/653.htm\">曝 OPPO 阔折叠新机“云雀”已试产：北斗卫星通信加持，还有“AI 新玩法”</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/981.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/981.htm"
+    },
+    {
+      "id": 9532,
+      "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+      "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro Max 手机今日在京东等平台上架并开启预约，新机的配色及内存规格已公布（已上市为准）。 配色： 磐石黑、云岭白、大地脉动、天山红 内存规格： 8GB+128GB、8GB+256GB、8GB+512GB、12GB+256GB 从官方预热信息来看，vivo Y700 Pro Max 采用天圆地方经典设计，主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个类似“手电筒”的部件。 ▲ 磐石黑 ▲ 天山红 ▲ 大地脉",
+      "content": "<p data-vmark=\"49a1\">IT之家 1 月 2 日消息，vivo Y700 Pro Max 手机今日在京东等平台上架并开启预约，新机的配色及内存规格已公布（已上市为准）。</p><p data-vmark=\"3dd0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/1c0ccefd-50fd-49e7-93cb-a6a21f8ed4a7.jpg\" w=\"1399\" h=\"692\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d196a710a9185518f8fbd70b10baf38630d51da32c0f19553d9a3ad510e67a07ab5cbdea66e119ed0f\" data-vmark=\"72c7\"></p><p data-vmark=\"528f\"><strong>配色：</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"3fe2\">磐石黑、云岭白、大地脉动、天山红</p></li></ul><p data-vmark=\"4832\"><strong>内存规格：</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"d300\">8GB+128GB、8GB+256GB、8GB+512GB、12GB+256GB</p></li></ul><p data-vmark=\"df2d\" style=\"text-align: left;\">从官方预热信息来看，vivo Y700 Pro Max 采用天圆地方经典设计，主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个类似“手电筒”的部件。</p><p data-vmark=\"9096\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/1b4298e5-c673-4b91-8194-12fdc305893e.jpg\" w=\"720\" h=\"960\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1f70ecc3a6f748a68cbfcab683aea9f26d564cc36750d10223081807b7fff981b7256a1ea14d181b1\" data-vmark=\"372e\"></p><figcaption>▲ 磐石黑</figcaption><p data-vmark=\"1ed0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/32d7648f-2e51-4f94-8f41-14417079f7aa.jpg\" w=\"720\" h=\"960\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d13fdf60538452804aff019b8e5f7b39cf51c8f2a24f967bb709bb05270097a16090ef1879148b75ce\" data-vmark=\"dfe1\"></p><figcaption>▲ 天山红</figcaption><p data-vmark=\"41ee\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/2867641b-0215-4057-8fce-e2a114378030.jpg\" w=\"720\" h=\"960\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d17daf70ed4b90d1c0d0acc18bc2308616e657cc562bfa13df1dd2179d825a8f18f5567539769271c8\" data-vmark=\"9608\"></p><figcaption>▲ 大地脉动</figcaption><p data-vmark=\"e6c2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d73be3bf-d5ba-4a66-9b87-cedb1f3ead28.jpg\" w=\"720\" h=\"960\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\"  data-vmark=\"f88b\"></p><figcaption>▲ 云岭白</figcaption><p data-vmark=\"4dac\">根据官方预告，新机采用“5 大耐用科技”如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"3d98\">超耐摔微晶玻璃 + 航空铝金属中框</p></li><li><p data-vmark=\"151a\">潜航防水架构 + 声学防水透气膜</p></li><li><p data-vmark=\"99a7\">12300mAh 抗极寒蓝海电池，采用第二代半固态技术</p></li><li><p data-vmark=\"0aab\">寰宇增强通信 5.0，行业首创信号雷达图</p></li><li><p data-vmark=\"3a00\">6 年流畅久用如新，10 倍超亮远光灯</p></li></ul><p data-vmark=\"930e\">截至IT之家发文，vivo 官方暂未公布新机的处理器、显示屏等规格信息，<strong>新机将于 1 月 5 日 19:00 发布</strong>，届时IT之家将带来详细报道。</p><p class=\"j_iframe_show ithome-content-placeholder\" data-vmark=\"79fe\" style=\"text-align: center;\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5459\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/050/980.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/980.htm"
+    },
+    {
+      "id": 9533,
+      "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+      "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。 商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y700 Pro 轻享版后置双 5000 万像素镜头，搭载天玑 7400 满血版处理器，机身正面配备 1.5K 悦目护眼屏，支持 IP68+IP69 防水。 1 月 5 日与这款新机一同发布的，还有 viv",
+      "content": "<p data-vmark=\"439f\">IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。</p><p data-vmark=\"da8d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/dc2d6611-0dea-4aa7-bb2d-e186a9da9446.png\" w=\"703\" h=\"531\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"ac88\"></p><p data-vmark=\"19dd\">商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y700 Pro 轻享版后置双 5000 万像素镜头，<strong>搭载天玑 7400 满血版处理器</strong>，机身正面配备 1.5K 悦目护眼屏，支持 IP68+IP69 防水。</p><p data-vmark=\"afd2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/e4e71dc0-5df3-4a72-aa6b-7479aad14868.png\" w=\"695\" h=\"934\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"24c4\"></p><p data-vmark=\"472b\">1 月 5 日与这款新机一同发布的，还有 vivo Y700 Pro Max 手机。该机采用超耐摔微晶玻璃 + 航空铝金属中框；12300mAh 抗极寒蓝海电池，<strong>采用第二代半固态技术</strong>；寰宇增强通信 5.0，行业首创信号雷达图。</p><p style=\"text-align: center;\" data-vmark=\"253b\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/cc7baebe-7a39-4069-9782-fe6e38677615.png\" w=\"689\" h=\"899\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-vmark=\"9d10\"></p><p data-vmark=\"d049\">关于 vivo Y700 Pro 系列手机的更多消息，IT之家也会持续关注并带来跟进报道。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\" data-vmark=\"2378\"><iframe src=\"https://img.ithome.com/app/calendar/event_card.html?id=5459\" frameborder=\"no\"></iframe></p>",
+      "link": "https://www.ithome.com/1/050/965.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/965.htm"
+    },
+    {
+      "id": 9534,
+      "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+      "summary": "IT之家 1 月 2 日消息，飞利浦 15.6 英寸便携显示器 16B1P3300A 现已开售，售价 549 元。 这款便携显示器搭载了一块 15.6 英寸 IPS 硬屏面板，分辨率 1920×1080，刷新率 60Hz，对比度 1000:1，亮度 280nits，色域覆盖 45% NTSC，色深 8bit（6bit+FRC），采用全局 DC 调光。 这款新品整机重量 0.89kg，最薄处约 6mm，采用一体式联动折叠底座，支持 0° 至 90° 任意角度悬停锁定，附赠专属收",
+      "content": "<p data-vmark=\"aa66\">IT之家 1 月 2 日消息，飞利浦 15.6 英寸便携显示器 16B1P3300A 现已开售，<strong>售价 549 元</strong>。</p><p data-vmark=\"d38d\">这款便携显示器搭载了一块 15.6 英寸 IPS 硬屏面板，分辨率 1920×1080，刷新率 60Hz，对比度 1000:1，亮度 280nits，色域覆盖 45% NTSC，色深 8bit（6bit+FRC），采用全局 DC 调光。</p><p style=\"text-align: center;\" data-vmark=\"ee5d\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/9f4e8b36-8407-43fa-8fe6-6800c4a32f72.jpg?x-bce-process=image/format,f_auto\" w=\"750\" h=\"563\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d165b61d2db3f98a04ef1411e9f52e107daab4246726c33bb6fbecfb0cfdf03360656a5b1ad3eca572\" data-vmark=\"a984\" class=\"no-alt-img\"></p><p data-vmark=\"0bf0\">这款新品整机重量 0.89kg，最薄处约 6mm，采用一体式联动折叠底座，支持 0° 至 90° 任意角度悬停锁定，附赠专属收纳包。</p><p style=\"text-align: center;\" data-vmark=\"5c20\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/dd9c7e1c-465f-4460-b5b6-d4bc56f15b64.jpg?x-bce-process=image/format,f_auto\" w=\"750\" h=\"756\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1517b28f12f4d165508b18187bd5a9016cabf6ee1f7c525f8bcab97990fa14a86e0fb41f08c231fc7\" data-vmark=\"fef3\" class=\"no-alt-img\"></p><p data-vmark=\"3ec4\">这款显示器内置双 1W 扬声器，配备双 Type-C 65W 接口、mini HDMI 接口与 3.5mm 音频接口，同时背部支持 100mm VESA 壁挂。</p><p style=\"text-align: center;\" data-vmark=\"316c\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8e67c85c-dde8-491c-903b-caa2e2a9ed05.png?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1688\" data-weibo=\"2\" data-vmark=\"8556\" class=\"no-alt-img\"></p><p data-vmark=\"2c10\">IT之家附这款产品主要参数如下：</p><p style=\"text-align: center;\" data-vmark=\"cf49\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/ef8eee99-fcb2-4407-b273-d282682d7faf.jpg?x-bce-process=image/format,f_auto\" w=\"750\" h=\"1231\" data-weibo=\"3\"  data-vmark=\"9419\" class=\"no-alt-img\"></p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tybsvco\" target=\"_blank\" data-wapurl=\"https://u.jd.com/t2bwWxg\" data-iosurl=\"https://u.jd.com/t2seFfp\" data-androidurl=\"https://u.jd.com/t2bKIwl\" data-hosnexturl=\"https://u.jd.com/t2bqVdo\" data-hosurl=\"https://u.jd.com/tvsewfS\" data-uwpurl=\"https://u.jd.com/tPbuI79\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftysx9Zg%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tnbzi0n\" data-lpwxurl=\"https://u.jd.com/tnshrFL\"   data-ncid=\"309511\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/582395/6/12254/841967/6b062ebeF020feeec/08ee3203200c43db.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">飞利浦 15.6 英寸便携式显示器 16B1P3300A</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">549 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>",
+      "link": "https://www.ithome.com/1/050/963.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/963.htm"
+    },
+    {
+      "id": 9535,
+      "title": "恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施",
+      "summary": "IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施，要求回收经营者清除二手电子产品中的用户数据，并在再次销售前验证清除效果。 据标准起草人之一、中国电子技术标准化研究院网络安全研究中心测评实验室副主任何延哲介绍，恢复出厂设置只是删除了文件目录，数据仍保存在存储介质中，设备被不法分子拿到后可通过技术手段恢复。 新国标据此提出数据覆写、块擦除等清除要求",
+      "content": "<p data-vmark=\"ece3\">IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技<span class=\"no-auto-spacing\">术 电</span>子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施，<strong>要求回收经营者清除二手电子产品中的用户数据</strong>，并在再次销售前验证清除效果。</p><p data-vmark=\"e964\">据标准起草人之一、中国电子技术标准化研究院网络安全研究中心测评实验室副主任何延哲介绍，<strong>恢复出厂设置只是删除了文件目录</strong>，数据仍保存在存储介质中，设备被不法分子拿到后可通过技术手段恢复。</p><p data-vmark=\"e7e5\">新国标据此提出数据覆写、块擦除等清除要求，并将通讯录、应用程序数据、账号口令、缓存数据等纳入应清除范围。</p><p data-vmark=\"ced7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3a9e0f3f-c310-4b30-90c7-5668245a9342.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11\" w=\"1440\" h=\"1080\" data-mpos=\"2,2\"  data-ai=\"2\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"e827\"></p><p data-vmark=\"7e82\"><strong>对厂商与回收方的主要要求如下：</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"dd17\">厂商：须提供内置信息清除功能；无法开发的，提供外部清除工具、第三方工具信息或免费清除服务；</p></li><li><p data-vmark=\"cb4a\">回收经营者：按存储介质特点执行清除，销售前验证清除效果，<strong>未清除用户数据的设备禁止再销售和运输出境</strong>；</p></li><li><p data-vmark=\"5c9a\">过程留痕：清除与验证结果需记录，留存不少于 3 年，并为查询追溯提供技术支持。</p></li></ul><p data-vmark=\"ac31\">IT之家从报道获悉，平台侧已在调整。爱回收质量运营负责人黄加忠称，平台会对每台回收设备做覆写深度清除，门店与上门环节增加清除告知和用户确认。</p><p data-vmark=\"1f25\">转转公共事务总监刘威表示，企业正在调整回收服务协议条款，不管用户是否自行清除，平台都具有清除义务；流程为恢复出厂设置、自研工具覆写空闲空间、再次恢复出厂设置，销售前再由隐私复核专员抽检。</p><p data-vmark=\"5801\">中资环电子技术研究（深圳）有限公司董事、副总经理李军介绍，按国标要求完成清除与效果验证后，企业还会逐台签发《信息清除证书》，<strong>做到一机一证</strong>，操作与验证结果一并建档留存。</p><p data-vmark=\"eb9e\">消费者侧，电子产品信息清除公共服务平台已上线并接入部分回收商日志，可查设备是否已清除、清除时间与清除方；回收商接入前须通过清除能力验证。</p><p data-vmark=\"b8d2\">记者查询发现，仍有平台服务协议约定“回收商有权但无义务清除”，并把用户列为唯一义务方。何延哲称，<strong>平台协议与强制性国标冲突时，优先执行国家标准</strong>。</p><p data-vmark=\"93cb\">何延哲建议，出售旧手机、平板电脑前先备份资料，退出个人账号、解除设备绑定，并取出 SIM 卡与存储卡；设备若具备符合国标的深度清除功能，可在转手前彻底清除一次。</p>",
+      "link": "https://www.ithome.com/1/050/958.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/958.htm"
+    },
+    {
+      "id": 9536,
+      "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
+      "summary": "IT之家 1 月 2 日消息，据汽车维基 2026 年 12 月 30 日消息，奕境汽车实际办公地将从湖北武汉迁至四川成都。 据每日经济新闻今日（1 月 2 日）报道，奕境汽车相关负责人表示，此次调整的实质是奕境由“事业单元运作”向“品牌化全价值链运营体系”的升级，而非脱离东风的“独立”。 这位负责人进一步明确，奕境仍是东风集团旗下品牌，东风集团将继续在研发、制造、供应链、渠道及服务等方面提供全力支持。东风与华为乾崑的全栈原生共创战略合作不变，双方将继续在“研产供销服”全价值",
+      "content": "<p data-vmark=\"1119\">IT之家 1 月 2 日消息，据汽车维基 2026 年 12 月 30 日消息，<a target=\"_blank\" href=\"https://www.ithome.com/1/049/976.htm\">奕境汽车实际办公地将从湖北武汉迁至四川成都</a>。</p><p data-vmark=\"9a60\">据每日经济新闻今日（1 月 2 日）报道，奕境汽车相关负责人表示，此次调整的实质是奕境由“事业单元运作”向“品牌化全价值链运营体系”的升级，<strong>而非脱离东风的“独立”</strong>。</p><p data-vmark=\"2b62\">这位负责人进一步明确，奕境仍是东风集团旗下品牌，东风集团将继续在研发、制造、供应链、渠道及服务等方面提供全力支持。<strong>东风与华为乾崑的全栈原生共创战略合作不变</strong>，双方将继续在“研产供销服”全价值链上深度协同。</p><p data-vmark=\"d0c9\">IT之家注意到，奕境汽车运营主体 —— 东风乘用车科技（成都）有限公司早在 2025 年 4 月就已注册成立，注册地一直在成都经开区，东风汽车集团股份有限公司 100% 全资持股。2026 年 12 月 14 日，<a target=\"_blank\" href=\"https://www.ithome.com/1/044/520.htm\">该公司注册资本从 1 亿元增至约 55.17 亿元</a>，增幅超 5400%，股权结构没有变化。</p><p style=\"text-align: center;\" data-vmark=\"7f9a\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/31d7ef26-41a6-4805-a6f7-fc6cb7cf51e9.jpg?x-bce-process=image/format,f_auto\" w=\"960\" h=\"720\" data-vmark=\"84f9\" data-mpos=\"2,2\" data-weibo=\"0\"  class=\"no-alt-img\"></p><p data-vmark=\"c3c1\">奕境汽车官网显示，奕境是首个汽车央企（东风汽车集团）与华为乾崑深度合作的汽车品牌。2026 年 7 月，奕境汽车旗下首款量产车型<a target=\"_blank\" href=\"https://www.ithome.com/0/979/022.htm\">奕境 X9 在成都正式下线</a>。</p>",
+      "link": "https://www.ithome.com/1/050/957.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/957.htm"
+    },
+    {
+      "id": 9537,
+      "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+      "summary": "IT之家 1 月 2 日消息，当地时间 1 日，据外媒 TechRadar 报道，美国手机集群硬件供应商 Cellhasher 近日展示了一台疑似由 80 部回收谷歌 Pixel 手机组装而成的机架式设备。据悉，连里面用哪款手机，都是谷歌亲自指定的。 Cellhasher 在 X 平台晒出了一张机架托盘内密密麻麻排满手机主板的照片。整套设备拥有 640 个线程、640GB 内存、10.24TB 存储空间，外加 80 个 AI 张量处理单元（TPU）。 手机数量不得而知，从 8",
+      "content": "<p data-vmark=\"5678\">IT之家 1 月 2 日消息，当地时间 1 日，据外媒 TechRadar 报道，美国手机集群硬件供应商 Cellhasher 近日展示了一台<strong>疑似由 80 部回收谷歌 Pixel 手机组装而成的机架式设备</strong>。据悉，连里面用哪款手机，都是谷歌亲自指定的。</p><p data-vmark=\"9e29\">Cellhasher 在 X 平台晒出了一张机架托盘内密密麻麻排满手机主板的照片。整套设备拥有 <strong>640 个线程、640GB 内存、10.24TB 存储空间，外加 80 个 AI 张量处理单元（TPU）</strong>。</p><p data-vmark=\"a5f7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/f665e83d-5b34-4aae-aabe-b4b94cece625.png\" w=\"1196\" h=\"2236\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FCellhasher%2Fstatus%2F2135645933287116843%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,2\"  data-vmark=\"e4ab\"></p><p data-vmark=\"9b22\">手机数量不得而知，从 80 个 TPU 来看，托盘里预计装了 80 部手机，<strong>平均每部拥有 8GB 内存和 128GB 存储空间</strong>。</p><p data-vmark=\"9af9\">Cellhasher 在与网友互动时证实，用的确实是 Pixel 手机，<strong>整机功耗为 280W 至 450W</strong>。</p><p data-vmark=\"898b\">同样是 640GB 内存，普通服务器可以把全部容量交给一个程序使用，Cellhasher 这套设备却相当于 <strong>80 台各自只有 8GB 内存的小电脑</strong>。每项任务要么能在一部手机上跑完，要么就得拆开来跑。</p><p data-vmark=\"5ecf\">按照谷歌的估算，<strong>25 至 50 部手机能顶一台现代服务器</strong>。照此计算，80 部手机组成的集群大约能顶 1.6 至 3.2 台现代服务器。至于 80 个 TPU 能派上多大用场，同样有待验证。</p><p data-vmark=\"2cce\">Cellhasher 尚未公布为谷歌打造的设备售价。作为参考，该厂商旗下另有一款售价 1,899 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 12,684 元人民币）</span>的机架式设备，每台<strong>装有 20 部三星 Galaxy S10 手机</strong>。花约 7,600 美元<span class=\"exch-money-value\">（现汇率约合 50,764 元人民币）</span>买上四台，内存和存储总容量就能与此次展示的设备持平。</p><p data-vmark=\"3b5b\">报道提到，小规模手机集群已有成功运行的先例。此前，爱沙尼亚就曾有人用四部手机搭建出一套原型系统。至于旧手机能否经受住长时间持续运转的考验，至今还没有长期研究给出答案。</p>",
+      "link": "https://www.ithome.com/1/050/956.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/956.htm"
+    },
+    {
+      "id": 9538,
+      "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+      "summary": "IT之家 1 月 2 日消息，2026 年 12 月 31 日晚，汽车博主韩路发微博称，自己在距离 2027 年到来不到一小时之际遭遇了验证码短信轰炸，好在他所使用的华为手机自动开启了信息提示屏蔽，轰炸结束后又自行解除，不禁直呼“真贴心”。 韩路这条微博的发布设备显示为华为 Mate X8 典藏版。其晒出的截图显示，当系统检测到 SIM 卡短期内接收到过多验证码短信、疑似遭遇恶意骚扰时，会自动暂停相关通知，静默接收验证码短信。 这一机制并非直接拒收验证码短信，而是在保留短信接",
+      "content": "<p data-vmark=\"fc9b\">IT之家 1 月 2 日消息，2026 年 12 月 31 日晚，汽车博主韩路发微博称，自己在距离 2027 年到来不到一小时之际遭遇了验证码短信轰炸，好在他所使用的华为手机自动开启了信息提示屏蔽，轰炸结束后又自行解除，不禁直呼“真贴心”。</p><p data-vmark=\"b448\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/73d07d07-760c-4500-802a-c32be5cc3e6f.png\" w=\"1054\" h=\"1287\" data-mpos=\"2,0\" data-weibo=\"0\"  data-snap-from=\"%7B%22from%22%3A%22weibo%22%2C%22url%22%3A%22https%3A%2F%2Fweibo.com%2F1192966660%2FRyxJMoOe0%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22png256%22%7D\" data-vmark=\"0e5c\" class=\"nowebp no-alt-img\"></p><p data-vmark=\"cf15\">韩路这条微博的发布设备显示为华为 Mate X8 典藏版。其晒出的截图显示，当系统检测到 SIM 卡短期内接收到过多验证码短信、疑似遭遇恶意骚扰时，会自动暂停相关通知，静默接收验证码短信。</p><p data-vmark=\"242c\">这一机制并非直接拒收验证码短信，而是在保留短信接收功能的同时，减少频繁通知对用户造成的干扰，无需用户手动开启或解除静音。</p><p data-vmark=\"2552\">这并非韩路首次点赞华为手机的这一功能。2026 年 7 月，韩路就曾发文称，自己连续多晚在深夜遭遇验证码短信轰炸，并感谢华为手机自动触发验证码轰炸保护性静音。</p><p data-vmark=\"f5c5\">IT之家从华为官网获悉，除上述保护机制外，华为手机还支持拦截垃圾短信、广告短信、陌生短信以及陌生海外号码发来的信息。</p><p data-vmark=\"ee8b\">以 HarmonyOS 6.1 为例，用户可进入“设置 &gt; 隐私和安全 &gt; 星盾防诈 &gt; 通信防护 &gt; 信息拦截设置”，按需调整联网查询拦截和本地拦截规则。</p><p data-vmark=\"f518\">对于双卡用户，系统支持将拦截规则同步至两张 SIM 卡，也支持分别设置不同的拦截策略，但黑白名单和通用设置由双卡共用。</p><p data-vmark=\"005c\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"238f\">《<a target=\"_blank\" href=\"https://www.ithome.com/0/981/629.htm\">华为鸿蒙 HarmonyOS 6 隐藏特性曝光，遭验证码轰炸将自动触发保护性静音</a>》</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/955.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/955.htm"
+    },
+    {
+      "id": 9539,
+      "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+      "summary": "IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户解锁 GPU 中被屏蔽的核心。继成功“开核”英伟达 RTX 40 系列和 GTX 1650 显卡之后，有玩家利用该工具再下一城，证明 RTX 2070 Super 仍有不小的性能潜力可挖。 2026 年 12 月 31 日，GitHub 用户 jmas1023-boop 宣布成功让一张索泰 RTX 2070 Super 用上了满血版 TU104 芯片，CUDA 核心数量从",
+      "content": "<p data-vmark=\"83f7\" style=\"text-align: start;\">IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户<strong>解锁 GPU 中被屏蔽的核心</strong>。继成功“开核”英伟达 RTX 40 系列和 GTX 1650 显卡之后，有玩家利用该工具再下一城，证明 RTX 2070 Super 仍有不小的性能潜力可挖。</p><p data-vmark=\"6689\" style=\"text-align: start;\">2026 年 12 月 31 日，GitHub 用户 jmas1023-boop 宣布成功让一张索泰 RTX 2070 Super <strong>用上了满血版 TU104 芯片</strong>，CUDA 核心数量从 2560 个增至 3072 个，一口气多出 512 个，<strong>恰好追平了定位更高的 RTX 2080 Super</strong>。</p><p data-vmark=\"7920\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/e083fe40-cbb6-4892-ba2c-ac5f35cb90dd.jpg\" w=\"1394\" h=\"1515\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"7cd7\"  data-mpos=\"2,2\"></p><p data-vmark=\"87fc\" style=\"text-align: start;\">两款显卡采用<strong>相同的 GPU 芯片</strong>，显存位宽也同为 256 位，差异在于 RTX 2080 Super 的<strong>显存速度更快，功耗上限更高</strong>。</p><p data-vmark=\"5e4d\" style=\"text-align: start;\">实际跑分也有明显提升。在默认 215W 功耗上限下，这张索泰 RTX 2070 Super 解锁核心后，Unigine Superposition 基准测试（1080p 极限画质）成绩<strong>从 6074 分涨至 6673 分，提升 9.9%</strong>。将功耗上限拉高至 240W，再稍加调校，成绩进一步涨至 7189 分，较出厂状态提升 18.4%。</p><p data-vmark=\"b561\" style=\"text-align: start;\">这张索泰显卡的跑分提升还有 Resizable BAR 的一份功劳，用户同样借助 nv-uefi-unlocker 解锁了该功能。即便不开启 Resizable BAR，性能提升也可能相当可观。</p><p data-vmark=\"afc7\" style=\"text-align: start;\">另一名使用微星 RTX 2070 Super 的玩家就没有开启该功能，<strong>Time Spy 显卡得分照样提升了 10.5%</strong>。</p><p data-vmark=\"13f3\" style=\"text-align: start;\">能否解锁全部核心还得看运气。第三张参与测试的 RTX 2070 Super 就有一个单元存在缺陷，最多只能解锁出 2944 个核心，与满血版的 3072 个核心还有一定差距。</p><p data-vmark=\"c236\" style=\"text-align: start;\">IT之家提醒：英伟达在对芯片进行分级筛选时屏蔽了这些核心，重新启用后能否稳定、可靠地工作，暂时无法保证。开核效果也无法永久保留，每次关机断电后都会失效，下次冷启动时还得重新运行工具。</p><p data-vmark=\"5b88\" style=\"text-align: start;\">上述索泰 RTX 2070 Super 顺利通过了 10 分钟的 FurMark 烤机测试，但在 240W 功耗下，GPU 热点温度高达 95℃，长期稳定性仍有待观察。</p><p data-vmark=\"3ca5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/a57cd7db-6494-4544-8121-55d869eb5b65.png\" w=\"1440\" h=\"960\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"d290\"></p><p data-vmark=\"7ce5\"><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p data-vmark=\"d718\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/050/665.htm\">英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070</a>》</p></li><li><p data-vmark=\"8663\">《<a target=\"_blank\" href=\"https://www.ithome.com/1/049/406.htm\">AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个</a>》</p></li></ul><p data-vmark=\"5f58\"><span class=\"referenceTitle\">参考</span></p><ul class=\"custom_reference list-paddingleft-1\"><li class=\"list-undefined list-reference-paddingleft\"><p data-vmark=\"a123\"><a href=\"https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20943918\" target=\"_blank\" title=\"jmas1023-boop公布的测试情况：https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20943918\"><span class=\"link-text-start-with-http\">https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358</span>#discussioncomment-20943918</a>（<a href=\"https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20943918\" target=\"_blank\" title=\"jmas1023-boop公布的测试情况：https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20943918\">jmas1023-boop 公布的测试情况</a>）</p></li></ul>",
+      "link": "https://www.ithome.com/1/050/954.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/954.htm"
+    },
+    {
+      "id": 9540,
+      "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+      "summary": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认，部分用户的录音、转写文字和 AI 摘要被未授权方访问，受影响人数尚未公布。 据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权活动；随后，公司启动调查、切断访问、通报执法部门，并聘请独立网络安全团队介入。 2026 年 12 月 31 日，该公司确认部分客户工作区的文件受此次事件影响，同日开始",
+      "content": "<p data-vmark=\"181f\">IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认，<strong>部分用户的录音、转写文字和 AI 摘要被未授权方访问</strong>，受影响人数尚未公布。</p><p data-vmark=\"7c93\">据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权活动；随后，公司启动调查、切断访问、通报执法部门，并聘请独立网络安全团队介入。</p><p data-vmark=\"0509\">2026 年 12 月 31 日，该公司确认部分客户工作区的文件受此次事件影响，同日开始分批向用户发送邮件通知。</p><p data-vmark=\"7d5f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3776da19-b7f8-4b39-856c-eeaf3740d813.jpg\" w=\"1440\" h=\"1080\" data-vmark=\"a8f4\" class=\"lazy nowebp no-alt-img\" title=\"AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符\" data-weibo=\"0\"></p><figcaption>▲ Plaud Note Pro</figcaption><p data-vmark=\"dbd3\">官方称，根据迄今的调查，部分客户的录音、转写文字和 AI 摘要遭到“未授权行为者”访问，受影响的信息因人而异；<strong>截至目前没有证据表明被访问的数据已被滥用</strong>。</p><p data-vmark=\"fffa\">官方同时表示，Plaud 设备本身仍然安全，<strong>全球运营未中断</strong>，独立网络安全团队已确认针对 AWS 云存储的未授权访问已被修复。</p><p data-vmark=\"adb7\"><strong>补偿与处置信息如下：</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"d995\">个人工作区：获 90 天免费会员，Starter 用户升为 Pro，Pro 或 Unlimited 用户顺延 90 天；</p></li><li><p data-vmark=\"0583\">团队工作区：同样顺延 90 天；</p></li><li><p data-vmark=\"ad2b\">退款：仍按标准退款政策执行，本次事件未设特殊退款；</p></li><li><p data-vmark=\"56f2\">账号安全：建议用户开启两步验证，部分版本还可使用验证器 App。</p></li></ul><p data-vmark=\"aaac\">官方称正与独立网络安全团队合作，计划近期在 Plaud App 内向受影响用户提供文件级信息。</p><p data-vmark=\"69f3\">IT之家注意到，Plaud 中国大陆业务由深圳机智连接科技有限公司运营。截至发稿，Plaud 中文官网未见中文版事件公告。</p>",
+      "link": "https://www.ithome.com/1/050/952.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/952.htm"
+    },
+    {
+      "id": 9541,
+      "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
+      "summary": "IT之家 1 月 2 日消息，中国电信香港现已开启线上实体手机卡转 eSIM 服务，符合条件的用户可直接通过线上渠道将实体 SIM 卡转换为 eSIM，无需前往线下服务网点办理，具体申办地址（https://mobile.chinatelecom.com.hk/wechatHk/oldCardToESimIndex?appId=1001）。 IT之家参考官方页面获悉，该服务面向月费及预付卡用户开放。其中，月费用户需确保号码处于正常使用状态，且使用个人证件登记；预付卡用户则需满",
+      "content": "<p data-vmark=\"3fd1\">IT之家 1 月 2 日消息，中国电信香港现已开启线上实体手机卡转 eSIM 服务，符合条件的用户可直接通过线上渠道将实体 SIM 卡转换为 eSIM，<strong>无需前往线下服务网点办理</strong>，具体申办地址（<a href=\"https://mobile.chinatelecom.com.hk/wechatHk/oldCardToESimIndex?appId=1001\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://mobile.chinatelecom.com.hk/wechatHk/oldCardToESimIndex</span>?appId=1001</a>）。</p><p data-vmark=\"b0ef\">IT之家参考官方页面获悉，该服务面向月费及预付卡用户开放。其中，月费用户需确保号码处于正常使用状态，且使用个人证件登记；<strong>预付卡用户则需满足号码激活满 90 天或以上、正常在用，并以个人证件登记</strong>。</p><p data-vmark=\"0ea4\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/f8f62c97-3d27-4437-a071-b3f6d235e79c.jpg\" w=\"1152\" h=\"1338\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"f270\"></p><p data-vmark=\"1aad\">办理过程中，用户需要输入中国电信（香港）手机号码并获取验证码，也可以切换为邮箱验证。后续还需提供入网时登记的身份证件及邮箱地址，并由号码登记本人完成线上身份识别。需要注意的是，eSIM 目前仅适用于部分终端设备，用户办理前需确认手机支持相关功能。</p><p data-vmark=\"5a77\">提交转换申请后，用户需在 7 天内按照邮件指引激活 eSIM。激活完成后，原实体 SIM 卡将自动失效；如果用户在 7 天内未主动操作，eSIM 也会自动激活，原 SIM 卡届时同样失效。如提交申请后需要取消服务，用户可拨打中国电信（香港）客服热线，或前往湾仔光大中心 18 楼服务点办理。</p><p data-vmark=\"ed9d\">IT之家随附机型列表如下：</p><table><tbody><tr class=\"firstRow\"><td><strong>类别</strong></td><td><strong>品牌</strong></td><td><strong>机型</strong></td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone XS</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone SE2</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone SE3</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 12 mini</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 13 mini</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 16e</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone Air（eSIM only）</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 17</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 17 Pro</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 17 Pro Max</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 17e</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 18 Pro</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone 18 Pro Max</td></tr><tr><td>港澳版 iPhone</td><td>Apple</td><td>iPhone Duo</td></tr><tr><td>港澳版安卓</td><td>vivo</td><td>VIVO X200 Pro 海外版</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI Pura 70 Pro</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI P40 Pro</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>Watch5-SOC-AL00</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>Watch5-RTS-AL00</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI Pura 80 Ultra</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI Pura 80 Pro</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>Watch Ultimate</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI Mate X7</td></tr><tr><td>港澳版安卓</td><td>华为</td><td>HUAWEI Pura 90s Pro Max</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 200 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 400 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 400</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 600</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 600 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR 90</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic Vs</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic V2</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic V3</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic V5</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic 4 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic 5 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic 7 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic 8 Pro</td></tr><tr><td>港澳版安卓</td><td>荣耀</td><td>HONOR Magic V6</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>Galaxy Z Flip</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>S26</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>S26+</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>S26 Ultra</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>Galaxy Z Flip8</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>Galaxy Z Fold8</td></tr><tr><td>港澳版安卓</td><td>三星</td><td>Galaxy Z Fold8 Ultra</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 15</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi Note 14 Pro+ 5G</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 13 T</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 15 Ultra</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 13 Pro</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 13 Pro+ 5G</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 17T</td></tr><tr><td>港澳版安卓</td><td>小米</td><td>Xiaomi 17T Pro</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 13 Pro 5G</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 13 Pro+ 5G</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 14 Pro 5G</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 15 Pro 5G</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 15 Pro+ 5G</td></tr><tr><td>港澳版安卓</td><td>红米</td><td>Redmi Note 17 Pro Max 5G</td></tr></tbody></table><p data-vmark=\"d2a1\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/dcb0eeb7-c439-4b61-916d-36cd551d7e2f.png\" w=\"1242\" h=\"7396\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-vmark=\"5a21\"></p><figcaption>▲ 图源中国电信香港</figcaption>",
+      "link": "https://www.ithome.com/1/050/951.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/951.htm"
+    },
+    {
+      "id": 9542,
+      "title": "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才",
+      "summary": "IT之家 1 月 2 日消息，据日经亚洲今天（1 月 2 日）报道，日立、索尼集团等 11 家日本企业将携手培养芯片设计工程师，加入东京科学大学牵头的产官学合作项目。 芯片设计一直被视为日本半导体产业的短板，此举旨在提升日本在该领域的竞争力。 图源：Pixabay 为振兴本土半导体产业，日本政府此前主要把精力放在扩大芯片制造产能上，既引进台积电赴日建厂，又推动成立了芯片制造商 Rapidus。 此次，11 家企业将加入东京科学大学牵头的半导体创新与共创平台（SiCA）搭建的合",
+      "content": "<p data-vmark=\"130a\">IT之家 1 月 2 日消息，据日经亚洲今天（1 月 2 日）报道，日立、索尼集团等 11 家日本企业将<strong>携手培养芯片设计工程师</strong>，加入东京科学大学牵头的产官学合作项目。</p><p data-vmark=\"198d\">芯片设计一直被视为<strong>日本半导体产业的短板</strong>，此举旨在提升日本在该领域的竞争力。</p><p data-vmark=\"369e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/372ebdb3-91e5-4d0e-b718-0edbfe22e183.jpg\" w=\"640\" h=\"360\" data-weibo=\"0\" data-vmark=\"79a1\" class=\"no-alt-img\"></p><figcaption>图源：Pixabay</figcaption><p data-vmark=\"ea1d\">为振兴本土半导体产业，日本政府此前主要把精力放在扩大芯片制造产能上，<strong>既引进台积电赴日建厂，又推动成立了芯片制造商 Rapidus</strong>。</p><p data-vmark=\"0042\">此次，11 家企业将加入东京科学大学牵头的半导体创新与共创平台（SiCA）搭建的合作框架。从今年 4 月起，SiCA 计划<strong>面向大学生和民营企业员工开课</strong>，教学内容涵盖半导体设计领域的多项技术。</p><p data-vmark=\"41a8\">据IT之家了解，学员可以根据自身需求，从多门线上课程中挑选感兴趣的内容点播学习。除了理论教学，课程还安排了芯片设计实训。</p><p data-vmark=\"98e6\">参与项目的企业包括日立、索尼半导体解决方案、爱德万测试、三井住友银行等，以色列芯片代工巨头高塔半导体的关联企业也将参与其中。</p><p data-vmark=\"ebcc\">各家企业将协助 SiCA 授课、设计实训课题，还可以借此机会为自家员工开展再培训，接收学员到企业实习，甚至直接从中招揽人才。</p><p data-vmark=\"d445\">师资短缺也是日本面临的一大难题，能够系统讲授各类先进芯片设计技术的教师十分有限。为让更多人有机会学习，SiCA 计划推出在线课程等教学资源。</p><p data-vmark=\"bc46\">日本尖端半导体技术中心（LSTC）估计，未来 10 年，日本芯片设计人才缺口将达 9000 人。SiCA 则力争在 10 年内<strong>培养出超过 6600 名人才</strong>。</p><p data-vmark=\"a489\">日本经济产业省还计划于今年 4 月成立半导体设计中心，让企业通过云端使用芯片设计软件、获取不同功能模块的电路设计数据，降低车企等进入芯片设计领域的门槛。</p>",
+      "link": "https://www.ithome.com/1/050/939.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/939.htm"
+    },
+    {
+      "id": 9543,
+      "title": "艾利和推出 AK HC5 便携 USB-C 解码小尾巴：搭 AK4499EX DAC，3399 元",
+      "summary": "IT之家 1 月 2 日消息，艾利和现已在京东上架 AK HC5 便携式 USB-C 解码小尾巴，其支持 UAC 2.0 传输协议，配备 AK4499EX DAC，定价为 3399 元。 京东艾利和 AK HC5 解码耳放小尾巴 3399 元直达链接 AK HC5 采用铝制机身，提机身尺寸为 32 x 64.3 x 16mm，重量约为 46g。机身正面配备一块 1.62 英寸 OLED 显示屏，可直观显示当前音量、采样率及功能设置信息；产品侧面设有滚轮式 150 级音量旋钮与",
+      "content": "<p data-vmark=\"4891\">IT之家 1 月 2 日消息，艾利和现已在京东上架 AK HC5 便携式 USB-C 解码小尾巴，其支持 UAC 2.0 传输协议，配备 AK4499EX DAC，<strong>定价为 3399 元</strong>。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/tvsNZfx\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tSsWLMR\" data-iosurl=\"https://u.jd.com/tPsBho2\" data-androidurl=\"https://u.jd.com/tYsnwqm\" data-hosnexturl=\"https://u.jd.com/tYsfZC5\" data-hosurl=\"https://u.jd.com/tvsjPxo\" data-uwpurl=\"https://u.jd.com/tysccYn\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ftSsPFhT%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/t3sWQUN\" data-lpwxurl=\"https://u.jd.com/tyslFGD\"   data-ncid=\"309481\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/608766/7/2911/39721/6b2ccd3aF433d127d/0083320320519958.jpg\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">艾利和 AK HC5 解码耳放小尾巴</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 3399 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"1554\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/34ea91d5-1852-4cf0-9d46-8d44c62e2aff.jpg\" w=\"568\" h=\"902\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d19762203c8c2d5c767da44f16d1aa04832dd6dc4657129951477625c5b796bacc66d9aa692de3436a\" data-vmark=\"ed67\"></p><p data-vmark=\"8934\">AK HC5 采用铝制机身，提机身尺寸为 32 x 64.3 x 16mm，重量约为 46g。机身正面配备一块 1.62 英寸 OLED 显示屏，可直观显示当前音量、采样率及功能设置信息；产品侧面设有滚轮式 150 级音量旋钮与实体按键，配备 3.5mm 非平衡与 4.4mm 平衡（仅支持 5 极）双耳机输出接口。</p><p style=\"text-align: center;\" data-vmark=\"eb86\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/5bb8b499-8dbb-4ec1-b503-e57dbed9dd60.jpg\" w=\"568\" h=\"918\" data-weibo=\"1\" class=\"nowebp no-alt-img\" data-mpos=\"2,2\" data-marks=\"1931fd9d012eb6d1154f919e79077dc75db35f863544e671010ade89bb49c08a39bdc9a7c6228013dc731c636d802ec1\" data-vmark=\"b869\"></p><p style=\"text-align: center;\" data-vmark=\"77cf\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/da0d71f3-7aa3-45fe-ab0c-0e32c196ee70.jpg\" w=\"560\" h=\"538\" data-weibo=\"2\" class=\"nowebp no-alt-img\" data-mpos=\"0,0\" data-marks=\"1931fd9d012eb6d173b931134f014d52de4ea84025034a171bebf8dd7299fdeeee1f34d24ff1f8394c6f37dff865b707\" data-vmark=\"a73b\"></p><p data-vmark=\"23ed\">规格方面，AK HC5 搭载 AKM AK4191EQ 数字处理器与 AK4499EX DAC 芯片，解码码率支持最高 PCM 768kHz（32bit）以及原生 DSD512（22.4MHz）立体声格式。设备内置 DAR 数字音频重建技术，可将输入的 PCM 音频升频至最高 384kHz 或转换为 DSD256 播放，并提供六种 DAC 滤波器供用户自选声音风格。</p><p style=\"text-align: center;\" data-vmark=\"17a3\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d7b163f1-5728-4084-8eca-8b6099f0b0c6.jpg\" w=\"580\" h=\"1094\" data-weibo=\"3\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\" data-marks=\"1931fd9d012eb6d18e8b16edda238277a448f086b6cb04d577d05e65d1e377d0997de9cd8d6b7b38d988127f981a0f61\" data-vmark=\"54f5\"></p><p data-vmark=\"de00\">IT之家附产品参数：</p><p style=\"text-align: center;\" data-vmark=\"4ba3\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/c85782bd-8305-4655-afce-5df7f0ab4d1b.jpg\" w=\"600\" h=\"1260\" data-weibo=\"4\" class=\"nowebp no-alt-img\" data-mpos=\"2,0\"  data-vmark=\"eb7f\"></p>",
+      "link": "https://www.ithome.com/1/050/938.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/938.htm"
+    },
+    {
+      "id": 9544,
+      "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+      "summary": "IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗音频事",
+      "content": "<p data-vmark=\"b21c\">IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称<strong>用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序</strong>。</p><p data-vmark=\"6f83\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/22cc07cc-591d-4c12-b7dc-23427ee59562.jpg\" w=\"810\" h=\"456\" data-weibo=\"0\" data-vmark=\"3d1d\" class=\"no-alt-img\"></p><p data-vmark=\"24f8\">VIM 5 Block <strong>基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X</strong>。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗音频事件识别能力。</p><p data-vmark=\"4037\">这款 AI 设备集成 4.7\" 触控屏、摄像头，可通过配套支架扩展 RJ-45 等 I/O 接口。其运行 Linux 发行版 Mudra OS，<strong>用户可直接在本地试用 AI 生成的应用并进行后续的修改完善</strong>。</p><p data-vmark=\"bdfd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/38c3b882-1227-4014-97d3-4aeff9ef2882.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\" class=\"nowebp no-alt-img\"  data-vmark=\"a7e0\"></p><p data-vmark=\"c833\">除这一氛围编程终端设备外，Khadas 还介绍了同样基于晶晨 A123X 的单板计算机 VIM 5 Block。该开发板提供原生 4K60 HDMI 输入、MIPI CSI 摄像头接口，还有 40-Pin GPIO。</p>",
+      "link": "https://www.ithome.com/1/050/936.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/936.htm"
+    },
+    {
+      "id": 9545,
+      "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+      "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至对外提供 AI 模型和算力服务。 ▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是可再生能源与电池储能、核电、铝业和飞机制造。 阿达尼集团此前承诺斥资 1,000 亿美元（IT之家注：现汇率约合 6,679.5 亿元人民币），到 2035 年建成",
+      "content": "<p data-vmark=\"8a7a\">IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至<strong>对外提供 AI 模型和算力服务</strong>。</p><p data-vmark=\"6400\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/081bc8f2-d246-4ddb-890d-672c0ab9388b.png\" w=\"1200\" h=\"675\" id=\"1798864747960_1\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vmark=\"3f54\"></p><figcaption>▲ 图源阿达尼集团官网</figcaption><p data-vmark=\"5c60\">当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是<strong>可再生能源与电池储能、核电、铝业和飞机制造</strong>。</p><p data-vmark=\"254b\">阿达尼集团此前承诺斥资 1,000 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,679.5 亿元人民币）</span>，到 2035 年建成<strong>总容量达 5GW 的绿电数据中心</strong>。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符合他<strong>走出传统基建领域、推动集团业务多元化</strong>的构想。随着在美国的法律纠纷得到解决，集团海外融资更加便利，扩张计划也随之提速。</p><p data-vmark=\"5408\">阿达尼在帖文中写道：“这五项押注并非各自为战，而是共同构成一个飞轮。低成本能源驱动人工智能，人工智能<strong>让我们打造的一切精益求精</strong>，本土生产的材料则让我们牢牢掌握工业自主权。”</p><p data-vmark=\"6bd5\">阿达尼还提出精简管理层级、进一步下放决策权，并在集团各项业务中推广自主 AI 智能体，提升效率，加快各项计划落地。</p><p data-vmark=\"3be8\">核电方面，阿达尼集团计划投资超过 2.5 万亿卢比<span class=\"exch-money-value\">（现汇率约合 1,778.25 亿元人民币）</span>，建设<strong>总装机容量达 10GW </strong>的核电项目，征地工作已在印度四个邦展开。</p><p data-vmark=\"07a3\">集团还计划扩大可再生能源全天候供电规模，满足不断增长的工业用电需求，同时大举发展铝业，并借助战略合作进军飞机制造领域。</p>",
+      "link": "https://www.ithome.com/1/050/935.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/935.htm"
+    },
+    {
+      "id": 9546,
+      "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+      "summary": "IT之家 1 月 2 日消息，央视新闻今日首次公开了龙芯 3B6600，用十几纳米工艺做到了英特尔、AMD 七纳米到三纳米芯片的性能，生产设备绝大多数是国产。 据龙芯中科技术股份有限公司董事长胡伟武介绍，这个芯片实际上是代表了我们国家到现在为止，集成电路连设计到生产完全自主的最高水平。 我们也坚持自主研发，然后又经过十几年的技术迭代，到什么水平了？ 这是第一次展示出来，这是我们刚研制成功的一个（芯片），我们叫作 3B6600，这个芯片什么水平呢？ 第一个特点，性能达到了至少第",
+      "content": "<p data-vmark=\"5d63\">IT之家 1 月 2 日消息，央视新闻今日首次公开了龙芯 3B6600，<strong>用十几纳米工艺做到了英特尔、AMD 七纳米到三纳米芯片的性能</strong>，生产设备绝大多数是国产。</p><p style=\"text-align: center;\" data-vmark=\"8991\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/fc669f0f-4e01-4b55-9705-77da41b44b4b.jpg?x-bce-process=image/format,f_auto\" w=\"1262\" h=\"988\" data-vmark=\"886b\" data-mpos=\"2,0\" data-weibo=\"0\"  class=\"no-alt-img\"></p><p data-vmark=\"c420\">据龙芯中科技术股份有限公司董事长胡伟武介绍，这个芯片实际上是代表了我们国家到现在为止，<strong>集成电路连设计到生产完全自主的最高水平</strong>。</p><blockquote><p data-vmark=\"6c20\">我们也坚持自主研发，然后又经过十几年的技术迭代，到什么水平了？</p><p data-vmark=\"e16c\">这是第一次展示出来，这是我们刚研制成功的一个（芯片），我们叫作 3B6600，这个芯片什么水平呢？</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"6f6d\">第一个特点，性能达到了至少第 15 代酷睿。</p></li><li><p data-vmark=\"73a3\">第二个特点，它用的是十几纳米的工艺，达到了英特尔和 AMD 用 7 纳米到 3 纳米芯片做出来的性能。</p></li><li><p data-vmark=\"36de\">第三个特点，生产这个芯片所用的生产设备，绝大多数设备是国产化设备。</p></li></ul><p data-vmark=\"7780\">所以这个芯片实际上是代表了我们国家到现在为止，集成电路连设计到生产完全自主的最高水平。</p></blockquote><p data-vmark=\"f251\" style=\"text-align: center;\"><a class=\"ithome_super_player\" contenteditable=\"false\" target=\"_blank\" href=\"https://weibo.com/2656274875/RyLYH7Pdp\" data-subs=\"[{&quot;label&quot;:&quot;中文&quot;,&quot;language&quot;:&quot;zh&quot;,&quot;default&quot;:true,&quot;src&quot;:&quot;2027-01/60fc569f-18bb-4b2c-881e-948488caa020-w&quot;}]\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/c96e10b7-21b8-40d5-81b9-9e1d703fb29f.jpg\" w=\"1440\" h=\"810\" data-weibo=\"1\"></a></p><blockquote data-ai-tip=\"延伸阅读内容由 AI 生成，仅供参考。\" data-ai-task=\"54a0d11d-06ce-4479-83e3-d7fecad13b54\" data-refs=\"JTVCJTIyaHR0cHMlM0ElMkYlMkZ3d3cuaXRob21lLmNvbSUyRjElMkYwMzglMkYxNzguaHRtJTIyJTJDJTIyaHR0cHMlM0ElMkYlMkZ3d3cubG9vbmdzb24uY24lMkZFTiUyRnByb2R1Y3QlMkZzaG93JTNGaWQlM0QxMSUyMiUyQyUyMmh0dHBzJTNBJTJGJTJGYmxvZy5jc2RuLm5ldCUyRm1laXlpbWluJTJGYXJ0aWNsZSUyRmRldGFpbHMlMkYxNDMzMDM2ODIlMjIlNUQ=\" class=\"ai-point\"><h3 data-vmark=\"4356\">延伸阅读</h3><p data-vmark=\"463f\"><span data-ref-ids=\"\" data-ref-urls=\"0\">龙芯 3B6600 属于龙芯第五代微架构桌面 CPU，采用八核结构，集成双通道 DDR5 内存、PCIe 4.0 和 GPGPU，官方目标单核同频性能较上代 3A6000 提升 20%—30%。据龙芯中科此前披露，该芯片已于 2026 年第二季度交付流片，2026 年第四季度回片，2027 年正式上市。</span></p><p data-vmark=\"de76\"><span data-ref-ids=\"\" data-ref-urls=\"0\">由于 LoongArch 与 x86 不兼容，龙芯需借助二进制翻译运行 Windows 应用，其翻译工具包括面向 MIPS、ARM、x86 的 LATM、LATA、LATX。龙芯方面称，目前已实现 3A6000 运行 Windows 7 可用、Windows 10 基本可用，目标是 6600 系列通过二进制翻译流畅运行 x86/Windows 及其应用。</span></p></blockquote>",
+      "link": "https://www.ithome.com/1/050/931.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/931.htm"
+    },
+    {
+      "id": 9547,
+      "title": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时",
+      "summary": "IT之家 1 月 2 日消息，复古 Windows 爱好者 Bob Pony 于去年 12 月 19 日宣布，借助自制开源补丁 WINNT386，自己成功让 Windows XP 专业版 SP3 在诞生于 1985 年的 386 处理器上运行。 此次测试借助老式 PC 硬件模拟器 86Box 完成，模拟的是一台搭载 40MHz 386DX 处理器、配备 64MB 内存的电脑。 据介绍，从开始安装 Windows XP 到进入桌面，整整花了 12 个小时。令他颇感意外的是，尽管",
+      "content": "<p data-vmark=\"eb4e\">IT之家 1 月 2 日消息，复古 Windows 爱好者 Bob Pony 于去年 12 月 19 日宣布，借助自制开源补丁 WINNT386，自己成功让 Windows XP 专业版 SP3 在<strong>诞生于 1985 年的 386 处理器</strong>上运行。</p><p data-vmark=\"1712\">此次测试借助<strong>老式 PC 硬件模拟器 86Box 完成</strong>，模拟的是一台搭载 40MHz 386DX 处理器、配备 64MB 内存的电脑。</p><p data-vmark=\"3cc8\">据介绍，从开始安装 Windows XP 到进入桌面，<strong>整整花了 12 个小时</strong>。令他颇感意外的是，尽管微软从未打算让 XP 支持 386，但打开“系统属性”窗口后，系统<strong>准确识别出了“386 处理器”</strong>，主频也分毫不差。</p><p data-vmark=\"1bfa\">IT之家附项目地址：<a href=\"https://github.com/TheBobPony/WINNT386\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://github.com/TheBobPony/WINNT386</span></a></p><p data-vmark=\"6d6c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/ceb8c986-b016-4af2-8195-cd982749574e.png\" w=\"1196\" h=\"1874\" data-snap-from=\"%7B%22from%22%3A%22x%22%2C%22url%22%3A%22https%3A%2F%2Fx.com%2FTheBobPony%2Fstatus%2F2134237684075733337%22%2C%22qualityMode%22%3A%22auto%22%2C%22qualityValue%22%3A%22original%22%7D\" class=\"nowebp no-alt-img\" data-weibo=\"0\" data-mpos=\"2,2\"  data-vmark=\"f303\"></p><p data-vmark=\"edb1\">据外媒 Tom's Hardware 报道，Windows XP 问世时，最低配置要求是 <strong>233MHz 奔腾级处理器、64MB 内存和 1.5GB 存储空间</strong>。作为英特尔首款 32 位 PC 处理器，<strong>386 比奔腾早了两代，中间还隔着 486</strong>。</p><p data-vmark=\"637d\">386 与 Windows XP 的问世时间相隔整整 16 年。早在 XP 发布之前，作为其技术基础的 Windows NT 系列就放弃了 386，最后一个支持 386 的版本还是 NT 3.51。</p><p data-vmark=\"b161\">从 NT 4.0 开始，<strong>386 连 Windows 安装程序都跑不起来</strong>。即便直接启动系统，内核也会报出 UNSUPPORTED_PROCESSOR（不支持的处理器）错误，随即停止运行。原因很简单，Windows 需要用到几条从 486 开始才有的指令，还有一条直到奔腾时代才加入。</p><p data-vmark=\"bca1\">为了绕过这些限制，WINNT386 会修改用户自行提供的 Windows 安装光盘镜像，同时对安装程序和系统内核动手术，移除原本会阻止两者运行的 CPU 检查机制。</p><p data-vmark=\"bb50\">至于 386 缺少的指令，开发者选择<strong>用软件模拟来补齐</strong>。每当 386 遇到无法执行的指令，就会触发“无效操作码”异常。此时，预先添加到内核中的一小段程序便会接手，模拟执行相应指令。</p><p data-vmark=\"5067\">另一个难题是<strong>负责浮点运算的数学协处理器（FPU）</strong>。在 386 时代，387 协处理器属于选配硬件，许多电脑出厂时根本没有配备。偏偏从 Windows 2000 开始，系统一旦缺少 FPU，执行第一条浮点指令时就会崩溃。</p><p data-vmark=\"cf88\">Bob Pony 透露，为验证自制 FPU 模拟器的准确性，他用超过 70 万个测试用例与实体 FPU 进行对比，所有运算结果都完全一致。</p><p data-vmark=\"2364\">开发者甚至还设法弥补了 386 在内存保护方面的不足。即便内存页被标记为只读，386 上的系统内核依然可以直接写入数据。为此，开发者引入了两个内核钩子，让 Windows 在 386 上也能实现与 486 相同的内存保护效果。</p><p data-vmark=\"5270\">除了 Windows XP，WINNT386 还支持 Windows NT 4.0 和 Windows 2000。首次发帖仅一天后，开发者就把支持范围扩大到了 Windows Server 2003 R2，以及 2004 年的 Longhorn 预发布版（IT之家注：Windows Vista 的前身）。值得一提的是，Longhorn 光是首次登录就花了约半个小时。</p><table><tbody><tr class=\"firstRow\"><th>Windows 版本</th><th>测试内存容量</th><th>无 387 协处理器能否运行</th></tr><tr><td>NT 4.0 工作站版 SP6</td><td>32MB</td><td>能</td></tr><tr><td>2000 专业版 SP4</td><td>64MB</td><td>能</td></tr><tr><td>XP 专业版 SP3</td><td>64MB</td><td>能</td></tr><tr><td>Server 2003 R2 SP2</td><td>64MB</td><td>未测试</td></tr><tr><td>Longhorn Build 5001（预发布版）</td><td>64MB</td><td>未测试</td></tr></tbody></table>",
+      "link": "https://www.ithome.com/1/050/880.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/880.htm"
+    },
+    {
+      "id": 9548,
+      "title": "九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元",
+      "summary": "IT之家 1 月 2 日消息，九州风神现已在京东上架 CG570 4F 中塔海景房机箱，该产品采用电源侧置设计，使用立体风道，预装 4 把 ARGB 风扇，定价为 459 元。 京东九州风神 CG570 4F 星空全景风道机箱 459 元直达链接 该机箱尺寸为 430×235×409mm，采用前侧与左侧双面无立柱钢化玻璃结构，侧板支持免工具快拆，便于展示内部硬件并进行装机维护。前面板配备点阵风格的星光闪烁灯板与品牌标识，内置 Addressable RGB LED 照明系统，",
+      "content": "<p data-vmark=\"30a2\">IT之家 1 月 2 日消息，九州风神现已在京东上架 CG570 4F 中塔海景房机箱，该产品采用电源侧置设计，使用立体风道，预装 4 把 ARGB 风扇，<strong>定价为 459 元</strong>。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/t2sObGP\" target=\"_blank\" data-wapurl=\"https://u.jd.com/t2styy4\" data-iosurl=\"https://u.jd.com/tnsz6QO\" data-androidurl=\"https://u.jd.com/tPsLlST\" data-hosnexturl=\"https://u.jd.com/t2swrzb\" data-hosurl=\"https://u.jd.com/tys8zGz\" data-uwpurl=\"https://u.jd.com/tysiUKQ\" data-wxmpurl=\"ithome://openmp?appid=wx91d27dbf599dff74&amp;path=%2fpages%2funion%2fproxy%2fproxy%3fspreadUrl%3dhttps%253a%252f%252fu.jd.com%252ft3sCd6x%26EA_PTAG%3d17078.27.380\" data-itwxurl=\"https://u.jd.com/tvstlcJ\" data-lpwxurl=\"https://u.jd.com/tnsIoPm\"   data-ncid=\"309370\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/607889/34/6971/71332/6b334f27F7a4ae565/00833203206168c5.png\" w=\"800\" h=\"800\"></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">九州风神 CG570 4F 星空全景风道机箱</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\"> 459 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir><p style=\"text-align: center;\" data-vmark=\"869b\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/d850ee40-579e-4a9a-94c9-8e851ec35c7c.jpg?x-bce-process=image/format,f_auto\" w=\"702\" h=\"1230\" data-mpos=\"0,0\" data-weibo=\"0\" data-marks=\"1931fd9d012eb6d1a4c86e4889237e1d42080a39a41cc56600e711dabf08f6cd41c0e5f8ba7050c240078eb981651eff\" data-vmark=\"2052\" class=\"no-alt-img\"></p><p data-vmark=\"7e34\">该机箱尺寸为 430×235×409mm，采用前侧与左侧双面无立柱钢化玻璃结构，侧板支持免工具快拆，便于展示内部硬件并进行装机维护。前面板配备点阵风格的星光闪烁灯板与品牌标识，内置 Addressable RGB LED 照明系统，既可通过主板软件同步调控，也能利用机身底部的实体灯光控制键切换灯效。I/O 面板设置于机箱底部边缘，集成了 2 个 USB-A 3.0 接口、1 个 USB-C 接口、1 个音频 / 麦克风二合一接口。</p><p style=\"text-align: center;\" data-vmark=\"c417\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/54055aac-fe68-445e-943e-785fc642f850.jpg?x-bce-process=image/format,f_auto\" w=\"692\" h=\"932\" data-mpos=\"2,2\" data-weibo=\"1\" data-marks=\"1931fd9d012eb6d1d4909a71905b4962c1b104e91abfa194579a9c542fc9f8b39aafd82b0873e6739f9b7590965b992b\" data-vmark=\"94d2\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"2d45\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/60a2ac1c-7992-42ed-89b0-3fd3bac9cc09.jpg?x-bce-process=image/format,f_auto\" w=\"700\" h=\"898\" data-mpos=\"0,2\" data-weibo=\"2\" data-marks=\"1931fd9d012eb6d18ba10cfaf33e508c99635795114e84723dd959586cace4f0b2931c6bb5b32fe4ff2e774c5a9f9187\" data-vmark=\"48c3\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"f92d\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8536f427-f9ff-4b3b-b560-043603d7d123.jpg?x-bce-process=image/format,f_auto\" w=\"700\" h=\"790\" data-mpos=\"0,2\" data-weibo=\"3\" data-marks=\"1931fd9d012eb6d173f1b6cd836be03f626fa616f5e99aca691f2266be21b7c0213078ae400d2448c9b903fc13993c64\" data-vmark=\"6b3a\" class=\"no-alt-img\"></p><p data-vmark=\"7167\">该机箱采用电源仓前侧置布局，为底部进风留出充足空间，并配有可调节倾斜角度的底部风扇支架及显卡支撑架。硬件规格上支持 ITX、Micro-ATX 与 ATX 主板（含背插式 ATX 与 Micro-ATX 主板），提供 7 个 PCIe 扩展槽，可容纳最长 420mm 的显卡、最高 175mm 的 CPU 风冷散热器以及最长 160mm 的 ATX PS2 电源，背部理线空间为 33mm。存储扩展提供 1 个专用 2.5 英寸 SSD 硬盘位，以及 1 个可兼容安装 2.5 英寸 SSD 或 3.5 英寸 HDD 的共用盘位。</p><p style=\"text-align: center;\" data-vmark=\"f0b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/1c50a9de-7bfa-49b8-bd87-a2ec99e84b55.jpg?x-bce-process=image/format,f_auto\" w=\"668\" h=\"788\" data-mpos=\"0,2\" data-weibo=\"4\" data-marks=\"1931fd9d012eb6d179f08719cf18a9d43ae064be19466a550d5956e0e0c1893132e375e1bc65533c62e8e3fa9e8da081\" data-vmark=\"97e6\" class=\"no-alt-img\"></p><p style=\"text-align: center;\" data-vmark=\"b497\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/ef1ebf85-5a31-421c-af76-122dd517fb09.jpg?x-bce-process=image/format,f_auto\" w=\"694\" h=\"594\" data-mpos=\"0,0\" data-weibo=\"5\" data-marks=\"1931fd9d012eb6d1b9cd54fa26dcbc04a0fc108b34d669be50e3b225fdb22bdaaacddda5af455198c3e390a708c0b4ee\" data-vmark=\"a2a8\" class=\"no-alt-img\"></p><p data-vmark=\"1d8f\">散热系统方面，机箱出厂预装了 4 把 120mm 风扇（侧置 3 把、后置 1 把）。整体风道支持最多安装 7 把 120mm 风扇，具体兼容位置包括顶部 3×120mm 或 2×140mm、后置 1×120mm 或 1×140mm 以及底部 3×120mm；水冷散热方面，顶部支持 120mm、240mm 与 360mm 规格冷排，后置则支持 120mm 与 140mm 规格冷排，以此帮助用户打造由下至上的立体垂直散热风道。</p><p style=\"text-align: center;\" data-vmark=\"a539\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/0463e913-8a35-45b2-a790-c923315eed3f.jpg?x-bce-process=image/format,f_auto\" w=\"694\" h=\"1160\" data-mpos=\"2,2\" data-weibo=\"6\" data-marks=\"1931fd9d012eb6d1bc892d1e2aa7c2e6fd6367592c304349dc60125768655bd760c6526549b1b7b92da4156fd14d4766\" data-vmark=\"c954\" class=\"no-alt-img\"></p><p data-vmark=\"fd3e\">IT之家附产品参数：</p><p style=\"text-align: center;\" data-vmark=\"002c\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/b862b921-4193-400d-83a3-51fa2b9813ad.jpg?x-bce-process=image/format,f_auto\" w=\"708\" h=\"1454\" data-mpos=\"2,0\" data-weibo=\"7\"  data-vmark=\"481c\" class=\"no-alt-img\"></p>",
+      "link": "https://www.ithome.com/1/050/878.htm",
+      "source": "IT 之家",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "数码",
+        "资讯"
+      ],
+      "guid": "https://www.ithome.com/1/050/878.htm"
+    },
+    {
+      "id": 9549,
+      "title": "Free Tool Unlocks RTX 2070 Super's Hidden Cores, Matching the RTX 2080 Super",
+      "summary": "We recently covered a series of developments related to the free tool nv-uefi-unlocker, which lets users enable locked cores on their GPUs. We already saw examples of unlocked cores on RTX 40-series cards as well as the GTX 1650, and now it",
+      "content": "We recently covered a series of developments related to the free tool <a rel=\"nofollow\" href=\"https://github.com/physicsdolphin/nv-uefi-unlocker\" target=\"_blank\">nv-uefi-unlocker</a>, which lets users enable locked cores on their GPUs. We already saw examples of unlocked cores on <a href=\"https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series\" target=\"_blank\">RTX 40-series cards</a> as well as the <a href=\"https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool\" target=\"_blank\">GTX 1650</a>, and now it's the RTX 2070 Super's turn. The card is over seven years old, but it turns out that some of these cards still have a lot of performance left in the tank. GitHub user <a rel=\"nofollow\" href=\"https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20943918\" target=\"_blank\">jmas1023-boop</a> unlocked the full TU104 GPU on a Zotac RTX 2070 Super, taking it from 2,560 to 3,072 CUDA cores. That's a big increase of 512 cores, and perhaps more interestingly, that matches the exact core count of the RTX 2080 Super. The latter also uses the same chip and 256-bit memory bus, though it has faster memory and a higher power limit.<br />\r\n<br />\r\nThe results show promise, too. At the stock 215 W power limit, the card's score in Unigine Superposition (1080p Extreme) went from 6,074 to 6,673 points, up 9.9%. However, with a 240 W limit and some tuning, it reached 7,189 points, or 18.4% over stock. In our <a href=\"https://www.techpowerup.com/review/nvidia-geforce-rtx-2080-super-founders-edition/34.html\" target=\"_blank\">original review</a>, the RTX 2080 Super was 16% faster than the RTX 2070 Super at 4K, so the tool and some tuning could put it in the same ballpark, though the two results aren't directly comparable. Something that also helped the score for the Zotac RTX 2070 Super was Resizable BAR, which was also unlocked using the same tool. It may not have been strictly necessary, since <a rel=\"nofollow\" href=\"https://github.com/physicsdolphin/nv-uefi-unlocker/discussions/358#discussioncomment-20905591\" target=\"_blank\">another owner</a> with an MSI RTX 2070 Super saw a 10.5% higher Time Spy graphics score without it.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/1LPVumEZpkPa4cby.jpg\" target=\"_blank\" data-width=\"861\" data-height=\"573\" ><img src=\"https://tpucdn.com/img/1LPVumEZpkPa4cby_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/zx8aCYDDP7TSeuBQ.jpg\" target=\"_blank\" data-width=\"870\" data-height=\"906\" ><img src=\"https://tpucdn.com/img/zx8aCYDDP7TSeuBQ_thm.jpg\" width=\"125\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356319/free-tool-unlocks-rtx-2070-supers-hidden-cores-matching-the-rtx-2080-super\">Read full story</a></div>",
+      "link": "https://www.techpowerup.com/356319/free-tool-unlocks-rtx-2070-supers-hidden-cores-matching-the-rtx-2080-super",
+      "source": "TechPowerUp",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "8b1e5fe3c433e15ca6b8cb0bb4bd8dd7"
+    },
+    {
+      "id": 9553,
+      "title": "Compact gaming tablets compared: Oppo goes brighter, Vivo gets colors right",
+      "summary": "In our tests, the Vivo iQOO Pad Ultra delivered high brightness, a 165 Hz refresh rate, and accurate colors, making its AMOLED display a great fit for gaming. But the tablet fell short of its advertised HDR brightness, and we measured PWM f",
+      "content": "In our tests, the Vivo iQOO Pad Ultra delivered high brightness, a 165 Hz refresh rate, and accurate colors, making its AMOLED display a great fit for gaming. But the tablet fell short of its advertised HDR brightness, and we measured PWM flicker. Here’s who might still find it worth a look.",
+      "link": "https://www.notebookcheck.net/Compact-gaming-tablets-compared-Oppo-goes-brighter-Vivo-gets-colors-right.1490323.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Compact-gaming-tablets-compared-Oppo-goes-brighter-Vivo-gets-colors-right.1490323.0.html"
+    },
+    {
+      "id": 9554,
+      "title": "Nearly 6-year-old GeForce RTX 3060 is the most-used graphics card on Steam again",
+      "summary": "Valve's December survey puts the RTX 3060 just 0.03 percentage points ahead of the much newer RTX 5070. The share of PCs with 32 GB of RAM has also dropped, while systems with 8 GB and 16 GB have gained ground.",
+      "content": "Valve's December survey puts the RTX 3060 just 0.03 percentage points ahead of the much newer RTX 5070. The share of PCs with 32 GB of RAM has also dropped, while systems with 8 GB and 16 GB have gained ground.",
+      "link": "https://www.notebookcheck.net/Nearly-6-year-old-GeForce-RTX-3060-is-the-most-used-graphics-card-on-Steam-again.1494359.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Nearly-6-year-old-GeForce-RTX-3060-is-the-most-used-graphics-card-on-Steam-again.1494359.0.html"
+    },
+    {
+      "id": 9555,
+      "title": "Samsung app reveals how its unannounced Android laptops work with Galaxy phones",
+      "summary": "Around 40 guides in Samsung's own Tips app reveal how One UI works on the unannounced 14-inch and 16-inch laptops. The guides also show keyboard shortcuts for Gemini and Circle to Search, a wireless second display, and a charging limit for ",
+      "content": "Around 40 guides in Samsung's own Tips app reveal how One UI works on the unannounced 14-inch and 16-inch laptops. The guides also show keyboard shortcuts for Gemini and Circle to Search, a wireless second display, and a charging limit for the battery.",
+      "link": "https://www.notebookcheck.net/Samsung-app-reveals-how-its-unannounced-Android-laptops-work-with-Galaxy-phones.1494360.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2027-01-02",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Samsung-app-reveals-how-its-unannounced-Android-laptops-work-with-Galaxy-phones.1494360.0.html"
+    },
     {
       "id": 9450,
       "title": "Switch 2首款超频工具问世 CPU最高提至1702 MHz",
@@ -937,6 +1412,66 @@
         "笔记本"
       ],
       "guid": "https://www.notebookcheck.net/Budget-11-inch-Android-tablet-available-with-256-GB-storage-2-TB-microSD-support-and-4G.1492999.0.html"
+    },
+    {
+      "id": 9550,
+      "title": "Mechrevo's Next X3D Gaming Laptop Could Feature AMD's Unreleased Ryzen 7 9800HX3D",
+      "summary": "Continuing its recent run of CES 2027 teases, Mechrevo has hinted at a new Jiaolong 16 Pro gaming laptop, and this is the one getting AMD's 3D V-Cache. The poster went up on December 31, and it only says the laptop has AMD's \"latest X3D tec",
+      "content": "Continuing its recent run of <a href=\"https://www.techpowerup.com/356278/amds-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces\" target=\"_blank\">CES 2027 teases</a>, Mechrevo has <a rel=\"nofollow\" href=\"https://www.ithome.com/1/050/580.htm\" target=\"_blank\">hinted at</a> a new Jiaolong 16 Pro gaming laptop, and this is the one getting AMD's 3D V-Cache. The poster went up on December 31, and it only says the laptop has AMD's &quot;latest X3D technology&quot; and is launching in January 2027. We don't know the name of the chip, but <a rel=\"nofollow\" href=\"https://videocardz.com/newz/mechrevo-teases-new-amd-x3d-gaming-laptop-possibly-featuring-ryzen-7-9800hx3d\" target=\"_blank\">Videocardz</a> speculates it could be the unreleased Ryzen 7 9800HX3D. That chip <a rel=\"nofollow\" href=\"https://videocardz.com/newz/amd-preparing-8-core-ryzen-7-9800hx3d-gaming-laptop-cpu-for-ces-2027-reveal\" target=\"_blank\">leaked in July</a> with eight Zen 5 cores boosting up to 5.1 GHz, paired with 96 MB of L3 cache. That's the same core count and L3 cache as the desktop <a href=\"https://www.techpowerup.com/review/amd-ryzen-7-9800x3d/\" target=\"_blank\">Ryzen 7 9800X3D</a>, so it has the potential to be a serious laptop chip for gaming.<br />\r\n<br />\r\nIf the rumor pans out, that could mean cheaper X3D gaming laptops. AMD's current Zen 5 option for laptops is the 16-core <a href=\"https://www.techpowerup.com/cpu-specs/ryzen-9-9955hx3d.c4036\" target=\"_blank\">Ryzen 9 9955HX3D</a>, which goes into high-end machines like the <a href=\"https://www.techpowerup.com/review/msi-raider-a18-hx-a9w/\" target=\"_blank\">MSI Raider A18 HX</a>. We might see the Ryzen 7 9800HX3D in more modest gaming laptops, paired with mid-range GPUs. For context, the 2026 Jiaolong 16 Pro has a Ryzen 9 8945HX with an RTX 5060 or RTX 5070, and it <a rel=\"nofollow\" href=\"https://www.ithome.com/0/929/275.htm\" target=\"_blank\">launched at 6,799 yuan</a> (around $1,010) after subsidies. We don't know much about the new model yet, including its GPU, price, and availability. AMD's CES event is on January 5, so we might find out soon. The TechPowerUp team will also be on the ground in Las Vegas to get hands-on with all the announced products.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/361utOO9FFipcL8i.jpg\" target=\"_blank\" data-width=\"540\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/361utOO9FFipcL8i_thm.jpg\" width=\"73\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356318/mechrevos-next-x3d-gaming-laptop-could-feature-amds-unreleased-ryzen-7-9800hx3d",
+      "source": "TechPowerUp",
+      "publishedAt": "2027-01-01",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "3dea41ab96b858327629b28100eed0ff"
+    },
+    {
+      "id": 9551,
+      "title": "ASUS Teases a New Triple-Fan Graphics Card for CES 2027",
+      "summary": "ASUS has just hinted at a mysterious new triple-fan graphics card in its latest CES 2027 teaser. The poster went up on the ROG China Weibo account on January 1, but it only carries regular ASUS branding. ROG has its own version, but that on",
+      "content": "ASUS has just hinted at a mysterious new triple-fan graphics card in its latest CES 2027 teaser. The poster went up on the <a rel=\"nofollow\" href=\"https://weibo.com/1737755501/RyCiQchvr\" target=\"_blank\">ROG China Weibo account</a> on January 1, but it only carries regular ASUS branding. ROG has its own version, but that one doesn't seem to show a graphics card at all. Next to the card, hidden under the see-through sheet, we can also make out what appears to be a motherboard, a mini-PC, and a large rack-style box. The graphics card is the most interesting bit, but ASUS hasn't named the card or given any hints as to what GPU may be inside it. The poster gives the time of January 6 at 11:00 (likely China time), which matches the <a href=\"https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027\" target=\"_blank\">Explore the ROG Lab event</a> on January 5 at 7 PM PST.<br />\r\n<br />\r\nAs for what the graphics card is, ASUS has done a pretty good job of not giving out much information. <a rel=\"nofollow\" href=\"https://www.ithome.com/1/050/804.htm\" target=\"_blank\">IT Home</a> noticed that all three fan hubs seem to have a simple ASUS logo, whereas some Prime and ProArt cards use their own series branding there. Of course, this could also be just a mockup to hide the brand until its official reveal. ASUS did initially promise <a href=\"https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027\" target=\"_blank\">&quot;next-generation graphics cards&quot;</a> for the show, but it later <a href=\"https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027\" target=\"_blank\">changed the wording</a> to &quot;innovative graphics card and power solutions.&quot; Going by that change, next-gen GPUs are almost definitely out of the picture. Rumors around NVIDIA's RTX 50 SUPER series have also been quiet for a while, ever since they were seemingly <a href=\"https://www.techpowerup.com/350844/nvidia-board-partners-receive-rtx-50-super-but-gddr7-pricing-holds-the-release-back\" target=\"_blank\">put on hold over GDDR7 pricing</a>. The most likely answer is that this is simply a new cooler design for a GPU that's already out, but we'll know for sure in a few days.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/3NAycteRka9dqCQ7.jpg\" target=\"_blank\" data-width=\"1280\" data-height=\"700\" ><img src=\"https://tpucdn.com/img/3NAycteRka9dqCQ7_thm.jpg\" width=\"238\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/LxJRItzKkFy2QKed.jpg\" target=\"_blank\" data-width=\"830\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/LxJRItzKkFy2QKed_thm.jpg\" width=\"112\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356316/asus-teases-a-new-triple-fan-graphics-card-for-ces-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2027-01-01",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "c90726dd87762371274058e7f9d72a56"
+    },
+    {
+      "id": 9552,
+      "title": "AMD Wants to Keep AM4 Going in 2027",
+      "summary": "AMD's AM4 is the socket that just won't quit, and surprisingly, it looks like AMD isn't done with it yet. In a New Year Q&A with AKIBA PC Hotline, a presales representative from AMD Japan listed extended AM4 support and more low-end product",
+      "content": "AMD's AM4 is the socket that just won't quit, and surprisingly, it looks like AMD isn't done with it yet. In a New Year Q&amp;A with <a rel=\"nofollow\" href=\"https://akiba-pc.watch.impress.co.jp/docs/sp/2168426.html\" target=\"_blank\">AKIBA PC Hotline</a>, a presales representative from AMD Japan listed extended AM4 support and more low-end products among the company's goals for 2027. This is a goal, reportedly, and we don't yet know how long the extension will last. There's also no mention of any new AM4 processors, so it's not yet clear if AMD will bring more AM4 chips in 2027 or just keep the existing ones available longer. Still, it's a bit of a surprise, since AMD had described last year's Ryzen 7 5800X3D re-release as a <a href=\"https://www.techpowerup.com/354011/ryzen-5800x3d-revival-was-lisa-sus-initiative-and-other-interesting-details-in-amd-interview-with-mynavi-tech\" target=\"_blank\">parting gift</a> for AM4 owners. <br />\r\n<br />\r\nThe second part of the rep's comments is interesting too. For the budget picks on AM4, the rep points to the <a href=\"https://www.techpowerup.com/352624/amd-confirms-ryzen-5-7500-at-usd-189-ryzen-5-5500f-at-usd-99\" target=\"_blank\">$99 Ryzen 5 5500F</a>. There's also the Ryzen 5 7500F on AM5, which was launched alongside the 5500F. As far as AM5 goes, its support is apparently planned for 2029 and beyond. That's a little farther than the <a href=\"https://www.techpowerup.com/349541/amd-announces-socket-am5-longevity-till-2029\" target=\"_blank\">&quot;through 2029&quot;</a> promise we saw from AMD at Computex. Of course, extending AM4 support has a lot to do with current <a href=\"https://www.techpowerup.com/355907/retail-ddr5-keeps-climbing-despite-sharp-drop-in-server-memory-prices\" target=\"_blank\">DDR5 memory prices</a>. Users who are already on DDR4 platforms can upgrade or switch to AM4 without dropping a fortune on DDR5. As for the comments, they come from a survey answer by AMD's Japanese branch, but we may hear more from AMD at their CES 2027 event on January 5.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/QUzGMl36ejuz5JCY.jpg\" target=\"_blank\" data-width=\"1040\" data-height=\"858\" ><img src=\"https://tpucdn.com/img/QUzGMl36ejuz5JCY_thm.jpg\" width=\"158\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/wyID0CKw3ZJuEmbp.jpg\" target=\"_blank\" data-width=\"902\" data-height=\"552\" ><img src=\"https://tpucdn.com/img/wyID0CKw3ZJuEmbp_thm.jpg\" width=\"212\" height=\"130\" alt=\"\" /></a></div>",
+      "link": "https://www.techpowerup.com/356314/amd-wants-to-keep-am4-going-in-2027",
+      "source": "TechPowerUp",
+      "publishedAt": "2027-01-01",
+      "tags": [
+        "PC",
+        "海外",
+        "DIY"
+      ],
+      "guid": "91fdd8655ee930bb3acb307101a2dd5a"
+    },
+    {
+      "id": 9556,
+      "title": "Xbox CEO Asha Sharma says AI can lower hardware prices, as Project Helix console looms",
+      "summary": "The Xbox boss expects advances in AI to solve the hardware affordability issue. Asha Sharma claims superintelligence can optimize games to thrive on lower-powered machines. Even so, with Project Helix lurking, the explosion of artificial in",
+      "content": "The Xbox boss expects advances in AI to solve the hardware affordability issue. Asha Sharma claims superintelligence can optimize games to thrive on lower-powered machines. Even so, with Project Helix lurking, the explosion of artificial intelligence has so far led to more expensive consoles.",
+      "link": "https://www.notebookcheck.net/Xbox-CEO-Asha-Sharma-says-AI-can-lower-hardware-prices-as-Project-Helix-console-looms.1494036.0.html",
+      "source": "Notebookcheck",
+      "publishedAt": "2027-01-01",
+      "tags": [
+        "PC",
+        "海外",
+        "笔记本"
+      ],
+      "guid": "https://www.notebookcheck.net/Xbox-CEO-Asha-Sharma-says-AI-can-lower-hardware-prices-as-Project-Helix-console-looms.1494036.0.html"
     },
     {
       "id": 9375,
